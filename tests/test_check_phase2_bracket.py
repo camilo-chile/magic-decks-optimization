@@ -40,7 +40,7 @@ def run(extra=None):
     return slug, report, reversible, text
 
 
-def test_a_clean_bracket_3_list_passes_and_the_report_is_written():
+def test_a_clean_list_passes_and_the_report_is_written():
     slug, report, reversible, text = run()
     assert slug == "demo" and cb.verdict(report) == "PASS" and reversible == []
     assert text.startswith("# Bracket check: demo (PASS)") and "- Game Changers (0): none" in text

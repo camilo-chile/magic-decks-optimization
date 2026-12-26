@@ -1,17 +1,16 @@
-# Power measurement (v1.0)
+# Power measurement (v1.1)
 
-Status: v1.0, 2026-10-13. Replaces the project's own `X.Y` scale, the Layer B judge panel and
+Status: v1.1, 2026-12-25 (v1.0: 2026-10-13). Replaces the project's own `X.Y` scale, the Layer B judge panel and
 the speed-risk flag (the earlier v0.8.2 text was removed on 2026-10-18; it is in the git history). Rules
-snapshot: the Wizards update of 2026-02-09 (Brackets still "beta"), re-checked on 2026-10-13
-against Wizards' own pages: no Commander, Brackets or Game Changers change; re-check at the
-2026-11-30 Banned and Restricted announcement and in the Phase 11 freshness check. Source reports:
+snapshot: the [Wizards update of 2026-12-14](https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026)
+(Brackets still "beta"), read on 2026-12-25. Source reports (the first one describes the older 2026-02-09 rules):
 [commander-brackets-rules-snapshot](research/commander-brackets-rules-snapshot.md) and
 [commandersalt-adoption](proposals/commandersalt-adoption.md).
 
 ## What measures a deck
 | Question | Measured by | Where |
 |---|---|---|
-| Does the list break an official condition of its target bracket? | **Layer A** (offline, ours): legality, 100 cards, singleton, color identity, Game Changers, mass land denial, extra turns, early two-card infinite combos | `scripts/layer_a.py` |
+| Does the list break an official condition of its target bracket? | **Layer A** (offline, ours): legality, 100 cards, singleton, color identity, Game Changers, mass land denial, extra turns, two-card infinite combos | `scripts/layer_a.py` |
 | How strong is it? | **Commander Salt power**, 1 to 10, and its decimal bracket | commandersalt.com, read by hand |
 | How good are its parts? | Commander Salt pillars (consistency, efficiency, interaction, win conditions), synergy, combos, mana base, salt, upgrade suggestions | commandersalt.com |
 
@@ -43,8 +42,8 @@ Target power: **7.0** (owner decision 2026-10-19). Earlier reference deck: the o
 - **Power first (user decision, 2026-10-12).** The decks are for casual games with friends and
   the goal is the strongest, most consistent list the chosen budget buys. The only limits are
   Wizards' official conditions of each deck's **target bracket** and Commander legality. A rule
-  that is only this project's own, and that lowers power, is not allowed. All three decks target
-  Bracket 3 (`TARGET_BRACKET` in `scripts/layer_a.py` supports another target per deck).
+  that is only this project's own, and that lowers power, is not allowed. All the decks target
+  Bracket 4 since 2026-12-25 (`DEFAULT_TARGET` in `scripts/layer_a.py`; `TARGET_BRACKET` supports another target per deck).
 - Intent cannot be computed. Layer A only produces a minimum bracket (floor) plus flags. Bracket 5
   is only ever declared by the user.
 - Every price is in CLP from the 7 specialist stores in `data/stores.md`; never marketplaces or
@@ -52,18 +51,23 @@ Target power: **7.0** (owner decision 2026-10-19). Earlier reference deck: the o
   read, never an estimate.
 
 ## Layer A: deterministic gate (floor and flags)
-Rules snapshot (as of 2026-02-09, beta):
+Rules snapshot (as of 2026-12-14, beta; expectations "unless players agree otherwise"):
 
 | Bracket | Game Changers | Mass land denial | Extra turns | Two-card infinite combos | Tutors |
 |---|---|---|---|---|---|
-| 1 Exhibition | 0 | none (intentional) | none (intentional) | none (intentional) | no limit |
-| 2 Core | 0 | none (intentional) | low quantities, not chained | none (intentional) | no limit |
-| 3 Upgraded | up to 3 | none | low quantities, not chained | none that are intentional and early | no limit |
-| 4 Optimized | unlimited | allowed | allowed | allowed | no limit |
-| 5 cEDH | unlimited | allowed | allowed | allowed | no limit |
+| 1 | 0 | none | no intent to take several (one card at most) | none | no limit |
+| 2 Battlecruiser | 0 | none | no intent to take several (one card at most) | none | no limit |
+| 3 Clash | up to 3, no permanent fast mana | none | no intent to take several (one card at most) | none, late ones included | no limit |
+| 4 High-Power | up to 6, at most 3 permanent fast mana | none | allowed | allowed | no limit |
+| 5 Unlimited | unlimited | allowed | allowed | allowed | no limit |
+
+Permanent fast mana: Ancient Tomb, Chrome Mox, Gaea's Cradle, Gemstone Caverns, Grim Monolith, Lion's Eye Diamond, Mana Vault,
+Mishra's Workshop, Mox Amber, Mox Diamond, Mox Opal, Serra's Sanctum. The list holds 59 Game Changers. Added on 2026-12-14:
+Demonic Consultation, Displacer Kitten, Entomb, Gemstone Caverns, Griselbrand, Mana Drain, Mox Amber, Mox Opal, Sylvan
+Primordial, Tainted Pact. Removed: Biorhythm, Coalition Victory, Consecrated Sphinx, Panoptic Mirror.
 
 Tutors lost their restriction on 2025-10-21; Wizards relies on the Game Changers list to catch the
-most efficient ones, but not every efficient tutor is on it (Demonic Consultation is not).
+most efficient ones.
 
 **Spellbook data source.** Combos are matched **locally** against Commander Spellbook's published
 bulk file (`variants.json.gz`, fetched by `scripts/collect_spellbook_bulk.py`; its API
@@ -121,6 +125,8 @@ Nothing is bought until the user picks a budget from the **budget curve**.
 Use JSON APIs and bulk files, not HTML pages, except Commander Salt (no API exists).
 
 ## Changelog
+- v1.1 (2026-12-25): rules of 2026-12-14; the decks target Bracket 4 (owner); a two-card combo is floor 4 at any speed, mass land
+  denial is floor 5.
 - v1.0 (2026-10-13): owner decision: Commander Salt's power and bracket replace the `X.Y` scale,
   Layer B and the speed flag. Layer A stays. Old text archived.
 - v0.8.x (2026-10-12): power first; official conditions only; target bracket per deck; the "early"

@@ -3,7 +3,8 @@
 
 Does a list have ONE plan with enough pieces of every function it relies on, and a way through the boards a 3 to 4 player pod
 produces? Run it with the "Run Python File" button (no arguments). No network. For every `decks/phase2/<slug>.plan.json` it
-reads the decklist `decks/phase2/<slug>.txt` next to it and writes `decks/reports/consistency-<slug>.md`.
+reads the decklist `decks/phase2/<slug>.txt` next to it and writes `decks/reports/consistency-<slug>.md`. A plan file given as an
+argument (a draft in `decks/phase2/iter35/`) is checked alone and its report goes next to it.
 
 The plan file is written by the deck builder from the Oracle texts and attacked by a reviewer (docs/research/
 phase2-gate-review-20261031.md):
@@ -411,13 +412,15 @@ def run_plan(plan_path, reports_dir=REPORTS_DIR):
     return slug, result
 
 
-def main():
-    plans = sorted(PLANS_DIR.glob("*.plan.json"))
+def main(argv=None):
+    """No arguments: every built deck. With plan files (iteration drafts): only those, the report next to each plan."""
+    given = [Path(a) for a in (argv if argv is not None else sys.argv[1:])]
+    plans = given or sorted(PLANS_DIR.glob("*.plan.json"))
     if not plans:
         print("No decks/phase2/<slug>.plan.json yet: the deck builder writes one with each list.")
         return
     for path in plans:
-        slug, result = run_plan(path)
+        slug, result = run_plan(path, path.resolve().parent if path.resolve().parent != PLANS_DIR else REPORTS_DIR)
         print(f"{slug}: {'FAIL' if result['fail'] else 'PASS'} ({len(result['fail'])} failures, {len(result['warn'])} warnings)")
         for line in result["fail"]:
             print("  FAIL", line)

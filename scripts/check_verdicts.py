@@ -1,0 +1,444 @@
+#!/usr/bin/env python3
+"""The verdict rule of the deck optimizer (owner, 2026-12-25): no card stays out of a deck without a written reason.
+
+Every owned card in a deck's colors gets a verdict: IN (the job it does and the best left-out rival it beats) or OUT (the job it
+would do, the card of the list that does it better, and why). This script refuses a build whose verdicts are missing, vague or
+false. No network. With the "Run Python File" button (no arguments) it checks every deck that has a verdict file.
+
+  python scripts/check_verdicts.py blind <slug>      write the blind pool (no holders, no trace of today's deck)
+  python scripts/check_verdicts.py triage <slug>     check the first pass (Sonnet) over that pool
+  python scripts/check_verdicts.py fill <slug>       add the OUT verdicts of the "no" cards from the triage and the floors
+  python scripts/check_verdicts.py check <slug>      the gate: every card, every reason, every claim
+  python scripts/check_verdicts.py evidence <slug>   only the proof: every serious card measured inside the whole deck
+  python scripts/check_verdicts.py conflicts         copies wanted by more decks than there are, and idle serious cards
+
+Files (formats in docs/proposals/iteration-3.5-brief-20261225.md): data/model/phase2/iter35/blind-<slug>.json and
+triage-<slug>.json; decks/phase2/iter35/<slug>.txt and <slug>.verdicts.json. `check` writes
+decks/phase2/iter35/<slug>.verdicts.md, the table the owner reads. The proof (owner, 2026-12-26: a written reason is not enough,
+it has to be true) is decks/phase2/optimal/<slug>.measure.json, with the rule fixed beforehand in
+docs/proposals/optimality-round-brief-20261226.md; `check` includes it, so no list is final without it.
+"""
+import json
+import re
+import sys
+from collections import Counter, defaultdict
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import layer_a as la  # noqa: E402
+from assign_copies import is_basic  # noqa: E402
+
+ROOT = la.ROOT
+MODEL = ROOT / "data" / "model" / "phase2"
+DECKS = ROOT / "decks" / "phase2"
+MANDATORY = DECKS / "mandatory-verdicts.json"
+HISTORY_NAME = {"toph-the-first-metalbender": "toph", "fire-lord-azula": "azula", "ezio-auditore-da-firenze": "ezio",
+                "spanish-deck": "kilo"}
+SLUGS = ("fire-lord-azula", "ezio-auditore-da-firenze", "toph-the-first-metalbender", "spanish-deck")
+BASE_FUNCTIONS = {"ramp", "draw", "removal", "wipe", "counterspell", "protection", "tutor", "land", "win_line", "engine",
+                  "payoff", "recursion", "evasion", "haste", "graveyard_hate", "combat_trick", "creature_body", "lifegain",
+                  "tax_defense", "other"}
+SERIOUS_INCLUSION = 0.25  # an EDHREC inclusion this high always deserves a full comparison (judgment)
+MIN_WHY = {"in": 40, "serious": 70, "no": 25, "for_it": 25, "change": 40, "floor": 30}
+MIN_GAIN, MAX_POD_LOSS, MAX_UNSEEN, MIN_PILOTS = 0.20, 0.30, 0.40, 9  # points of W; the brief, section 3 and 6
+MAX_SAME_REASON = 4  # the same sentence for more cards than this is boilerplate, not a verdict
+VAGUE = re.compile(r"\bno (more )?(room|slots?|space)\b|not enough (room|slots?|space)|no hay (cupo|espacio)|"
+                   r"(low|lower|less) (edhrec )?(synergy|inclusion|popularity)|not popular|better options|"
+                   r"does ?n[o']t fit( the (deck|plan))?\s*[.;]?$|(already )?enough (of these|already)", re.I)
+COPY_CLAIM = re.compile(r"\bno (free |spare )?cop(y|ies)\b|\b(only|last|single|sole) cop(y|ies)\b|\b(an)?other decks?\b|"
+                        r"\b(held|taken|used|needed) by (azula|ezio|toph|kilo)\b|"
+                        r"\b(goes|belongs|reserved|left) (to|in|for) (azula|ezio|toph|kilo)\b", re.I)
+
+
+def key(name):
+    """Comparable name: normalized front face, so "A // B" and "A" are the same card."""
+    return la.normalize(name.split(" // ")[0])
+
+
+def read_json(path):
+    return json.loads(Path(path).read_text(encoding="utf-8"))
+
+
+def write_json(path, data):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
+def read_list(path):
+    """(commander keys, {key: quantity} of the main deck) of a decklist."""
+    commanders, main, bad = la.parse_decklist(Path(path).read_text(encoding="utf-8-sig"))
+    if bad:
+        raise ValueError(f"unparsed lines in {path}: {bad[:3]}")
+    count = Counter()
+    for entry in main:
+        count[key(entry["name"])] += int(entry["qty"])
+    return {key(e["name"]) for e in commanders}, dict(count)
+
+
+def forced_serious(card, mandatory):
+    """Why this pool card must get a full comparison whatever the first pass thinks, or None."""
+    if key(card["name"]) in mandatory:
+        return "on the owner's mandatory list"
+    if card.get("game_changer"):
+        return "a Game Changer"
+    if (card.get("edhrec") or {}).get("inclusion", 0) >= SERIOUS_INCLUSION:
+        return f"EDHREC inclusion {card['edhrec']['inclusion']:.0%}"
+    return None
+
+
+def blind_pool(pool, mandatory):
+    """The pool without holders, printings or any trace of the decks as built today."""
+    cards = []
+    for c in pool["cards"]:
+        row = {"name": c["name"], "type": c["type"], "mana_cost": c["mana_cost"], "cmc": c["cmc"], "text": c["oracle_text"],
+               "copies": c["copies"]}
+        if c.get("basic"):
+            row["basic"] = True
+        if c.get("game_changer"):
+            row["game_changer"] = True
+        if c.get("edhrec"):
+            row["edhrec"] = {k: round(c["edhrec"][k], 3) for k in ("synergy", "inclusion") if c["edhrec"].get(k) is not None}
+        why = forced_serious(c, mandatory)
+        if why:
+            row["must_be_serious"] = why
+        cards.append(row)
+    return {"slug": pool["slug"], "commander": pool["commander"], "language_policy": pool["language_policy"],
+            "color_identity": pool["color_identity"], "cards": cards}
+
+
+def text_problems(label, text, kind):
+    """Problems of one written reason: missing, too short, or a phrase that says nothing."""
+    text = (text or "").strip()
+    if len(text) < MIN_WHY[kind]:
+        return [f"{label}: the reason is too short ({len(text)} characters, at least {MIN_WHY[kind]})"]
+    hit = VAGUE.search(text)
+    return [f'{label}: "{hit.group(0)}" is not a reason; name what the other card does better'] if hit else []
+
+
+def repeated(rows):
+    """Reasons reused word for word (the card's own name aside) for more than MAX_SAME_REASON cards."""
+    seen = defaultdict(list)
+    for name, text in rows:
+        seen[re.sub(r"\W+", " ", (text or "").casefold().replace(name.casefold(), "")).strip()].append(name)
+    return [f"the same reason is pasted on {len(names)} cards ({', '.join(names[:4])}...): \"{text[:60]}\""
+            for text, names in seen.items() if text and len(names) > MAX_SAME_REASON]
+
+
+def function_problems(label, functions, allowed):
+    if not functions or not isinstance(functions, list):
+        return [f"{label}: no functions"]
+    unknown = [f for f in functions if f not in allowed]
+    return [f"{label}: unknown functions {unknown}"] if unknown else []
+
+
+def check_triage(pool, triage, mandatory):
+    """Problems of the first pass: every non-basic pool card once, forced cards serious, a concrete reason each."""
+    problems, rows = [], triage.get("cards", {})
+    allowed = BASE_FUNCTIONS | set(triage.get("plan_functions", {}))
+    by_key = {key(c["name"]): c for c in pool["cards"] if not c.get("basic") and key(c["name"]) != key(pool["commander"])}
+    given = {key(n): (n, r) for n, r in rows.items()}
+    problems += [f"{by_key[k]['name']}: no row" for k in by_key if k not in given]
+    problems += [f"{n}: not a card of the pool" for k, (n, _) in given.items() if k not in by_key]
+    for k, (name, row) in given.items():
+        if k not in by_key:
+            continue
+        if row.get("class") not in ("serious", "no"):
+            problems.append(f"{name}: class must be serious or no")
+        forced = forced_serious(by_key[k], mandatory)
+        if forced and row.get("class") != "serious":
+            problems.append(f"{name}: must be serious ({forced})")
+        problems += function_problems(name, row.get("functions"), allowed)
+        problems += text_problems(name, row.get("why"), "no")
+    problems += repeated([(n, r.get("why")) for n, r in rows.items() if r.get("class") == "no"])
+    return problems
+
+
+def fill(pool, triage, verdicts):
+    """Add an OUT verdict for every card the builder did not write: the triage reason plus the floor of its function."""
+    written = {key(n) for n in list(verdicts.get("in", {})) + list(verdicts.get("out", {}))}
+    floors, missing, added = verdicts.get("floors", {}), set(), 0
+    for name, row in triage["cards"].items():
+        if key(name) in written:
+            continue
+        if row["class"] == "serious":
+            missing.add(f"{name}: serious in the first pass, the builder must write its verdict")
+            continue
+        function = next((f for f in row["functions"] if f in floors), None)
+        if function is None:
+            missing.add(f"{name}: no floor for any of its functions {row['functions']}")
+            continue
+        better = floors[function].get("card")
+        verdicts.setdefault("out", {})[name] = {"class": "no", "functions": row["functions"], "compared_as": function,
+                                                "better": [better] if better else [], "why": row["why"]}
+        added += 1
+    return added, sorted(missing)
+
+
+def check_verdicts(pool, verdicts, deck, current, mandatory, other_lists=None):
+    """Every problem of one build. `deck` and `current` are read_list() results, `other_lists` {slug: {key: quantity}}."""
+    problems = []
+    commanders, main = deck
+    allowed = BASE_FUNCTIONS | set(verdicts.get("plan_functions", {}))
+    by_key = {key(c["name"]): c for c in pool["cards"]}
+    shown = {k: c["name"] for k, c in by_key.items()}
+    for k, qty in main.items():
+        if k not in by_key:
+            problems.append(f"{k}: in the list but not in the pool")
+        elif qty > by_key[k]["copies"]:
+            problems.append(f"{shown[k]}: the list plays {qty}, the owner has {by_key[k]['copies']}")
+    size = sum(main.values()) + len(commanders)
+    if size != 100:
+        problems.append(f"the list has {size} cards, not 100")
+    ins = {key(n): (n, v) for n, v in verdicts.get("in", {}).items()}
+    outs = {key(n): (n, v) for n, v in verdicts.get("out", {}).items()}
+    spells = {k for k in main if not is_basic(k)}
+    problems += [f"{shown.get(k, k)}: in the list without an IN verdict" for k in sorted(spells - set(ins))]
+    problems += [f"{ins[k][0]}: IN verdict but not in the list" for k in sorted(set(ins) - spells)]
+    pool_out = {k for k, c in by_key.items() if not c.get("basic") and k not in main and k not in commanders}
+    problems += [f"{shown[k]}: left out with no verdict" for k in sorted(pool_out - set(outs))]
+    problems += [f"{outs[k][0]}: OUT verdict but it is in the list or not in the pool" for k in sorted(set(outs) - pool_out)]
+
+    in_functions = {k: set(v.get("functions") or []) for k, (_, v) in ins.items() if k in spells}
+    serious = {k: set(v.get("functions") or []) for k, (_, v) in outs.items() if v.get("class") == "serious" and k in pool_out}
+    for k, (name, v) in ins.items():
+        problems += function_problems(name, v.get("functions"), allowed)
+        problems += text_problems(name, v.get("why"), "in")
+        rivals = sorted(shown[o] for o, f in serious.items() if f & in_functions.get(k, set()))
+        beats = v.get("beats")
+        if not beats:
+            if rivals:
+                problems.append(f"{name}: names no rival it beats, but serious cards share its job: {', '.join(rivals[:4])}")
+        elif key(beats) not in serious:
+            problems.append(f"{name}: the rival {beats} is not a serious card left out")
+        elif not serious[key(beats)] & in_functions.get(k, set()):
+            problems.append(f"{name}: the rival {beats} shares no function with it")
+    current_cards = {k for k in current[1] if not is_basic(k)}
+    for k, (name, v) in outs.items():
+        if k not in pool_out:
+            continue
+        problems += function_problems(name, v.get("functions"), allowed)
+        full = v.get("class") == "serious"
+        forced = forced_serious(by_key[k], mandatory) or ("in the deck as built today" if k in current_cards else None)
+        if forced and not full:
+            problems.append(f"{name}: needs a serious verdict ({forced})")
+        problems += text_problems(name, v.get("why"), "serious" if full else "no")
+        better = v.get("better") or []
+        floor = verdicts.get("floors", {}).get(v.get("compared_as"), {})
+        if not better and (full or floor.get("card") or not floor):
+            problems.append(f"{name}: names no card of the list that does the job better")
+        for b in better:
+            if key(b) not in in_functions:
+                problems.append(f"{name}: {b} is not in the list")
+            elif not in_functions[key(b)] & set(v.get("functions") or []):
+                problems.append(f"{name}: {b} does not share its function")
+        if full:
+            problems += [f"{name}: strongest case for it: {p.split(': ', 1)[1]}" for p in
+                         text_problems(name, v.get("for_it"), "for_it")]
+            text = la.normalize(v.get("why") or "")
+            if better and not any(re.split(r"[ ,]", key(b))[0] in text for b in better):
+                problems.append(f"{name}: the reason never mentions {' or '.join(better)}")
+        if COPY_CLAIM.search(v.get("why") or ""):
+            problems += copy_problems(name, k, v, by_key[k], other_lists)
+    for function, floor in verdicts.get("floors", {}).items():
+        if function not in allowed:
+            problems.append(f"floor {function}: unknown function")
+        problems += text_problems(f"floor {function}", floor.get("why"), "floor")
+        having = [shown[k] for k, f in in_functions.items() if function in f]
+        if floor.get("card"):
+            if function not in in_functions.get(key(floor["card"]), set()):
+                problems.append(f"floor {function}: {floor['card']} is not in the list with that function")
+        elif having:
+            problems.append(f"floor {function}: says the deck skips it, but the list has {', '.join(having[:3])}")
+    problems += change_problems(verdicts.get("changes", []), spells, current_cards, shown)
+    problems += repeated([(n, v.get("why")) for n, v in outs.values()])
+    problems += repeated([(n, v.get("why")) for n, v in ins.values()])
+    return problems
+
+
+def evidence_problems(deck, verdicts, measure, declared_blind=()):
+    """The proof behind the verdicts: whole deck with the card against whole deck without it (delta_W > 0 favors the card)."""
+    if not measure:
+        return ["no measurement file: the written reasons are not proven"]
+    problems = []
+    rows = {key(n): (n, r) for n, r in measure.get("cards", {}).items()}
+    spells = {k for k in deck[1] if not is_basic(k)}
+    blind = {key(n) for n in declared_blind}
+    need = {key(n): n for n, v in verdicts.get("out", {}).items() if v.get("class") == "serious"}
+    need.update({k: k for k in spells})
+    problems += [f"{need[k]}: no measurement" for k in sorted(need) if k not in rows]
+    for k, (name, r) in rows.items():
+        inside, kind = k in spells, r.get("evidence")
+        if r.get("side") != ("in" if inside else "out"):
+            problems.append(f"{name}: measured as {r.get('side')}, but it is {'in' if inside else 'out of'} the list")
+        if kind in ("gate", "illegal"):
+            if inside:
+                problems.append(f"{name}: in the list, but its row says {kind}")
+            if len(r.get("note") or "") < MIN_WHY["change"]:
+                problems.append(f"{name}: the note must name the {kind} rule it breaks")
+            continue
+        if kind == "declared_blind":
+            if k not in blind:
+                problems.append(f"{name}: not declared as a blind card before measuring")
+            if len(r.get("note") or "") < MIN_WHY["change"]:
+                problems.append(f"{name}: a blind card needs its debate in the note")
+            continue
+        if kind != "measured":
+            problems.append(f"{name}: evidence must be measured, declared_blind, gate or illegal")
+            continue
+        try:
+            delta, (low, high), pods = float(r["delta_W"]), map(float, r["ci99"]), [float(v) for v in r["pods"].values()]
+        except (KeyError, TypeError, ValueError):
+            problems.append(f"{name}: needs delta_W, ci99 and pods")
+            continue
+        if not low <= delta <= high:
+            problems.append(f"{name}: delta_W {delta} is outside its own interval")
+        if inside:  # seen from the rival that would take the slot
+            delta, low, high, pods = -delta, -high, -low, [-v for v in pods]
+        wins = delta >= MIN_GAIN and low > 0 and min(pods, default=0) >= -MAX_POD_LOSS
+        if wins and not r.get("pilots"):
+            problems.append(f"{name}: a gain of {delta:.2f} needs the test with the 12 pilots")
+        elif wins and int(str(r["pilots"]).split("/")[0]) >= MIN_PILOTS:
+            problems.append(f"{name}: {'its rival ' + str(r.get('slot')) if inside else 'it'} beats the list by {delta:.2f}; the list is not final")
+        elif low <= 0 and high > MAX_UNSEEN:
+            problems.append(f"{name}: measured with too few games, a gain of {high:.2f} is still possible")
+    return problems
+
+
+def copy_problems(name, k, verdict, card, other_lists):
+    """A reason that leans on copies is true only when the named decks really use up every copy."""
+    holders = verdict.get("held_by") or []
+    if not holders:
+        return [f"{name}: the reason talks about copies or another deck; judge the card, or name the decks in held_by"]
+    using = [s for s in holders if (other_lists or {}).get(s, {}).get(k)]
+    if len(using) != len(holders):
+        return [f"{name}: held_by {sorted(set(holders) - set(using))} does not play it"]
+    return [f"{name}: {card['copies']} copies owned, only {len(using)} used by {using}: a copy is free"] \
+        if len(using) < card["copies"] else []
+
+
+def change_problems(changes, spells, current_cards, shown):
+    """Against the deck as built today: every card in and out is paired and argued; on a tie the current card stays."""
+    problems = []
+    came, left = spells - current_cards, current_cards - spells
+    named_in, named_out = Counter(key(c.get("in") or "") for c in changes), Counter(key(c.get("out") or "") for c in changes)
+    problems += [f"change: {shown.get(k, k)} comes in and no change explains it" for k in sorted(came) if not named_in[k]]
+    problems += [f"change: {shown.get(k, k)} leaves and no change explains it" for k in sorted(left) if not named_out[k]]
+    for c in changes:
+        label = f"change {c.get('out') or 'a basic land'} -> {c.get('in') or 'a basic land'}"
+        if c.get("in") and key(c["in"]) not in came:
+            problems.append(f"{label}: {c['in']} is not a new card of the list")
+        if c.get("out") and key(c["out"]) not in left:
+            problems.append(f"{label}: {c['out']} did not leave the deck")
+        if c.get("margin") not in ("clear", "slight"):
+            problems.append(f"{label}: margin must be clear or slight; on a tie the current card stays")
+        problems += text_problems(label, c.get("why"), "change")
+    return problems
+
+
+def conflicts(pools, lists, verdicts):
+    """(cards wanted by more decks than there are copies, serious cards left out of every list with their decks)."""
+    owned, spanish, wanted, serious = {}, {}, defaultdict(list), defaultdict(list)
+    for slug, pool in pools.items():
+        for c in pool["cards"]:
+            if not c.get("basic"):
+                k = key(c["name"])
+                owned[k] = max(owned.get(k, 0), sum(c["by_language"].values()))
+                spanish[k] = c["by_language"].get("es", 0)
+                if lists.get(slug, {}).get(k):
+                    wanted[k].append(slug)
+    for slug, v in verdicts.items():
+        for name, row in v.get("out", {}).items():
+            if row.get("class") == "serious":
+                serious[key(name)].append(slug)
+    short = {k: (owned[k], s) for k, s in wanted.items()
+             if len(s) > owned[k] or ("spanish-deck" in s and spanish.get(k, 0) < 1)}
+    return short, {k: s for k, s in serious.items() if not wanted.get(k)}
+
+
+def markdown(slug, verdicts):
+    """The owner's table: changes, the serious cards left out, the cards in, and the rest."""
+    lines = [f"# Verdicts: {slug}", "", "## Changes against the deck as built today", "", "| Out | In | Margin | Why |", "|---|---|---|---|"]
+    lines += [f"| {c.get('out') or '(basic)'} | {c.get('in') or '(basic)'} | {c['margin']} | {c['why']} |" for c in verdicts.get("changes", [])]
+    lines += ["", "## Serious cards left out", "", "| Card | Job | Better in the list | Why | Strongest case for it |", "|---|---|---|---|---|"]
+    outs = sorted(verdicts["out"].items())
+    lines += [f"| {n} | {', '.join(v['functions'])} | {', '.join(v['better'])} | {v['why']} | {v['for_it']} |"
+              for n, v in outs if v["class"] == "serious"]
+    lines += ["", "## Cards in", "", "| Card | Job | Beats | Why |", "|---|---|---|---|"]
+    lines += [f"| {n} | {', '.join(v['functions'])} | {v.get('beats') or 'no rival'} | {v['why']} |" for n, v in sorted(verdicts["in"].items())]
+    lines += ["", "## The rest of the pool", "", "| Card | Compared as | Better in the list | Why |", "|---|---|---|---|"]
+    lines += [f"| {n} | {v['compared_as']} | {', '.join(v['better']) or 'the deck skips this job'} | {v['why']} |"
+              for n, v in outs if v["class"] != "serious"]
+    return "\n".join(lines) + "\n"
+
+
+def paths(slug):
+    return {"pool": MODEL / f"pool-{slug}.json", "blind": MODEL / "iter35" / f"blind-{slug}.json",
+            "triage": MODEL / "iter35" / f"triage-{slug}.json", "list": DECKS / "iter35" / f"{slug}.txt",
+            "verdicts": DECKS / "iter35" / f"{slug}.verdicts.json", "table": DECKS / "iter35" / f"{slug}.verdicts.md",
+            "measure": DECKS / "optimal" / f"{slug}.measure.json",
+            "current": ROOT / "decks" / "history" / f"{HISTORY_NAME[slug]}-iter3.txt"}  # the deck the drafts replaced
+
+
+def show(slug, what, problems, limit=60):
+    print(f"{slug} {what}: {'FAIL' if problems else 'PASS'} ({len(problems)} problems)")
+    for p in problems[:limit]:
+        print("  -", p)
+    if len(problems) > limit:
+        print(f"  ... and {len(problems) - limit} more")
+    return 1 if problems else 0
+
+
+def run(command, slug, mandatory):
+    p = paths(slug)
+    pool = read_json(p["pool"])
+    if command == "blind":
+        write_json(p["blind"], blind_pool(pool, mandatory))
+        print(f"wrote {p['blind'].relative_to(ROOT)} ({len(pool['cards'])} cards)")
+        return 0
+    if command == "triage":
+        return show(slug, "triage", check_triage(pool, read_json(p["triage"]), mandatory))
+    verdicts = read_json(p["verdicts"])
+    if command == "fill":
+        added, missing = fill(pool, read_json(p["triage"]), verdicts)
+        write_json(p["verdicts"], verdicts)
+        print(f"{slug}: {added} OUT verdicts added from the first pass")
+        return show(slug, "fill", missing)
+    others = {s: read_list(paths(s)["list"])[1] for s in SLUGS if s != slug and paths(s)["list"].exists()}
+    deck = read_list(p["list"])
+    measure = read_json(p["measure"]) if p["measure"].exists() else None
+    proof = evidence_problems(deck, verdicts, measure, (measure or {}).get("blind_cards", ()))
+    if command == "evidence":
+        return show(slug, "evidence", proof)
+    problems = check_verdicts(pool, verdicts, deck, read_list(p["current"]), mandatory, others) + proof
+    if not problems:
+        p["table"].write_text(markdown(slug, verdicts), encoding="utf-8")
+    return show(slug, "verdicts", problems)
+
+
+def main(argv=None):
+    args = list(argv if argv is not None else sys.argv[1:])
+    mandatory = {key(n) for n in read_json(MANDATORY)["cards"]}
+    if args[:1] == ["conflicts"]:
+        ready = [s for s in SLUGS if paths(s)["verdicts"].exists() and paths(s)["list"].exists()]
+        short, idle = conflicts({s: read_json(paths(s)["pool"]) for s in ready}, {s: read_list(paths(s)["list"])[1] for s in ready},
+                                {s: read_json(paths(s)["verdicts"]) for s in ready})
+        for k, (copies, slugs) in sorted(short.items()):
+            print(f"SHORT {k}: {copies} owned, wanted by {', '.join(slugs)}")
+        for k, slugs in sorted(idle.items()):
+            print(f"IDLE {k}: in no list, serious for {', '.join(slugs)}")
+        print(f"{len(ready)} decks, {len(short)} short, {len(idle)} idle")
+        return 0
+    if len(args) == 2 and args[0] in ("blind", "triage", "fill", "check", "evidence"):
+        return run(args[0], args[1], mandatory)
+    if args:
+        print(__doc__)
+        return 2
+    ready = [s for s in SLUGS if paths(s)["verdicts"].exists()]
+    if not ready:
+        print("No decks/phase2/iter35/<slug>.verdicts.json yet.")
+    return max([run("check", s, mandatory) for s in ready], default=0)
+
+
+if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")
+    sys.exit(main())

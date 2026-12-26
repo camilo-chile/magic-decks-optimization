@@ -1,0 +1,6277 @@
+{
+ "plan_functions": {
+  "wipe_insurance": "Effects that keep the team alive or bring it back through a board wipe.",
+  "attackers": "Creatures the plan attacks with, above all Assassins that enable freerunning and Ezio's payoffs.",
+  "team_evasion": "Effects that let the whole attack get through at once: fear, trample, taps of all blockers.",
+  "through_wide_board": "Ways past eight or more small chump blockers: team evasion, flyers, unblockables, one-sided wipes, non-combat damage.",
+  "through_big_creatures": "Ways past two or more bigger creatures: removal, neutralizing auras, deathtouch, flying.",
+  "defense_while_tapped": "Vigilance, attack taxes and blockers that protect me after the team has attacked.",
+  "combat_draw": "Card draw triggered by attacking or connecting.",
+  "condition_enablers": "Cards that move opponents toward 10 or less life so Ezio's payment can end them.",
+  "team_finishers": "Cards that damage or finish every opponent at once.",
+  "payment_enablers": "Mana, fixing or mana storage that makes white, blue, black, red and green available together for Ezio's kill."
+ },
+ "cards": {
+  "Aang's Defense": {
+   "class": "no",
+   "functions": [
+    "combat_trick"
+   ],
+   "why": "It only pumps a creature that is blocking, and this deck wins while attacking, so it is dead on the offensive turn."
+  },
+  "Aang's Iceberg": {
+   "class": "serious",
+   "functions": [
+    "removal"
+   ],
+   "why": "A three mana flash exile of any nonland permanent can take a big blocker, a commander or a wipe engine mid-combat."
+  },
+  "Aang's Journey": {
+   "class": "no",
+   "functions": [
+    "other"
+   ],
+   "why": "Two mana only finds a basic land to hand: it neither accelerates the board nor adds a second color to a payment turn."
+  },
+  "Aang, Air Nomad": {
+   "class": "serious",
+   "functions": [
+    "defense_while_tapped",
+    "creature_body"
+   ],
+   "why": "A flyer that gives the whole attacking team vigilance, so the Assassins can swing and still block the crack-back."
+  },
+  "Aang, the Last Airbender": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "creature_body"
+   ],
+   "why": "Four mana non-Assassin flyer whose airbend only delays a permanent that the owner recasts for two."
+  },
+  "Aardvark Sloth": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "lifegain"
+   ],
+   "why": "A four mana lifelink body with no evasion, no Assassin type and no interaction, stopped by any chump blocker."
+  },
+  "Abandon Attachments": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "Looting that swaps one discard for two cards nets no real advantage and adds nothing to the attack."
+  },
+  "Abandoned Campground": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "A two color land that usually enters tapped early, because no player is at 13 life during the first turns."
+  },
+  "Abrade": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Three damage or an artifact only, so the big blockers that stop this attack survive it."
+  },
+  "Abstergo Entertainment": {
+   "class": "serious",
+   "functions": [
+    "land",
+    "recursion",
+    "graveyard_hate"
+   ],
+   "why": "A colorless fixer that late in the game rebuys a fallen historic Assassin and empties every graveyard."
+  },
+  "Abundant Growth": {
+   "class": "serious",
+   "functions": [
+    "ramp",
+    "draw"
+   ],
+   "why": "One mana turns any land into a five color source and replaces itself, which helps the WUBRG payment."
+  },
+  "Adarkar Wastes": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "An untapped white or blue source for a five color mana base, paid for with a single point of life."
+  },
+  "Adrestia": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "attackers"
+   ],
+   "why": "A cheap vehicle that draws whenever an Assassin crews it and it attacks, and dodges sorcery speed wipes."
+  },
+  "Adéwalé, Breaker of Chains": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "creature_body",
+    "recursion"
+   ],
+   "why": "A three mana Assassin that digs six cards for another Assassin and keeps the freerunning chain fed."
+  },
+  "Aerial Boost": {
+   "class": "no",
+   "functions": [
+    "combat_trick",
+    "evasion"
+   ],
+   "why": "A one shot +2/+2 and flying on a single creature does not solve a wide board for the whole attack."
+  },
+  "Aether Gale": {
+   "class": "serious",
+   "functions": [
+    "wipe",
+    "through_wide_board",
+    "through_big_creatures"
+   ],
+   "why": "Bouncing six opposing permanents clears the blockers and erases tokens right before a lethal swing."
+  },
+  "Agate-Blade Assassin": {
+   "class": "serious",
+   "functions": [
+    "condition_enablers",
+    "attackers"
+   ],
+   "why": "A two drop Assassin that drains on every attack without needing to connect, pushing an opponent toward 10."
+  },
+  "Air Nomad Student": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "evasion"
+   ],
+   "why": "A four mana flyer that only grows when it sits back, which is the opposite of what the attack wants."
+  },
+  "Airbender Ascension": {
+   "class": "no",
+   "functions": [
+    "other"
+   ],
+   "why": "Airbends one creature on entry and needs four later creature entries just to blink, far too slow for the plan."
+  },
+  "Airbender's Reversal": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "protection"
+   ],
+   "why": "Two mana instant that kills an attacker coming back at me or airbends Ezio to dodge removal without commander tax."
+  },
+  "Airbending Lesson": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "draw"
+   ],
+   "why": "Three mana only delays a permanent, which its controller recasts for two, so the blocker is back next turn."
+  },
+  "Airship Engine Room": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "Enters tapped and gives only two colors; its sacrifice draw costs five mana including the land itself."
+  },
+  "Alexios, Deimos of Kosmos": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Changes controller at every upkeep and attacks for whoever holds it, so it arms the opponents as much as me."
+  },
+  "Alibou, Ancient Witness": {
+   "class": "serious",
+   "functions": [
+    "haste",
+    "payoff"
+   ],
+   "why": "Listed as mandatory: haste and ping damage, but only for artifact creatures, which the Assassin team mostly is not."
+  },
+  "Allied Teamwork": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "payoff"
+   ],
+   "why": "Its anthem counts Allies and the deck attacks with Assassins, so it is three mana for a single 1/1 token."
+  },
+  "Allies at Last": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Its cost reduction needs Allies the deck lacks, leaving an expensive bite spell that depends on my creatures living."
+  },
+  "Altanak, the Thrice-Called": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A seven mana Insect with trample and a land recursion rider, with nothing for the Assassin attack or freerunning."
+  },
+  "Altaïr Ibn-La'Ahad": {
+   "class": "serious",
+   "functions": [
+    "recursion",
+    "attackers",
+    "engine"
+   ],
+   "why": "Returns dead Assassins as attacking copies every time he swings, the strongest rebuild after a wipe."
+  },
+  "Amphibian Downpour": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Without a long chain of earlier spells the storm copies nothing, so it shrinks just one creature into a 1/1 blocker."
+  },
+  "Ancient Den": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "An artifact land that makes only white, a mono color source that the five color payment cannot spare."
+  },
+  "Angel of the Ruins": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "creature_body"
+   ],
+   "why": "Seven mana is beyond this deck's curve and the angel only removes artifacts and enchantments when it arrives."
+  },
+  "Angelic Intervention": {
+   "class": "serious",
+   "functions": [
+    "protection",
+    "evasion"
+   ],
+   "why": "Two mana instant that stops a removal spell or lets an attacker slip past blockers of the chosen color."
+  },
+  "Annie Joins Up": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "engine"
+   ],
+   "why": "Deals 5 damage on arrival and doubles the triggers of Ezio and the other legendary Assassins."
+  },
+  "Appa, Aang's Companion": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "evasion"
+   ],
+   "why": "Four mana to lend flying to just one other attacker, which leaves the rest of the team stuck on the ground."
+  },
+  "Appa, Loyal Sky Bison": {
+   "class": "no",
+   "functions": [
+    "evasion",
+    "creature_body"
+   ],
+   "why": "Six mana flyer is far above the curve and grants flight to only one creature per attack."
+  },
+  "Appa, Steadfast Guardian": {
+   "class": "serious",
+   "functions": [
+    "wipe_insurance",
+    "protection"
+   ],
+   "why": "Flash answer to a board wipe: it airbends my whole team and each Assassin can be cast again from exile for two."
+  },
+  "Apple of Eden, Isu Relic": {
+   "class": "no",
+   "functions": [
+    "other"
+   ],
+   "why": "Sorcery speed hand theft costing four life and a whole turn's mana, with no contribution to attacking."
+  },
+  "Arbaaz Mir": {
+   "class": "serious",
+   "functions": [
+    "condition_enablers",
+    "team_finishers",
+    "lifegain"
+   ],
+   "why": "A two drop Assassin that pings every opponent whenever a historic permanent enters, reaching all three at once."
+  },
+  "Arcane Signet": {
+   "class": "serious",
+   "functions": [
+    "ramp",
+    "payment_enablers"
+   ],
+   "why": "Two mana rock producing any color, the basic piece of a five color payment."
+  },
+  "Archmage Emeritus": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "Draws only on instants and sorceries, while this deck spends its turns on creatures and attacks."
+  },
+  "Arixmethes, Slumbering Isle": {
+   "class": "no",
+   "functions": [
+    "ramp"
+   ],
+   "why": "Four mana for a land that enters tapped and waits on five counters before it is ever a creature."
+  },
+  "Arno Dorian": {
+   "class": "serious",
+   "functions": [
+    "payoff",
+    "attackers",
+    "through_big_creatures"
+   ],
+   "why": "Deathtouch Assassin that gives the other Assassins +2/+0, shortening the path to 10 life."
+  },
+  "Arrows of Justice": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Three mana that only hits a creature already attacking or blocking, leaving utility creatures untouched."
+  },
+  "Artful Takedown": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "combat_trick"
+   ],
+   "why": "Four mana to tap and give -2/-4 is slow and expensive for what a single cheap removal spell does."
+  },
+  "Ashaya, Soul of the Wild": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "payoff"
+   ],
+   "why": "A five mana elemental that turns my creatures into lands, so a land sweeper would take them and no attack gets better."
+  },
+  "Assassin Den": {
+   "class": "no",
+   "functions": [
+    "evasion"
+   ],
+   "why": "A defender wall that pays four mana at sorcery speed to make one creature unblockable, far too costly per turn."
+  },
+  "Assassin Gauntlet": {
+   "class": "serious",
+   "functions": [
+    "through_wide_board",
+    "combat_draw"
+   ],
+   "why": "Taps every creature of one opponent as it enters, letting the whole team connect even through chump tokens."
+  },
+  "Assassin Initiate": {
+   "class": "serious",
+   "functions": [
+    "attackers",
+    "evasion"
+   ],
+   "why": "A one mana Assassin that buys flying, deathtouch or lifelink for one generic, cheap to cast and to hit with early."
+  },
+  "Assassin's Trophy": {
+   "class": "serious",
+   "functions": [
+    "removal"
+   ],
+   "why": "Two mana instant that destroys any opposing permanent, the broadest answer available."
+  },
+  "Astral Cornucopia": {
+   "class": "no",
+   "functions": [
+    "ramp"
+   ],
+   "why": "Paying three mana for one charge counter gives a rock that is slower than any two mana signet."
+  },
+  "Astral Wingspan": {
+   "class": "no",
+   "functions": [
+    "evasion",
+    "draw"
+   ],
+   "why": "Five mana aura on one creature that a single removal spell undoes, offering flying to nobody else."
+  },
+  "Auditore Ambush": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "tutor"
+   ],
+   "why": "Four mana sorcery bounce that can only tutor one specific card, too slow for the tempo this attack needs."
+  },
+  "Avatar Destiny": {
+   "class": "no",
+   "functions": [
+    "recursion",
+    "combat_trick"
+   ],
+   "why": "Aura scaling with creature cards in my graveyard, which stays small in an attacking deck without self mill."
+  },
+  "Avatar Enthusiasts": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Grows only when other Allies enter and the team is built from Assassins."
+  },
+  "Aveline de Grandpré": {
+   "class": "serious",
+   "functions": [
+    "attackers",
+    "payoff"
+   ],
+   "why": "Deathtouch Assassin with ward when face down that grows every deathtouch attacker after it connects."
+  },
+  "Aven Heartstabber": {
+   "class": "serious",
+   "functions": [
+    "attackers",
+    "evasion"
+   ],
+   "why": "A two mana flying Assassin that enables freerunning early and draws a card when it dies."
+  },
+  "Awakening of Vitu-Ghazi": {
+   "class": "no",
+   "functions": [
+    "other"
+   ],
+   "why": "A five mana instant that turns one land into a creature, putting a mana source at risk for no attack plan."
+  },
+  "Aya of Alexandria": {
+   "class": "serious",
+   "functions": [
+    "payoff",
+    "attackers",
+    "lifegain"
+   ],
+   "why": "Menace and lifelink Assassin that makes new menace Assassins whenever historic creatures connect."
+  },
+  "Azula Always Lies": {
+   "class": "no",
+   "functions": [
+    "combat_trick"
+   ],
+   "why": "A -1/-1 or a single counter only matters in fringe combats and removes almost nothing that blocks."
+  },
+  "Azula, On the Hunt": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Four mana non-Assassin whose firebending mana is red only and drains my own life for a Clue."
+  },
+  "Ba Sing Se": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "Taps only for green and spends late mana earthbending a single land, which the attack plan has no use for."
+  },
+  "Badgermole": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Five mana to earthbend and grant trample only to creatures carrying counters, which my Assassins rarely have."
+  },
+  "Banefire": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "win_line"
+   ],
+   "why": "Needs a very large X to matter and hits one target, using the same mana that the five color payment wants."
+  },
+  "Barrels of Blasting Jelly": {
+   "class": "no",
+   "functions": [
+    "ramp",
+    "removal"
+   ],
+   "why": "One filtered mana per turn and a five mana damage sacrifice make it weak both as a rock and as removal."
+  },
+  "Barrier of Bones": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A one drop defender that surveils once and never attacks or triggers anything for the team."
+  },
+  "Basim Ibn Ishaq": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "attackers",
+    "evasion"
+   ],
+   "why": "Two drop Assassin that draws on historic casts and becomes unblockable that turn, the best early fuel."
+  },
+  "Battlefield Forge": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Untapped red or white source for one point of life, useful for Aya, Bayek and the payment."
+  },
+  "Battlefield Improvisation": {
+   "class": "no",
+   "functions": [
+    "combat_trick"
+   ],
+   "why": "A one shot pump that moves Equipment onto an attacker; the deck does not run enough Equipment for it."
+  },
+  "Bayek of Siwa": {
+   "class": "serious",
+   "functions": [
+    "payoff",
+    "haste",
+    "attackers"
+   ],
+   "why": "Gives the historic attackers double strike on my turn, halving the hits needed to get opponents to 10."
+  },
+  "Beast Within": {
+   "class": "serious",
+   "functions": [
+    "removal"
+   ],
+   "why": "Instant answer to any permanent for three mana, trading a problem for a 3/3 token."
+  },
+  "Become Anonymous": {
+   "class": "no",
+   "functions": [
+    "protection"
+   ],
+   "why": "Four mana to cloak one of my own creatures saves little and leaves me two face down bodies that lose their text."
+  },
+  "Beetle-Headed Merchants": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "creature_body"
+   ],
+   "why": "A five mana body that draws only by sacrificing another creature or artifact when it attacks."
+  },
+  "Beifong's Bounty Hunters": {
+   "class": "no",
+   "functions": [
+    "ramp",
+    "creature_body"
+   ],
+   "why": "Earthbends lands only when my creatures die, which rewards losing the attackers rather than using them."
+  },
+  "Bender's Waterskin": {
+   "class": "serious",
+   "functions": [
+    "ramp",
+    "payment_enablers"
+   ],
+   "why": "Makes one mana of any color and untaps on each opponent's turn, holding up interaction after attacking."
+  },
+  "Benevolent River Spirit": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "evasion"
+   ],
+   "why": "Costs waterbend five on top of two blue for a small flyer that does nothing for the Assassins."
+  },
+  "Big Score": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "payment_enablers"
+   ],
+   "why": "Instant that nets cards and two Treasures of any color, which can fund the WUBRG kill on a later turn."
+  },
+  "Bitter Triumph": {
+   "class": "serious",
+   "functions": [
+    "removal"
+   ],
+   "why": "Two mana instant that destroys any creature or planeswalker for a card or three life."
+  },
+  "Bitter Work": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "ramp"
+   ],
+   "why": "Draws only when creatures with power 4 or more attack, and the Assassins are mostly smaller than that."
+  },
+  "Black Market Connections": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "ramp",
+    "payment_enablers"
+   ],
+   "why": "Each turn gives a Treasure, a card or a changeling token that counts as an Assassin."
+  },
+  "Blasphemous Act": {
+   "class": "serious",
+   "functions": [
+    "wipe",
+    "through_wide_board"
+   ],
+   "why": "A cheap full board reset against a wide chump board, though it also kills my own attackers."
+  },
+  "Blazing Crescendo": {
+   "class": "no",
+   "functions": [
+    "combat_trick"
+   ],
+   "why": "A +3/+1 on one attacker plus one impulse card is too small to change a combat the deck needs to win."
+  },
+  "Bleeding Effect": {
+   "class": "serious",
+   "functions": [
+    "team_evasion",
+    "payoff"
+   ],
+   "why": "Shares flying, double strike, deathtouch and more from my graveyard creatures across the whole team."
+  },
+  "Blossoming Sands": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "A tapped green white gain land that offers no black and only one life for the delay."
+  },
+  "Blossoming Tortoise": {
+   "class": "serious",
+   "functions": [
+    "recursion",
+    "ramp",
+    "land"
+   ],
+   "why": "On the owner's mandatory list: mills and returns a land each attack, but it is not an Assassin and helps little."
+  },
+  "Boar-q-pine": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Grows only on noncreature spells and has no evasion, so it chump-blocks into nothing for the plan."
+  },
+  "Boiling Rock Rioter": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "graveyard_hate"
+   ],
+   "why": "Its exile and extra casting work only with Allies, leaving a plain three mana body with red mana in combat."
+  },
+  "Bola Slinger": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "creature_body"
+   ],
+   "why": "Four mana non-Assassin whose tap on attack removes a single blocker for a turn."
+  },
+  "Boneyard Desecrator": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Menace only and grows by sacrificing my own creatures, which the attack plan wants to keep."
+  },
+  "Boompile": {
+   "class": "no",
+   "functions": [
+    "wipe"
+   ],
+   "why": "A coin flip artifact that may destroy every nonland permanent, mine included, too unreliable to plan on."
+  },
+  "Boros Guildmage": {
+   "class": "no",
+   "functions": [
+    "haste"
+   ],
+   "why": "Haste or first strike costs two mana for every single use on a non-Assassin body."
+  },
+  "Boros Locket": {
+   "class": "no",
+   "functions": [
+    "ramp",
+    "draw"
+   ],
+   "why": "A three mana two color rock that offers no black and needs four more mana to turn into cards."
+  },
+  "Brainstone": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "Draws three and returns two, which nets one card for three total mana and barely helps the pace."
+  },
+  "Brainstorm": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "Card selection that nets nothing, a cantrip with no engine here that would reward casting it."
+  },
+  "Brightglass Gearhulk": {
+   "class": "no",
+   "functions": [
+    "tutor",
+    "creature_body"
+   ],
+   "why": "Four mana GGWW is very hard in five colors and only fetches cheap one drops."
+  },
+  "Broodspinner": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A small reach creature whose Insects need a six mana sacrifice and a full graveyard to matter."
+  },
+  "Brotherhood Ambushers": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "An Assassin with no ability beyond freerunning, so it adds only a body and never clears a path."
+  },
+  "Brotherhood Headquarters": {
+   "class": "serious",
+   "functions": [
+    "land",
+    "payment_enablers"
+   ],
+   "why": "Untapped source of any color for Assassin and freerunning spells, the key fixing land of the plan."
+  },
+  "Brotherhood Patriarch": {
+   "class": "serious",
+   "functions": [
+    "condition_enablers",
+    "creature_body"
+   ],
+   "why": "An Assassin that drains each opponent for 2 when it dies, usable against wipes and toward the 10 life mark."
+  },
+  "Brotherhood Spy": {
+   "class": "serious",
+   "functions": [
+    "attackers",
+    "evasion"
+   ],
+   "why": "A two drop Assassin that is unblockable whenever a legendary Assassin, including Ezio, is out."
+  },
+  "Brute Suit": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "defense_while_tapped"
+   ],
+   "why": "A vigilant vehicle with no Assassin type or evasion, which takes my attackers to crew it."
+  },
+  "Bucolic Ranch": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "Colored mana only for Mount spells, so here it is a colorless land that may dig for Mounts I do not run."
+  },
+  "Bumi Bash": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Sorcery removal that depends on land count or only hits land creatures and nonbasics."
+  },
+  "Bumi, Eclectic Earthbender": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Five mana legend that pumps only land creatures, a subtheme the Assassin deck does not have."
+  },
+  "Bumi, King of Three Trials": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Six mana and its modes count Lessons in my graveyard, which the deck does not fill."
+  },
+  "Bumi, Unleashed": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Extra combat for land creatures only, after a five mana earthbender; no Assassin benefits."
+  },
+  "Buried Ruin": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "A colorless land that returns only artifacts, which are not a resource this attack leans on."
+  },
+  "Burnished Hart": {
+   "class": "no",
+   "functions": [
+    "ramp"
+   ],
+   "why": "Six mana in all to fetch two tapped basics is too slow for a deck that wants to attack early."
+  },
+  "Buzzard-Wasp Colony": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "draw"
+   ],
+   "why": "A four mana flying insect that draws only by sacrificing and collects counters my creatures do not get."
+  },
+  "Cabaretti Courtyard": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "A sacrificed land that fetches a tapped basic without ever offering black or blue."
+  },
+  "Caduceus, Staff of Hermes": {
+   "class": "no",
+   "functions": [
+    "protection",
+    "lifegain"
+   ],
+   "why": "Its indestructibility and +5/+5 vanish below 30 life, which is soon in a four player game."
+  },
+  "Callous Inspector": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A one drop menace Human whose death damages me and gives only a Clue, with no Assassin type."
+  },
+  "Canyon Crawler": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Six mana deathtouch Spider; its swampcycling finds only a basic-typed Swamp while the body stays too dear."
+  },
+  "Canyon Slough": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "Enters tapped with only black and red, behind the untapped black duals the pool already has."
+  },
+  "Capital Guard": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A two mana Human Soldier with no rules text at all."
+  },
+  "Cascade Bluffs": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Untapped filter land that helps turn one blue or red into the double pips of the deck."
+  },
+  "Cat-Gator": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "creature_body"
+   ],
+   "why": "Seven mana body whose damage scales with Swamps, which a five color mana base has few of."
+  },
+  "Cat-Owl": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "evasion"
+   ],
+   "why": "A four mana flyer that only untaps one permanent when it attacks, a small effect for the deck."
+  },
+  "Cathartic Reunion": {
+   "class": "serious",
+   "functions": [
+    "draw"
+   ],
+   "why": "On the mandatory list: discards two to draw three, which also loads the graveyard for Altaïr."
+  },
+  "Chain Reaction": {
+   "class": "no",
+   "functions": [
+    "wipe"
+   ],
+   "why": "Symmetric damage that equals the creature count kills my own attackers along with the chump tokens."
+  },
+  "Champion's Helm": {
+   "class": "serious",
+   "functions": [
+    "protection"
+   ],
+   "why": "Cheap equip that gives Ezio hexproof and +2/+2, keeping the commander alive while he attacks."
+  },
+  "Chaos Warp": {
+   "class": "serious",
+   "functions": [
+    "removal"
+   ],
+   "why": "Instant three mana answer to any permanent type, including enchantments that stop attacks."
+  },
+  "Choked Estuary": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "A blue or black dual that enters untapped when an Island or Swamp can be revealed."
+  },
+  "Chord of Calling": {
+   "class": "serious",
+   "functions": [
+    "tutor"
+   ],
+   "why": "Instant creature tutor whose convoke lets the Assassin team pay, fetching Ramses or an answer."
+  },
+  "Chromatic Lantern": {
+   "class": "serious",
+   "functions": [
+    "ramp",
+    "payment_enablers"
+   ],
+   "why": "Mandatory rock that lets every land tap for any color, solving the WUBRG payment."
+  },
+  "Chromatic Star": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "A one shot color filter and cantrip that neither accelerates nor keeps any mana for the payment turn."
+  },
+  "Chrome Host Seedshark": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A flyer that makes Incubators only from noncreature spells, which this creature deck casts rarely."
+  },
+  "Citanul Hierophants": {
+   "class": "no",
+   "functions": [
+    "ramp"
+   ],
+   "why": "Four mana to make my attackers tap for green only, which means choosing between mana and attacking."
+  },
+  "Cleaving Reaper": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "recursion"
+   ],
+   "why": "A five mana flying trampler whose recursion needs another Angel or Berserker entering that turn."
+  },
+  "Cleopatra, Exiled Pharaoh": {
+   "class": "no",
+   "functions": [
+    "payoff",
+    "draw"
+   ],
+   "why": "Four mana counters at end step and draw only on death, not an Assassin and too slow to change a combat."
+  },
+  "Clifftop Retreat": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Untapped red white dual once a Mountain or Plains is out."
+  },
+  "Close Encounter": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Removal that depends on my creature's power and survival, with small Assassins failing to kill big blockers."
+  },
+  "Cloud Key": {
+   "class": "no",
+   "functions": [
+    "ramp"
+   ],
+   "why": "Three mana to reduce creature costs by one, while freerunning already cheapens the Assassins."
+  },
+  "Coastal Piracy": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "combat_draw"
+   ],
+   "why": "Draws a card for every creature that connects, a team wide draw engine for a go-wide attack."
+  },
+  "Cobbled Wings": {
+   "class": "serious",
+   "functions": [
+    "evasion"
+   ],
+   "why": "Cheap equipment that gives Ezio or a fresh Assassin flying for one mana per move."
+  },
+  "Collective Resistance": {
+   "class": "serious",
+   "functions": [
+    "protection",
+    "removal"
+   ],
+   "why": "Instant that destroys artifacts and enchantments or gives a creature hexproof and indestructible."
+  },
+  "Combustion Man": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "condition_enablers"
+   ],
+   "why": "Assassin whose attack either destroys a permanent or deals its power to the face, both useful."
+  },
+  "Comet Storm": {
+   "class": "serious",
+   "functions": [
+    "team_finishers",
+    "win_line"
+   ],
+   "why": "Instant X damage to several targets, pushing multiple opponents to 10 or finishing them late."
+  },
+  "Coming In Hot": {
+   "class": "no",
+   "functions": [
+    "combat_trick"
+   ],
+   "why": "A tiny +1/+0 first strike trick that neither gets creatures through nor saves them from removal."
+  },
+  "Command Bridge": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "Sacrifices itself unless I tap another permanent, giving up an untapped creature or rock on entry."
+  },
+  "Command Tower": {
+   "class": "serious",
+   "functions": [
+    "land",
+    "payment_enablers"
+   ],
+   "why": "Untapped source of all five colors with no drawback."
+  },
+  "Command the Storm": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Five mana for 5 damage to one creature, far too expensive next to the other instant removal."
+  },
+  "Commander's Sphere": {
+   "class": "serious",
+   "functions": [
+    "ramp",
+    "draw"
+   ],
+   "why": "Mandatory rock of any color that later cashes itself in for a card."
+  },
+  "Compassionate Healer": {
+   "class": "no",
+   "functions": [
+    "lifegain"
+   ],
+   "why": "A two mana healer that only gains a life when tapped, without evasion or Assassin type."
+  },
+  "Concealed Courtyard": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Untapped white black dual in the first turns, exactly the colors of the early Assassins."
+  },
+  "Consider": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "A one mana cantrip with surveil that nets no card and no tempo."
+  },
+  "Consuming Aetherborn": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A four mana lifelink body with a one turn backup counter, no evasion or Assassin type."
+  },
+  "Contentious Plan": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "Two mana to proliferate, with almost no counters to grow here, so it is little more than a cantrip."
+  },
+  "Convert to Slime": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "wipe"
+   ],
+   "why": "Five mana sorcery to destroy up to one of three types, too slow for an attacking curve."
+  },
+  "Coretapper": {
+   "class": "no",
+   "functions": [
+    "ramp"
+   ],
+   "why": "Charge counters have no payoff in this creature deck, so the Myr produces nothing useful."
+  },
+  "Corrupt": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "win_line"
+   ],
+   "why": "Damage equal to the number of Swamps, a tiny amount in a five color mana base."
+  },
+  "Corrupt Court Official": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A two drop that makes one opponent discard once, no evasion, no Assassin type and no pressure."
+  },
+  "Cover of Darkness": {
+   "class": "serious",
+   "functions": [
+    "team_evasion",
+    "through_wide_board"
+   ],
+   "why": "Mandatory: fear for every Assassin makes the team unblockable except by artifact or black creatures."
+  },
+  "Cramped Vents // Access Maze": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Six damage removal at four mana plus a life paying door that cannot pay Ezio's activated kill mana."
+  },
+  "Crescent Island Temple": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Creates Monks only for Shrines, and this deck holds no Shrine package to count."
+  },
+  "Crop Rotation": {
+   "class": "serious",
+   "functions": [
+    "tutor",
+    "land"
+   ],
+   "why": "Game Changer instant that trades a land for Rogue's Passage, Brotherhood Headquarters or Command Tower."
+  },
+  "Cruel Administrator": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A five mana Human that adds firebending red mana and Soldier tokens, none of them Assassins."
+  },
+  "Cryogen Relic": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "A cantrip artifact whose stun sacrifice keeps one tapped creature tapped, too marginal to include."
+  },
+  "Crystal Skull, Isu Spyglass": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "engine"
+   ],
+   "why": "Plays historic lands and Assassin legends from the top of the library, a steady source of cards."
+  },
+  "Crystalline Crawler": {
+   "class": "serious",
+   "functions": [
+    "ramp",
+    "payment_enablers"
+   ],
+   "why": "Stores up to five counters that become mana of any color, banking the WUBRG payment."
+  },
+  "Cunning Maneuver": {
+   "class": "no",
+   "functions": [
+    "combat_trick"
+   ],
+   "why": "A one shot +3/+1 with a Clue, not enough to push through a blocked board."
+  },
+  "Curator Beastie": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Six mana whose counters boost colorless creatures, and the face down bodies are not Assassins."
+  },
+  "Curious Farm Animals": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A one drop that dies for life or removes an artifact only when sacrificed for two, too weak."
+  },
+  "Cursed Recording": {
+   "class": "no",
+   "functions": [
+    "other"
+   ],
+   "why": "Copies instants and sorceries I rarely cast and deals 20 damage to me at seven counters."
+  },
+  "Cyberdrive Awakener": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Six mana flyer that animates my artifacts; the deck runs few artifacts and they are not attackers."
+  },
+  "Cycle of Renewal": {
+   "class": "no",
+   "functions": [
+    "ramp"
+   ],
+   "why": "Trades one land for two tapped basics, one extra mana at sorcery-like tempo for three."
+  },
+  "Dai Li Indoctrination": {
+   "class": "no",
+   "functions": [
+    "other"
+   ],
+   "why": "A sorcery that takes one card from a hand or earthbends a land, neither advances the attack much."
+  },
+  "Darkblade Agent": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "creature_body"
+   ],
+   "why": "Deathtouch and draw work only after surveilling that turn, which this deck almost never does."
+  },
+  "Darksteel Citadel": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "Colorless only artifact land, useless to the five color payment."
+  },
+  "Darksteel Reactor": {
+   "class": "no",
+   "functions": [
+    "win_line"
+   ],
+   "why": "Twenty upkeeps of charge counters is far too long to ever win with."
+  },
+  "Darkwater Catacombs": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Untapped filter that turns one mana into blue and black, fixing two of the payment colors."
+  },
+  "Day of Black Sun": {
+   "class": "serious",
+   "functions": [
+    "wipe",
+    "through_wide_board"
+   ],
+   "why": "At X equals zero it kills every token blocker for two mana while my nontoken Assassins survive."
+  },
+  "Dazzling Lights": {
+   "class": "no",
+   "functions": [
+    "combat_trick"
+   ],
+   "why": "A -3/-0 trick with surveil that does not let attackers through or remove anything."
+  },
+  "Deadbridge Chant": {
+   "class": "no",
+   "functions": [
+    "recursion"
+   ],
+   "why": "Six mana enchantment that returns cards at random from a ten card mill, too slow and unreliable."
+  },
+  "Deadeye Navigator": {
+   "class": "serious",
+   "functions": [
+    "engine",
+    "protection"
+   ],
+   "why": "Mandatory: blinks its paired partner at instant speed to dodge removal, at six mana."
+  },
+  "Deadly Derision": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Four mana for a single creature removal and a Treasure, dearer than the other instant answers."
+  },
+  "Deadly Precision": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Needs four extra mana or a sacrificed creature to destroy one creature at sorcery speed."
+  },
+  "Deadly Visit": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Five mana sorcery for one creature, a slow rate compared with the two mana removal available."
+  },
+  "Deathcap Cultivator": {
+   "class": "serious",
+   "functions": [
+    "ramp"
+   ],
+   "why": "A two drop that produces black or green from turn two, fixing early colors."
+  },
+  "Decree of Pain": {
+   "class": "no",
+   "functions": [
+    "wipe",
+    "draw"
+   ],
+   "why": "Eight mana wipe that destroys my team too; cycling it gives only -2/-2."
+  },
+  "Deepglow Skate": {
+   "class": "no",
+   "functions": [
+    "other"
+   ],
+   "why": "Doubling counters has nothing to double in a deck without counter sources."
+  },
+  "Deflecting Swat": {
+   "class": "serious",
+   "functions": [
+    "protection",
+    "counterspell"
+   ],
+   "why": "Free with Ezio out: redirects a removal spell or an ability away from him at instant speed."
+  },
+  "Deny Entry": {
+   "class": "no",
+   "functions": [
+    "counterspell"
+   ],
+   "why": "Three mana counter for creature spells only, with a loot, held up while the deck wants to tap out to attack."
+  },
+  "Depthshaker Titan": {
+   "class": "no",
+   "functions": [
+    "haste",
+    "creature_body"
+   ],
+   "why": "Seven mana to animate artifacts and buff artifact creatures; the attackers are Assassins, not artifacts."
+  },
+  "Desert's Due": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "A -2/-2 instant that only grows with Deserts, which the pool mana base does not offer."
+  },
+  "Deserter's Disciple": {
+   "class": "serious",
+   "functions": [
+    "evasion"
+   ],
+   "why": "Taps to make another small attacker unblockable, a repeatable way to land the first hit for freerunning."
+  },
+  "Desmond Miles": {
+   "class": "serious",
+   "functions": [
+    "attackers",
+    "payoff"
+   ],
+   "why": "Two drop menace Assassin that grows with every other Assassin and fills the graveyard for Altaïr."
+  },
+  "Desperate Plea": {
+   "class": "no",
+   "functions": [
+    "recursion",
+    "removal"
+   ],
+   "why": "Needs a creature sacrificed first, so it trades my own attacker for one removal or reanimation."
+  },
+  "Detained by Legionnaires": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "An aura that leaves the creature's abilities working and only stops it attacking or blocking."
+  },
+  "Diabolic Tutor": {
+   "class": "serious",
+   "functions": [
+    "tutor"
+   ],
+   "why": "Four mana search for any card, slower than the best tutors but still finds Cover or Ramses."
+  },
+  "Diligent Zookeeper": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Buffs only non-Human creatures, and nearly all the Assassins in this deck are Humans."
+  },
+  "Dimir Informant": {
+   "class": "no",
+   "functions": [
+    "other"
+   ],
+   "why": "A three mana body that surveils twice on entry and adds no evasion or card advantage."
+  },
+  "Dimir Locket": {
+   "class": "no",
+   "functions": [
+    "ramp",
+    "draw"
+   ],
+   "why": "A three mana two color rock that needs four more mana to cash in for cards, slower than a signet."
+  },
+  "Dimir Signet": {
+   "class": "serious",
+   "functions": [
+    "ramp",
+    "payment_enablers"
+   ],
+   "why": "Two mana rock that turns one mana into blue and black for the payment."
+  },
+  "Dimir Spybug": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A small flying menace insect that grows only when I surveil, which this deck seldom does."
+  },
+  "Disinformation Campaign": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "Three mana discard and draw once that returns only if I surveil, which this deck does not do."
+  },
+  "Dismal Backwater": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "Always tapped blue black dual with a single life gained, weaker than the untapped black duals."
+  },
+  "Dispatch": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Taps one creature without three artifacts, so it only delays a blocker for one turn."
+  },
+  "Distract the Guards": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Three 1/1 Human Rogues are not Assassins, and three mana or a freerunning condition is needed."
+  },
+  "Divination": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "A plain sorcery draw two for three mana, poor beside Eagle Vision and the combat draw."
+  },
+  "Dragon Moose": {
+   "class": "no",
+   "functions": [
+    "haste",
+    "creature_body"
+   ],
+   "why": "Four mana body with haste on itself only, no evasion and no Assassin type."
+  },
+  "Dragonfly Swarm": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "evasion"
+   ],
+   "why": "A flying creature whose power counts noncreature cards in my graveyard, which stays small here."
+  },
+  "Dragonskull Summit": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Untapped black red dual once a Swamp or Mountain is out."
+  },
+  "Drannith Magistrate": {
+   "class": "serious",
+   "functions": [
+    "other"
+   ],
+   "why": "Game Changer that stops opponents casting from exile, graveyard or command zone on a cheap body."
+  },
+  "Dreg Recycler": {
+   "class": "no",
+   "functions": [
+    "condition_enablers",
+    "lifegain"
+   ],
+   "why": "Drains only by sacrificing my own creatures or artifacts one tap at a time, a second plan."
+  },
+  "Drill Too Deep": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Only destroys artifacts when not fed a Spacecraft, far narrower than the other artifact answers."
+  },
+  "Drowned Catacomb": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Untapped blue black dual once an Island or Swamp is in play."
+  },
+  "Druid Class": {
+   "class": "no",
+   "functions": [
+    "ramp"
+   ],
+   "why": "Extra land drops and life for landfall, which is not the plan and costs more levels to matter."
+  },
+  "Dualcaster Mage": {
+   "class": "no",
+   "functions": [
+    "other"
+   ],
+   "why": "Copies an instant or sorcery, needing a specific target the creature deck rarely has."
+  },
+  "Eagle Vision": {
+   "class": "serious",
+   "functions": [
+    "draw"
+   ],
+   "why": "Mandatory draw three for two mana after a hit, the best refill for the attack plan."
+  },
+  "Earth Kingdom General": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "lifegain"
+   ],
+   "why": "Four mana Soldier earthbender that gains life only from counters, which the deck barely makes."
+  },
+  "Earth Kingdom Jailer": {
+   "class": "serious",
+   "functions": [
+    "removal"
+   ],
+   "why": "A creature body that exiles a three or greater permanent such as a commander or big blocker."
+  },
+  "Earth Kingdom Protectors": {
+   "class": "no",
+   "functions": [
+    "protection"
+   ],
+   "why": "Grants indestructible only to another Ally, and the deck has no Allies to protect."
+  },
+  "Earth Kingdom Soldier": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A five mana vigilant body giving two counters, with no Assassin type or evasion."
+  },
+  "Earth Rumble Wrestlers": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A four mana reach body that needs land creatures or landfall to gain trample."
+  },
+  "Earth Village Ruffians": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A three mana body whose death earthbends a land, rewarding losing creatures rather than attacking."
+  },
+  "Earthbender Ascension": {
+   "class": "no",
+   "functions": [
+    "ramp"
+   ],
+   "why": "Fetches one tapped basic and adds counters only after four more land drops."
+  },
+  "Earthbending Lesson": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Four mana at sorcery speed to turn a land into a 4/4 that a wipe would take with it."
+  },
+  "Eel-Hounds": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A four mana attacker pumping one other creature with trample, not an Assassin and no team evasion."
+  },
+  "Eivor, Wolf-Kissed": {
+   "class": "serious",
+   "functions": [
+    "attackers",
+    "haste"
+   ],
+   "why": "A six mana Assassin with haste and trample, castable for two black by freerunning to hit at once."
+  },
+  "Electro, Assaulting Battery": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "payment_enablers"
+   ],
+   "why": "Red mana only and damage X on leaving, a spellslinger engine the creature deck does not feed."
+  },
+  "Electrodominance": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "win_line"
+   ],
+   "why": "X damage for XRR to one target that competes with the mana the kill itself needs."
+  },
+  "Elemental Teachings": {
+   "class": "no",
+   "functions": [
+    "ramp"
+   ],
+   "why": "Five mana to put two lands into play, with the opponent choosing which two are binned."
+  },
+  "Elephant-Rat": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A plain two drop menace body with no type or text that supports the attack."
+  },
+  "Elsewhere Flask": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "ramp"
+   ],
+   "why": "Turns my lands into a single basic type, which cannot make five different colors at once."
+  },
+  "Ember Island Production": {
+   "class": "no",
+   "functions": [
+    "other"
+   ],
+   "why": "Five mana sorcery for one token copy that is not an Assassin and waits to attack."
+  },
+  "Embodiment of Fury": {
+   "class": "serious",
+   "functions": [
+    "creature_body",
+    "payoff"
+   ],
+   "why": "On the mandatory list: trample to land creatures and a landfall animation, off the Assassin plan."
+  },
+  "Embodiment of Insight": {
+   "class": "serious",
+   "functions": [
+    "creature_body",
+    "payoff"
+   ],
+   "why": "On the mandatory list: vigilance for land creatures and landfall animation, off the Assassin plan."
+  },
+  "Empowered Autogenerator": {
+   "class": "no",
+   "functions": [
+    "ramp"
+   ],
+   "why": "Four mana rock that enters tapped and only grows slowly each use."
+  },
+  "Emry, Lurker of the Loch": {
+   "class": "no",
+   "functions": [
+    "recursion"
+   ],
+   "why": "Recasts only artifacts and needs many artifacts to be cheap, which this deck does not have."
+  },
+  "Enduring Tenacity": {
+   "class": "no",
+   "functions": [
+    "condition_enablers",
+    "lifegain"
+   ],
+   "why": "Turns life gain into loss for one opponent, but the deck gains little life each turn."
+  },
+  "Energybending": {
+   "class": "serious",
+   "functions": [
+    "payment_enablers",
+    "draw"
+   ],
+   "why": "Instant that gives every land all basic types for the turn, so any five lands pay WUBRG, plus a card."
+  },
+  "Enter the Avatar State": {
+   "class": "serious",
+   "functions": [
+    "protection",
+    "evasion"
+   ],
+   "why": "One mana instant for flying, hexproof and lifelink, saving Ezio or landing the decisive hit."
+  },
+  "Enter the Enigma": {
+   "class": "serious",
+   "functions": [
+    "evasion",
+    "draw"
+   ],
+   "why": "One mana to make a creature unblockable and draw, forcing the finishing hit through."
+  },
+  "Enthusiastic Mechanaut": {
+   "class": "no",
+   "functions": [
+    "ramp",
+    "creature_body"
+   ],
+   "why": "A small flyer that only makes artifact spells cheaper in a deck with few of them."
+  },
+  "Entomb": {
+   "class": "serious",
+   "functions": [
+    "tutor",
+    "recursion"
+   ],
+   "why": "Puts a chosen Assassin in the graveyard for Altaïr to copy when he attacks."
+  },
+  "Epic Downfall": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Sorcery speed and blind to cheap creatures, behind the instant removal that hits any size."
+  },
+  "Escape Detection": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "draw"
+   ],
+   "why": "Bounce with a card for three mana, or free only by returning a blue creature that is rarely there."
+  },
+  "Escarpment Fortress": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "draw"
+   ],
+   "why": "A five mana defender whose draw needs two attackers, expensive and never attacking itself."
+  },
+  "Etched Oracle": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "A four mana creature that draws three only after full five color sunburst and a mana activation."
+  },
+  "Etherium Sculptor": {
+   "class": "no",
+   "functions": [
+    "ramp"
+   ],
+   "why": "Reduces only artifact spells, which are not the core of this creature deck."
+  },
+  "Etrata, Deadly Fugitive": {
+   "class": "serious",
+   "functions": [
+    "payoff",
+    "draw"
+   ],
+   "why": "Deathtouch Assassin that turns each connecting Assassin into cloaked cards, more board and card value."
+  },
+  "Etrata, the Silencer": {
+   "class": "serious",
+   "functions": [
+    "win_line",
+    "removal",
+    "evasion"
+   ],
+   "why": "Unblockable Assassin that removes a creature per hit and can win against an opponent through hit counters."
+  },
+  "Everflowing Chalice": {
+   "class": "no",
+   "functions": [
+    "ramp"
+   ],
+   "why": "Colorless mana only and paid for in multiples of two, which wastes the turns the payment needs colors."
+  },
+  "Evie Frye": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "evasion"
+   ],
+   "why": "Mandatory: loots and makes a creature unblockable when discarding a creature, cheap and repeatable."
+  },
+  "Evolving Wilds": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Fetches any basic color, fixing for the five color payment at the cost of entering tapped."
+  },
+  "Exorcise": {
+   "class": "serious",
+   "functions": [
+    "removal"
+   ],
+   "why": "Mandatory exile of an artifact, enchantment or large creature for two mana at sorcery speed."
+  },
+  "Exotic Orchard": {
+   "class": "serious",
+   "functions": [
+    "land",
+    "payment_enablers"
+   ],
+   "why": "Untapped source of whatever colors opponents produce, usually most of the five in a pod."
+  },
+  "Expedite": {
+   "class": "serious",
+   "functions": [
+    "haste",
+    "draw"
+   ],
+   "why": "One mana instant haste for Ezio or an Assassin right after it lands, drawing a replacement card."
+  },
+  "Experimental Augury": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "Card selection with a proliferate that has nothing to increase here."
+  },
+  "Explore": {
+   "class": "no",
+   "functions": [
+    "ramp"
+   ],
+   "why": "One extra land drop for two mana only helps when lands are already in hand."
+  },
+  "Explosive Shot": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Sorcery four damage to one creature, weaker than the instant removal that hits any creature."
+  },
+  "Ezio, Blade of Vengeance": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "payoff"
+   ],
+   "why": "Deathtouch Assassin that draws a card whenever any Assassin connects, the core engine."
+  },
+  "Ezio, Brash Novice": {
+   "class": "serious",
+   "functions": [
+    "attackers",
+    "creature_body"
+   ],
+   "why": "A two drop that grows with each attack and later counts as an Assassin with first strike."
+  },
+  "Ezuri, Claw of Progress": {
+   "class": "no",
+   "functions": [
+    "payoff"
+   ],
+   "why": "Experience from small creatures builds counters slowly in a four mana non-Assassin."
+  },
+  "Faceless Haven": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "Its animation needs three snow mana, and the five color base has few snow sources."
+  },
+  "Fact or Fiction": {
+   "class": "serious",
+   "functions": [
+    "draw"
+   ],
+   "why": "Instant that turns five cards into a pile of card advantage while the graveyard feeds Altaïr."
+  },
+  "Failed Fording": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "A two mana bounce that only delays a permanent, and the Desert surveil never happens here."
+  },
+  "Faithless Looting": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "Loots two for two cards, which gains no net card and little here besides graveyard setup."
+  },
+  "Fall of the First Civilization": {
+   "class": "serious",
+   "functions": [
+    "wipe",
+    "draw"
+   ],
+   "why": "Mandatory saga that draws, exiles an artifact and then trims each player to three nonland permanents."
+  },
+  "Fancy Footwork": {
+   "class": "no",
+   "functions": [
+    "combat_trick"
+   ],
+   "why": "Untapping and pumping two creatures is a one time surprise that does not win the damage race."
+  },
+  "Fatal Fissure": {
+   "class": "no",
+   "functions": [
+    "ramp"
+   ],
+   "why": "Pays only if a creature dies that turn, a delayed land that neither removes nor attacks."
+  },
+  "Fatal Push": {
+   "class": "serious",
+   "functions": [
+    "removal"
+   ],
+   "why": "One mana answer to cheap commanders and engines, stronger with revolt from fetch lands."
+  },
+  "Fateful Absence": {
+   "class": "serious",
+   "functions": [
+    "removal"
+   ],
+   "why": "Two mana instant destroy of a creature or planeswalker at any size."
+  },
+  "Fear of Failed Tests": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "creature_body"
+   ],
+   "why": "Five mana creature draws only when it connects itself, with no evasion."
+  },
+  "Fear of Immobility": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Five mana body that keeps one creature tapped, too slow to open a lethal attack."
+  },
+  "Feed the Swarm": {
+   "class": "serious",
+   "functions": [
+    "removal"
+   ],
+   "why": "Cheap sorcery that also answers an enchantment such as a tax or fog effect, paid in life."
+  },
+  "Fellwar Stone": {
+   "class": "serious",
+   "functions": [
+    "ramp",
+    "payment_enablers"
+   ],
+   "why": "Two mana rock producing the opponents' colors, cheap fixing for the payment."
+  },
+  "Fertilid's Favor": {
+   "class": "no",
+   "functions": [
+    "ramp"
+   ],
+   "why": "Four mana to search one basic and add two counters, far too expensive."
+  },
+  "Fire Lord Azula": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A four mana non-Assassin that copies spells while attacking, but the deck has few spells."
+  },
+  "Fire Lord Zuko": {
+   "class": "no",
+   "functions": [
+    "payoff"
+   ],
+   "why": "Needs spells or permanents from exile to pump the team, a mechanic the Assassins rarely trigger."
+  },
+  "Fire Nation Ambushers": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A three mana flash Human with no other text, a plain body with no Assassin type."
+  },
+  "Fire Nation Archers": {
+   "class": "no",
+   "functions": [
+    "condition_enablers",
+    "creature_body"
+   ],
+   "why": "Pinging each opponent costs five extra mana per use, which starves the Assassin curve."
+  },
+  "Fire Nation Attacks": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Five mana for two Soldier tokens that are not Assassins and do not get through blockers."
+  },
+  "Fire Nation Cadets": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A one drop whose firebending needs a Lesson in the graveyard and is only red."
+  },
+  "Fire Nation Engineer": {
+   "class": "no",
+   "functions": [
+    "payoff"
+   ],
+   "why": "A three mana Human that adds one counter per turn to another creature when I attack."
+  },
+  "Fire Nation Palace": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "Red only land whose firebending adds red mana in combat, which the payment barely needs."
+  },
+  "Fire Nation Raider": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A four mana Human that only makes a Clue after attacking, no type or evasion."
+  },
+  "Fire Nation Sentinels": {
+   "class": "no",
+   "functions": [
+    "payoff"
+   ],
+   "why": "Five mana and only counts opposing nontoken creatures dying, which tokens avoid."
+  },
+  "Fire Nation Soldier": {
+   "class": "no",
+   "functions": [
+    "haste",
+    "creature_body"
+   ],
+   "why": "Three mana haste for itself only, without Assassin type or evasion."
+  },
+  "Fire Nation Warship": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Reach vehicle that needs two power of crew and only gives a Clue when it dies."
+  },
+  "Fire Nation's Conquest": {
+   "class": "no",
+   "functions": [
+    "payoff"
+   ],
+   "why": "A plus one power anthem does not solve wide blockers or evasion for three mana."
+  },
+  "Fire Navy Trebuchet": {
+   "class": "no",
+   "functions": [
+    "attackers",
+    "defense_while_tapped"
+   ],
+   "why": "The flying tokens are not Assassins so they never enable freerunning or trigger payoffs."
+  },
+  "Fire Sages": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A two drop that adds red mana in combat only and grows for three each time."
+  },
+  "Firebender Ascension": {
+   "class": "no",
+   "functions": [
+    "payoff"
+   ],
+   "why": "One token and copies of attack triggers after four quests, which is too slow to matter."
+  },
+  "Firebending Lesson": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Two damage for one red or five for five, weak next to the unconditional removal."
+  },
+  "First-Time Flyer": {
+   "class": "no",
+   "functions": [
+    "evasion",
+    "creature_body"
+   ],
+   "why": "A two drop flyer whose pump requires a Lesson in the graveyard."
+  },
+  "Fists of Flame": {
+   "class": "no",
+   "functions": [
+    "combat_trick"
+   ],
+   "why": "A one shot trample pump that scales with cards drawn, not a way past a wide board."
+  },
+  "Flexible Waterbender": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A four mana body that pays waterbend three to become 5/2, no evasion or type."
+  },
+  "Flopsie, Bumi's Buddy": {
+   "class": "no",
+   "functions": [
+    "evasion",
+    "payoff"
+   ],
+   "why": "Six mana and the block restriction only covers creatures with power four or more."
+  },
+  "Flying Dolphin-Fish": {
+   "class": "no",
+   "functions": [
+    "evasion",
+    "creature_body"
+   ],
+   "why": "A two drop flyer with no type, no text beyond flying and no Assassin payoffs."
+  },
+  "Flywheel Racer": {
+   "class": "no",
+   "functions": [
+    "ramp",
+    "defense_while_tapped"
+   ],
+   "why": "A vehicle that makes mana only while crewed, occupying attackers to use it."
+  },
+  "Focus Fire": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Only hits creatures already in combat and its damage shrinks when my board has been wiped."
+  },
+  "Foggy Bottom Swamp": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "A tapped black green dual with a draw sacrifice, slower than the untapped black duals."
+  },
+  "Foggy Swamp Hunters": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Lifelink and menace only after drawing two cards in a turn, a condition I rarely meet."
+  },
+  "Foggy Swamp Spirit Keeper": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "payoff"
+   ],
+   "why": "Three mana Druid that makes Spirit tokens only on a second draw each turn."
+  },
+  "Foggy Swamp Vinebender": {
+   "class": "no",
+   "functions": [
+    "evasion",
+    "creature_body"
+   ],
+   "why": "Unblockable only by small creatures and needs five mana per counter."
+  },
+  "Foreboding Ruins": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Untapped black red dual when a Swamp or Mountain can be revealed."
+  },
+  "Forecasting Fortune Teller": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "creature_body"
+   ],
+   "why": "A two drop that leaves a Clue, a card only after two more mana and no attack value."
+  },
+  "Fortified Village": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Untapped green white dual when a Forest or Plains is revealed."
+  },
+  "Foundry Inspector": {
+   "class": "no",
+   "functions": [
+    "ramp"
+   ],
+   "why": "Cost reduction for artifacts only, which are a small part of the deck."
+  },
+  "Frantic Search": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "Loots two cards and untaps lands, netting no card and only filtering at instant speed."
+  },
+  "Fresh-Faced Recruit": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A two mana Soldier with first strike on my turn and nothing else to do with Assassins."
+  },
+  "Frog-Squirrels": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A green reach body with no other ability, no Assassin type and no attack value."
+  },
+  "Frostboil Snarl": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Untapped blue red dual when an Island or Mountain can be revealed."
+  },
+  "Frostcliff Siege": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "haste",
+    "team_evasion"
+   ],
+   "why": "Mandatory: either card draw on hits or team trample and haste for the whole attack."
+  },
+  "Fumigate": {
+   "class": "no",
+   "functions": [
+    "wipe"
+   ],
+   "why": "A five mana sorcery that destroys my own Assassins along with everything else."
+  },
+  "Furnace Host Charger": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "haste"
+   ],
+   "why": "Six mana vanilla haste body whose mountaincycling finds only a Mountain-typed card."
+  },
+  "Furnace Reins": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "combat_trick"
+   ],
+   "why": "Three mana to borrow one creature for a turn only, which removes no threat permanently."
+  },
+  "Furycalm Snarl": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Untapped red white dual with a Mountain or Plains revealed."
+  },
+  "Galadhrim Bow": {
+   "class": "no",
+   "functions": [
+    "combat_trick",
+    "defense_while_tapped"
+   ],
+   "why": "Flash equipment giving reach and +1/+2, which does nothing for the attack itself."
+  },
+  "Game Trail": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Untapped red green dual with a Mountain or Forest revealed."
+  },
+  "Garruk's Uprising": {
+   "class": "serious",
+   "functions": [
+    "team_evasion",
+    "draw"
+   ],
+   "why": "Gives every attacker trample for three mana, so damage spills over small chump blockers."
+  },
+  "Gather the White Lotus": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Five mana for a number of Ally tokens that depends on Plains in a five color base."
+  },
+  "Gavel of the Righteous": {
+   "class": "no",
+   "functions": [
+    "combat_trick"
+   ],
+   "why": "Grows one creature slowly by charge counters; double strike arrives only several turns later."
+  },
+  "Get Out": {
+   "class": "serious",
+   "functions": [
+    "counterspell",
+    "protection"
+   ],
+   "why": "Two mana answer that counters a wipe creature or enchantment or bounces my own Assassins to safety."
+  },
+  "Geyser Leaper": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "draw"
+   ],
+   "why": "A five mana flyer whose loot needs waterbend four each time."
+  },
+  "Ghalta and Mavren": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Seven mana legend that arrives far too late to shape a freerunning attack."
+  },
+  "Ghostly Prison": {
+   "class": "serious",
+   "functions": [
+    "tax_defense",
+    "defense_while_tapped"
+   ],
+   "why": "Taxes attackers, so the team can swing out without leaving me open to the crack back."
+  },
+  "Giant Adephage": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Seven mana Insect that copies itself only when it connects, much too slow."
+  },
+  "Giant Beaver": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A mount that needs saddle 3 at sorcery speed to add one counter, slowing the attack."
+  },
+  "Giant Koi": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Six mana fish that pays three each turn to be unblockable, with a land cycling fallback."
+  },
+  "Gift of Compleation": {
+   "class": "no",
+   "functions": [
+    "other"
+   ],
+   "why": "Incubator and surveil for Phyrexians that die, a tribe this deck does not attack with."
+  },
+  "Gilacorn": {
+   "class": "no",
+   "functions": [
+    "defense_while_tapped"
+   ],
+   "why": "A one mana deathtouch Lizard that only blocks and has no attack role or type."
+  },
+  "Gisa's Bidding": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Four mana sorcery for two Zombies without a discard outlet to use its madness."
+  },
+  "Glacial Fortress": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Untapped white blue dual when a Plains or Island is out."
+  },
+  "Glamdring, Foe-hammer // Gleam of Death": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "other"
+   ],
+   "why": "Equipment that discounts instants and sorceries, and its adventure mills for instants I mostly lack."
+  },
+  "Glassworks // Shattered Yard": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "condition_enablers"
+   ],
+   "why": "Sorcery speed four damage, and the drain door costs five more mana for one point per turn."
+  },
+  "Glider Kids": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "evasion"
+   ],
+   "why": "A three mana flyer with a single scry and no Assassin type, so it enables no freerunning."
+  },
+  "Glider Staff": {
+   "class": "no",
+   "functions": [
+    "evasion",
+    "removal"
+   ],
+   "why": "Airbends a creature only temporarily and gives flying to a single equipped attacker."
+  },
+  "Glimpse the Cosmos": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "Looks at three for one card; the Giant flashback is dead with no Giants."
+  },
+  "Glittering Massif": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "Enters tapped with red and white only, slower than the check and reveal duals."
+  },
+  "Glorious Sunrise": {
+   "class": "no",
+   "functions": [
+    "payoff"
+   ],
+   "why": "Five mana GG enchantment whose modes do not solve a wide board for this team."
+  },
+  "Go for the Throat": {
+   "class": "serious",
+   "functions": [
+    "removal"
+   ],
+   "why": "Two mana instant kill of any nonartifact creature."
+  },
+  "Goblin Bombardment": {
+   "class": "serious",
+   "functions": [
+    "payoff",
+    "through_wide_board"
+   ],
+   "why": "Turns tokens and doomed Assassins into damage, killing 1/1 blockers or finishing low players."
+  },
+  "Goblin Electromancer": {
+   "class": "no",
+   "functions": [
+    "ramp"
+   ],
+   "why": "Discounts only instants and sorceries, which are a small share of the creature list."
+  },
+  "Godo, Bandit Warlord": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Six mana Barbarian whose extra combats only untap Godo and Samurai, none of them Assassins."
+  },
+  "Gold-Forged Thopteryx": {
+   "class": "serious",
+   "functions": [
+    "protection",
+    "evasion"
+   ],
+   "why": "A two mana flyer that gives ward 2 to Ezio and every legendary Assassin."
+  },
+  "Golem Foundry": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Charges only with artifact spells, too rare in this deck to make Golems."
+  },
+  "Golgari Signet": {
+   "class": "serious",
+   "functions": [
+    "ramp",
+    "payment_enablers"
+   ],
+   "why": "Two mana rock turning one mana into black and green, two payment colors."
+  },
+  "Gran-Gran": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "Loots on tap and only discounts noncreature spells with three Lessons in my graveyard."
+  },
+  "Grasping Longneck": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A three mana reach body that gains a little life on death, no attack value."
+  },
+  "Gravblade Heavy": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Needs an artifact out to gain deathtouch, a four mana body with no Assassin type."
+  },
+  "Great Divide Guide": {
+   "class": "serious",
+   "functions": [
+    "ramp",
+    "payment_enablers"
+   ],
+   "why": "Two mana creature that lets every land tap for any color, so the kill payment is easy."
+  },
+  "Great Furnace": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "Red only artifact land with no fixing value."
+  },
+  "Grim Flayer": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A two drop non-Assassin that needs delirium to be bigger and surveils only when it connects."
+  },
+  "Gruul Turf": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "Tapped bounce land for red and green only, setting back early mana."
+  },
+  "Hakoda, Selfless Commander": {
+   "class": "no",
+   "functions": [
+    "protection"
+   ],
+   "why": "Four mana legend that must die to protect, and it does nothing against exile or bounce."
+  },
+  "Halo-Charged Skaab": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Five mana zombie that mills to reuse instants or sorceries I rarely carry."
+  },
+  "Hama, the Bloodbender": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Five mana legend stealing a noncreature spell from a graveyard with waterbend costs."
+  },
+  "Hangarback Walker": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Growing construct that only leaves Thopters after dying, with a mana sink per counter."
+  },
+  "Hardened Scales": {
+   "class": "serious",
+   "functions": [
+    "engine"
+   ],
+   "why": "Mandatory: doubles the small counters on Assassins such as Basim and Aveline."
+  },
+  "Hardlight Containment": {
+   "class": "serious",
+   "functions": [
+    "removal"
+   ],
+   "why": "One mana exile of an opposing creature as long as a signet or rock is out to enchant."
+  },
+  "Harrow": {
+   "class": "serious",
+   "functions": [
+    "ramp",
+    "payment_enablers"
+   ],
+   "why": "Instant that swaps one land for two untapped basics, fixing colors right before combat."
+  },
+  "Haru, Hidden Talent": {
+   "class": "no",
+   "functions": [
+    "ramp"
+   ],
+   "why": "Earthbends only when other Allies enter, which this Assassin deck does not do."
+  },
+  "Haunted Cloak": {
+   "class": "serious",
+   "functions": [
+    "haste",
+    "defense_while_tapped"
+   ],
+   "why": "Equip one for haste, vigilance and trample: Ezio swings at once and stays up to block."
+  },
+  "Havi, the All-Father": {
+   "class": "no",
+   "functions": [
+    "recursion"
+   ],
+   "why": "Six mana legend whose reanimation chain needs legends dying and four historic cards."
+  },
+  "Haystack": {
+   "class": "serious",
+   "functions": [
+    "protection"
+   ],
+   "why": "Mandatory: phases a creature out for two, dodging removal or a wipe on Ezio."
+  },
+  "Haytham Kenway": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "through_big_creatures"
+   ],
+   "why": "Enters exiling one creature from every opponent, clearing three blockers at once."
+  },
+  "Haywire Mite": {
+   "class": "serious",
+   "functions": [
+    "removal"
+   ],
+   "why": "Cheap exile of an artifact or enchantment such as a fog or a tax."
+  },
+  "Headsplitter": {
+   "class": "serious",
+   "functions": [
+    "attackers",
+    "creature_body"
+   ],
+   "why": "Creates a menace Assassin token that enables freerunning and counts for tribal payoffs."
+  },
+  "Healer's Hawk": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "evasion"
+   ],
+   "why": "A one drop flying lifelink Bird that is not an Assassin and never enables freerunning."
+  },
+  "Heaped Harvest": {
+   "class": "no",
+   "functions": [
+    "ramp"
+   ],
+   "why": "Three mana for one tapped basic and later another, too slow for this attack plan."
+  },
+  "Heartbeat of Spring": {
+   "class": "no",
+   "functions": [
+    "ramp"
+   ],
+   "why": "Doubles everyone's land mana, giving three opponents the same acceleration I get."
+  },
+  "Heartless Act": {
+   "class": "serious",
+   "functions": [
+    "removal"
+   ],
+   "why": "Two mana instant kill of a creature without counters or removal of counters from one."
+  },
+  "Hei Bai, Spirit of Balance": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Four mana Bear that grows only by sacrificing my own creatures or artifacts."
+  },
+  "Helm of the Host": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "payoff"
+   ],
+   "why": "Nine total mana before the first token copy, much too slow for an attacking deck."
+  },
+  "Hemlock Vial": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "A one time card for one life plus a niche deathtouch burst for equipped creatures."
+  },
+  "Hero's Downfall": {
+   "class": "serious",
+   "functions": [
+    "removal"
+   ],
+   "why": "Instant kill of any creature or planeswalker for three mana."
+  },
+  "Hidden Blade": {
+   "class": "serious",
+   "functions": [
+    "protection",
+    "combat_trick"
+   ],
+   "why": "Flash equipment that gives first strike and deathtouch at instant speed to an Assassin in combat."
+  },
+  "Hidden Footblade": {
+   "class": "serious",
+   "functions": [
+    "haste",
+    "protection"
+   ],
+   "why": "One mana flash equipment granting haste and a first strike surprise on an Assassin."
+  },
+  "Hinterland Harbor": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Untapped green blue dual with a Forest or Island out."
+  },
+  "Hippo-Cows": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A five mana trampler with no text for the Assassin plan."
+  },
+  "Hired Blade": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A flash Human Assassin with no ability, a vanilla body that adds nothing beyond its type."
+  },
+  "Hog-Monkey": {
+   "class": "no",
+   "functions": [
+    "evasion"
+   ],
+   "why": "Menace only for creatures with +1/+1 counters, and menace fails against many small blockers."
+  },
+  "Hog-Monkey Rampage": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "A fight trick where my creature takes damage back, losing small Assassins."
+  },
+  "Honest Work": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "through_big_creatures"
+   ],
+   "why": "One mana aura that turns a blocker or commander into a 1/1 without abilities."
+  },
+  "Hookblade": {
+   "class": "serious",
+   "functions": [
+    "evasion"
+   ],
+   "why": "Mandatory: cheap equipment that gives flying during my turn to an attacker."
+  },
+  "Hookblade Veteran": {
+   "class": "serious",
+   "functions": [
+    "attackers",
+    "evasion"
+   ],
+   "why": "A one mana flying Assassin on my turn, the easiest early way to enable freerunning."
+  },
+  "Horizon Stone": {
+   "class": "serious",
+   "functions": [
+    "ramp",
+    "payment_enablers"
+   ],
+   "why": "Mandatory: keeps unspent mana between steps, but it turns colorless and then pays only generic costs."
+  },
+  "Horrid Vigor": {
+   "class": "serious",
+   "functions": [
+    "protection",
+    "removal"
+   ],
+   "why": "Mandatory: two mana instant giving deathtouch and indestructible to save a creature or kill a blocker."
+  },
+  "Hour of Revelation": {
+   "class": "no",
+   "functions": [
+    "wipe"
+   ],
+   "why": "Destroys all my nonland permanents along with theirs at six mana."
+  },
+  "House Guildmage": {
+   "class": "no",
+   "functions": [
+    "other"
+   ],
+   "why": "Activations of three and four mana that only freeze a creature or surveil, too slow."
+  },
+  "How to Start a Riot": {
+   "class": "no",
+   "functions": [
+    "combat_trick"
+   ],
+   "why": "A one shot menace and +2/+0 that does not get through many small blockers."
+  },
+  "Hullcarver": {
+   "class": "serious",
+   "functions": [
+    "attackers",
+    "through_big_creatures"
+   ],
+   "why": "One mana deathtouch Assassin that attacks early and discourages big blockers."
+  },
+  "Hunted Witness": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A one drop that leaves a lifelink Soldier only when it dies, no attack value."
+  },
+  "Hunter's Bow": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "protection"
+   ],
+   "why": "Equipping Ezio deals his power to a creature and grants ward 2 with a cheap equip."
+  },
+  "Huskburster Swarm": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "An eight mana Insect whose discount needs a full graveyard the deck does not build."
+  },
+  "Ice Tunnel": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "A tapped blue black snow land, weaker than the untapped black duals."
+  },
+  "Ichor Wellspring": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "A two mana artifact that draws on entry and leaving, with no sacrifice plan to repeat it."
+  },
+  "Iguana Parrot": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A flying vigilant three drop Pirate that grows only with noncreature spells."
+  },
+  "Imp's Mischief": {
+   "class": "no",
+   "functions": [
+    "protection",
+    "counterspell"
+   ],
+   "why": "Costs life equal to the spell's mana value and only answers single target spells."
+  },
+  "Imprisoned in the Moon": {
+   "class": "serious",
+   "functions": [
+    "removal"
+   ],
+   "why": "Mandatory: turns a commander, big creature or land into a colorless land."
+  },
+  "Infernal Grasp": {
+   "class": "serious",
+   "functions": [
+    "removal"
+   ],
+   "why": "Two mana instant destroy of any creature, costing two life."
+  },
+  "Inga Rune-Eyes": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Four mana wizard that only scries and draws if three creatures died."
+  },
+  "Inscription of Abundance": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "protection"
+   ],
+   "why": "Mandatory instant with counters, life and fight modes, flexible but not Assassin focused."
+  },
+  "Insidious Fungus": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Two mana and a sacrifice for an effect that the two mana instants already give with more modes."
+  },
+  "Insight Engine": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "Draws more only after several activations at four mana each, too slow to matter."
+  },
+  "Inspiring Overseer": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "creature_body"
+   ],
+   "why": "A flyer that draws one card once and is not an Assassin, so it enables no freerunning."
+  },
+  "Inspirit, Flagship Vessel": {
+   "class": "no",
+   "functions": [
+    "protection",
+    "other"
+   ],
+   "why": "A spacecraft protecting artifacts only, after eight station counters from my attackers."
+  },
+  "Intrepid Tenderfoot": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A two drop that pays three mana at sorcery speed for each counter."
+  },
+  "Intruder Alarm": {
+   "class": "no",
+   "functions": [
+    "other"
+   ],
+   "why": "Locks untap steps for everyone including me, a combo piece with no partner here."
+  },
+  "Intrusive Packbeast": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "removal"
+   ],
+   "why": "Five mana body that taps two blockers for a turn only."
+  },
+  "Inundate": {
+   "class": "no",
+   "functions": [
+    "wipe"
+   ],
+   "why": "Returns my nonblue Assassins to hand as well, and costs six mana."
+  },
+  "Invasion Reinforcements": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Flash 1/1 bodies of the Ally type with no connection to Assassins."
+  },
+  "Invasion Submersible": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "A one time bounce on a three mana vehicle whose later body needs waterbend."
+  },
+  "Invasion Tactics": {
+   "class": "no",
+   "functions": [
+    "payoff",
+    "draw"
+   ],
+   "why": "Its card draw needs Allies to connect, and the pump is a single turn."
+  },
+  "Iroh, Firebending Instructor": {
+   "class": "no",
+   "functions": [
+    "payoff"
+   ],
+   "why": "A three mana non-Assassin giving +1/+1 to attackers, no evasion or protection."
+  },
+  "Iroh, Grand Lotus": {
+   "class": "no",
+   "functions": [
+    "recursion"
+   ],
+   "why": "Flashback for instants and sorceries that the creature deck mostly does not run."
+  },
+  "Iroh, Tea Master": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Gives away my own permanents to grow Ally tokens, a gimmick with no attack role."
+  },
+  "Irrigated Farmland": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "Enters tapped with only white and blue."
+  },
+  "Isolated Chapel": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Untapped white black dual with a Plains or Swamp."
+  },
+  "It of the Horrid Swarm": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Eight or emerge seven mana Eldrazi Insect, far above the curve."
+  },
+  "It'll Quench Ya!": {
+   "class": "no",
+   "functions": [
+    "counterspell"
+   ],
+   "why": "A soft counter that opponents pay off easily once the game goes long."
+  },
+  "Izzet Signet": {
+   "class": "serious",
+   "functions": [
+    "ramp",
+    "payment_enablers"
+   ],
+   "why": "Two mana rock that turns one mana into blue and red for the payment."
+  },
+  "Jacob Frye": {
+   "class": "serious",
+   "functions": [
+    "recursion",
+    "payoff"
+   ],
+   "why": "Mandatory: copies Assassin or freerunning cards from the graveyard when Assassins connect."
+  },
+  "Jasmine Dragon Tea Shop": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "Only casts Ally spells with color, so it is a colorless land here."
+  },
+  "Jeong Jeong's Deserters": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A two drop that puts one counter on a creature when it enters."
+  },
+  "Jet's Brainwashing": {
+   "class": "no",
+   "functions": [
+    "evasion"
+   ],
+   "why": "One blocker stopped for one turn or a temporary steal at four mana."
+  },
+  "Jet, Freedom Fighter": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Five mana legend whose damage needs a wide team and whose deaths only add counters."
+  },
+  "Jhoira, Weatherlight Captain": {
+   "class": "serious",
+   "functions": [
+    "draw"
+   ],
+   "why": "Draws on every historic cast, which the legendary Assassins and equipment provide often."
+  },
+  "Joo Dee, One of Many": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A two drop that copies itself only by sacrificing my own creatures or artifacts."
+  },
+  "Joyful Stormsculptor": {
+   "class": "no",
+   "functions": [
+    "condition_enablers",
+    "creature_body"
+   ],
+   "why": "Five mana and only damages opponents when I cast convoke spells, which are rare here."
+  },
+  "June, Bounty Hunter": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "draw"
+   ],
+   "why": "Unblockable only after drawing two cards in a turn and draws by sacrificing my own creatures."
+  },
+  "Jungle Shrine": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "A three color tapped land covering red, green and white for the payment base."
+  },
+  "Justice Strike": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Damage equals the target's own power, so a high toughness or zero power blocker survives."
+  },
+  "Kappa Cannoneer": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "evasion"
+   ],
+   "why": "Six mana Turtle that needs many artifacts to improvise and to trigger its counters."
+  },
+  "Karn's Bastion": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "Colorless land whose proliferate costs four mana for counters the deck barely has."
+  },
+  "Karn's Sylex": {
+   "class": "no",
+   "functions": [
+    "wipe"
+   ],
+   "why": "Sorcery speed artifact that must enter tapped and destroys my own creatures with larger X."
+  },
+  "Karsus Depthguard": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A defender that needs five power to attack, which this deck never gives it."
+  },
+  "Katara, Bending Prodigy": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "creature_body"
+   ],
+   "why": "Draws only by paying six mana and grows only if she is left tapped."
+  },
+  "Katara, Heroic Healer": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "lifegain"
+   ],
+   "why": "Five mana lifelink body whose counters matter little to an evasion based attack."
+  },
+  "Kavaron Harrier": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A one drop robot that pays two mana per attack for a temporary artifact token."
+  },
+  "Kaya, Ghost Assassin": {
+   "class": "serious",
+   "functions": [
+    "condition_enablers",
+    "protection",
+    "draw"
+   ],
+   "why": "Planeswalker that drains each opponent, blinks Ezio to dodge removal or strips cards."
+  },
+  "Keen-Eyed Raven": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "evasion"
+   ],
+   "why": "A three mana flying Bird with one counter, not an Assassin so it enables nothing."
+  },
+  "Kilo, Apogee Mind": {
+   "class": "no",
+   "functions": [
+    "engine"
+   ],
+   "why": "Proliferates on tap, with almost no counter engine to feed and no Assassin type."
+  },
+  "Kindly Customer": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "creature_body"
+   ],
+   "why": "A two drop that draws one card on entry, a plain body without type or evasion."
+  },
+  "Kitesail": {
+   "class": "no",
+   "functions": [
+    "evasion"
+   ],
+   "why": "Flying equipment with a two mana equip, slower than the cheaper wings and Hookblade."
+  },
+  "Knowledge Seeker": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A vigilant two drop that grows only on second draws each turn."
+  },
+  "Koala-Sheep": {
+   "class": "no",
+   "functions": [
+    "lifegain"
+   ],
+   "why": "A three mana bear that gains three life once, with no attack or card value."
+  },
+  "Koh, the Face Stealer": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "creature_body"
+   ],
+   "why": "Six mana legend that exiles one creature and borrows abilities by paying life."
+  },
+  "Kolaghan's Command": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "recursion"
+   ],
+   "why": "Mandatory: two modes among recovering an Assassin, discard, artifact destruction and damage."
+  },
+  "Koma's Faithful": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "lifegain"
+   ],
+   "why": "A three mana lifelink Elf that mills everyone when it dies, no role in the attack."
+  },
+  "Komodo Rhino": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A four mana vanilla trampler with no type or keyword that helps the plan."
+  },
+  "Kyoshi Battle Fan": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A two mana equipment making a 1/1 Ally token with only a plus one power boost."
+  },
+  "Kyoshi Island Plaza": {
+   "class": "no",
+   "functions": [
+    "ramp"
+   ],
+   "why": "Fetches lands only for Shrines, which this deck does not count on."
+  },
+  "Kyoshi Village": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "A tapped green white land with a five mana draw, weaker than the other duals."
+  },
+  "Kyoshi Warrior Guard": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A two mana Ally warrior with no rules text at all."
+  },
+  "Kyoshi Warriors": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Four mana for two small Ally bodies that are not Assassins."
+  },
+  "Labyrinth Adversary": {
+   "class": "no",
+   "functions": [
+    "evasion"
+   ],
+   "why": "Pays two per attack to stop only one blocker, useless against a board of tokens."
+  },
+  "Lava Coil": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Sorcery four damage exile, weaker and slower than the instant removal that hits any creature."
+  },
+  "Layla Hassan": {
+   "class": "serious",
+   "functions": [
+    "recursion",
+    "payoff"
+   ],
+   "why": "Assassin that rebuys historic cards on entry and whenever Assassins connect."
+  },
+  "Leaves from the Vine": {
+   "class": "no",
+   "functions": [
+    "recursion",
+    "combat_trick"
+   ],
+   "why": "A saga that mills, adds two counters and draws later, too gradual to shape the attack."
+  },
+  "Legion Guildmage": {
+   "class": "no",
+   "functions": [
+    "condition_enablers"
+   ],
+   "why": "Its drain needs six mana for one activation, competing with the payment for the kill."
+  },
+  "Leonardo da Vinci": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Thopter engine needing many cards in hand and artifacts the deck does not have."
+  },
+  "Lightning Axe": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Needs a discarded card or five extra mana to kill a creature for one red."
+  },
+  "Lightning Strike": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Three damage instant, weaker than conditional-free removal and small as a finisher."
+  },
+  "Lilah, Undefeated Slickshot": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A three mana Rogue that replays multicolored instants and sorceries, few in this deck."
+  },
+  "Lion Vulture": {
+   "class": "serious",
+   "functions": [
+    "attackers",
+    "draw"
+   ],
+   "why": "Mandatory flyer that draws and grows each turn an opponent lost life."
+  },
+  "Liquimetal Coating": {
+   "class": "no",
+   "functions": [
+    "other"
+   ],
+   "why": "Turns a permanent into an artifact for a turn, an enabler with no payoff here."
+  },
+  "Lithoform Engine": {
+   "class": "no",
+   "functions": [
+    "engine"
+   ],
+   "why": "Four mana artifact whose copies cost more mana than the deck can spare."
+  },
+  "Lo and Li, Twin Tutors": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A five mana Advisor that tutors only Lessons or Nobles, not Assassins."
+  },
+  "Lonely Sandbar": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "A tapped mono blue land that only cycles."
+  },
+  "Long Feng, Grand Secretariat": {
+   "class": "no",
+   "functions": [
+    "payoff"
+   ],
+   "why": "Three hybrid mana to add counters only when creatures or lands die."
+  },
+  "Long-Range Sensor": {
+   "class": "no",
+   "functions": [
+    "engine"
+   ],
+   "why": "Discover needs two attack counters and works at sorcery speed, a slow card engine."
+  },
+  "Lost Days": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Five mana instant for one creature or enchantment, far too dear."
+  },
+  "Lost in the Spirit World": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "creature_body"
+   ],
+   "why": "A sorcery bounce and a Spirit token that cannot block real creatures."
+  },
+  "Lotus Cobra": {
+   "class": "serious",
+   "functions": [
+    "ramp",
+    "payment_enablers"
+   ],
+   "why": "Landfall mana of any color, accelerating and fixing for the payment."
+  },
+  "Loyal Fire Sage": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A three drop with red firebending mana and a five mana token maker."
+  },
+  "Loyal Inventor": {
+   "class": "serious",
+   "functions": [
+    "tutor",
+    "creature_body"
+   ],
+   "why": "Mandatory: finds Cover of Darkness or an Equipment straight to hand with an Assassin out."
+  },
+  "Lux Artillery": {
+   "class": "no",
+   "functions": [
+    "other"
+   ],
+   "why": "Needs thirty counters on my artifacts and creatures, unreachable in this deck."
+  },
+  "Lux Cannon": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "A slow artifact needing three charge turns for each destroyed permanent."
+  },
+  "Lydia Frye": {
+   "class": "serious",
+   "functions": [
+    "attackers",
+    "evasion"
+   ],
+   "why": "Mandatory: hard to block for big creatures and surveils for each tapped Assassin."
+  },
+  "Magister Sphinx": {
+   "class": "serious",
+   "functions": [
+    "condition_enablers",
+    "win_line"
+   ],
+   "why": "Sets an opponent's life to 10 so Ezio only needs to connect once and pay."
+  },
+  "Mai, Jaded Edge": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Small Human Noble needing noncreature spells or an exhaust cost for double strike."
+  },
+  "Make a Stand": {
+   "class": "serious",
+   "functions": [
+    "protection"
+   ],
+   "why": "Instant that keeps the whole team indestructible through a destroy wipe or a bad block."
+  },
+  "Malcolm, the Eyes": {
+   "class": "no",
+   "functions": [
+    "evasion",
+    "creature_body"
+   ],
+   "why": "A two drop flying haste Pirate whose clues need two spells a turn, not an Assassin."
+  },
+  "Mana Leak": {
+   "class": "serious",
+   "functions": [
+    "counterspell",
+    "protection"
+   ],
+   "why": "Mandatory: two mana counter that protects Ezio or stops an early board wipe."
+  },
+  "Mask of Griselbrand": {
+   "class": "no",
+   "functions": [
+    "evasion",
+    "draw"
+   ],
+   "why": "Equip three is steep for flying and lifelink, with a draw only on death."
+  },
+  "Masked Vandal": {
+   "class": "serious",
+   "functions": [
+    "removal"
+   ],
+   "why": "Two mana changeling, so it counts as an Assassin, that can exile an artifact or enchantment."
+  },
+  "Master Pakku": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Mills scale with Lesson cards in my graveyard, which the deck does not fill."
+  },
+  "Master Piandao": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "draw"
+   ],
+   "why": "Five mana Ally that only digs for Allies, Equipment or Lessons when it attacks."
+  },
+  "Master's Rebuke": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "A bite that needs my own creature to be big and to survive, weak with small Assassins."
+  },
+  "Match the Odds": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A single Ally token sized by opposing creatures, with no evasion or Assassin type."
+  },
+  "Mechan Assembler": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Five mana Robot that needs a steady stream of artifacts to make Robot tokens."
+  },
+  "Mechanical Glider": {
+   "class": "no",
+   "functions": [
+    "evasion"
+   ],
+   "why": "Flying equipment with equip two, slower to move than the cheaper wings."
+  },
+  "Mephitic Vapors": {
+   "class": "no",
+   "functions": [
+    "wipe"
+   ],
+   "why": "A -1/-1 sweeper that hits my Assassins as hard as the opposing tokens."
+  },
+  "Merchant of Many Hats": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "recursion"
+   ],
+   "why": "A two drop Ally with expensive self recursion and nothing else."
+  },
+  "Merciless Harlequin": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "attackers"
+   ],
+   "why": "Mandatory Assassin that draws on entry and costs only two black after a hit."
+  },
+  "Messenger Hawk": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "evasion"
+   ],
+   "why": "A three mana flyer with a Clue whose pump needs two draws in a turn."
+  },
+  "Meteor Sword": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Seven mana to cast and three more to equip, far beyond the curve of the deck."
+  },
+  "Meticulous Excavation": {
+   "class": "no",
+   "functions": [
+    "other"
+   ],
+   "why": "Returns my own permanent to hand for three mana, only useful to reuse enter effects."
+  },
+  "Mind Stone": {
+   "class": "no",
+   "functions": [
+    "ramp"
+   ],
+   "why": "Colorless mana only, so it never helps to assemble the five colors."
+  },
+  "Mindless Automaton": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "creature_body"
+   ],
+   "why": "A four mana construct that draws by removing its own counters and discarding."
+  },
+  "Mindslaver": {
+   "class": "no",
+   "functions": [
+    "other"
+   ],
+   "why": "Six mana plus four to take another player's turn, outside the attack plan and budget."
+  },
+  "Mirrodin Avenged": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Only kills a creature already damaged this turn, which is rarely the case."
+  },
+  "Mishra's Bauble": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "A delayed one card cantrip with no engine that rewards casting artifacts."
+  },
+  "Misthios's Fury": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Three damage to one creature, with the face damage gated on an Equipment."
+  },
+  "Misty Palms Oasis": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "A tapped white black dual whose draw sacrifice costs five mana."
+  },
+  "Moldgraf Monstrosity": {
+   "class": "no",
+   "functions": [
+    "recursion"
+   ],
+   "why": "Seven mana creature that pays off only on death, far above the curve."
+  },
+  "Momo, Friendly Flier": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "evasion"
+   ],
+   "why": "A one drop flyer that only discounts other flyers, not an Assassin."
+  },
+  "Momo, Playful Pet": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "defense_while_tapped"
+   ],
+   "why": "A one drop flying vigilant Ally whose leaves trigger is trivial."
+  },
+  "Momo, Rambunctious Rascal": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Three mana flyer that damages only a creature already tapped."
+  },
+  "Mongoose Lizard": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Six mana menace body with one point of damage, mountaincycling finds only Mountains."
+  },
+  "Moraug, Fury of Akoum": {
+   "class": "no",
+   "functions": [
+    "payoff"
+   ],
+   "why": "Six mana legend that needs a land drop to add a combat phase to non-Assassin beef."
+  },
+  "Mortify": {
+   "class": "serious",
+   "functions": [
+    "removal"
+   ],
+   "why": "Mandatory instant that destroys a creature or enchantment."
+  },
+  "Mossfire Valley": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "A filter land for red and green only, neither of which the Assassins mostly need."
+  },
+  "Most Valuable Slayer": {
+   "class": "no",
+   "functions": [
+    "combat_trick"
+   ],
+   "why": "A four mana body giving one attacker first strike, not evasion nor protection."
+  },
+  "Moxite Refinery": {
+   "class": "no",
+   "functions": [
+    "other"
+   ],
+   "why": "Moves counters into charge or +1/+1 counters at sorcery speed with no counter engine."
+  },
+  "Murder": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Creature only for three mana with BB, while another three mana instant also takes planeswalkers."
+  },
+  "Murderous Cut": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Delve needs a full graveyard this deck does not fill before it gets cheap."
+  },
+  "Murky Sewer": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "Enters tapped unless someone is at 13 life or lower, rarely true early."
+  },
+  "Mutinous Massacre": {
+   "class": "no",
+   "functions": [
+    "wipe",
+    "haste"
+   ],
+   "why": "Seven mana sorcery, too expensive to reach the end of the game reliably."
+  },
+  "Mycosynth Wellspring": {
+   "class": "no",
+   "functions": [
+    "ramp"
+   ],
+   "why": "Fetches basics to hand only, fixing without any acceleration."
+  },
+  "Mystic Monastery": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "A three color tapped land for blue, red and white, helping the payment."
+  },
+  "Mystical Teachings": {
+   "class": "serious",
+   "functions": [
+    "tutor"
+   ],
+   "why": "Mandatory: finds an instant or flash answer such as protection, twice with flashback."
+  },
+  "Narset's Reversal": {
+   "class": "no",
+   "functions": [
+    "counterspell"
+   ],
+   "why": "Copies and bounces an instant or sorcery, useful only against rare opposing spells."
+  },
+  "Narset, Parter of Veils": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "other"
+   ],
+   "why": "Game Changer planeswalker that stops opponents' extra draws and digs for spells."
+  },
+  "Nebelgast Herald": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A three mana Spirit flyer whose tap trigger needs other Spirits."
+  },
+  "Negate": {
+   "class": "serious",
+   "functions": [
+    "counterspell",
+    "protection"
+   ],
+   "why": "Two mana counter against the board wipe or tax spell that stops the attack."
+  },
+  "Neglected Manor": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "Tapped white black dual unless a player is at 13 or less life."
+  },
+  "Nekrataal": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "creature_body"
+   ],
+   "why": "Assassin that destroys a nonartifact nonblack creature on entry, cheap by freerunning."
+  },
+  "Neonate's Rush": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "One damage each to creature and controller with a card, too small to matter."
+  },
+  "Nightmares and Daydreams": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "A mill and draw saga that needs instants and sorceries this deck lacks."
+  },
+  "Nightscape Familiar": {
+   "class": "no",
+   "functions": [
+    "ramp"
+   ],
+   "why": "Discounts blue and red spells only, while the Assassin spells are mostly black and white."
+  },
+  "Nightshade Assassin": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "creature_body"
+   ],
+   "why": "Assassin that shrinks a creature by the black cards revealed, and can use freerunning."
+  },
+  "Nocturnal Hunger": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Three mana kill that either costs two life or gives an opponent a Food."
+  },
+  "North Pole Patrol": {
+   "class": "no",
+   "functions": [
+    "other"
+   ],
+   "why": "Untaps one permanent or taps a blocker for waterbend three, a slow tool."
+  },
+  "Northern Air Temple": {
+   "class": "no",
+   "functions": [
+    "condition_enablers"
+   ],
+   "why": "Drains only for Shrines, so it takes one life per opponent with no other Shrines."
+  },
+  "Notion Rain": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "A surveil two and draw two that costs two life at sorcery speed."
+  },
+  "Nutrient Block": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "A food artifact with no sacrifice plan that gives a card only when destroyed."
+  },
+  "Octopus Form": {
+   "class": "serious",
+   "functions": [
+    "protection",
+    "combat_trick"
+   ],
+   "why": "Mandatory one mana hexproof and untap for Ezio at instant speed."
+  },
+  "Omashu City": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "A tapped red green land that never gives black or blue."
+  },
+  "Omnath, Locus of Rage": {
+   "class": "no",
+   "functions": [
+    "payoff"
+   ],
+   "why": "Seven mana Elemental that rewards landfall, a second plan for this deck."
+  },
+  "Opt": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "A one mana cantrip that nets no card."
+  },
+  "Orchard Strider": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "lifegain"
+   ],
+   "why": "Six mana Treefolk with Food tokens; its basic landcycling is a slow fixing option."
+  },
+  "Oreplate Pangolin": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A small Robot that gains counters only when I add artifacts and pay."
+  },
+  "Organic Extinction": {
+   "class": "no",
+   "functions": [
+    "wipe"
+   ],
+   "why": "Destroys my nonartifact Assassins too at ten mana with improvise."
+  },
+  "Origin of Metalbending": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "protection"
+   ],
+   "why": "Two mana instant that destroys an artifact or enchantment or makes a creature indestructible."
+  },
+  "Origin of the Hidden Ones": {
+   "class": "serious",
+   "functions": [
+    "attackers",
+    "removal"
+   ],
+   "why": "Deals 4 damage, then makes menace Assassin tokens that also join attacks."
+  },
+  "Orvar, the All-Form": {
+   "class": "no",
+   "functions": [
+    "other"
+   ],
+   "why": "A changeling payoff for spells targeting my permanents, which the deck rarely has."
+  },
+  "Orzhov Signet": {
+   "class": "serious",
+   "functions": [
+    "ramp",
+    "payment_enablers"
+   ],
+   "why": "Two mana rock that turns one mana into white and black for the payment."
+  },
+  "Ostrich-Horse": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A three drop that mills three for a land or a counter, with no Assassin type."
+  },
+  "Otter-Penguin": {
+   "class": "no",
+   "functions": [
+    "evasion",
+    "creature_body"
+   ],
+   "why": "Unblockable only on turns with a second draw, which this deck rarely produces."
+  },
+  "Ovalchase Dragster": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "haste"
+   ],
+   "why": "A four mana vehicle that uses my attackers to crew and adds no Assassin damage trigger."
+  },
+  "Overpowering Attack": {
+   "class": "serious",
+   "functions": [
+    "win_line",
+    "payoff"
+   ],
+   "why": "Mandatory: a freerunning extra combat that gives a second chance to land the kill."
+  },
+  "Overwhelming Remorse": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Five mana exile that only gets cheaper with a graveyard the deck does not fill."
+  },
+  "Ozai's Cruelty": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "condition_enablers"
+   ],
+   "why": "Sorcery two damage and discard for one player only."
+  },
+  "Ozai, the Phoenix King": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Six mana Phoenix King needing six unspent mana to gain flying and indestructible."
+  },
+  "Palazzo Archers": {
+   "class": "no",
+   "functions": [
+    "defense_while_tapped"
+   ],
+   "why": "A three mana reach defender that only punishes flyers attacking me."
+  },
+  "Parhelion Patrol": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "evasion"
+   ],
+   "why": "Four mana flying vigilant Knight that mentors, not an Assassin so it enables nothing."
+  },
+  "Path of Ancestry": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Untapped access to all five colors with scry on Assassin spells, though it enters tapped."
+  },
+  "Path to Exile": {
+   "class": "serious",
+   "functions": [
+    "removal"
+   ],
+   "why": "One mana instant exile of any creature, commanders included."
+  },
+  "Path to Redemption": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "through_big_creatures"
+   ],
+   "why": "Two mana aura that stops a creature attacking or blocking and can later exile it."
+  },
+  "Patrolling Peacemaker": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Proliferates only when opponents commit crimes, unreliable and counter less."
+  },
+  "Pentad Prism": {
+   "class": "serious",
+   "functions": [
+    "ramp",
+    "payment_enablers"
+   ],
+   "why": "Two mana artifact that stores two mana of any color for the payment turn."
+  },
+  "Petty Larceny": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "ramp"
+   ],
+   "why": "Freerunning for two: steals two playable cards and makes a Treasure of any color."
+  },
+  "Phantom Blade": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "evasion"
+   ],
+   "why": "Five mana equipment destroying one creature, and menace does not beat many small blockers."
+  },
+  "Phyrexian Metamorph": {
+   "class": "no",
+   "functions": [
+    "other"
+   ],
+   "why": "A copy creature of four mana with no role for the attack without a specific target."
+  },
+  "Pillar Launch": {
+   "class": "no",
+   "functions": [
+    "combat_trick"
+   ],
+   "why": "A one shot +2/+2 and reach trick that does nothing to force damage through."
+  },
+  "Pirate Peddlers": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A deathtouch Pirate that grows only when I sacrifice my own permanents."
+  },
+  "Planar Cleansing": {
+   "class": "no",
+   "functions": [
+    "wipe"
+   ],
+   "why": "Seven mana to destroy all nonland permanents, including my own board."
+  },
+  "Planar Outburst": {
+   "class": "no",
+   "functions": [
+    "wipe"
+   ],
+   "why": "Five mana creature wipe that hits my Assassins, its awaken mode costs eight."
+  },
+  "Planetarium of Wan Shi Tong": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "Six mana artifact that only casts free cards on scry or surveil, too slow."
+  },
+  "Platypus-Bear": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A defender that needs a Lesson in the graveyard before it can attack."
+  },
+  "Poison-Blade Mentor": {
+   "class": "serious",
+   "functions": [
+    "attackers",
+    "through_big_creatures"
+   ],
+   "why": "Two drop deathtouch Assassin that lends deathtouch to another attacking Assassin."
+  },
+  "Ponder": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "A sorcery cantrip that nets no card and has no engine here."
+  },
+  "Prairie Stream": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "White blue dual that enters untapped once two basics are out."
+  },
+  "Pretending Poxbearers": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A two drop that leaves a single Ally token when it dies."
+  },
+  "Pristine Talisman": {
+   "class": "no",
+   "functions": [
+    "ramp",
+    "lifegain"
+   ],
+   "why": "A three mana colorless rock that fixes nothing for the payment."
+  },
+  "Professor Zei, Anthropologist": {
+   "class": "no",
+   "functions": [
+    "recursion",
+    "draw"
+   ],
+   "why": "A two drop that loots by discarding or returns instants, neither a Assassin need."
+  },
+  "Propaganda": {
+   "class": "serious",
+   "functions": [
+    "tax_defense",
+    "defense_while_tapped"
+   ],
+   "why": "Mandatory: attackers must pay, keeping me safe after swinging with the team."
+  },
+  "Psychic Drain": {
+   "class": "no",
+   "functions": [
+    "other"
+   ],
+   "why": "Mills a player and gains life, which does not serve the attack or the kill."
+  },
+  "Pull from Tomorrow": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "XUU needs many spare mana for few cards, which the attack turns do not leave."
+  },
+  "Purple Pentapus": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "recursion"
+   ],
+   "why": "A one drop that returns tapped by paying three mana and tapping another creature."
+  },
+  "Queen Marchesa": {
+   "class": "serious",
+   "functions": [
+    "attackers",
+    "haste",
+    "draw"
+   ],
+   "why": "Haste deathtouch Assassin with monarch card draw and a fresh Assassin token when it is lost."
+  },
+  "Quick-Draw Katana": {
+   "class": "no",
+   "functions": [
+    "combat_trick"
+   ],
+   "why": "Gives +2/+0 and first strike to one attacker, a small gain that solves no blockers."
+  },
+  "Rabaroo Troop": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "evasion"
+   ],
+   "why": "Five mana beast that flies only after a landfall, with a plainscycling fallback."
+  },
+  "Radiant Summit": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Red white dual that enters untapped once two basics are out."
+  },
+  "Ragost, Deft Gastronaut": {
+   "class": "no",
+   "functions": [
+    "condition_enablers"
+   ],
+   "why": "Drains three per tap only by sacrificing my own artifact Foods, costing my mana rocks."
+  },
+  "Rags // Riches": {
+   "class": "no",
+   "functions": [
+    "wipe"
+   ],
+   "why": "A -2/-2 for all that kills most of my small Assassins, then a steal at seven mana."
+  },
+  "Rakdos Signet": {
+   "class": "serious",
+   "functions": [
+    "ramp",
+    "payment_enablers"
+   ],
+   "why": "Two mana rock that turns one mana into black and red."
+  },
+  "Rakdos, the Muscle": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Five mana Demon that needs sacrifice fodder to steal cards from libraries."
+  },
+  "Rally the Peasants": {
+   "class": "no",
+   "functions": [
+    "combat_trick"
+   ],
+   "why": "A +2/+0 team pump that does not get creatures past blockers."
+  },
+  "Rampaging Baloths": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Six mana Beast that needs land drops to produce more bodies."
+  },
+  "Rampant Growth": {
+   "class": "serious",
+   "functions": [
+    "ramp"
+   ],
+   "why": "Two mana fetch of any basic land type, early acceleration and fixing."
+  },
+  "Ramses, Assassin Lord": {
+   "class": "serious",
+   "functions": [
+    "win_line",
+    "payoff"
+   ],
+   "why": "Wins the game when an attacked player loses, and boosts every other Assassin."
+  },
+  "Ran and Shaw": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "evasion"
+   ],
+   "why": "Five mana Dragon copying itself only with three Dragon or Lesson cards in the graveyard."
+  },
+  "Ratonhnhaké꞉ton": {
+   "class": "serious",
+   "functions": [
+    "attackers",
+    "evasion"
+   ],
+   "why": "Mandatory: hexproof and unblockable until it first deals damage, then makes menace Assassins."
+  },
+  "Raucous Audience": {
+   "class": "no",
+   "functions": [
+    "ramp"
+   ],
+   "why": "A two drop that makes only green mana, three of it only while a power four creature is out."
+  },
+  "Raucous Carnival": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "Enters tapped until someone is at 13 life, red and white only."
+  },
+  "Raucous Entertainer": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A two drop that adds counters only to creatures that entered this turn."
+  },
+  "Raven Clan War-Axe": {
+   "class": "no",
+   "functions": [
+    "tutor",
+    "haste"
+   ],
+   "why": "Only tutors one specific Eivor card, a trample equipment for one attacker."
+  },
+  "Ravenloft Adventurer": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "draw"
+   ],
+   "why": "Assassin that takes the initiative for card value and can use freerunning."
+  },
+  "Razor Rings": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Only hits a creature that is attacking or blocking, and four damage misses the largest ones."
+  },
+  "Razortide Bridge": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "A tapped artifact land of white and blue with no payoff here."
+  },
+  "Rebellious Captives": {
+   "class": "no",
+   "functions": [
+    "ramp",
+    "creature_body"
+   ],
+   "why": "A two drop whose exhaust costs six mana for two counters and an earthbend."
+  },
+  "Reckless Fireweaver": {
+   "class": "no",
+   "functions": [
+    "condition_enablers"
+   ],
+   "why": "Pings per artifact entering, and the deck plays few artifacts after the early rocks."
+  },
+  "Reckless Handling": {
+   "class": "no",
+   "functions": [
+    "tutor"
+   ],
+   "why": "Discards a card at random, so it can lose the very artifact it fetched."
+  },
+  "Reconstruct History": {
+   "class": "no",
+   "functions": [
+    "recursion"
+   ],
+   "why": "Recovers artifacts and noncreature spells, not Assassins, which this deck wants back."
+  },
+  "Redirect": {
+   "class": "no",
+   "functions": [
+    "protection",
+    "counterspell"
+   ],
+   "why": "UU held open to redirect one spell is a hard cost, and abilities are not covered."
+  },
+  "Redirect Lightning": {
+   "class": "serious",
+   "functions": [
+    "protection",
+    "counterspell"
+   ],
+   "why": "One red mana redirects a single target removal spell or ability away from Ezio."
+  },
+  "Relic of Legends": {
+   "class": "serious",
+   "functions": [
+    "ramp",
+    "payment_enablers"
+   ],
+   "why": "Lets idle legendary Assassins tap for any color, a strong source for the WUBRG payment."
+  },
+  "Resourceful Defense": {
+   "class": "no",
+   "functions": [
+    "other"
+   ],
+   "why": "Moves counters after creatures leave, with very few counters to move in this deck."
+  },
+  "Restart Sequence": {
+   "class": "serious",
+   "functions": [
+    "recursion"
+   ],
+   "why": "Freerunning for two returns any creature from my graveyard straight to the battlefield."
+  },
+  "Return the Favor": {
+   "class": "serious",
+   "functions": [
+    "protection",
+    "counterspell"
+   ],
+   "why": "Mandatory: redirects removal aimed at Ezio or copies a key trigger or an opposing instant at need."
+  },
+  "Return to Nature": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "graveyard_hate"
+   ],
+   "why": "Instant for two that destroys an artifact or enchantment or exiles a graveyard card."
+  },
+  "Righteous Blow": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Two damage only to attacking or blocking creatures, too little against big blockers."
+  },
+  "Ripples of Potential": {
+   "class": "no",
+   "functions": [
+    "protection"
+   ],
+   "why": "Phases out only permanents that already carry counters, few in this deck."
+  },
+  "Rise from the Tides": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Six mana sorcery counting instants and sorceries in my graveyard, which stays low."
+  },
+  "Rise of the Dread Marn": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Zombie tokens only for creatures that died this turn, a situational non-Assassin swarm."
+  },
+  "Ritual of Soot": {
+   "class": "no",
+   "functions": [
+    "wipe"
+   ],
+   "why": "Destroys every small creature including most of my Assassins."
+  },
+  "Rockalanche": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Turns a Forest count into an earthbend, with few Forests in a five color base."
+  },
+  "Rocky Rebuke": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "A bite that needs my creature to be bigger, poor with small Assassins."
+  },
+  "Rogue's Passage": {
+   "class": "serious",
+   "functions": [
+    "evasion",
+    "land"
+   ],
+   "why": "Colorless land that forces one attacker through, the classic way to land the last hit."
+  },
+  "Roiling Regrowth": {
+   "class": "no",
+   "functions": [
+    "ramp"
+   ],
+   "why": "Trades a land for two tapped basics at three mana, weaker than the other fixers."
+  },
+  "Roku's Mastery": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Damage X to one creature for XRR, mana hungry and slow."
+  },
+  "Rooftop Assassin": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "attackers"
+   ],
+   "why": "Flash flying lifelink Assassin that finishes a damaged creature and can freerun."
+  },
+  "Rooftop Bypass": {
+   "class": "serious",
+   "functions": [
+    "payoff",
+    "attackers"
+   ],
+   "why": "Creates a menace Assassin whenever nontoken creatures connect, building the team."
+  },
+  "Rootbound Crag": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Untapped red green dual with a Mountain or Forest out."
+  },
+  "Roshan, Hidden Magister": {
+   "class": "serious",
+   "functions": [
+    "payoff",
+    "draw"
+   ],
+   "why": "Makes every creature and spell an Assassin, widening freerunning and tribal payoffs."
+  },
+  "Rough Rhino Cavalry": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A five mana Mercenary whose trample needs an eight mana exhaust."
+  },
+  "Rowdy Snowballers": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "creature_body"
+   ],
+   "why": "A three mana Ally that keeps one blocker tapped for a turn with a stun counter."
+  },
+  "Royal Assassin": {
+   "class": "serious",
+   "functions": [
+    "removal"
+   ],
+   "why": "Mandatory: repeatable destruction of tapped creatures that deters attackers."
+  },
+  "Rugged Prairie": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Filter land turning red or white into double pips of either color."
+  },
+  "Rumble Arena": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "Mostly colorless, with any color only by paying one extra mana, so it rarely fixes early."
+  },
+  "Run Amok": {
+   "class": "no",
+   "functions": [
+    "combat_trick"
+   ],
+   "why": "A +3/+3 trample trick on one attacker, no help against many blockers."
+  },
+  "Rustvale Bridge": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "A tapped red white artifact land with no payoff."
+  },
+  "Saber-Tooth Moose-Lion": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Six mana reach body with forestcycling, no attack role."
+  },
+  "Sabotender": {
+   "class": "no",
+   "functions": [
+    "condition_enablers"
+   ],
+   "why": "One damage per land drop to each opponent from a two drop Plant, a second plan."
+  },
+  "Sakura-Tribe Elder": {
+   "class": "serious",
+   "functions": [
+    "ramp"
+   ],
+   "why": "Sacrifices for a basic land, early acceleration and color fixing."
+  },
+  "Sami, Ship's Engineer": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A four mana legend making one Robot per turn only with two tapped creatures."
+  },
+  "Sandbender Scavengers": {
+   "class": "no",
+   "functions": [
+    "recursion"
+   ],
+   "why": "Grows only when I sacrifice permanents and returns cards smaller than itself on death."
+  },
+  "Sandbenders' Storm": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Four mana removal that only hits creatures with power four or more."
+  },
+  "Say Its Name": {
+   "class": "no",
+   "functions": [
+    "recursion"
+   ],
+   "why": "A mill and regrowth sorcery built around a specific card that the deck does not play."
+  },
+  "Scoured Barrens": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "A tapped white black gain land, weaker than the untapped options."
+  },
+  "Seat of the Synod": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "Mono blue artifact land with no fixing."
+  },
+  "Secluded Steppe": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "A tapped mono white cycling land."
+  },
+  "Secret Tunnel": {
+   "class": "serious",
+   "functions": [
+    "evasion",
+    "land"
+   ],
+   "why": "A colorless land that makes two Assassins unblockable for four mana, a finisher enabler."
+  },
+  "Seed of Hope": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "A mill two for one permanent card and two life, weak card selection here."
+  },
+  "Seismic Sense": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "Digs only for a creature or land, a one card selection with no real advantage."
+  },
+  "Seismic Tutelage": {
+   "class": "serious",
+   "functions": [
+    "payoff",
+    "creature_body"
+   ],
+   "why": "Mandatory: counters that double on attack, pressuring life totals fast."
+  },
+  "Selesnya Signet": {
+   "class": "serious",
+   "functions": [
+    "ramp",
+    "payment_enablers"
+   ],
+   "why": "Two mana rock turning one mana into green and white."
+  },
+  "Senate Guildmage": {
+   "class": "no",
+   "functions": [
+    "lifegain"
+   ],
+   "why": "Tapping activations that gain two life or loot, without attack value."
+  },
+  "Senu, Keen-Eyed Protector": {
+   "class": "serious",
+   "functions": [
+    "attackers",
+    "evasion"
+   ],
+   "why": "Mandatory: flying vigilant scout that can be exiled and later join unblocked legendary attacks."
+  },
+  "Serpent of the Pass": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Flash creature of six mana or more unless the graveyard holds many noncreature cards."
+  },
+  "Serpent's Pass": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "A tapped blue black land with a five mana draw, inferior to untapped duals."
+  },
+  "Settlement Blacksmith": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "A three mana body that draws only if I already control an Equipment."
+  },
+  "Shadowblood Ridge": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Untapped filter converting one mana into black and red."
+  },
+  "Shao Jun": {
+   "class": "serious",
+   "functions": [
+    "condition_enablers",
+    "attackers"
+   ],
+   "why": "Flies with first strike on my turn and pings each opponent by tapping two artifacts."
+  },
+  "Shared Roots": {
+   "class": "serious",
+   "functions": [
+    "ramp"
+   ],
+   "why": "Two mana basic fetch that accelerates and fixes colors."
+  },
+  "Shay Cormac": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "creature_body"
+   ],
+   "why": "Mandatory: strips hexproof and indestructible so removal and damage land."
+  },
+  "Shivan Reef": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Untapped blue red source for one life."
+  },
+  "Shred Memory": {
+   "class": "serious",
+   "functions": [
+    "graveyard_hate",
+    "tutor"
+   ],
+   "why": "Exiles four graveyard cards at instant speed or transmutes into Cover of Darkness."
+  },
+  "Siege Zombie": {
+   "class": "no",
+   "functions": [
+    "condition_enablers"
+   ],
+   "why": "Drains one per opponent only by tapping three untapped creatures, which the attack uses."
+  },
+  "Sigiled Sentinel": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A three mana Knight that adds one counter and shares vigilance for one turn."
+  },
+  "Sigurd, Jarl of Ravensthorpe": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Vigilant trampler whose boast and counters only matter with Sagas on board."
+  },
+  "Silumgar Assassin": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "attackers"
+   ],
+   "why": "Assassin that bigger creatures cannot block and whose unmorph destroys a small creature."
+  },
+  "Silverbluff Bridge": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "A tapped blue red artifact land with no payoff."
+  },
+  "Skyblinder Staff": {
+   "class": "no",
+   "functions": [
+    "evasion"
+   ],
+   "why": "Equip three is expensive and only stops flyers from blocking one creature."
+  },
+  "Skycloud Expanse": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "A filter for white and blue only that needs a mana to be fed, behind the black filters."
+  },
+  "Skyknight Legionnaire": {
+   "class": "no",
+   "functions": [
+    "attackers",
+    "haste"
+   ],
+   "why": "A three mana flying haste Knight that is not an Assassin, so it never enables freerunning or payoffs."
+  },
+  "Slag Strider": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Seven mana Elemental with affinity that needs artifacts the deck mostly uses for mana."
+  },
+  "Slagwoods Bridge": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "A tapped red green artifact land with no payoff."
+  },
+  "Sledding Otter-Penguin": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A three mana body that pays three mana for each counter."
+  },
+  "Smoldering Marsh": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Black red dual that enters untapped once two basics are out."
+  },
+  "Snap": {
+   "class": "no",
+   "functions": [
+    "protection"
+   ],
+   "why": "Returns a creature for two mana, a weak protection that costs a recast."
+  },
+  "Sokka, Bold Boomeranger": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "A two mana Ally that loots on entry and grows with artifacts or Lessons."
+  },
+  "Sokka, Lateral Strategist": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "defense_while_tapped"
+   ],
+   "why": "Draws only when this non-Assassin itself attacks alongside another creature."
+  },
+  "Sokka, Wolf Cove's Protector": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A three mana vigilant Ally with no further ability for this attack."
+  },
+  "Sokrates, Athenian Teacher": {
+   "class": "serious",
+   "functions": [
+    "defense_while_tapped",
+    "draw"
+   ],
+   "why": "Mandatory: turns an incoming attacker's damage into cards, shielding me after I swing."
+  },
+  "Sol Ring": {
+   "class": "serious",
+   "functions": [
+    "ramp"
+   ],
+   "why": "The fastest rock in the game, two colorless mana from one."
+  },
+  "Solar Array": {
+   "class": "no",
+   "functions": [
+    "ramp"
+   ],
+   "why": "A three mana rock of one mana whose sunburst only matters for artifacts."
+  },
+  "Sold Out": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Four mana exile of one creature, dear compared with the two mana removal."
+  },
+  "Solemn Simulacrum": {
+   "class": "no",
+   "functions": [
+    "ramp"
+   ],
+   "why": "Four mana for one tapped basic on a body with no attack role."
+  },
+  "Solstice Revelations": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "Impulse style draw that needs Mountains to cast free, few here."
+  },
+  "Solve the Equation": {
+   "class": "no",
+   "functions": [
+    "tutor"
+   ],
+   "why": "Only finds instants or sorceries, a small share of the deck at sorcery speed."
+  },
+  "Soul-Guide Lantern": {
+   "class": "serious",
+   "functions": [
+    "graveyard_hate",
+    "draw"
+   ],
+   "why": "Cheap graveyard exile that can also cash in for a card."
+  },
+  "Southern Air Temple": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Counters only scale with Shrines, so a four mana one time +1/+1."
+  },
+  "Sparring Dummy": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "defense_while_tapped"
+   ],
+   "why": "A two drop defender that mills for lands, never attacking."
+  },
+  "Spartan Veteran": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A one drop Soldier with first strike on my turn and no Assassin text."
+  },
+  "Spectral Snatcher": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Six mana Spirit with ward or a swampcycling fallback, far too dear."
+  },
+  "Spell Pierce": {
+   "class": "serious",
+   "functions": [
+    "counterspell"
+   ],
+   "why": "One mana counter against a board wipe or tax spell, strong while opponents are tapped."
+  },
+  "Spire of Industry": {
+   "class": "serious",
+   "functions": [
+    "land",
+    "payment_enablers"
+   ],
+   "why": "Any color for one life as long as a rock or equipment is out."
+  },
+  "Springheart Nantuko": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Landfall copies or insects need repeated land drops, not the Assassin plan."
+  },
+  "Spy Network": {
+   "class": "no",
+   "functions": [
+    "other"
+   ],
+   "why": "Peeks at a hand and reorders four cards without drawing one."
+  },
+  "Stalwart Valkyrie": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "evasion"
+   ],
+   "why": "A flying Angel that needs creature cards in my graveyard to be cheap, not an Assassin."
+  },
+  "Starfall Invocation": {
+   "class": "no",
+   "functions": [
+    "wipe"
+   ],
+   "why": "Destroys all creatures and gives an opponent a card, hitting my own Assassins."
+  },
+  "Steel Overseer": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Counters only for artifact creatures, which the Assassins are not."
+  },
+  "Sterling Hound": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A three mana artifact creature that surveils two and adds nothing to the attack."
+  },
+  "Stocking the Pantry": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "Supply counters need a counter source and two mana per card."
+  },
+  "Stone Quarry": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "A tapped red white land with no upside."
+  },
+  "Storm-Kiln Artist": {
+   "class": "no",
+   "functions": [
+    "ramp",
+    "creature_body"
+   ],
+   "why": "Treasures only from instants and sorceries, which this creature deck casts rarely."
+  },
+  "Stormcatch Mentor": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A haste Otter whose value needs noncreature spells."
+  },
+  "Strionic Resonator": {
+   "class": "no",
+   "functions": [
+    "engine"
+   ],
+   "why": "Copies a triggered ability for two mana each time, but Ezio's kill does not need doubling."
+  },
+  "Stroke of Midnight": {
+   "class": "serious",
+   "functions": [
+    "removal"
+   ],
+   "why": "Instant destroy of any nonland permanent, giving only a 1/1 token back."
+  },
+  "Submerged Boneyard": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "A tapped blue black land with no upside."
+  },
+  "Suki, Kyoshi Warrior": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A four mana Ally that adds Ally tokens while attacking, not Assassins."
+  },
+  "Sulfur Falls": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Blue red dual untapped with an Island or Mountain out."
+  },
+  "Sulfurous Springs": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Untapped black red source for one life, the two colors the Assassins need most."
+  },
+  "Sun Warriors": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Four mana Warrior whose red mana only scales with creature count."
+  },
+  "Sun-Blessed Peak": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "A tapped red white land with a five mana draw."
+  },
+  "Sunken Hollow": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Blue black dual that enters untapped once two basics are out."
+  },
+  "Sunken Ruins": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Filter land turning one blue or black into double pips of either color."
+  },
+  "Sunpetal Grove": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Untapped green white dual once a Forest or Plains is out."
+  },
+  "Surge Conductor": {
+   "class": "no",
+   "functions": [
+    "engine"
+   ],
+   "why": "Proliferates only on nontoken artifacts entering, with no counter engine to feed."
+  },
+  "Survivors' Encampment": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "Its colored mana costs tapping an untapped creature, taking a potential attacker out."
+  },
+  "Swampsnare Trap": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "A three mana aura giving -5/-3 that does not stop an attacker with high toughness."
+  },
+  "Swan Song": {
+   "class": "serious",
+   "functions": [
+    "counterspell",
+    "protection"
+   ],
+   "why": "One mana counter for a wipe, instant or tax enchantment, giving the caster a 2/2 flyer."
+  },
+  "Swarm Culler": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "draw"
+   ],
+   "why": "Draws only by sacrificing my own creatures or artifacts when it taps."
+  },
+  "Swiftfoot Boots": {
+   "class": "serious",
+   "functions": [
+    "haste",
+    "protection"
+   ],
+   "why": "Cheap hexproof and haste for Ezio, letting him attack the turn he arrives."
+  },
+  "Swords to Plowshares": {
+   "class": "serious",
+   "functions": [
+    "removal"
+   ],
+   "why": "One mana instant exile of any creature at a life gain cost to the opponent."
+  },
+  "Talisman of Conviction": {
+   "class": "serious",
+   "functions": [
+    "ramp",
+    "payment_enablers"
+   ],
+   "why": "Two mana rock for red or white, costing a point of life."
+  },
+  "Talisman of Impulse": {
+   "class": "serious",
+   "functions": [
+    "ramp",
+    "payment_enablers"
+   ],
+   "why": "Two mana rock for red or green, costing a point of life."
+  },
+  "Talisman of Progress": {
+   "class": "serious",
+   "functions": [
+    "ramp",
+    "payment_enablers"
+   ],
+   "why": "Two mana rock for white or blue, costing a point of life."
+  },
+  "Tannuk, Memorial Ensign": {
+   "class": "no",
+   "functions": [
+    "condition_enablers"
+   ],
+   "why": "One damage per land drop to each opponent, a landfall engine outside the plan."
+  },
+  "Tax Collector": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Three mana to tax or detain one creature for a single turn."
+  },
+  "Tekuthal, Inquiry Dominus": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Doubles proliferate, which this deck does not use."
+  },
+  "Templar Knight": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Needs five Templar Knights, which this deck cannot have with owned copies."
+  },
+  "Temple of Deceit": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "A tapped blue black scry land that slows the mana for one scry."
+  },
+  "Temple of Enlightenment": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "A tapped white blue scry land with no black, behind the untapped duals."
+  },
+  "Temple of Epiphany": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "A tapped blue red scry land that slows the mana for one scry."
+  },
+  "Temple of Malady": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "A tapped black green scry land, behind the untapped black duals."
+  },
+  "Temple of Malice": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "A tapped black red scry land that delays the first turns for little value."
+  },
+  "Temple of Mystery": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "A tapped green blue scry land with no black source."
+  },
+  "Temple of Silence": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "A tapped white black scry land, weaker than Concealed or Isolated style duals."
+  },
+  "Temple of Triumph": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "A tapped red white scry land with no black source."
+  },
+  "Teo, Spirited Glider": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "evasion"
+   ],
+   "why": "A four mana flyer that loots only when flying creatures attack, not an Assassin."
+  },
+  "Terminate": {
+   "class": "serious",
+   "functions": [
+    "removal"
+   ],
+   "why": "Two mana instant that destroys any creature, even through regeneration."
+  },
+  "Terramorphic Expanse": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Fetches a basic of any color, fixing for the five color payment at tapped speed."
+  },
+  "Terrasymbiosis": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "Draws only when I place +1/+1 counters, which this deck does rarely."
+  },
+  "Tezzeret's Gambit": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "A four mana sorcery for two cards, with a proliferate that has little to hit."
+  },
+  "The Aesir Escape Valhalla": {
+   "class": "no",
+   "functions": [
+    "recursion"
+   ],
+   "why": "A saga that exiles my own card for counters and returns it three turns later."
+  },
+  "The Animus": {
+   "class": "serious",
+   "functions": [
+    "recursion",
+    "engine"
+   ],
+   "why": "Copies a legendary creature card from a graveyard onto an Assassin, repeating effects."
+  },
+  "The Boulder, Ready to Rumble": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Earthbends lands only when I have power four creatures, which Assassins lack."
+  },
+  "The Capitoline Triad": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Ten mana legend that needs thirty mana value of historic cards in my graveyard."
+  },
+  "The Cave of Two Lovers": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "ramp"
+   ],
+   "why": "A four mana saga of Ally tokens and an earthbend with no Assassin use."
+  },
+  "The Earth King": {
+   "class": "serious",
+   "functions": [
+    "ramp",
+    "creature_body"
+   ],
+   "why": "Mandatory: a 4/4 body that fetches basics when big creatures attack, though not Assassin tribal."
+  },
+  "The Last Agni Kai": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "A fight that needs my creature to survive and only refunds red mana."
+  },
+  "The Mycosynth Gardens": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "Colorless land that copies artifacts, which this deck has no reason to do."
+  },
+  "The Revelations of Ezio": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "recursion"
+   ],
+   "why": "Mandatory: kills a tapped creature, counters attackers and returns an Assassin."
+  },
+  "The Stasis Coffin": {
+   "class": "serious",
+   "functions": [
+    "protection"
+   ],
+   "why": "Mandatory: protection from everything for one turn, a safety net against wipes and attacks."
+  },
+  "The Terror of Serpent's Pass": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A seven mana hexproof serpent with no other text."
+  },
+  "Theater of Horrors": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "condition_enablers"
+   ],
+   "why": "Extra card each turn when an opponent lost life, plus a mana sink ping."
+  },
+  "Thermo-Alchemist": {
+   "class": "no",
+   "functions": [
+    "condition_enablers"
+   ],
+   "why": "A two mana defender that pings each opponent once a turn, a slow second plan."
+  },
+  "Thirst for Knowledge": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "Draws three but discards two without an artifact card, a weak net gain."
+  },
+  "Thorn of the Black Rose": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "attackers"
+   ],
+   "why": "Deathtouch Assassin that takes the monarch for a card each turn, freerun for two black."
+  },
+  "Thornglint Bridge": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "A tapped green white artifact land without payoff."
+  },
+  "Thought Monitor": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "creature_body"
+   ],
+   "why": "Seven mana flyer with affinity, needing many artifacts to be castable."
+  },
+  "Threefold Thunderhulk": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Seven mana Gnome army that needs artifacts to feed its counters."
+  },
+  "Thrill of Possibility": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "Discards a card to draw two, netting only one card at instant speed."
+  },
+  "Thriving Bluff": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "A tapped two color land that offers no more than the chosen color."
+  },
+  "Thriving Grove": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "A tapped green and one chosen color land that slows the early turns."
+  },
+  "Thriving Heath": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "A tapped white and one chosen color land, weaker than the untapped duals."
+  },
+  "Thriving Isle": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "A tapped blue and one chosen color land that costs a turn of tempo."
+  },
+  "Thriving Moor": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "A tapped black and chosen color land, always a turn behind the black duals."
+  },
+  "Thrummingbird": {
+   "class": "no",
+   "functions": [
+    "engine"
+   ],
+   "why": "Proliferates on combat damage with no counter engine to feed."
+  },
+  "Ticket Booth // Tunnel of Hate": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "payoff"
+   ],
+   "why": "A face down body and a double strike door that costs six mana."
+  },
+  "Tiger-Dillo": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Cannot attack or block without another creature of power four or greater."
+  },
+  "Tireless Provisioner": {
+   "class": "no",
+   "functions": [
+    "ramp"
+   ],
+   "why": "Treasure and Food only on land drops, an engine that needs landfall."
+  },
+  "Tireless Tracker": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "Investigates on land drops and grows only when Clues are sacrificed."
+  },
+  "Titan Forge": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Three mana and three per charge for a Golem after several turns."
+  },
+  "Titania, Nature's Force": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Six mana Titania that needs Forests in the graveyard, a second plan."
+  },
+  "Titania, Protector of Argoth": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Five mana Titania whose Elementals need lands going to the graveyard."
+  },
+  "Tome of Legends": {
+   "class": "serious",
+   "functions": [
+    "draw"
+   ],
+   "why": "Mandatory artifact that banks cards each time Ezio enters or attacks."
+  },
+  "Toph, Hardheaded Teacher": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A four mana earthbender on spells, a different plan from Assassins."
+  },
+  "Toph, the Blind Bandit": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Power counts counters on lands, which the deck does not build up."
+  },
+  "Toph, the First Metalbender": {
+   "class": "no",
+   "functions": [
+    "ramp"
+   ],
+   "why": "Turns artifacts into lands and earthbends each end step, a plan this attack does not use."
+  },
+  "Torrential Gearhulk": {
+   "class": "serious",
+   "functions": [
+    "recursion",
+    "creature_body"
+   ],
+   "why": "Mandatory: flash body that recasts an instant such as a wipe answer for free."
+  },
+  "Toucan-Puffin": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A three mana flying Bird with a one turn pump."
+  },
+  "Towering Viewpoint": {
+   "class": "no",
+   "functions": [
+    "evasion"
+   ],
+   "why": "A two mana wall that pays three to give one creature flying each time."
+  },
+  "Tranquil Cove": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "A tapped white blue gain land with no black."
+  },
+  "Tranquilize": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "A sorcery that only freezes one creature, not removing it."
+  },
+  "Trapped in the Screen": {
+   "class": "serious",
+   "functions": [
+    "removal"
+   ],
+   "why": "Three mana exile of an artifact, creature or enchantment with ward."
+  },
+  "Travel Preparations": {
+   "class": "no",
+   "functions": [
+    "combat_trick"
+   ],
+   "why": "Two counters on two creatures, a small one time growth."
+  },
+  "Treetop Freedom Fighters": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "haste"
+   ],
+   "why": "A three mana haste Rebel with a 1/1 Ally, neither an Assassin."
+  },
+  "Trophy Mage": {
+   "class": "no",
+   "functions": [
+    "tutor"
+   ],
+   "why": "Fetches only mana value three artifacts, with few targets in the deck."
+  },
+  "True Ancestry": {
+   "class": "no",
+   "functions": [
+    "recursion"
+   ],
+   "why": "A two mana regrowth with a Clue, slow for an attacking deck."
+  },
+  "Truefire Captain": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Four mana RRWW that is very hard to cast in five colors and mentors smaller attackers."
+  },
+  "Trusty Boomerang": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "A boomerang that costs a tap and mana to tap one creature, very slow."
+  },
+  "Tundra Wall": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "defense_while_tapped"
+   ],
+   "why": "A two drop wall with no other text."
+  },
+  "Turn Inside Out": {
+   "class": "no",
+   "functions": [
+    "combat_trick"
+   ],
+   "why": "A +3/+0 that only gives a face down body if the creature dies."
+  },
+  "Turnabout": {
+   "class": "serious",
+   "functions": [
+    "through_wide_board"
+   ],
+   "why": "Instant that taps all of one opponent's creatures, opening the whole board for a kill swing."
+  },
+  "Turtle-Duck": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A one drop that pays three mana for one turn of size and trample."
+  },
+  "Turtle-Seals": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A four mana vigilant body with no Assassin or evasion text."
+  },
+  "Ty Lee, Artful Acrobat": {
+   "class": "no",
+   "functions": [
+    "evasion"
+   ],
+   "why": "Pays one per attack to stop one blocker, a single target that wide boards shrug off."
+  },
+  "Ty Lee, Chi Blocker": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "creature_body"
+   ],
+   "why": "Three mana tap down of one creature as long as Ty Lee survives."
+  },
+  "Ultimate Price": {
+   "class": "serious",
+   "functions": [
+    "removal"
+   ],
+   "why": "Two mana instant that kills any single color creature, missing multicolor threats."
+  },
+  "Ulvenwald Mysteries": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "Investigates on my creature deaths, a card flow that rewards losing attackers."
+  },
+  "Unable to Scream": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "The enchanted creature stays on the battlefield as a 0/2 that can still block a small Assassin."
+  },
+  "Uncle Iroh": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Only discounts Lesson spells and adds red combat mana."
+  },
+  "Underground River": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Untapped blue black source for one life."
+  },
+  "Undying Malice": {
+   "class": "serious",
+   "functions": [
+    "protection",
+    "recursion"
+   ],
+   "why": "One mana instant that returns Ezio or an Assassin if it dies to destroy removal or combat."
+  },
+  "Unexplained Disappearance": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "A two mana bounce that only delays a creature."
+  },
+  "United Front": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Needs a large X for Ally tokens and counters, none of them Assassins."
+  },
+  "Universal Surveillance": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "UUU sorcery with improvise, very hard to cast in five colors."
+  },
+  "Unleash Fury": {
+   "class": "serious",
+   "functions": [
+    "combat_trick",
+    "win_line"
+   ],
+   "why": "Mandatory: doubling an attacker's power drops an opponent to 10 or deals lethal."
+  },
+  "Unstoppable Slasher": {
+   "class": "serious",
+   "functions": [
+    "attackers",
+    "condition_enablers"
+   ],
+   "why": "Deathtouch Assassin that halves a player's life on contact, the fastest route to 10."
+  },
+  "Urza's Cave": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "A colorless land that pays three and a sacrifice to fetch any land."
+  },
+  "Uthros Research Craft": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "Draws only on artifact casts, which are a small share of this list."
+  },
+  "Utter End": {
+   "class": "serious",
+   "functions": [
+    "removal"
+   ],
+   "why": "Mandatory four mana instant exile of any nonland permanent."
+  },
+  "Valakut Exploration": {
+   "class": "no",
+   "functions": [
+    "condition_enablers"
+   ],
+   "why": "Card exile engine tied to landfall, a plan the deck does not follow."
+  },
+  "Vega, the Watcher": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "evasion"
+   ],
+   "why": "Draws on spells cast from anywhere but hand, but freerunning casts come from hand."
+  },
+  "Vengeful Villagers": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Four mana Human that taps a blocker and stuns it only by sacrificing my own pieces."
+  },
+  "Venser, Shaper Savant": {
+   "class": "no",
+   "functions": [
+    "counterspell",
+    "removal"
+   ],
+   "why": "Four mana with UU for a one time bounce, held up instead of adding attackers."
+  },
+  "Verge Rangers": {
+   "class": "no",
+   "functions": [
+    "ramp",
+    "creature_body"
+   ],
+   "why": "Plays lands from the top only when behind on lands, a narrow card flow."
+  },
+  "Vibrant Cityscape": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Fetches any basic, fixing for the payment at tapped speed."
+  },
+  "Vicious Rumors": {
+   "class": "no",
+   "functions": [
+    "condition_enablers"
+   ],
+   "why": "One damage and a discard per opponent, a single shot too small to matter."
+  },
+  "Viewpoint Synchronization": {
+   "class": "serious",
+   "functions": [
+    "ramp"
+   ],
+   "why": "Freerunning for three mana: two basics onto the battlefield and one to hand."
+  },
+  "Vindictive Warden": {
+   "class": "no",
+   "functions": [
+    "condition_enablers",
+    "creature_body"
+   ],
+   "why": "A menace Soldier whose ping costs three mana each time, not an Assassin."
+  },
+  "Voidforged Titan": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "A five mana artifact creature that draws a card only when something left the battlefield."
+  },
+  "Volt Charge": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Three mana for three damage with a proliferate that has nothing to grow."
+  },
+  "Wake the Past": {
+   "class": "no",
+   "functions": [
+    "recursion"
+   ],
+   "why": "Seven mana to return artifacts, which this deck has few of."
+  },
+  "Wandering Musicians": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A four mana Bard giving +1/+0, not an Assassin."
+  },
+  "War-Trained Slasher": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A four mana menace body whose power doubles only against battles."
+  },
+  "Warship Scout": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A one drop Scout with no rules text."
+  },
+  "Wary Thespian": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A two drop that only surveils one card on entry and death."
+  },
+  "Water Tribe Captain": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A three mana Ally whose team pump costs five mana."
+  },
+  "Water Tribe Rallier": {
+   "class": "no",
+   "functions": [
+    "tutor"
+   ],
+   "why": "Waterbend five to dig four cards for a small creature."
+  },
+  "Water Whip": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Waterbend five plus two blue to bounce two creatures and draw, too expensive."
+  },
+  "Waterbender Ascension": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "evasion"
+   ],
+   "why": "Cheap enchantment that draws on repeated combat hits and can make a creature unblockable."
+  },
+  "Waterbending Lesson": {
+   "class": "serious",
+   "functions": [
+    "draw"
+   ],
+   "why": "Mandatory: draw three for four mana, with waterbend by idle creatures."
+  },
+  "Waterbending Scroll": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "Six mana per card from a scroll that needs Islands to get cheap."
+  },
+  "Watery Grasp": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Only stops an untap, so a blocker already standing keeps blocking."
+  },
+  "Wayfarer's Bauble": {
+   "class": "no",
+   "functions": [
+    "ramp"
+   ],
+   "why": "Three mana in total for one tapped basic, behind the two mana signets."
+  },
+  "What Must Be Done": {
+   "class": "serious",
+   "functions": [
+    "wipe",
+    "recursion"
+   ],
+   "why": "Five mana flexible wipe or historic reanimation that returns Ramses or a legendary Assassin."
+  },
+  "Whisper Agent": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A flash Rogue with surveil one, not an Assassin and no attack text."
+  },
+  "White Lotus Hideout": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "Colorless unless one extra mana is paid, and no Lessons or Shrines make its free color usable."
+  },
+  "White Lotus Tile": {
+   "class": "no",
+   "functions": [
+    "ramp"
+   ],
+   "why": "A four mana tapped rock that needs several creatures of one type to be worthwhile."
+  },
+  "Wicked Slumber": {
+   "class": "no",
+   "functions": [
+    "evasion"
+   ],
+   "why": "Four mana instant that only delays two blockers while needing convoke."
+  },
+  "Wind-Scarred Crag": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "A tapped red white gain land without black."
+  },
+  "Winter Soldier, Icy Assassin": {
+   "class": "serious",
+   "functions": [
+    "attackers",
+    "recursion"
+   ],
+   "why": "Vigilant menace Assassin that can return from the graveyard for five mana."
+  },
+  "Wolf Cove Villager": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A one drop that enters tapped and has no text."
+  },
+  "Wolfbat": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "recursion"
+   ],
+   "why": "Returns only on second draws paid with black, an unreliable trigger here."
+  },
+  "Wood Elves": {
+   "class": "no",
+   "functions": [
+    "ramp"
+   ],
+   "why": "Fetches only Forest cards for three mana, with few Forests in a five color base."
+  },
+  "Woodland Cemetery": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Untapped black green dual when a Swamp or Forest is out."
+  },
+  "Woodland Chasm": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "A tapped snow black green land, behind the untapped duals."
+  },
+  "Wrenn and Realmbreaker": {
+   "class": "serious",
+   "functions": [
+    "ramp",
+    "payment_enablers"
+   ],
+   "why": "Planeswalker that lets every land tap for any color and draws from the graveyard."
+  },
+  "Wrenn's Resolve": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "Impulse two cards for two mana, less than a real draw spell."
+  },
+  "Wurmwall Sweeper": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "A spacecraft that surveils once and becomes a flyer only after station counters."
+  },
+  "Xerex Strobe-Knight": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A three mana flyer whose tokens need two spells in a turn."
+  },
+  "Yip Yip!": {
+   "class": "no",
+   "functions": [
+    "combat_trick"
+   ],
+   "why": "A +2/+2 pump whose flying only applies to Allies."
+  },
+  "Yue, the Moon Spirit": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A four mana Spirit that casts noncreature spells for waterbend five."
+  },
+  "Yuyan Archers": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A two drop Archer that loots once on entry."
+  },
+  "Zephyr Charge": {
+   "class": "no",
+   "functions": [
+    "evasion"
+   ],
+   "why": "Pays two mana for each temporary flying grant to a single creature."
+  },
+  "Zhao, Ruthless Admiral": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A four mana Soldier with red firebending mana and a pump on sacrifices."
+  },
+  "Zhao, the Seething Flame": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A five mana vanilla menace creature with no Assassin type."
+  },
+  "Zuko's Exile": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Five mana exile, far too expensive next to the other removal."
+  },
+  "Zuko's Offense": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "One red mana sorcery for two damage, marginal as removal and as a finisher."
+  },
+  "Zuko, Avatar Hunter": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A five mana Noble that makes Soldiers only on red spells."
+  },
+  "Zuko, Conflicted": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "creature_body"
+   ],
+   "why": "Two life per chosen mode for a card, counter or red mana, ending with a gift to an opponent."
+  },
+  "Zuko, Exiled Prince": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Four mana Noble whose firebending mana is red only and whose draw costs three."
+  },
+  "Zuran Orb": {
+   "class": "no",
+   "functions": [
+    "lifegain"
+   ],
+   "why": "Trades lands for life, hurting the mana the deck needs for the kill."
+  }
+ }
+}

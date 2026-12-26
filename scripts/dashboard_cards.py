@@ -1,4 +1,4 @@
-"""Card facts and images of the four current decks (iteration 3) for the dashboard's deck pages.
+"""Card facts and images of the four current decks for the dashboard's deck pages.
 
 Reads `decks/phase2.json` (the decks), `decks/phase2/<slug>.txt` (the lists), `data/model/phase2/assignment.json` (the
 physical copy each deck holds: set, number, language) and `decks/phase2/<slug>.plan.json` (the role tags). For every card

@@ -1,0 +1,367 @@
+{
+ "plan": "Fire Lord Azula attacks every turn from turn 4 (haste from Swiftfoot Boots, Frostcliff Siege or Expedite; hexproof from Boots, Champion's Helm and Octopus Form; free redirects and three cheap counters behind her; Cover of Darkness, Rogue's Passage, copied removal and Fists of Flame make blocking her a bad deal); while she attacks every instant and flash spell is copied and her firebending mana pays for the red ones, so draw, removal and tutors are two-for-ones, while Archmage Emeritus, Black Market Connections, Insight Engine and Tome of Legends draw every turn; the win comes in one protected combat: a loop of two cards with her (Narset's Reversal with Frantic Search, Turnabout or Storm-Kiln Artist; Return the Favor with Storm-Kiln Artist or Archmage Emeritus; Snap with Dualcaster Mage) makes unbounded mana, Treasures or cards, and a multikicked, copied Comet Storm is lethal to each opponent at once.",
+ "backup": "Without a loop the same cards win fairly: Turnabout, Snap, Frantic Search, Big Score, Storm-Kiln Artist and banked mana (Horizon Stone, Ozai, Electro, Treasures) pay for a copied Comet Storm or Electrodominance; with Azula answered, Godo fetches Helm of the Host for unlimited combats and Ozai attacks with haste.",
+ "archetype": "spellslinger",
+ "secondary": "combat_attackers",
+ "secondary_role": "modifier",
+ "commander_dependence": "attack_engine",
+ "commander_mv": 4,
+ "win_routes": {
+  "Azula three-card loops": {
+   "cards": [
+    "Narset's Reversal",
+    "Frantic Search",
+    "Turnabout",
+    "Dualcaster Mage",
+    "Snap",
+    "Storm-Kiln Artist",
+    "Return the Favor",
+    "Archmage Emeritus"
+   ],
+   "axis": "noncombat",
+   "vs_three": "While Azula attacks (she need not connect). Narset's Reversal: her copy targets the original Reversal, which copies and returns the other spell; with Turnabout it is unbounded mana, with Storm-Kiln Artist unbounded Treasures, with Frantic Search it digs through the library at a small mana profit. Return the Favor: her copy targets the original, and each copy makes the next one, so magecraft triggers without end: Treasures with Storm-Kiln Artist, any number of cards with Archmage Emeritus. Snap with Dualcaster Mage: unbounded untapped lands and every opposing creature bounced. The mana goes into Comet Storm kicked twice, copied: every opponent dies at once. Mystical Teachings copied in the window finds two instants (the whole Reversal line); Solve the Equation, Shred Memory (mana value 2) and Diabolic Tutor (Storm-Kiln Artist, Archmage) find the missing piece. Never pass the library size with Archmage out: his draws are mandatory."
+  },
+  "Copied X burn to each opponent": {
+   "cards": [
+    "Comet Storm",
+    "Electrodominance"
+   ],
+   "axis": "noncombat",
+   "vs_three": "Comet Storm kicked twice names all three opponents and Azula copies it: 2X to each. Turnabout cast in combat untaps every land twice, Glamdring takes Azula's power off the cost, Horizon Stone, Ozai, Electro and Treasures bring mana from earlier turns. Without Azula it is cast once. Electrodominance copied is 2X to one or two players and two free spells, sorceries included."
+  },
+  "Azula, Helm and Godo in combat": {
+   "cards": [
+    "Fire Lord Azula",
+    "Helm of the Host",
+    "Godo, Bandit Warlord",
+    "Ozai, the Phoenix King"
+   ],
+   "axis": "combat",
+   "vs_three": "Godo puts Helm of the Host onto the battlefield; equipped, every combat makes a new hasty Godo token whose first attack adds another combat: unlimited combats without Azula (late, 11 mana over two turns), spread over every opponent. Helm on Azula makes one more hasty Azula each combat, so each spell is copied twice. Ozai attacks another player with 7 trample, flying and indestructible with six floating mana. Aether Gale or Turnabout clears the blockers, Frostcliff Siege gives the team haste and trample."
+  }
+ },
+ "functions": {
+  "spell_density": {
+   "cards": [
+    "Snap",
+    "Narset's Reversal",
+    "Frantic Search",
+    "Turnabout",
+    "Dualcaster Mage",
+    "Torrential Gearhulk",
+    "Comet Storm",
+    "Electrodominance",
+    "Mystical Teachings",
+    "Brainstorm",
+    "Opt",
+    "Consider",
+    "Thirst for Knowledge",
+    "Big Score",
+    "Thrill of Possibility",
+    "Fact or Fiction",
+    "Pull from Tomorrow",
+    "Fists of Flame",
+    "Expedite",
+    "Shred Memory",
+    "Terminate",
+    "Bitter Triumph",
+    "Abrade",
+    "Chaos Warp",
+    "Kolaghan's Command",
+    "Octopus Form",
+    "Swan Song",
+    "Negate",
+    "Mana Leak",
+    "Deflecting Swat",
+    "Redirect Lightning",
+    "Amphibian Downpour",
+    "Return the Favor"
+   ],
+   "needed_by": "early"
+  },
+  "spell_payoffs": {
+   "cards": [
+    "Fire Lord Azula",
+    "Archmage Emeritus",
+    "Storm-Kiln Artist",
+    "Dualcaster Mage",
+    "Torrential Gearhulk",
+    "Electro, Assaulting Battery",
+    "Return the Favor"
+   ],
+   "needed_by": "late"
+  },
+  "through_wide_board": {
+   "cards": [
+    "Comet Storm",
+    "Electrodominance",
+    "Day of Black Sun",
+    "Aether Gale",
+    "Turnabout",
+    "Amphibian Downpour",
+    "Cover of Darkness",
+    "Rogue's Passage",
+    "Frostcliff Siege",
+    "Ozai, the Phoenix King",
+    "Godo, Bandit Warlord"
+   ],
+   "needed_by": "early"
+  },
+  "through_big_creatures": {
+   "cards": [
+    "Terminate",
+    "Bitter Triumph",
+    "Chaos Warp",
+    "Amphibian Downpour",
+    "Imprisoned in the Moon",
+    "Snap",
+    "Aether Gale",
+    "Turnabout",
+    "Electrodominance",
+    "Comet Storm",
+    "Cover of Darkness",
+    "Rogue's Passage",
+    "Champion's Helm"
+   ],
+   "needed_by": "early"
+  },
+  "window_mana": {
+   "cards": [
+    "Horizon Stone",
+    "Electro, Assaulting Battery",
+    "Ozai, the Phoenix King",
+    "Storm-Kiln Artist",
+    "Big Score",
+    "Frantic Search",
+    "Snap",
+    "Turnabout",
+    "Fire Nation Palace",
+    "Glamdring, Foe-hammer // Gleam of Death"
+   ],
+   "needed_by": "late"
+  }
+ },
+ "support": {
+  "haste": [
+   "Swiftfoot Boots",
+   "Frostcliff Siege",
+   "Expedite"
+  ],
+  "team_evasion": [
+   "Cover of Darkness",
+   "Frostcliff Siege",
+   "Aether Gale",
+   "Turnabout",
+   "Rogue's Passage"
+  ],
+  "defense_while_tapped": [
+   "Propaganda",
+   "Nightscape Familiar",
+   "Torrential Gearhulk",
+   "Octopus Form"
+  ],
+  "combat_draw": [
+   "Archmage Emeritus",
+   "Frostcliff Siege",
+   "Tome of Legends",
+   "Fists of Flame",
+   "Insight Engine",
+   "Thrill of Possibility",
+   "Big Score"
+  ],
+  "wipe_insurance": [
+   "Negate",
+   "Swan Song",
+   "Mana Leak",
+   "Snap"
+  ],
+  "attackers": [
+   "Ozai, the Phoenix King",
+   "Godo, Bandit Warlord",
+   "Torrential Gearhulk",
+   "Electro, Assaulting Battery"
+  ],
+  "cost_reducers": [
+   "Nightscape Familiar",
+   "Glamdring, Foe-hammer // Gleam of Death"
+  ]
+ },
+ "tutors": {
+  "Mystical Teachings": [
+   "spell_payoffs",
+   "through_wide_board",
+   "through_big_creatures",
+   "window_mana"
+  ],
+  "Solve the Equation": [
+   "through_wide_board",
+   "through_big_creatures",
+   "window_mana"
+  ],
+  "Shred Memory": [
+   "spell_payoffs",
+   "through_wide_board",
+   "through_big_creatures",
+   "window_mana"
+  ],
+  "Diabolic Tutor": [
+   "spell_payoffs",
+   "through_wide_board",
+   "through_big_creatures",
+   "window_mana"
+  ],
+  "Godo, Bandit Warlord": []
+ },
+ "tags": {
+  "Command Tower": "land",
+  "Exotic Orchard": "land",
+  "Fire Nation Palace": "land",
+  "Cascade Bluffs": "land",
+  "Choked Estuary": "land",
+  "Darkwater Catacombs": "land",
+  "Dragonskull Summit": "land",
+  "Drowned Catacomb": "land",
+  "Foreboding Ruins": "land",
+  "Frostboil Snarl": "land",
+  "Shadowblood Ridge": "land",
+  "Shivan Reef": "land",
+  "Smoldering Marsh": "land",
+  "Sulfur Falls": "land",
+  "Sulfurous Springs": "land",
+  "Sunken Hollow": "land",
+  "Sunken Ruins": "land",
+  "Underground River": "land",
+  "Rogue's Passage": "land",
+  "Sol Ring": "ramp",
+  "Arcane Signet": "ramp",
+  "Fellwar Stone": "ramp",
+  "Izzet Signet": "ramp",
+  "Dimir Signet": "ramp",
+  "Rakdos Signet": "ramp",
+  "Mind Stone": "ramp",
+  "Nightscape Familiar": "ramp",
+  "Narset, Parter of Veils": "draw",
+  "Thirst for Knowledge": "draw",
+  "Glamdring, Foe-hammer // Gleam of Death": "draw",
+  "Big Score": "draw",
+  "Thrill of Possibility": "draw",
+  "Fact or Fiction": "draw",
+  "Pull from Tomorrow": "draw",
+  "Frostcliff Siege": "draw",
+  "Tome of Legends": "draw",
+  "Fists of Flame": "draw",
+  "Black Market Connections": [
+   "draw",
+   "ramp"
+  ],
+  "Archmage Emeritus": [
+   "draw",
+   "payoff"
+  ],
+  "Frantic Search": "engine",
+  "Turnabout": "engine",
+  "Horizon Stone": "engine",
+  "Brainstorm": "engine",
+  "Consider": "engine",
+  "Expedite": "engine",
+  "Cover of Darkness": "engine",
+  "Terminate": "removal",
+  "Bitter Triumph": "removal",
+  "Abrade": "removal",
+  "Kolaghan's Command": "removal",
+  "Chaos Warp": "removal",
+  "Amphibian Downpour": "removal",
+  "Imprisoned in the Moon": "removal",
+  "Snap": [
+   "engine",
+   "removal"
+  ],
+  "Swan Song": [
+   "protection",
+   "removal"
+  ],
+  "Negate": [
+   "protection",
+   "removal"
+  ],
+  "Mana Leak": [
+   "protection",
+   "removal"
+  ],
+  "Narset's Reversal": [
+   "payoff",
+   "protection",
+   "removal"
+  ],
+  "Return the Favor": [
+   "payoff",
+   "protection"
+  ],
+  "Swiftfoot Boots": "protection",
+  "Champion's Helm": "protection",
+  "Deflecting Swat": "protection",
+  "Redirect Lightning": "protection",
+  "Octopus Form": "protection",
+  "Propaganda": "protection",
+  "Dualcaster Mage": "payoff",
+  "Storm-Kiln Artist": "payoff",
+  "Comet Storm": "payoff",
+  "Electrodominance": "payoff",
+  "Torrential Gearhulk": "payoff",
+  "Helm of the Host": "payoff",
+  "Electro, Assaulting Battery": [
+   "payoff",
+   "engine"
+  ],
+  "Ozai, the Phoenix King": [
+   "backup",
+   "engine"
+  ],
+  "Godo, Bandit Warlord": [
+   "tutor",
+   "payoff"
+  ],
+  "Mystical Teachings": "tutor",
+  "Solve the Equation": "tutor",
+  "Diabolic Tutor": "tutor",
+  "Shred Memory": [
+   "tutor",
+   "removal"
+  ],
+  "Day of Black Sun": "wipe",
+  "Aether Gale": "wipe",
+  "Insight Engine": "draw",
+  "Opt": "engine"
+ },
+ "bad_when_drawn": {
+  "Ozai, the Phoenix King": "early",
+  "Helm of the Host": "early",
+  "Horizon Stone": "early",
+  "Godo, Bandit Warlord": "early",
+  "Torrential Gearhulk": "early",
+  "Aether Gale": "early",
+  "Turnabout": "early",
+  "Pull from Tomorrow": "early",
+  "Mana Leak": "late",
+  "Snap": "never",
+  "Narset's Reversal": "never",
+  "Deflecting Swat": "never",
+  "Brainstorm": "never",
+  "Consider": "never",
+  "Expedite": "never",
+  "Terminate": "never",
+  "Bitter Triumph": "never",
+  "Abrade": "never",
+  "Chaos Warp": "never",
+  "Kolaghan's Command": "never",
+  "Swan Song": "never",
+  "Negate": "never",
+  "Big Score": "never",
+  "Fact or Fiction": "never",
+  "Thirst for Knowledge": "never",
+  "Mystical Teachings": "never",
+  "Return the Favor": "never",
+  "Octopus Form": "never",
+  "Opt": "never"
+ }
+}

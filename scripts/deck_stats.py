@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Statistics of the 14 Moxfield decks (base list and iterations 1 to 3) for the dashboard: ManaBox-style charts and
+"""Statistics of the 18 Moxfield decks (base list and iterations 1 to 3.5) for the dashboard: ManaBox-style charts and
 Commander Salt numbers.
 
 Run it with the "Run Python File" button (no arguments, no network). It reads `decks/history/history.json` (one entry per
@@ -7,7 +7,7 @@ deck and stage: list file, Moxfield and Commander Salt links, Salt power, bracke
 in `decks/history/`, the card facts of the newest Scryfall bulk in `data/cache/`, the Salt floors of `decks/phase2.json`,
 and writes row files into `data/model/dashboard/`:
 
-  decks.json       one row per deck: commander, its current list (iteration 3) with links, Salt numbers and floor
+  decks.json       one row per deck: commander, its current list (the last stage of STAGE_NAME) with links, Salt numbers and floor
   liststats.json   one row per list: stage, links, power, bracket, SALT, pillars, average mana value, lands, tapped lands,
                    roles (ramp, draw, removal, counterspells, sweepers, tutors, protection)
   mv.json          mana value curve by color group (nonland cards, the commander included, as ManaBox shows it)
@@ -41,7 +41,8 @@ COLORS = ["W", "U", "B", "R", "G"]
 COLOR_NAME = {"W": "White", "U": "Blue", "B": "Black", "R": "Red", "G": "Green", "C": "Colorless", "M": "Multicolor"}
 SLUG = {"ezio": "ezio-auditore-da-firenze", "azula": "fire-lord-azula", "toph": "toph-the-first-metalbender", "kilo": "spanish-deck"}
 DECK_NAME = {"ezio": "Ezio", "azula": "Azula", "toph": "Toph", "kilo": "Kilo"}
-STAGE_NAME = {"base": "Base", "iter1": "Iter 1", "iter2": "Iter 2", "iter3": "Iter 3"}
+STAGE_NAME = {"base": "Base", "iter1": "Iter 1", "iter2": "Iter 2", "iter3": "Iter 3", "iter35": "Iter 3.5"}
+CURRENT_STAGE = list(STAGE_NAME)[-1]
 PRINTING = re.compile(r"\s+\([A-Za-z0-9]+\)\s+\S+(\s+\*[A-Z]\*)?$")  # a ManaBox or Moxfield " (SET) 123 *F*" suffix
 TYPES = ["Creature", "Instant", "Sorcery", "Enchantment", "Artifact", "Planeswalker", "Land", "Battle"]
 TURNS = [3, 5, 7]
@@ -324,7 +325,7 @@ def main():
         liststats.append(row)
         for key in files:
             files[key] += out[key]
-        if meta["stage"] == "iter3":
+        if meta["stage"] == CURRENT_STAGE:
             match = re.match(r"([\d.]+)", floors.get(SLUG[meta["deck"]], ""))
             decks.append({"id": meta["deck"], "deck": DECK_NAME[meta["deck"]], "commander": commanders[0],
                           "colors": "".join(stats["identity"]), "list_id": list_id, "power": meta["power"],

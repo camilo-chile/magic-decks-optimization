@@ -1,0 +1,1630 @@
+{
+ "plan_functions": {
+  "kilo_tap": "taps Kilo outside an attack (crew, station, waterbend, improvise, convoke, tap costs) or untaps him so he taps again",
+  "counter_sources": "places counters worth proliferating (charge, +1/+1, loyalty, stun)",
+  "proliferate": "proliferates on its own, beyond Kilo",
+  "counter_doublers": "multiplies counters or Kilo's proliferate triggers",
+  "counter_payoffs": "turns accumulated counters into cards, damage, removal or a win",
+  "artifact_density": "an artifact that counts for metalcraft, affinity, improvise and artifact payoffs",
+  "artifact_payoffs": "rewards artifacts entering, being cast or being controlled",
+  "finisher": "ends the game against three opponents",
+  "through_wide_board": "gets past eight or more chump blockers",
+  "through_big_creatures": "gets past or removes creatures bigger than ours",
+  "wipe_insurance": "keeps or rebuilds the board through a sweeper"
+ },
+ "cards": {
+  "Aang's Journey": {
+   "class": "no",
+   "functions": [
+    "other",
+    "land"
+   ],
+   "why": "It only puts a basic land in hand plus 2 life (kicked adds a Shrine card); no mana ahead of curve, no counter, no tap."
+  },
+  "Aang, the Last Airbender": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "evasion"
+   ],
+   "why": "Flying body whose entry airbends any nonland permanent: clears a blocker or threat, or rebuys our own entry trigger for {2}."
+  },
+  "Adarkar Wastes": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Untapped white or blue source from turn one at the cost of a little life."
+  },
+  "Adrestia": {
+   "class": "serious",
+   "functions": [
+    "kilo_tap",
+    "artifact_density"
+   ],
+   "why": "Crew 1 lets Kilo be tapped at instant speed without attacking, so he proliferates safely once each turn cycle."
+  },
+  "Aether Gale": {
+   "class": "serious",
+   "functions": [
+    "wipe",
+    "removal"
+   ],
+   "why": "Bounces six chosen nonland permanents, ours left alone, opening the board for a finishing swing or resetting enemy engines."
+  },
+  "Airbending Lesson": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "draw"
+   ],
+   "why": "Instant that airbends any nonland permanent and replaces itself; also saves our own permanent from removal."
+  },
+  "Airship Engine Room": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Blue-red source that can later trade itself for a card; enters tapped, so only as a filler dual."
+  },
+  "Alibou, Ancient Witness": {
+   "class": "serious",
+   "functions": [
+    "finisher",
+    "payoff",
+    "artifact_payoffs",
+    "through_wide_board"
+   ],
+   "why": "Kilo and other artifact creatures attacking deal damage equal to tapped artifacts to any target, past blockers."
+  },
+  "Ancient Den": {
+   "class": "serious",
+   "functions": [
+    "land",
+    "artifact_density"
+   ],
+   "why": "White land that also counts as an artifact for tap costs, affinity-style counts and Alibou-type payoffs."
+  },
+  "Angel of the Ruins": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "evasion"
+   ],
+   "why": "Plainscycles early for a land, or late arrives as a flying artifact creature exiling two artifacts or enchantments."
+  },
+  "Arbaaz Mir": {
+   "class": "serious",
+   "functions": [
+    "payoff",
+    "artifact_payoffs",
+    "through_wide_board",
+    "lifegain"
+   ],
+   "why": "Every nontoken artifact or legend entering pings each opponent for 1 and gains 1, damage that ignores any board."
+  },
+  "Arcane Signet": {
+   "class": "serious",
+   "functions": [
+    "ramp",
+    "artifact_density"
+   ],
+   "why": "Two-mana rock of any of our colors, the basic early acceleration."
+  },
+  "Assassin Den": {
+   "class": "no",
+   "functions": [
+    "counter_sources",
+    "evasion"
+   ],
+   "why": "Each +1/+1 counter and its one turn of unblockability costs four mana at sorcery speed, on top of a four-mana wall that cannot attack; far too slow."
+  },
+  "Assassin Gauntlet": {
+   "class": "serious",
+   "functions": [
+    "through_wide_board",
+    "draw"
+   ],
+   "why": "Taps all of one opponent's creatures on entry so Kilo and friends swing through, then loots on combat damage."
+  },
+  "Astral Cornucopia": {
+   "class": "serious",
+   "functions": [
+    "ramp",
+    "counter_sources",
+    "artifact_density"
+   ],
+   "why": "Charge-counter rock that every proliferate turns into more mana, playable from three mana and scaling later."
+  },
+  "Astral Wingspan": {
+   "class": "no",
+   "functions": [
+    "evasion",
+    "kilo_tap"
+   ],
+   "why": "Five-mana aura: convoke taps Kilo only once, and removal on the creature takes the flying with it; a heavy price for evasion."
+  },
+  "Barrels of Blasting Jelly": {
+   "class": "no",
+   "functions": [
+    "ramp",
+    "removal"
+   ],
+   "why": "Filters one mana a turn without adding any, and its removal mode costs five more mana and the card itself."
+  },
+  "Battlefield Forge": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Untapped red or white source from turn one at the cost of a little life."
+  },
+  "Battlefield Improvisation": {
+   "class": "no",
+   "functions": [
+    "combat_trick"
+   ],
+   "why": "A +2/+2 pump that moves equipment; it places no counter, taps nothing and solves nothing for a proliferate plan."
+  },
+  "Boar-q-pine": {
+   "class": "no",
+   "functions": [
+    "counter_sources",
+    "creature_body"
+   ],
+   "why": "Its counters only land on itself and only make a vanilla ground body bigger, which proliferate barely turns into anything."
+  },
+  "Brotherhood Headquarters": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "Colorless for almost everything here: its colored mana is limited to Assassin and freerunning spells this deck barely runs."
+  },
+  "Brotherhood Spy": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "evasion"
+   ],
+   "why": "Both of its bonuses need a legendary Assassin on board, which this deck almost never has; otherwise a 2-mana vanilla."
+  },
+  "Brute Suit": {
+   "class": "serious",
+   "functions": [
+    "kilo_tap",
+    "artifact_density"
+   ],
+   "why": "Crew 1 taps Kilo at instant speed for a proliferate every turn cycle, and the Suit blocks or attacks with vigilance."
+  },
+  "Bumi Bash": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "through_big_creatures"
+   ],
+   "why": "Damage equal to our land count kills most big creatures, or instead destroys a troublesome nonbasic land."
+  },
+  "Buried Ruin": {
+   "class": "serious",
+   "functions": [
+    "land",
+    "recursion"
+   ],
+   "why": "Land that later returns a destroyed artifact engine or finisher to hand."
+  },
+  "Burnished Hart": {
+   "class": "serious",
+   "functions": [
+    "ramp",
+    "artifact_density"
+   ],
+   "why": "Artifact body that later fetches two basics onto the battlefield, fixing three colors; slow but real ramp."
+  },
+  "Cascade Bluffs": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Turns any mana into double blue or red pips, smoothing the colored costs."
+  },
+  "Cat-Owl": {
+   "class": "serious",
+   "functions": [
+    "kilo_tap",
+    "evasion"
+   ],
+   "why": "Flying attacker that untaps Kilo or a tapping artifact when it attacks, allowing a second proliferate that turn."
+  },
+  "Cathartic Reunion": {
+   "class": "serious",
+   "functions": [
+    "draw"
+   ],
+   "why": "Two-mana dig of three cards that turns extra lands into gas."
+  },
+  "Chain Reaction": {
+   "class": "serious",
+   "functions": [
+    "wipe",
+    "through_wide_board"
+   ],
+   "why": "Scaling sweeper that kills an entire chump-token board and most big creatures once the table is full."
+  },
+  "Chaos Warp": {
+   "class": "serious",
+   "functions": [
+    "removal"
+   ],
+   "why": "Instant answer to any permanent type, including enchantments red otherwise cannot touch."
+  },
+  "Chromatic Star": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "artifact_density"
+   ],
+   "why": "Only filters one mana and replaces itself once; it stores no counter and taps no creature, so it adds little here."
+  },
+  "Chrome Host Seedshark": {
+   "class": "serious",
+   "functions": [
+    "counter_sources",
+    "artifact_density",
+    "evasion"
+   ],
+   "why": "Each rock or spell cast makes an incubator artifact full of +1/+1 counters that proliferate keeps growing."
+  },
+  "Clifftop Retreat": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Red-white source that usually enters untapped with basics around."
+  },
+  "Cloud Key": {
+   "class": "serious",
+   "functions": [
+    "ramp",
+    "artifact_payoffs",
+    "artifact_density"
+   ],
+   "why": "Every artifact spell costs one less, a large discount in an artifact-heavy list."
+  },
+  "Coastal Piracy": {
+   "class": "serious",
+   "functions": [
+    "draw"
+   ],
+   "why": "Repeatable card draw from every creature that connects, including flying constructs and Kilo with wings."
+  },
+  "Cobbled Wings": {
+   "class": "serious",
+   "functions": [
+    "evasion",
+    "artifact_density"
+   ],
+   "why": "Cheap equip gives Kilo flying so he attacks, and therefore proliferates, without dying to blockers."
+  },
+  "Coming In Hot": {
+   "class": "no",
+   "functions": [
+    "combat_trick"
+   ],
+   "why": "A one-turn +1/+0 and first strike with a scry; it advances neither counters nor taps and answers very little."
+  },
+  "Command Tower": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Untapped land of any of the three colors, always included."
+  },
+  "Commander's Sphere": {
+   "class": "serious",
+   "functions": [
+    "ramp",
+    "draw",
+    "artifact_density"
+   ],
+   "why": "Three-mana fixing rock that can become a card late."
+  },
+  "Consider": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "A one-card cantrip that nets nothing and touches no counter or tap; real card advantage is what the plan needs."
+  },
+  "Contentious Plan": {
+   "class": "serious",
+   "functions": [
+    "proliferate",
+    "draw"
+   ],
+   "why": "Two-mana proliferate that replaces itself."
+  },
+  "Coretapper": {
+   "class": "serious",
+   "functions": [
+    "counter_sources",
+    "artifact_density"
+   ],
+   "why": "Taps to add charge counters to rocks, the Reactor or other artifacts, starting what proliferate then multiplies."
+  },
+  "Crescent Island Temple": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Without a real Shrine package it is four mana for a single 1/1 prowess Monk token and nothing more."
+  },
+  "Crystalline Crawler": {
+   "class": "serious",
+   "functions": [
+    "counter_sources",
+    "ramp",
+    "kilo_tap"
+   ],
+   "why": "Enters with counters that are mana of any color and keep refilling through proliferate and its own tap."
+  },
+  "Cunning Maneuver": {
+   "class": "no",
+   "functions": [
+    "combat_trick",
+    "draw"
+   ],
+   "why": "A temporary +3/+1 plus a Clue to pay for later; it places no counter, taps nothing and wins no game for this plan."
+  },
+  "Cyberdrive Awakener": {
+   "class": "serious",
+   "functions": [
+    "finisher",
+    "evasion",
+    "artifact_payoffs",
+    "through_wide_board"
+   ],
+   "why": "Turns every rock into a 4/4 flyer and gives Kilo flying: the main alpha strike over chump boards."
+  },
+  "Darksteel Reactor": {
+   "class": "serious",
+   "functions": [
+    "win_line",
+    "counter_payoffs",
+    "counter_sources",
+    "artifact_density"
+   ],
+   "why": "Indestructible alternate win that each proliferate moves toward twenty charge counters."
+  },
+  "Deepglow Skate": {
+   "class": "serious",
+   "functions": [
+    "counter_doublers",
+    "counter_payoffs"
+   ],
+   "why": "Entry doubles loyalty, charge and +1/+1 counters on all chosen permanents at once, enabling ultimates or the Reactor."
+  },
+  "Depthshaker Titan": {
+   "class": "serious",
+   "functions": [
+    "finisher",
+    "artifact_payoffs",
+    "through_big_creatures"
+   ],
+   "why": "Turns noncreature artifacts into hasty trampling 3/3s for one lethal swing, though they are sacrificed afterwards."
+  },
+  "Deserter's Disciple": {
+   "class": "no",
+   "functions": [
+    "evasion"
+   ],
+   "why": "Only makes a creature of power 2 or less unblockable, so it cannot help Kilo, and its tap cost is its own body."
+  },
+  "Detained by Legionnaires": {
+   "class": "serious",
+   "functions": [
+    "removal"
+   ],
+   "why": "Two-mana way to stop an opposing commander or blocker from attacking and blocking while it stays on the battlefield."
+  },
+  "Dispatch": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "through_big_creatures"
+   ],
+   "why": "One-mana instant exile once three artifacts are out, a normal state for this deck."
+  },
+  "Divination": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "Sorcery-speed two cards for three mana with no counter, artifact or tap interaction; the weakest form of draw here."
+  },
+  "Dragonfly Swarm": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "evasion"
+   ],
+   "why": "Its power counts noncreature cards in the graveyard, which this artifact and counter deck does not fill."
+  },
+  "Elsewhere Flask": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "artifact_density"
+   ],
+   "why": "Just replaces itself for two mana; its land-type trick is a minor fix and it adds no counter or tap."
+  },
+  "Embodiment of Fury": {
+   "class": "serious",
+   "functions": [
+    "finisher",
+    "through_wide_board"
+   ],
+   "why": "Gives our creature-lands trample and turns a land into a 3/3 each drop, an alternative way to apply damage."
+  },
+  "Empowered Autogenerator": {
+   "class": "serious",
+   "functions": [
+    "ramp",
+    "counter_sources",
+    "artifact_density"
+   ],
+   "why": "Rock that gains a charge counter every use and doubles that growth under proliferate."
+  },
+  "Emry, Lurker of the Loch": {
+   "class": "serious",
+   "functions": [
+    "recursion",
+    "engine",
+    "artifact_payoffs"
+   ],
+   "why": "Very cheap with rocks out and recasts artifacts from the graveyard every turn."
+  },
+  "Enter the Enigma": {
+   "class": "no",
+   "functions": [
+    "evasion",
+    "draw"
+   ],
+   "why": "One turn of unblockability plus a card; a single-use effect where a permanent flying equipment does the same job every turn."
+  },
+  "Enthusiastic Mechanaut": {
+   "class": "serious",
+   "functions": [
+    "ramp",
+    "artifact_payoffs",
+    "evasion",
+    "artifact_density"
+   ],
+   "why": "Two-mana flying artifact that discounts every artifact spell."
+  },
+  "Escarpment Fortress": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "draw"
+   ],
+   "why": "Five mana for a defender whose draw needs two attackers; too expensive for a deck that does not attack wide."
+  },
+  "Etched Oracle": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "counter_payoffs",
+    "artifact_density"
+   ],
+   "why": "Spends four counters to draw three, and proliferate refills the counters for another activation."
+  },
+  "Etherium Sculptor": {
+   "class": "serious",
+   "functions": [
+    "ramp",
+    "artifact_payoffs",
+    "artifact_density"
+   ],
+   "why": "Two-mana discount on every artifact spell, plus an artifact creature body that can crew or station."
+  },
+  "Everflowing Chalice": {
+   "class": "serious",
+   "functions": [
+    "ramp",
+    "counter_sources",
+    "artifact_density"
+   ],
+   "why": "Flexible rock whose charge counters proliferate into extra mana forever."
+  },
+  "Evie Frye": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "evasion"
+   ],
+   "why": "Repeatable looter that can make Kilo unblockable by discarding a creature card."
+  },
+  "Evolving Wilds": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Fixes any of the three colors by fetching the basic we lack."
+  },
+  "Exotic Orchard": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Usually untapped multicolor source in a multiplayer pod."
+  },
+  "Experimental Augury": {
+   "class": "serious",
+   "functions": [
+    "proliferate",
+    "draw"
+   ],
+   "why": "Instant that selects a card from three and proliferates."
+  },
+  "Ezio, Brash Novice": {
+   "class": "no",
+   "functions": [
+    "counter_sources",
+    "creature_body"
+   ],
+   "why": "Only counts itself up by attacking on the ground; a small body without evasion adds nothing the deck can use."
+  },
+  "Fall of the First Civilization": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "removal",
+    "wipe"
+   ],
+   "why": "Draws two, exiles an artifact, then keeps three nonland permanents each and destroys the rest, a controllable wipe."
+  },
+  "Fateful Absence": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "through_big_creatures"
+   ],
+   "why": "Two-mana instant destroy of any creature or planeswalker."
+  },
+  "Firebender Ascension": {
+   "class": "no",
+   "functions": [
+    "engine",
+    "creature_body"
+   ],
+   "why": "Its quest fills only from creatures' own attack triggers, in practice little beyond its own firebending token; otherwise a single 2/2."
+  },
+  "Firebending Lesson": {
+   "class": "serious",
+   "functions": [
+    "removal"
+   ],
+   "why": "One-mana instant for small creatures that kicks up to 5 damage late."
+  },
+  "Flexible Waterbender": {
+   "class": "serious",
+   "functions": [
+    "kilo_tap",
+    "creature_body"
+   ],
+   "why": "Waterbend lets Kilo be tapped to help pay at instant speed, a repeatable tap without attacking, though it costs mana."
+  },
+  "Forecasting Fortune Teller": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "creature_body"
+   ],
+   "why": "A small body and one Clue that needs two more mana to become a card; nothing counter or tap related."
+  },
+  "Fumigate": {
+   "class": "serious",
+   "functions": [
+    "wipe",
+    "through_wide_board",
+    "lifegain"
+   ],
+   "why": "Destroys all creatures, leaving our rocks and planeswalkers, and gains life."
+  },
+  "Gavel of the Righteous": {
+   "class": "serious",
+   "functions": [
+    "counter_sources",
+    "artifact_density"
+   ],
+   "why": "Gains a charge counter each combat, proliferate accelerates it to double strike, and removing a counter equips."
+  },
+  "Geyser Leaper": {
+   "class": "serious",
+   "functions": [
+    "kilo_tap",
+    "draw",
+    "evasion"
+   ],
+   "why": "Flyer whose waterbend looting can be paid by tapping Kilo at instant speed."
+  },
+  "Glacial Fortress": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "White-blue source that usually enters untapped."
+  },
+  "Glider Kids": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "evasion"
+   ],
+   "why": "A plain 3-mana flyer with a scry that does not interact with counters, taps or artifacts."
+  },
+  "Glider Staff": {
+   "class": "serious",
+   "functions": [
+    "evasion",
+    "removal",
+    "artifact_density"
+   ],
+   "why": "Airbends a creature on entry and then gives Kilo flying so he can attack safely."
+  },
+  "Glittering Massif": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Red-white dual with land types that cycles away late."
+  },
+  "Goblin Bombardment": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "engine"
+   ],
+   "why": "Needs expendable bodies, and this list makes few: its creatures are engine pieces we do not want to sacrifice."
+  },
+  "Golem Foundry": {
+   "class": "serious",
+   "functions": [
+    "counter_sources",
+    "counter_payoffs",
+    "artifact_density"
+   ],
+   "why": "Charge counters from artifact casts and proliferate keep turning into 3/3 Golems."
+  },
+  "Great Furnace": {
+   "class": "serious",
+   "functions": [
+    "land",
+    "artifact_density"
+   ],
+   "why": "Red land that is also an artifact for counts and tap costs."
+  },
+  "Hangarback Walker": {
+   "class": "serious",
+   "functions": [
+    "counter_sources",
+    "artifact_density",
+    "wipe_insurance"
+   ],
+   "why": "Grows with proliferate and leaves flying Thopters when it dies, surviving wipes as value."
+  },
+  "Headsplitter": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "artifact_density"
+   ],
+   "why": "A 1/1 menace token with +1/+0: no counters, and menace does nothing against a wide board."
+  },
+  "Helm of the Host": {
+   "class": "serious",
+   "functions": [
+    "engine",
+    "finisher",
+    "proliferate"
+   ],
+   "why": "On Kilo it makes a hasty non-legendary copy every combat, stacking more proliferate triggers each turn."
+  },
+  "Hookblade": {
+   "class": "serious",
+   "functions": [
+    "evasion",
+    "artifact_density"
+   ],
+   "why": "Attaches on entry and gives Kilo flying on our turn so he attacks safely."
+  },
+  "Hookblade Veteran": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "evasion"
+   ],
+   "why": "A 1/1 that only flies on our turn and does nothing with counters, artifacts or Kilo."
+  },
+  "Insight Engine": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "counter_sources",
+    "counter_payoffs"
+   ],
+   "why": "Draws one more card each activation and proliferate grows it, the best card flow for this commander."
+  },
+  "Inspiring Overseer": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "evasion",
+    "creature_body"
+   ],
+   "why": "Three-mana flyer that draws a card on entry, solid card flow with a body to crew or station."
+  },
+  "Inspirit, Flagship Vessel": {
+   "class": "serious",
+   "functions": [
+    "counter_sources",
+    "protection",
+    "kilo_tap",
+    "artifact_payoffs"
+   ],
+   "why": "Stationing taps Kilo; puts counters on artifacts each combat and at 8 makes our artifacts hexproof and indestructible."
+  },
+  "Irrigated Farmland": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "White-blue dual with land types that cycles away late."
+  },
+  "Jasmine Dragon Tea Shop": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "Colorless except for Ally spells, which this deck barely has; the token costs five mana."
+  },
+  "Jhoira, Weatherlight Captain": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "artifact_payoffs"
+   ],
+   "why": "Draws a card for every artifact or legendary spell, including Kilo himself."
+  },
+  "Kappa Cannoneer": {
+   "class": "serious",
+   "functions": [
+    "finisher",
+    "counter_payoffs",
+    "kilo_tap",
+    "evasion"
+   ],
+   "why": "Improvise taps Kilo and rocks to cast it; grows unblockable with every artifact entering."
+  },
+  "Karn's Bastion": {
+   "class": "serious",
+   "functions": [
+    "proliferate",
+    "land"
+   ],
+   "why": "A land slot that proliferates on demand."
+  },
+  "Katara, Bending Prodigy": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "kilo_tap"
+   ],
+   "why": "Its draw waterbends six for one card; far too expensive an outlet when crew costs one tap and nothing else."
+  },
+  "Keen-Eyed Raven": {
+   "class": "no",
+   "functions": [
+    "counter_sources",
+    "creature_body"
+   ],
+   "why": "A single +1/+1 counter once, on a small flyer; too little counter supply for a three-mana card."
+  },
+  "Knowledge Seeker": {
+   "class": "no",
+   "functions": [
+    "counter_sources",
+    "creature_body"
+   ],
+   "why": "Gets one counter only on turns we draw twice, on a small body; a weak, conditional source of counters."
+  },
+  "Kyoshi Battle Fan": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "artifact_density"
+   ],
+   "why": "A 1/1 token with +1/+0 and nothing for counters, taps or a win; only an artifact count."
+  },
+  "Kyoshi Warriors": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Four mana for two small vanilla bodies with no counter, tap or artifact text."
+  },
+  "Labyrinth Adversary": {
+   "class": "no",
+   "functions": [
+    "evasion",
+    "creature_body"
+   ],
+   "why": "Needs an attack and two extra mana to stop a single blocker; does not get through a wide board."
+  },
+  "Lithoform Engine": {
+   "class": "serious",
+   "functions": [
+    "counter_doublers",
+    "engine",
+    "artifact_density"
+   ],
+   "why": "Copies Kilo's proliferate trigger or an entry trigger such as Deepglow Skate, and copies planeswalker abilities."
+  },
+  "Lonely Sandbar": {
+   "class": "no",
+   "functions": [
+    "land",
+    "draw"
+   ],
+   "why": "Tapped single-color land in a three-color deck; the cycling duals and tri-land in the pool do the same job with two or three colors."
+  },
+  "Long-Range Sensor": {
+   "class": "serious",
+   "functions": [
+    "counter_payoffs",
+    "counter_sources",
+    "artifact_density"
+   ],
+   "why": "Gains charge counters on attacks, accelerated by proliferate, and turns them into free cards via discover."
+  },
+  "Loyal Inventor": {
+   "class": "serious",
+   "functions": [
+    "tutor",
+    "creature_body"
+   ],
+   "why": "Finds any artifact, including the engine or win piece, onto the top of the library."
+  },
+  "Lux Artillery": {
+   "class": "serious",
+   "functions": [
+    "finisher",
+    "counter_payoffs",
+    "counter_sources",
+    "artifact_density"
+   ],
+   "why": "Ten damage to each opponent at thirty counters, a count proliferate reaches fast, plus sunburst on creature artifacts."
+  },
+  "Lux Cannon": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "counter_payoffs",
+    "artifact_density"
+   ],
+   "why": "Destroys any permanent every time it banks three charge counters, much faster with proliferate."
+  },
+  "Make a Stand": {
+   "class": "serious",
+   "functions": [
+    "wipe_insurance",
+    "protection",
+    "combat_trick"
+   ],
+   "why": "Instant indestructibility for the whole board beats destroy wipes."
+  },
+  "Master Piandao": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "draw"
+   ],
+   "why": "Draws only when it attacks and only Ally, Equipment or Lesson cards, a card type this deck barely has."
+  },
+  "Meteor Sword": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "artifact_density"
+   ],
+   "why": "Seven mana for one destroy effect plus a +3/+3 equipment; far too expensive for the job."
+  },
+  "Meticulous Excavation": {
+   "class": "no",
+   "functions": [
+    "protection",
+    "recursion"
+   ],
+   "why": "Usable only on our own turn, so it cannot answer removal on theirs, and bouncing a permanent throws away the counters we build."
+  },
+  "Mind Stone": {
+   "class": "serious",
+   "functions": [
+    "ramp",
+    "draw",
+    "artifact_density"
+   ],
+   "why": "Two-mana rock that can become a card later."
+  },
+  "Mindless Automaton": {
+   "class": "serious",
+   "functions": [
+    "counter_sources",
+    "draw",
+    "artifact_density"
+   ],
+   "why": "Artifact creature whose counters proliferate grows, each two of them a card."
+  },
+  "Misthios's Fury": {
+   "class": "serious",
+   "functions": [
+    "removal"
+   ],
+   "why": "Two-mana instant dealing 3 to a creature, extra damage to its controller with one of our equipment."
+  },
+  "Momo, Playful Pet": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "evasion"
+   ],
+   "why": "A 1/1 flyer whose small benefit only happens when it leaves; no counter or tap engine."
+  },
+  "Mongoose Lizard": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Six mana for a menace body and 1 damage; only its mountaincycling is useful and basics fix colors already."
+  },
+  "Moxite Refinery": {
+   "class": "serious",
+   "functions": [
+    "counter_payoffs",
+    "engine",
+    "artifact_density"
+   ],
+   "why": "Moves counters into charge counters on the Reactor or Cannon, concentrating them for a win."
+  },
+  "Mystic Monastery": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Tapped but gives all three colors."
+  },
+  "Narset's Reversal": {
+   "class": "serious",
+   "functions": [
+    "counterspell",
+    "protection"
+   ],
+   "why": "Turns an opposing instant or sorcery, such as a wipe or removal, back to its owner's hand and copies it for us."
+  },
+  "Negate": {
+   "class": "serious",
+   "functions": [
+    "counterspell",
+    "protection"
+   ],
+   "why": "Two-mana counter for board wipes and noncreature threats."
+  },
+  "North Pole Patrol": {
+   "class": "serious",
+   "functions": [
+    "kilo_tap",
+    "removal"
+   ],
+   "why": "Untaps Kilo for a second proliferate after he has attacked or crewed, and can tap a blocker."
+  },
+  "Organic Extinction": {
+   "class": "serious",
+   "functions": [
+    "wipe",
+    "artifact_payoffs",
+    "through_wide_board"
+   ],
+   "why": "Improvise makes it cheap with rocks and it destroys only nonartifact creatures, sparing Kilo and our artifacts."
+  },
+  "Ovalchase Dragster": {
+   "class": "serious",
+   "functions": [
+    "kilo_tap",
+    "artifact_density",
+    "haste"
+   ],
+   "why": "Crew 1 taps Kilo at instant speed and the Dragster itself is a hasty trampler."
+  },
+  "Overpowering Attack": {
+   "class": "serious",
+   "functions": [
+    "finisher",
+    "kilo_tap"
+   ],
+   "why": "Untaps attackers for another combat, so Kilo taps and proliferates twice and the swing doubles."
+  },
+  "Path of Ancestry": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Tri-color source that sometimes scries for our Robot and Artificer spells."
+  },
+  "Path to Exile": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "through_big_creatures"
+   ],
+   "why": "One-mana instant exile of any creature."
+  },
+  "Patrolling Peacemaker": {
+   "class": "serious",
+   "functions": [
+    "proliferate",
+    "artifact_density",
+    "counter_sources"
+   ],
+   "why": "Proliferates whenever opponents target us, frequent in a four-player pod."
+  },
+  "Pentad Prism": {
+   "class": "serious",
+   "functions": [
+    "ramp",
+    "counter_sources",
+    "artifact_density"
+   ],
+   "why": "Two-mana fixing that proliferate keeps refilling."
+  },
+  "Phyrexian Metamorph": {
+   "class": "serious",
+   "functions": [
+    "engine",
+    "artifact_density",
+    "other"
+   ],
+   "why": "Copies the best artifact or creature on the table, such as a doubler or Deepglow Skate."
+  },
+  "Planar Cleansing": {
+   "class": "no",
+   "functions": [
+    "wipe"
+   ],
+   "why": "Destroys all nonland permanents including our own rocks, planeswalkers and engines; creature-only wipes spare them."
+  },
+  "Planar Outburst": {
+   "class": "serious",
+   "functions": [
+    "wipe",
+    "through_wide_board"
+   ],
+   "why": "Destroys all nonland creatures for five mana, leaving our rocks and planeswalkers."
+  },
+  "Planetarium of Wan Shi Tong": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "engine"
+   ],
+   "why": "Six mana up front, then more mana per scry for at most one free card a turn; too slow, with no counter and no tap of Kilo."
+  },
+  "Pull from Tomorrow": {
+   "class": "serious",
+   "functions": [
+    "draw"
+   ],
+   "why": "Instant X draw that our proliferated rocks can pay for at large sizes."
+  },
+  "Rabaroo Troop": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "lifegain"
+   ],
+   "why": "A five-mana body whose flying and life only follow our own land drops; its plainscycling is its only use."
+  },
+  "Radiant Summit": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Red-white dual with land types, untapped with two basics."
+  },
+  "Raven Clan War-Axe": {
+   "class": "no",
+   "functions": [
+    "artifact_density",
+    "combat_trick"
+   ],
+   "why": "Its search names a card that is not in this pool, leaving a plain +2/+0 and trample equipment with no counters."
+  },
+  "Razortide Bridge": {
+   "class": "serious",
+   "functions": [
+    "land",
+    "artifact_density"
+   ],
+   "why": "Indestructible white-blue artifact land that feeds artifact payoffs and improvise."
+  },
+  "Reckless Fireweaver": {
+   "class": "serious",
+   "functions": [
+    "payoff",
+    "artifact_payoffs",
+    "through_wide_board"
+   ],
+   "why": "Each artifact entering pings every opponent, damage that ignores blockers."
+  },
+  "Relic of Legends": {
+   "class": "serious",
+   "functions": [
+    "kilo_tap",
+    "ramp",
+    "artifact_density"
+   ],
+   "why": "Tapping Kilo for mana at instant speed proliferates while ramping, a centerpiece engine."
+  },
+  "Resourceful Defense": {
+   "class": "serious",
+   "functions": [
+    "protection",
+    "wipe_insurance",
+    "counter_payoffs"
+   ],
+   "why": "Keeps our counters when permanents leave and can move them to the Reactor or Cannon."
+  },
+  "Ripples of Potential": {
+   "class": "serious",
+   "functions": [
+    "proliferate",
+    "protection",
+    "wipe_insurance"
+   ],
+   "why": "Instant proliferate that phases our countered permanents out of a wipe."
+  },
+  "Rowdy Snowballers": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "counter_sources"
+   ],
+   "why": "Taps and stuns an opposing creature, and proliferate keeps adding stun counters so it stays locked."
+  },
+  "Rugged Prairie": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Filters into double red or white pips."
+  },
+  "Rustvale Bridge": {
+   "class": "serious",
+   "functions": [
+    "land",
+    "artifact_density"
+   ],
+   "why": "Indestructible red-white artifact land for artifact counts."
+  },
+  "Sandbenders' Storm": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "counter_sources",
+    "through_big_creatures"
+   ],
+   "why": "Instant that destroys a big creature or earthbends a land with three counters to proliferate."
+  },
+  "Seat of the Synod": {
+   "class": "serious",
+   "functions": [
+    "land",
+    "artifact_density"
+   ],
+   "why": "Blue artifact land that counts for metalcraft, improvise and affinity."
+  },
+  "Secluded Steppe": {
+   "class": "no",
+   "functions": [
+    "land",
+    "draw"
+   ],
+   "why": "A tapped mono-white land; its cycling is matched by two-color cycling duals that also fix."
+  },
+  "Settlement Blacksmith": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "creature_body"
+   ],
+   "why": "Draws only when we already control Equipment, which this list runs very little of."
+  },
+  "Shivan Reef": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Untapped blue or red source from turn one."
+  },
+  "Silverbluff Bridge": {
+   "class": "serious",
+   "functions": [
+    "land",
+    "artifact_density"
+   ],
+   "why": "Indestructible blue-red artifact land for counts."
+  },
+  "Skycloud Expanse": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Filters into white and blue at once, untapped."
+  },
+  "Sokrates, Athenian Teacher": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "protection"
+   ],
+   "why": "His tap prevents a creature's combat damage to a player and both sides draw half that many: a defense against big attackers that also draws."
+  },
+  "Sol Ring": {
+   "class": "serious",
+   "functions": [
+    "ramp",
+    "artifact_density"
+   ],
+   "why": "The strongest early mana in the pool."
+  },
+  "Solar Array": {
+   "class": "serious",
+   "functions": [
+    "ramp",
+    "counter_sources",
+    "artifact_density"
+   ],
+   "why": "Fixing rock that gives the next artifact spell sunburst, adding counters to proliferate."
+  },
+  "Solve the Equation": {
+   "class": "serious",
+   "functions": [
+    "tutor"
+   ],
+   "why": "Fetches a wipe, a counterspell or the extra-combat sorcery when the game needs it."
+  },
+  "Soul-Guide Lantern": {
+   "class": "serious",
+   "functions": [
+    "graveyard_hate",
+    "draw",
+    "artifact_density"
+   ],
+   "why": "Cheap artifact graveyard answer that can cycle when not needed."
+  },
+  "Spartan Veteran": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A one-mana ground creature with a mana-hungry pump and no counter, tap or artifact text."
+  },
+  "Spire of Industry": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Any color for one life once an artifact is out, nearly always here."
+  },
+  "Starfall Invocation": {
+   "class": "serious",
+   "functions": [
+    "wipe",
+    "through_wide_board",
+    "recursion"
+   ],
+   "why": "Sweeps all creatures and can bring back one of ours."
+  },
+  "Steel Overseer": {
+   "class": "serious",
+   "functions": [
+    "counter_sources",
+    "artifact_density"
+   ],
+   "why": "Taps to counter every artifact creature, Kilo included, seeding proliferate."
+  },
+  "Stone Quarry": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "Plain tapped red-white land with no other use; the artifact bridge in the same colors is strictly better here."
+  },
+  "Strionic Resonator": {
+   "class": "serious",
+   "functions": [
+    "counter_doublers",
+    "engine",
+    "artifact_density"
+   ],
+   "why": "Copies Kilo's proliferate trigger whenever he taps, doubling each tap."
+  },
+  "Sulfur Falls": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Blue-red source that usually enters untapped."
+  },
+  "Surge Conductor": {
+   "class": "serious",
+   "functions": [
+    "proliferate",
+    "artifact_payoffs",
+    "artifact_density"
+   ],
+   "why": "Proliferates on every nontoken artifact entering, a second engine alongside Kilo."
+  },
+  "Swan Song": {
+   "class": "serious",
+   "functions": [
+    "counterspell",
+    "protection"
+   ],
+   "why": "One-mana counter for wipes and removal."
+  },
+  "Swords to Plowshares": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "through_big_creatures"
+   ],
+   "why": "Best one-mana creature exile available."
+  },
+  "Tekuthal, Inquiry Dominus": {
+   "class": "serious",
+   "functions": [
+    "counter_doublers",
+    "evasion",
+    "protection"
+   ],
+   "why": "Every proliferate happens twice, the core multiplier of the plan."
+  },
+  "Temple of Enlightenment": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "White-blue tapped dual with a scry to smooth draws."
+  },
+  "Temple of Epiphany": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Blue-red tapped dual with a scry to smooth draws."
+  },
+  "Temple of Triumph": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Red-white tapped dual with a scry to smooth draws."
+  },
+  "Teo, Spirited Glider": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "counter_sources",
+    "evasion"
+   ],
+   "why": "Attacking flyers loot and can add +1/+1 counters, useful once Cyberdrive or wings give flight."
+  },
+  "Terramorphic Expanse": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Fixes any of the three colors by fetching the basic we lack."
+  },
+  "Tezzeret's Gambit": {
+   "class": "serious",
+   "functions": [
+    "proliferate",
+    "draw"
+   ],
+   "why": "Draws two and proliferates for three mana and 2 life."
+  },
+  "The Mycosynth Gardens": {
+   "class": "serious",
+   "functions": [
+    "land",
+    "engine"
+   ],
+   "why": "Fixes, and late becomes a second copy of a key artifact."
+  },
+  "Thirst for Knowledge": {
+   "class": "serious",
+   "functions": [
+    "draw"
+   ],
+   "why": "Instant three cards, discarding only one with our many artifacts."
+  },
+  "Thought Monitor": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "artifact_payoffs",
+    "evasion",
+    "artifact_density"
+   ],
+   "why": "Affinity makes a flying two-card draw very cheap."
+  },
+  "Threefold Thunderhulk": {
+   "class": "serious",
+   "functions": [
+    "finisher",
+    "counter_payoffs",
+    "artifact_density"
+   ],
+   "why": "Arrives with Gnome tokens and grows with counters, a large army over time."
+  },
+  "Thrill of Possibility": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "Discards one to draw two, so it gains no card; the plan has real card advantage available."
+  },
+  "Thrummingbird": {
+   "class": "serious",
+   "functions": [
+    "proliferate",
+    "evasion"
+   ],
+   "why": "Two-mana flyer that proliferates on each connect."
+  },
+  "Titan Forge": {
+   "class": "serious",
+   "functions": [
+    "counter_sources",
+    "counter_payoffs",
+    "finisher",
+    "artifact_density"
+   ],
+   "why": "Proliferate fills it, and every three counters yields a 9/9 Golem."
+  },
+  "Torrential Gearhulk": {
+   "class": "serious",
+   "functions": [
+    "recursion",
+    "draw",
+    "artifact_density"
+   ],
+   "why": "Flash body that recasts a graveyard instant for free."
+  },
+  "Towering Viewpoint": {
+   "class": "no",
+   "functions": [
+    "evasion",
+    "creature_body"
+   ],
+   "why": "Paying three mana each time for one turn of flying is much worse than a cheap flying equipment."
+  },
+  "Tranquil Cove": {
+   "class": "no",
+   "functions": [
+    "land",
+    "lifegain"
+   ],
+   "why": "Tapped white-blue land for 1 life; the artifact bridge, the temple and the cycling dual do more in the same colors."
+  },
+  "Tranquilize": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "counter_sources"
+   ],
+   "why": "Taps and puts three stun counters on a creature that proliferate keeps growing, a lasting lock."
+  },
+  "Trophy Mage": {
+   "class": "serious",
+   "functions": [
+    "tutor",
+    "creature_body"
+   ],
+   "why": "Finds three-mana artifacts such as Relic of Legends or Surge Conductor."
+  },
+  "Universal Surveillance": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "artifact_payoffs"
+   ],
+   "why": "Improvise turns tapped rocks and Kilo into a large late draw."
+  },
+  "Uthros Research Craft": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "counter_payoffs",
+    "kilo_tap",
+    "artifact_density"
+   ],
+   "why": "Stationing taps Kilo; from 3 counters artifact spells draw cards."
+  },
+  "Verge Rangers": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "creature_body"
+   ],
+   "why": "Lands off the top only while an opponent has more lands; conditional card flow on a ground body."
+  },
+  "Vibrant Cityscape": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Fixes any of the three colors by fetching the basic we lack."
+  },
+  "Volt Charge": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "proliferate"
+   ],
+   "why": "Instant 3 damage to any target plus a proliferate."
+  },
+  "Wake the Past": {
+   "class": "serious",
+   "functions": [
+    "recursion",
+    "artifact_payoffs",
+    "wipe_insurance"
+   ],
+   "why": "Returns every artifact card at once after an artifact wipe."
+  },
+  "Wandering Musicians": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A four-mana ground body with a tiny attack anthem; no counters, taps or artifact value."
+  },
+  "Waterbending Lesson": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "kilo_tap"
+   ],
+   "why": "Draws three, and paying the waterbend with Kilo and a rock keeps all three while proliferating."
+  },
+  "Watery Grasp": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "kilo_tap"
+   ],
+   "why": "One-mana lock on a tapped creature, later removing it by waterbending, which can tap Kilo."
+  },
+  "Zuko, Exiled Prince": {
+   "class": "no",
+   "functions": [
+    "ramp",
+    "draw"
+   ],
+   "why": "Combat-only red mana and a three-mana impulse draw; no counters or taps and he needs to attack on the ground."
+  }
+ }
+}

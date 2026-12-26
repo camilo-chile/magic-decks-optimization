@@ -67,24 +67,32 @@ def test_clean_deck_has_floor_1_and_is_not_rejected():
     assert r["complete"] is False and r["pending_checks"]
 
 
-def test_game_changer_floors_0_3_4_and_commander_counts():
+def test_game_changer_floors_and_commander_counts():
     assert run(gcs(0))["floor"] == 1
     assert run(gcs(3))["floor"] == 3
     assert run(gcs(4))["floor"] == 4
     gc_commander = card("GC Commander", ["R"], "Legendary Creature - Human", gc=True)
     r = run(gcs(3), commander=gc_commander)
     assert r["checks"]["game_changers"]["count"] == 4 and r["floor"] == 4
+    six, seven = run(gcs(6)), run(gcs(7))
+    assert six["floor"] == 4 and six["floor_ok_so_far"]
+    assert seven["floor"] == 5 and not seven["floor_ok_so_far"]
 
 
-def test_extra_turn_cards_one_floor_2_up_to_three_allowed_four_is_floor_4():
+def test_permanent_fast_mana_needs_bracket_4_and_more_than_three_need_bracket_5():
+    fast = [card(n, [], "Artifact", gc=True) for n in ("Mana Vault", "Chrome Mox", "Mox Opal", "Grim Monolith")]
+    one = run(fast[:1])
+    assert one["floor"] == 4 and one["checks"]["game_changers"]["fast_mana"] == ["Mana Vault"]
+    assert run(fast[:3])["floor"] == 4 and run(fast)["floor"] == 5
+
+
+def test_one_extra_turn_card_sets_no_floor_and_two_need_bracket_4():
     def turn(i):
         return card(f"Turn Spell {i}", ["R"], "Sorcery", "Target player takes an extra turn after this one.")
-    assert run([turn(1)])["floor"] == 2
-    r3 = run([turn(1), turn(2), turn(3)])
-    assert not r3["rejected"] and r3["floor"] == 2
-    assert any("low quantities" in n for n in r3["review_notes"])
-    r4 = run([turn(1), turn(2), turn(3), turn(4)])
-    assert not r4["rejected"] and r4["floor"] == 4 and not r4["floor_ok_so_far"]
+    assert run([turn(1)])["floor"] == 1
+    r2 = run([turn(1), turn(2)])
+    assert not r2["rejected"] and r2["floor"] == 4 and r2["floor_ok_so_far"]
+    assert any("no more than 1 per deck" in n for n in r2["review_notes"])
 
 
 def test_cards_that_only_skip_or_forbid_extra_turns_are_not_counted():
@@ -99,20 +107,20 @@ def test_cards_that_only_skip_or_forbid_extra_turns_are_not_counted():
     assert r["checks"]["extra_turns"]["cards"] == ["Ugin's Nexus"]
 
 
-def test_azula_with_one_extra_turn_card_is_floor_2_with_a_review_note():
+def test_azula_with_one_extra_turn_card_gets_a_review_note():
     azula = card("Fire Lord Azula", ["U", "B", "R"], "Legendary Creature - Human Noble", cmc=4)
     et = card("Final Fortune", ["R"], "Instant", "Take an extra turn after this one.")
     r = run([et], commander=azula)
-    assert not r["rejected"] and r["floor"] == 2
+    assert not r["rejected"] and r["floor"] == 1
     assert any("multiplies" in n for n in r["review_notes"])
 
 
-def test_mass_land_denial_flags_floor_4():
+def test_mass_land_denial_is_floor_5():
     armageddon = card("Armageddon", ["W"], "Sorcery", "Destroy all lands.")
     r = run([armageddon])
-    assert r["floor"] == 4 and "Armageddon" in r["checks"]["mass_land_denial"]["cards"]
+    assert r["floor"] == 5 and not r["floor_ok_so_far"] and "Armageddon" in r["checks"]["mass_land_denial"]["cards"]
     blood_moon = card("Blood Moon", ["R"], "Enchantment", "Nonbasic lands are Mountains.")
-    assert run([blood_moon])["floor"] == 4
+    assert run([blood_moon])["floor"] == 5
     stone_rain = card("Stone Rain", ["R"], "Sorcery", "Destroy target land.")
     assert run([stone_rain])["floor"] == 1
 
@@ -230,14 +238,14 @@ def test_classify_features_maps_spellbook_names_to_categories():
     assert mod.classify_features(["Infinite creature ETB", "Skip your draw steps"]) == set()
 
 
-def test_early_commander_plus_one_card_infinite_is_floor_4_and_late_is_3():
+def test_commander_plus_one_card_infinite_is_floor_4_early_or_late():
     a = card("Mindslaver", [], "Artifact")
     early = variant("v1", [COMMANDER, a], ["Infinite mana"], tag="R", mana_value=5, commander_card=COMMANDER)
     r = run_sb([a], [early])
-    assert r["floor"] == 4 and not r["floor_ok_so_far"]
+    assert r["floor"] == 4 and r["floor_ok_so_far"]
     assert r["spellbook"]["included_flagged"][0]["kind"].startswith("commander plus one card, early")
     late = variant("v2", [COMMANDER, a], ["Infinite mana"], tag="E", mana_value=10, commander_card=COMMANDER)
-    assert run_sb([a], [late])["floor"] == 3
+    assert run_sb([a], [late])["floor"] == 4
 
 
 def test_a_lock_with_the_commander_is_a_review_note_not_a_floor():
@@ -246,22 +254,21 @@ def test_a_lock_with_the_commander_is_a_review_note_not_a_floor():
     assert r["floor"] == 1 and r["spellbook"]["included_flagged"][0]["kind"].startswith("review")
 
 
-def test_target_bracket_four_accepts_a_floor_four_deck():
-    ruination = card("Ruination", ["R"], "Sorcery", "Destroy all nonbasic lands.")
-    cards, cmd, main = deck([ruination])
+def test_the_default_target_is_bracket_4_and_a_lower_target_rejects_a_floor_four_deck():
+    cards, cmd, main = deck(gcs(4))
     index = mod.build_index(cards)
-    assert not mod.analyze(cmd, main, index)[0]["floor_ok_so_far"]
-    r4 = mod.analyze(cmd, main, index, target=4)[0]
+    r4 = mod.analyze(cmd, main, index)[0]
     assert r4["floor"] == 4 and r4["floor_ok_so_far"] and r4["target_bracket"] == 4
+    assert not mod.analyze(cmd, main, index, target=3)[0]["floor_ok_so_far"]
 
 
-def test_two_card_combo_floor_3_slow_and_4_early():
+def test_two_card_combo_is_floor_4_at_any_speed():
     a, b = card("Piece A", ["R"]), card("Piece B", ["R"])
-    assert run_sb([a, b], [variant("v1", [a, b], ["Infinite mana"], mana_value=9)])["floor"] == 3
+    assert run_sb([a, b], [variant("v1", [a, b], ["Infinite mana"], mana_value=9)])["floor"] == 4
     assert run_sb([a, b], [variant("v1", [a, b], ["Infinite mana"], mana_value=3)])["floor"] == 4
     assert run_sb([a, b], [variant("v1", [a, b], ["Infinite mana"], mana_value=6)])["floor"] == 4
     seven = run_sb([a, b], [variant("v1", [a, b], ["Infinite mana"], mana_value=7)])
-    assert seven["floor"] == 3 and "borderline" in seven["spellbook"]["included_flagged"][0]["kind"]
+    assert seven["floor"] == 4 and "borderline" in seven["spellbook"]["included_flagged"][0]["kind"]
 
 
 def test_early_counts_the_cost_of_the_cards_themselves():
@@ -269,11 +276,11 @@ def test_early_counts_the_cost_of_the_cards_themselves():
     big_b = card("Seven Drop B", ["R"], cmc=7)
     # Spellbook's manaValueNeeded is 0 for permanents already in play, but 14 mana is not early.
     r = run_sb([big_a, big_b], [variant("v1", [big_a, big_b], ["Infinite mana"], mana_value=0)])
-    assert r["floor"] == 3 and r["spellbook"]["included_flagged"][0]["kind"].endswith("late")
+    assert r["floor"] == 4 and r["spellbook"]["included_flagged"][0]["kind"].endswith("late")
     cheap_a = card("Two Drop A", ["R"], cmc=2)
     cheap_b = card("Two Drop B", ["R"], cmc=2)
     r = run_sb([cheap_a, cheap_b], [variant("v2", [cheap_a, cheap_b], ["Infinite mana"], mana_value=0)])
-    assert r["floor"] == 4
+    assert r["floor"] == 4 and "early" in r["spellbook"]["included_flagged"][0]["kind"]
 
 
 def test_a_finite_two_card_combo_is_not_an_infinite_combo():
@@ -289,7 +296,7 @@ def test_three_card_combos_only_matter_through_their_features():
     turns = variant("v2", [a, b, c], ["Infinite turns"], mana_value=4)
     assert run_sb([a, b, c], [turns])["floor"] == 4
     mld = variant("v3", [a, b, c], ["Mass Land Denial"], mana_value=4)
-    assert run_sb([a, b, c], [mld])["floor"] == 4
+    assert run_sb([a, b, c], [mld])["floor"] == 5
     lock = variant("v4", [a, b, c], ["Lock"], mana_value=4)
     r = run_sb([a, b, c], [lock])
     assert r["floor"] == 1 and r["spellbook"]["included_flagged"][0]["kind"].startswith("review")
@@ -335,7 +342,7 @@ def test_curated_hazards_match_by_commander_and_groups():
     assert run_sb([emeria], [], hazards=hazards, slug="toph-the-first-metalbender")["floor"] == 1
 
 
-def test_combo_hazards_follow_the_early_two_card_rule():
+def test_combo_hazards_follow_the_two_card_rule():
     a = card("Piece A", [], "Artifact", cmc=2)
     b = card("Piece B", [], "Artifact", cmc=3)
     c6 = card("Piece C", [], "Creature", cmc=6)
@@ -352,12 +359,12 @@ def test_combo_hazards_follow_the_early_two_card_rule():
 
     # cheapest present piece of the group is used: 2 + 3 = 5, early, floor 4
     assert floor_of([a, b, c7], hazard())[0] == 4
-    # 2 + 6 = 8: borderline, floor 3 with a note to check by hand
+    # 2 + 6 = 8: borderline, still floor 4
     f, detail = floor_of([a, c6], hazard())
-    assert f == 3 and "borderline" in detail["verdict"] and detail["mana"] == 8
-    # 2 + 7 = 9: late, floor 3
+    assert f == 4 and "borderline" in detail["verdict"] and detail["mana"] == 8
+    # 2 + 7 = 9: late, still floor 4
     f, detail = floor_of([a, c7], hazard())
-    assert f == 3 and detail["verdict"].endswith("late")
+    assert f == 4 and detail["verdict"].endswith("late")
     # three pieces (two `all` names and one group): no floor 4
     assert floor_of([a, b, c6], hazard(**{"all": ["Piece A", "Piece B"], "any": [["Piece C"]]}))[0] == 3
     # the commander counts as a piece when the hazard says so: 3 pieces, no floor 4
@@ -373,7 +380,7 @@ def test_hazards_file_is_well_formed():
     assert len(ids) == len(set(ids))
     for h in hazards:
         assert h["commander"] == "*" or h["commander"] in mod.COMMANDERS, h["id"]
-        assert h["floor"] in (3, 4) and h.get("reason") and h.get("source"), h["id"]
+        assert h["floor"] in (3, 4, 5) and h.get("reason") and h.get("source"), h["id"]
         groups = [[n] for n in h["all"]] + h["any"]
         assert groups and all(g and all(isinstance(n, str) and n for n in g) for g in groups), h["id"]
 
@@ -469,7 +476,7 @@ def test_a_variant_the_owner_reviewed_drops_to_floor_3_with_its_reason():
     saved = dict(mod.REVIEWED)
     try:
         mod.REVIEWED.clear()
-        assert mod.judge_variant(variant, set())["floor"] == 4  # early two-card infinite by the automatic rule
+        assert mod.judge_variant(variant, set())["floor"] == 4  # two-card infinite by the automatic rule
         mod.REVIEWED["v-1"] = "needs a third card"
         judged = mod.judge_variant(variant, set())
         assert judged["floor"] == 3 and "reviewed by the owner" in judged["kind"] and "third card" in judged["kind"]

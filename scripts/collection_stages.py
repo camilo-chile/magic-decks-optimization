@@ -321,4 +321,5 @@ def main():
 
 
 if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")  # card names such as Ratonhnhaké:ton are outside cp1252
     main()

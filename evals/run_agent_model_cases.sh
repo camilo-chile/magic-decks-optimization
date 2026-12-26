@@ -62,7 +62,7 @@ fable_case 2 max "2026-11-14T22:00:00Z high" 0
 fable_case 0 max "2026-11-14T22:00:00Z max" 30
 fable_case 0 high "2026-11-14T22:00:00Z high" 1500  # an old authorization still holds (no expiry)
 rm -f "$FABLE_TOKEN_FILE"
-# Opus 5.5 max (owner, 2026-11-21): one call per authorization, within 30 minutes.
+# Opus 5.6 max (owner, 2026-11-21): one call per authorization, within 30 minutes.
 OPUS_MAX_TOKEN_FILE="${TMPDIR:-/tmp}/agent-model-cases-opus-max-$$"
 export OPUS_MAX_TOKEN_FILE
 max_case() {  # expected, effort, token ("-" none, "new", or an age in minutes), label

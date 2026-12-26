@@ -3,9 +3,9 @@
 
 Run it with the "Run Python File" button (no arguments) to check every decks/phase2/<slug>.txt, or pass files:
 `python scripts/check_phase2_bracket.py decks/phase2/<slug>.txt`. No network. It reuses scripts/layer_a.py (the Scryfall bulk
-file, Commander Spellbook and the curated hazards in data/) and checks each list against Bracket 3: 100 cards, singleton,
+file, Commander Spellbook and the curated hazards in data/) and checks each list against Bracket 4 (owner, 2026-12-25; Wizards' rules of 2026-12-14): 100 cards, singleton,
 Commander legality, color identity, Game Changers, extra-turn cards, mass land denial and flagged combos. It writes
-`decks/reports/bracket-<slug>.md` and prints the verdict; a REJECT line or a floor above 3 means the list is not ready.
+`decks/reports/bracket-<slug>.md` (next to the list when it is a draft outside decks/phase2/) and prints the verdict; a REJECT line or a floor above the target means the list is not ready.
 Reversible cards (transform, modal double-faced, meld and flip layouts) are reported as well: the owner never plays them.
 """
 import sys
@@ -18,7 +18,7 @@ import layer_a as la  # noqa: E402
 ROOT = la.ROOT
 PLANS_DIR = ROOT / "decks" / "phase2"
 REPORTS_DIR = ROOT / "decks" / "reports"
-TARGET = 3
+TARGET = la.DEFAULT_TARGET
 
 
 def verdict(report):
@@ -71,8 +71,12 @@ def check_file(path, index, spellbook, hazards, reports_dir=REPORTS_DIR):
 
 
 def main(argv=None):
-    files = [Path(a) for a in (argv if argv is not None else sys.argv[1:]) if not a.startswith("--")]
-    files = files or sorted(PLANS_DIR.glob("*.txt"))
+    args = argv if argv is not None else sys.argv[1:]
+    if any(a in ("-h", "--help") for a in args):
+        print(__doc__)
+        return 0
+    files = [Path(a) for a in args if not a.startswith("--")]
+    files = files or sorted(p for p in PLANS_DIR.glob("*.txt") if p.with_suffix(".plan.json").exists())
     if not files:
         print("No decks/phase2/<slug>.txt lists yet.")
         return 0
@@ -85,7 +89,8 @@ def main(argv=None):
     hazards = la.load_hazards()
     failed = False
     for path in files:
-        slug, report, _ = check_file(path, index, spellbook, hazards)
+        folder = path.resolve().parent
+        slug, report, _ = check_file(path, index, spellbook, hazards, REPORTS_DIR if folder == PLANS_DIR else folder)
         print(f"{slug}: {verdict(report)} (floor {report['floor']}, target {TARGET}, "
               f"game changers {report['checks']['game_changers']['count']}, review items {report['review_items']})")
         for reason in report["reasons"]:

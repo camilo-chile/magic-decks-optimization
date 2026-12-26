@@ -1,4 +1,4 @@
-# Cases for .claude/hooks/check-agent-model.sh (model policy, 2026-10-25, pairs changed 2026-11-07). Columns: expected_exit, model, effort, subagent_type, prompt. "-" = field not sent.
+# Cases for .claude/hooks/check-agent-model.sh (model policy, 2026-10-25, pairs changed 2026-11-07, versions 5.6 on 2026-12-25). Columns: expected_exit, model, effort, subagent_type, prompt. "-" = field not sent.
 # ===== must ALLOW (0): the three pairs
 0	opus	high	general-purpose	-
 0	opus	medium	general-purpose	-
@@ -6,8 +6,8 @@
 0	opus	high	Explore	-
 0	haiku	xhigh	Explore	-
 0	opus	medium	Plan	-
-0	claude-opus-5-5	high	-	-
-0	claude-opus-5-5	medium	-	-
+0	claude-opus-5-6	high	-	-
+0	claude-opus-5-6	medium	-	-
 0	claude-haiku-5-5	xhigh	-	-
 0	OPUS	HIGH	general-purpose	upper case is read as lower case
 0	haiku	xhigh	codex:codex-rescue	a plugin agent with explicit parameters
@@ -23,7 +23,16 @@
 2	opus	max	general-purpose	-
 2	opus	low	general-purpose	-
 2	opus	-	general-purpose	-
-# ===== must BLOCK (2): Sonnet is out of the policy since 2026-11-07
+# ===== must ALLOW (0): Sonnet 5.6 high, only for the pool classifier (2026-12-25)
+0	sonnet	high	pool-classifier	-
+0	claude-sonnet-5-6	high	pool-classifier	-
+0	-	-	pool-classifier	pool-classifier pins sonnet and high in its frontmatter
+# ===== must BLOCK (2): Sonnet for anything else
+2	sonnet	xhigh	pool-classifier	-
+2	sonnet	medium	pool-classifier	-
+2	sonnet	high	deck-builder	-
+2	claude-sonnet-5-6	high	-	-
+2	claude-sonnet-5-5	high	pool-classifier	the old version is out
 2	sonnet	xhigh	general-purpose	-
 2	sonnet	high	general-purpose	-
 2	sonnet	medium	general-purpose	-
@@ -40,6 +49,8 @@
 # ===== must BLOCK (2): other models and versions
 2	fable	high	general-purpose	-
 2	fable	max	general-purpose	-
+2	claude-opus-5-5	high	general-purpose	the old version is out
+2	claude-opus-5-5	medium	-	-
 2	claude-opus-4-8	high	general-purpose	-
 2	claude-sonnet-4-6	xhigh	general-purpose	-
 2	gpt-6	high	general-purpose	-

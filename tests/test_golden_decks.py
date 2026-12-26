@@ -57,16 +57,16 @@ def skip_if_missing(*paths):
     return False
 
 
-def test_toph_current_list_is_floor_3_with_late_bumi_ashaya_and_two_review_locks():
+def test_toph_current_list_is_floor_4_with_late_bumi_ashaya_and_two_review_locks():
     if skip_if_missing(TOPH):
         return
     r = analyze(TOPH, "toph-the-first-metalbender")
     assert r["recognized_cards"] == 100 and not r["rejected"]
-    assert r["floor"] == 3 and r["floor_ok_so_far"] and r["target_bracket"] == 3
+    assert r["floor"] == 4 and r["floor_ok_so_far"] and r["target_bracket"] == 4
     assert r["checks"]["game_changers"]["cards"] == ["Crop Rotation"]
     rows = {tuple(sorted(x["cards"])): x for x in r["spellbook"]["included_flagged"]}
     bumi = rows[("Ashaya, Soul of the Wild", "Bumi, Unleashed")]
-    assert bumi["floor"] == 3 and bumi["kind"].endswith("late")
+    assert bumi["floor"] == 4 and bumi["kind"].endswith("late")
     locks = [x for x in rows.values() if x["kind"].startswith("review")]
     assert {"Mindslaver", "The Stasis Coffin"} == {c for x in locks for c in x["cards"]} - {
         "Toph, the First Metalbender"}
@@ -80,12 +80,13 @@ def test_azula_current_list_is_floor_1_with_nothing_flagged():
     assert r["spellbook"]["included_flagged"] == [] and r["review_items"] == 0
 
 
-def test_alexios_reference_is_floor_3_from_exactly_three_game_changers():
+def test_alexios_reference_is_floor_4_from_a_fast_mana_game_changer():
     if skip_if_missing(ALEXIOS):
         return
     r = analyze(ALEXIOS, "alexios-deimos-of-kosmos")
-    assert r["recognized_cards"] == 100 and not r["rejected"] and r["floor"] == 3
+    assert r["recognized_cards"] == 100 and not r["rejected"] and r["floor"] == 4
     assert r["checks"]["game_changers"]["cards"] == ["Ancient Tomb", "Jeska's Will", "The One Ring"]
+    assert r["checks"]["game_changers"]["fast_mana"] == ["Ancient Tomb"]
     assert r["spellbook"]["included_flagged"] == []
     assert not [h for h in r.get("curated_hazards", []) if not h["review_only"]]
 
@@ -96,22 +97,22 @@ def test_four_extra_turn_cards_make_the_reference_floor_4():
     text = swapped(ALEXIOS, ["Mind Stone", "Thought Vessel", "Arcane Signet", "Thran Dynamo"],
                    ["Final Fortune", "Last Chance", "Warrior's Oath", "Magistrate's Scepter"])
     r = analyze(ALEXIOS, "alexios-deimos-of-kosmos", text)
-    assert r["checks"]["extra_turns"]["count"] == 4 and r["floor"] == 4 and not r["floor_ok_so_far"]
+    assert r["checks"]["extra_turns"]["count"] == 4 and r["floor"] == 4 and r["floor_ok_so_far"]
 
 
-def test_blood_moon_makes_the_reference_floor_4_through_mass_land_denial():
+def test_blood_moon_makes_the_reference_floor_5_through_mass_land_denial():
     if skip_if_missing(ALEXIOS):
         return
     text = swapped(ALEXIOS, ["Mind Stone"], ["Blood Moon"])
     r = analyze(ALEXIOS, "alexios-deimos-of-kosmos", text)
-    assert "Blood Moon" in r["checks"]["mass_land_denial"]["cards"] and r["floor"] == 4
+    assert "Blood Moon" in r["checks"]["mass_land_denial"]["cards"] and r["floor"] == 5
 
 
-def test_a_fourth_game_changer_is_floor_4_and_target_4_accepts_it():
+def test_a_fourth_game_changer_is_floor_4_and_target_3_rejects_it():
     if skip_if_missing(ALEXIOS):
         return
     text = swapped(ALEXIOS, ["Mind Stone"], ["Mana Vault"])
-    r3 = analyze(ALEXIOS, "alexios-deimos-of-kosmos", text)
+    r3 = analyze(ALEXIOS, "alexios-deimos-of-kosmos", text, target=3)
     assert r3["floor"] == 4 and not r3["floor_ok_so_far"]
     r4 = analyze(ALEXIOS, "alexios-deimos-of-kosmos", text, target=4)
     assert r4["floor_ok_so_far"]

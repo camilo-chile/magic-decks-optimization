@@ -38,14 +38,19 @@ FALLBACK_DECKS = {
     "toph-the-first-metalbender": ROOT / "data" / "raw" / "Toph.txt",
     "fire-lord-azula": ROOT / "data" / "raw" / "Azula.txt",
 }
-# The bracket each deck is built for. All three are Bracket 3 (user decision, 2026-10-12: Toph's
-# current list is floor 3 under Wizards' own conditions). Add a slug here to give one deck another
-# target, for example {"toph-the-first-metalbender": 4} lifts every card limit for it.
+# The bracket each deck is built for: Bracket 4 (owner, 2026-12-25, after Wizards' update of 2026-12-14). Add a slug
+# here to give one deck another target, for example {"toph-the-first-metalbender": 3}.
 TARGET_BRACKET = {}
-DEFAULT_TARGET = 3
-RULES_AS_OF = "2026-02-09"  # Wizards Brackets update the snapshot is pinned to (beta)
-RULES_CHECKED_ON = "2026-10-13"  # last day Wizards' official pages were read (Phase 0)
-EXPECTED_GAME_CHANGERS = 53  # `game_changer` cards in the Scryfall bulk on that day
+DEFAULT_TARGET = 4
+RULES_AS_OF = "2026-12-14"  # Wizards Brackets update the snapshot is pinned to (beta)
+RULES_CHECKED_ON = "2026-12-25"  # last day Wizards' official pages were read
+EXPECTED_GAME_CHANGERS = 59  # cards on Wizards' list on that day (`game_changer` in the Scryfall bulk)
+MAX_GAME_CHANGERS = {3: 3, 4: 6}  # per bracket; Brackets 1 and 2 allow none, Bracket 5 has no limit
+MAX_FAST_MANA = 3  # "Permanent Fast Mana" Game Changers: none in Bracket 3, up to three in Bracket 4
+PERMANENT_FAST_MANA = {
+    "ancient tomb", "chrome mox", "gaea's cradle", "gemstone caverns", "grim monolith", "lion's eye diamond", "mana vault",
+    "mishra's workshop", "mox amber", "mox diamond", "mox opal", "serra's sanctum",
+}
 
 LINE_RE = re.compile(
     r"^(\d+)\s+(.+?)(?:\s+\(([A-Za-z0-9]+)\)\s+(\S+))?(?:\s+\*[A-Za-z]\*)?\s*$"
@@ -185,17 +190,16 @@ def is_extra_turn_card(card):
 
 SPELLBOOK_SLIM = CACHE / "spellbook_variants_slim.jsonl.gz"
 HAZARDS_PATH = ROOT / "data" / "hazards.json"
-# Wizards' Bracket 3 text bans intentional early-game two-card infinite combos. "Early" is read as
-# Spellbook reads it: speed >= 3, which is a mana value needed of 6 or less. The bulk file has no
-# accuracy flag, so 7 and 8 (where an inaccurate estimate could still be early) are floor 3 plus a
-# review note, never a floor-4 trigger.
+# Since 2026-12-14 Brackets 1 to 3 bar every intended two-card combo, late ones included, and Bracket 4 allows them all.
+# The speed is only a label in the report. "Early" is read as Spellbook reads it: speed >= 3, which is a mana value needed
+# of 6 or less; 7 and 8 are borderline.
 TWO_CARD_EARLY_MANA_VALUE = 6
 TWO_CARD_BORDERLINE_MANA_VALUE = 8
-EXTRA_TURN_LOW_QUANTITY = 3  # "low quantities" (Wizards, Brackets 2-3), read as at most 3 cards
+EXTRA_TURN_LOW_QUANTITY = 1  # Wizards' heuristic for Brackets 1-3: no more than one extra-turn card per deck
 INFINITE_RE = re.compile("infinite", re.I)  # also matches "Near-infinite"
 TAG_FLOOR = {"R": 4, "P": 3, "C": 2, "O": 2}  # Spellbook bracket tags used as a cross-check
 # Spellbook variants the owner reviewed by hand (owner, 2026-11-14: a combo is cut only when it is IRREFUTABLY outside
-# Bracket 3): {variant id: reason}. Such a variant gets floor 3 with its written reason instead of the automatic floor.
+# the bracket): {variant id: reason}. Such a variant gets floor 3 with its written reason instead of the automatic floor.
 REVIEWED_PATH = ROOT / "data" / "bracket-reviewed.json"
 
 
@@ -289,9 +293,9 @@ def match_spellbook(spellbook, deck_oids, commander_oids):
 def judge_variant(variant, commander_oids, cmc_by_oid=None):
     """Floor and kind for one included variant (power-scale Layer A rows).
 
-    Only Wizards' own Bracket 3 conditions set a floor: mass land denial and chained or looped
-    extra turns (4), and intentional early two-card infinite combos (4; 3 when late). The
-    commander counts as one of the two cards. Everything else is a review note.
+    Only Wizards' own conditions set a floor: mass land denial (5: no bracket below 5 allows it), looped
+    extra turns (4) and two-card infinite combos, early or late (4). The commander counts as one of the
+    two cards. Everything else is a review note.
 
     "Early" is the mana needed to assemble the combo: the larger of Spellbook's
     `manaValueNeeded` (which is the mana beyond the pieces, 0 for most combos whose pieces are
@@ -306,7 +310,8 @@ def judge_variant(variant, commander_oids, cmc_by_oid=None):
     uses_commander = bool(oids & commander_oids)
     n_total = len(oids - commander_oids) + (1 if uses_commander else 0)
     template = bool(variant["requires"])
-    hard = bool(cats & {"infinite_turns", "mass_land_denial"})
+    land_denial = "mass_land_denial" in cats
+    hard = land_denial or "infinite_turns" in cats
     soft = bool(cats & {"lock", "control_some_opponents", "skip_turns", "control_all_opponents"})
     floor, kind = 1, None
     if template:
@@ -317,17 +322,18 @@ def judge_variant(variant, commander_oids, cmc_by_oid=None):
         mana = max(variant.get("mana_value_needed") or 0,
                    sum((cmc_by_oid or {}).get(oid, 0) for oid in oids))
         if hard:
-            floor, kind = 4, "feature floor 4"
+            floor = 5 if land_denial else 4
+            kind = f"feature floor {floor}"
         elif n_total <= 2 and infinite:
             who = "commander plus one card" if uses_commander and n_total == 2 else (
                 "one-card combo" if n_total == 1 else "two-card combo")
             if mana <= TWO_CARD_EARLY_MANA_VALUE:
                 floor, kind = 4, "%s, early (mana to assemble %d <= %d)" % (who, mana, TWO_CARD_EARLY_MANA_VALUE)
             elif mana <= TWO_CARD_BORDERLINE_MANA_VALUE:
-                floor, kind = 3, "%s, borderline early (mana to assemble %d; check by hand)" % (who, mana)
+                floor, kind = 4, "%s, borderline early (mana to assemble %d)" % (who, mana)
             else:
-                floor, kind = 3, "%s, late" % who
-    if floor > 3 and str(variant.get("id")) in REVIEWED:
+                floor, kind = 4, "%s, late" % who
+    if floor == 4 and str(variant.get("id")) in REVIEWED:
         floor, kind = 3, "reviewed by the owner (was: %s): %s" % (kind, REVIEWED[str(variant.get("id"))])
     if floor == 1 and kind is None and soft:
         kind = "review: lock, skipped turns or control of opponents"
@@ -339,13 +345,13 @@ def judge_variant(variant, commander_oids, cmc_by_oid=None):
 
 
 def hazard_assembly_floor(hazard, names_in_deck, cmc_by_name, commander_cmc):
-    """Floor of a curated combo hazard under the same early-and-two-card rule as Spellbook combos.
+    """Floor of a curated combo hazard under the same two-card rule as Spellbook combos.
 
-    Wizards' Bracket 3 text bans early two-card infinite combos only. The pieces are the `all`
+    Wizards bars every two-card combo below Bracket 4. The pieces are the `all`
     names plus the cheapest present name of each `any` group, plus the commander when the hazard
     sets `commander_is_piece`. Three or more pieces: no floor above 3 (floor 3 keeps a review
-    note). Two pieces: mana to assemble (sum of mana values) up to 6 is early (floor 4), 7-8 is
-    floor 3 with a note to check by hand, 9 or more is floor 3.
+    note). Two pieces: floor 4; the mana to assemble (sum of mana values) only labels it early (up to 6),
+    borderline (7-8) or late.
     Returns (floor, detail dict)."""
     pieces = [normalize(n) for n in hazard.get("all", [])]
     for group in hazard.get("any", []):
@@ -363,8 +369,8 @@ def hazard_assembly_floor(hazard, names_in_deck, cmc_by_name, commander_cmc):
     if mana <= TWO_CARD_EARLY_MANA_VALUE:
         return 4, {"cards": count, "mana": mana, "verdict": "two-card, early"}
     if mana <= TWO_CARD_BORDERLINE_MANA_VALUE:
-        return 3, {"cards": count, "mana": mana, "verdict": "two-card, borderline early: check by hand"}
-    return 3, {"cards": count, "mana": mana, "verdict": "two-card, late"}
+        return 4, {"cards": count, "mana": mana, "verdict": "two-card, borderline early"}
+    return 4, {"cards": count, "mana": mana, "verdict": "two-card, late"}
 
 
 def spellbook_section(spellbook, hazards, commander_entries, resolved, slug, index):
@@ -449,12 +455,12 @@ def spellbook_section(spellbook, hazards, commander_entries, resolved, slug, ind
 
 
 def analyze(commander_entries, main_entries, index, slug=None, spellbook=None, hazards=None,
-            target=3):
+            target=DEFAULT_TARGET):
     """Run the checks. Returns (report dict, list of card facts).
 
     `spellbook` is the result of load_spellbook() and `hazards` of load_hazards(); without them
     the Spellbook and curated-hazard checks are listed under `pending_checks`. `target` is the
-    bracket the deck is built for: the floor must not exceed it (Bracket 4 has no card limits).
+    bracket the deck is built for: the floor must not exceed it (Bracket 5 has no limits).
     """
     reasons, flags, notes = [], [], []
     entries = [("commander", e) for e in commander_entries] + [("main", e) for e in main_entries]
@@ -517,14 +523,20 @@ def analyze(commander_entries, main_entries, index, slug=None, spellbook=None, h
 
     # Game Changers: the commander counts.
     gc_names = sorted({c["name"] for _, _, c in resolved if c.get("game_changer")})
-    gc_floor = 4 if len(gc_names) >= 4 else 3 if gc_names else 1
+    fast_mana = [n for n in gc_names if normalize(n) in PERMANENT_FAST_MANA]
+    if len(gc_names) > MAX_GAME_CHANGERS[4] or len(fast_mana) > MAX_FAST_MANA:
+        gc_floor = 5
+    elif len(gc_names) > MAX_GAME_CHANGERS[3] or fast_mana:
+        gc_floor = 4
+    else:
+        gc_floor = 3 if gc_names else 1
 
     # Extra turns.
     et_names = sorted({c["name"] for _, _, c in resolved if is_extra_turn_card(c)})
-    et_floor = 4 if len(et_names) > EXTRA_TURN_LOW_QUANTITY else 2 if et_names else 1
+    et_floor = 4 if len(et_names) > EXTRA_TURN_LOW_QUANTITY else 1
     if len(et_names) >= 2:
-        notes.append(f"{len(et_names)} extra-turn cards {et_names}: Wizards allows low quantities, not "
-                     f"chained or looped (read here as at most {EXTRA_TURN_LOW_QUANTITY} cards)")
+        notes.append(f"{len(et_names)} extra-turn cards {et_names}: below Bracket 4 Wizards' heuristic is no more "
+                     f"than {EXTRA_TURN_LOW_QUANTITY} per deck")
     mult = [COMMANDER_MULTIPLIERS[normalize(c["name"])] for c in commanders
             if normalize(c["name"]) in COMMANDER_MULTIPLIERS]
     if et_names and mult:
@@ -543,7 +555,7 @@ def analyze(commander_entries, main_entries, index, slug=None, spellbook=None, h
         why = mld_reason(c)
         if why:
             mld[c["name"]] = why
-    mld_floor = 4 if mld else 1
+    mld_floor = 5 if mld else 1  # not allowed below Bracket 5
     if mld:
         flags.append({"flag": "mass_land_denial", "cards": mld, "provenance": "heuristic, over-inclusive"})
 
@@ -579,10 +591,10 @@ def analyze(commander_entries, main_entries, index, slug=None, spellbook=None, h
         "flags": flags,
         "review_notes": notes,
         "checks": {
-            "game_changers": {"count": len(gc_names), "cards": gc_names, "floor": gc_floor,
+            "game_changers": {"count": len(gc_names), "cards": gc_names, "fast_mana": fast_mana, "floor": gc_floor,
                               "provenance": "official (Scryfall game_changer)"},
             "extra_turns": {"count": len(et_names), "cards": et_names, "floor": et_floor,
-                            "provenance": "curated (oracle text); \"low quantities\" read as at most 3 cards"},
+                            "provenance": "curated (oracle text); below Bracket 4 at most one card"},
             "mass_land_denial": {"cards": mld, "floor": mld_floor,
                                  "provenance": "heuristic, over-inclusive"},
         },

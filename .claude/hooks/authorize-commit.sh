@@ -15,7 +15,7 @@
 # launches Fable only on the owner's explicit OK for each run.
 #
 # Third phrase (owner, 2026-11-21): "autorizo opus max" writes `.claude/opus-max-authorization`; `check-agent-model.sh`
-# then lets ONE Agent call run on Opus 5.5 at effort max within 30 minutes and deletes the file when it allows it.
+# then lets ONE Agent call run on Opus 5.6 at effort max within 30 minutes and deletes the file when it allows it.
 
 PATH="/usr/bin:/bin:$PATH"
 export PATH
@@ -46,10 +46,10 @@ if [ -n "$fable" ] && ! printf '%s' "$payload" | grep -qiE '(no[[:space:]]+autor
   fi
 fi
 
-if printf '%s' "$payload" | grep -qiE '(autorizo|authorize)[[:space:]]+opus([[:space:]]+5\.5)?[[:space:]]+(en[[:space:]]+)?max' \
+if printf '%s' "$payload" | grep -qiE '(autorizo|authorize)[[:space:]]+opus([[:space:]]+5\.6)?[[:space:]]+(en[[:space:]]+)?max' \
    && ! printf '%s' "$payload" | grep -qiE '(no[[:space:]]+autorizo|do not authorize|don.t authorize)[[:space:]]+opus'; then
   if date -u +%Y-%m-%dT%H:%M:%SZ > "$OPUS_MAX_TOKEN" 2>/dev/null; then
-    echo "Opus 5.5 max authorization recorded by the owner's message: ONE Agent call on model opus at effort max within 30 minutes."
+    echo "Opus 5.6 max authorization recorded by the owner's message: ONE Agent call on model opus at effort max within 30 minutes."
   fi
 fi
 exit 0

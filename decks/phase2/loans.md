@@ -7,6 +7,10 @@ becomes a row of `decks/phase2/restock.md` and a `borrowed` entry of the deck in
 With no more purchases a loan can no longer be replaced, so no deck borrows a card (`loan_candidates.closed` in
 `decks/phase2.json`; `scripts/build_pools.py` leaves the candidates out of the pools).
 
+**Still closed in iteration 3.5 (owner, 2026-12-25); reopened in iteration 4.** To compare then, from a first reading of the Oracle texts:
+Mjölnir, Storm Hammer and The Spear of Leonidas for Azula; Achilles Davenport and Kassandra with the Spear for Ezio; the second Cover of
+Darkness for Azula (Ezio has the first one).
+
 ## Rules (they hold in every iteration)
 1. A loan card goes to ONE deck only, never to two or more decks.
 2. Two classes, read from the stores of the CURRENT iteration (`decks/phase2.json` `iteration.stores`) when the loans are

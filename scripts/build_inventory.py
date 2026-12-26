@@ -42,7 +42,8 @@ COLLECTION_DIR = ROOT / "data" / "collection"
 
 # owner 2026-10-30: the decks are scanned one at a time, each export is cumulative; "purchase" (2026-11-13) adds the cards
 # bought on 2026-11-09, the last change to the collection (owner, 2026-11-14: frozen, no more purchases)
-STAGES = ("ezio", "azula", "toph", "rest", "purchase")
+# "gift" adds the boosters given to the owner: 14 cards on 2026-12-25 and an Avatar booster on 2026-12-26 (newest export wins)
+STAGES = ("ezio", "azula", "toph", "rest", "purchase", "gift")
 STAGE_FILE_RE = re.compile(r"^ManaBox_Collection_(\d{4}-\d{2}-\d{2})(?:_([a-z]+))?\.csv$")
 
 

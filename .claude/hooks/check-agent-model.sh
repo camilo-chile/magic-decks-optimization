@@ -1,20 +1,22 @@
 #!/bin/sh
-# PreToolUse hook (Agent): the model policy (owner decisions 2026-10-25 and 2026-11-07).
+# PreToolUse hook (Agent): the model policy (owner decisions 2026-10-25, 2026-11-07 and 2026-12-25).
 #
-# Only three model + effort pairs are allowed on an Agent call:
+# Opus and Sonnet are version 5.6, Haiku stays 5.5 until its 5.6 exists (owner, 2026-12-25); Opus and Sonnet 5.5 are
+# blocked by their full names. Only three model + effort pairs are allowed on any Agent call:
 #   opus + high      the hardest, most delicate or "we cannot fail" work
 #   opus + medium    planning, orchestration, general chat, code (medium work)
 #   haiku + xhigh    repetitive and light work
 # plus one special pair for driving the browser (owner, 2026-11-07, on trial): haiku + medium, only for the
 # browser agents listed in BROWSER_AGENTS.
+# plus Sonnet 5.6 at high (owner, 2026-12-25), only for the agents listed in CLASSIFIER_AGENTS (first pass over a card pool).
 # plus Fable 5.2 (owner, 2026-11-14), ONLY with his explicit OK: his message "autorizo fable [effort]" makes the
 # UserPromptSubmit hook write `.claude/fable-authorization` ("<UTC time> <effort>"); fable is allowed at that effort
 # with no expiry (owner, 2026-11-15) and blocked without the file. The hook only records that Fable is enabled: Claude
 # still launches Fable ONLY on the owner's explicit OK for that run, never on a guess (CLAUDE.md model policy).
-# plus Opus 5.5 at effort max (owner, 2026-11-21), ONLY with his message "autorizo opus max": the UserPromptSubmit hook
+# plus Opus 5.6 at effort max (owner, 2026-11-21), ONLY with his message "autorizo opus max": the UserPromptSubmit hook
 # writes `.claude/opus-max-authorization`; one Agent call on opus+max is allowed within 30 minutes and uses it up.
-# Anything else is blocked (exit code 2 sends the message back to Claude): Opus xhigh, max or low, Sonnet,
-# Haiku at another level, Fable, other model versions, a model without its effort, or an effort without a model.
+# Anything else is blocked (exit code 2 sends the message back to Claude): Opus xhigh, max or low, Sonnet for
+# any other agent or level, Haiku at another level, Fable, other model versions, a model without its effort, or an effort without a model.
 #
 # A call that sets neither model nor effort is allowed only when
 #   - it is a `fork` (inherits the session, which settings.json pins to Opus medium), or
@@ -33,7 +35,7 @@ export PATH
 set -f
 
 block() {
-  echo "Blocked by project rule: model policy ($1). Allowed pairs: opus+high, opus+medium, haiku+xhigh (haiku+medium only for the browser agents stock-verifier and browser-runner; fable only at the effort the owner authorized with 'autorizo fable', and only on his explicit OK for the run; opus+max only once per 'autorizo opus max'); set both model and effort on the Agent call." >&2
+  echo "Blocked by project rule: model policy ($1). Allowed pairs: opus+high, opus+medium, haiku+xhigh (haiku+medium only for the browser agents stock-verifier and browser-runner; sonnet+high only for pool-classifier; fable only at the effort the owner authorized with 'autorizo fable', and only on his explicit OK for the run; opus+max only once per 'autorizo opus max'); set both model and effort on the Agent call." >&2
   exit 2
 }
 
@@ -64,7 +66,8 @@ frontmatter() {
 
 family() {
   case "$1" in
-    opus|claude-opus-5-5) echo opus ;;
+    opus|claude-opus-5-6) echo opus ;;
+    sonnet|claude-sonnet-5-6) echo sonnet ;;
     haiku|claude-haiku-5-5) echo haiku ;;
     fable|claude-fable-5-2) echo fable ;;
     *) echo "" ;;
@@ -72,6 +75,7 @@ family() {
 }
 
 BROWSER_AGENTS=" stock-verifier browser-runner "
+CLASSIFIER_AGENTS=" pool-classifier "
 FABLE_TOKEN="${FABLE_TOKEN_FILE:-${CLAUDE_PROJECT_DIR:-.}/.claude/fable-authorization}"
 OPUS_MAX_TOKEN="${OPUS_MAX_TOKEN_FILE:-${CLAUDE_PROJECT_DIR:-.}/.claude/opus-max-authorization}"
 
@@ -87,11 +91,12 @@ fable_authorized() {
   [ "$(awk '{print tolower($2); exit}' "$FABLE_TOKEN")" = "$1" ]
 }
 
-# Whether an effort is allowed for a model family ($3: the subagent type, for the browser pair).
+# Whether an effort is allowed for a model family ($3: the subagent type, for the browser and classifier pairs).
 allowed_pair() {
   case "$1:$2" in
     opus:high|opus:medium|haiku:xhigh) return 0 ;;
     haiku:medium) case "$BROWSER_AGENTS" in *" $3 "*) return 0 ;; esac ;;
+    sonnet:high) case "$CLASSIFIER_AGENTS" in *" $3 "*) return 0 ;; esac ;;
     fable:*) fable_authorized "$2" && return 0 ;;
     opus:max) opus_max_authorized && rm -f "$OPUS_MAX_TOKEN" && return 0 ;;
   esac

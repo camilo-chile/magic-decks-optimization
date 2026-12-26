@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Phase 2: the exact tokens and emblems the four decks make, against the tokens the owner has.
+"""Phase 2: the exact tokens, emblems and helper cards the four decks need, against the ones the owner has.
 
 Run it with the "Run Python File" button (no arguments). For every card of decks/phase2/<slug>.txt (the final lists, buys included)
 (the lists he will play after the purchase) it takes the Scryfall oracle data (data/cache/oracle-cards-*.jsonl.gz, `all_parts`:
-components `token`, and `combo_piece` whose type line is an Emblem) and reads each token's own Scryfall card (name, type line,
+components `token`, and every `combo_piece` that is not a playable card: emblems, dungeons, The Monarch, the cover of a face-down
+creature...; the owner found on 2026-12-26 that the Undercity and The Monarch were missing here) and reads each token's own Scryfall card (name, type line,
 power/toughness, colors, rules text). The tokens he owns are the rows of the newest data/collection/ManaBox_Collection_*.csv
 whose set is a token set (code starting with "T" and the set name ending in "Tokens"); each is read from Scryfall by its ID.
 A token counts as owned only when name, type line, P/T, colors and rules text all match (one face of a double-faced token is
@@ -28,6 +29,13 @@ DECKS = ["fire-lord-azula", "toph-the-first-metalbender", "ezio-auditore-da-fire
 LABEL = {"fire-lord-azula": "Azula", "toph-the-first-metalbender": "Toph", "ezio-auditore-da-firenze": "Ezio",
          "spanish-deck": "Kilo"}
 UA = "mazos-magic-token-check/1.0 (personal, read-only)"
+PLAIN_LAYOUTS = ("token", "double_faced_token", "emblem", "art_series")
+# Rules that need a helper card, in case Scryfall does not link it: rules text -> name of the helper card.
+HELPERS = [(r"\bthe monarch\b", "The Monarch"), (r"\bthe initiative\b", "Undercity"), (r"venture into the dungeon", "Lost Mine of Phandelver"),
+           (r"\bascend\b|city's blessing", "City's Blessing"), (r"daybound|nightbound|it becomes (day|night)", "Day"),
+           (r"the ring tempts you", "The Ring"), (r"start your engines|max speed", "Start Your Engines!"), (r"\{E\}", "Energy Reserve"),
+           (r"\brad counters?\b", "Radiation"), (r"\bforetell\b", "Foretell"), (r"\bplot\b", "Plot"),
+           (r"\bdisguise\b|\bcloaks?\b", "A Mysterious Creature"), (r"\b(mega)?morph\b", "Morph"), (r"\bmanifests?\b", "Manifest")]
 _cache = {}
 
 
@@ -62,18 +70,45 @@ def deck_names(slug):
     return names
 
 
+def oracle_text(card):
+    return "\n".join(f.get("oracle_text") or "" for f in faces(card))
+
+
+def support_names(cards):
+    """{front face name: card} of what is never in a deck: tokens, emblems, dungeons, reminder cards."""
+    cards = list(cards)
+    playable = {c["name"] for c in cards if c.get("layout") not in PLAIN_LAYOUTS and "Dungeon" not in (c.get("type_line") or "")}
+    return {c["name"].split(" // ")[0]: c for c in cards if c.get("layout") != "art_series" and c["name"] not in playable}
+
+
+def linked_parts(card, support):
+    """[(name, Scryfall id)] of every token, emblem and helper card this card needs."""
+    found = {}
+    for part in card.get("all_parts") or []:
+        name = part["name"].split(" // ")[0]
+        if part.get("component") == "token" or (part.get("component") == "combo_piece" and
+                                                ("Emblem" in part.get("type_line", "") or name in support)):
+            found.setdefault((part["name"], part["id"]), None)
+    have = {n.split(" // ")[0] for n, _ in found}
+    for rule, helper in HELPERS:
+        if helper in support and helper not in have and re.search(rule, oracle_text(card), re.I):
+            found[(support[helper]["name"], support[helper]["id"])] = None
+    return list(found)
+
+
 def oracle_index():
     path = sorted((ROOT / "data" / "cache").glob("oracle-cards-*.jsonl.gz"))[-1]
-    index = {}
+    index, every = {}, []
     with gzip.open(path, "rt", encoding="utf-8") as fh:
         for line in fh:
             card = json.loads(line)
-            if card.get("layout") in ("token", "double_faced_token", "emblem", "art_series"):
+            every.append({k: card.get(k) for k in ("name", "id", "layout", "type_line")})
+            if card.get("layout") in PLAIN_LAYOUTS:
                 continue
             index.setdefault(card["name"].lower(), card)
             for face in card.get("card_faces") or []:
                 index.setdefault(face["name"].lower(), card)
-    return index
+    return index, support_names(every)
 
 
 def owned_tokens():
@@ -95,7 +130,7 @@ def main():
     progress = Progress(ROOT / "data" / "model" / "phase2" / "tokens.progress.log")
     started = time.time()
     progress.log("reading the Scryfall oracle cache")
-    index = oracle_index()
+    index, support = oracle_index()
     progress.log("reading the owned tokens (Scryfall, one card per token row)")
     owned, csv_name = owned_tokens()
     needs = {}
@@ -106,13 +141,10 @@ def main():
             if not card:
                 progress.log(f"not in the oracle cache: {name}")
                 continue
-            for part in card.get("all_parts") or []:
-                is_emblem = "Emblem" in part.get("type_line", "")
-                if part.get("component") != "token" and not (part.get("component") == "combo_piece" and is_emblem):
-                    continue
-                token = scryfall(part["id"])
+            for part_name, part_id in linked_parts(card, support):
+                token = scryfall(part_id)
                 specs = [spec(f) for f in faces(token)]
-                key = specs[0] if len(specs) == 1 else next((s for s in specs if s[0] == part["name"].split(" // ")[0]), specs[0])
+                key = specs[0] if len(specs) == 1 else next((s for s in specs if s[0] == part_name.split(" // ")[0]), specs[0])
                 entry = needs.setdefault(key, {"token": key, "made_by": {}, "scryfall": token.get("scryfall_uri", "")})
                 entry["made_by"].setdefault(LABEL[slug], set()).add(name)
     rows = []
@@ -125,7 +157,7 @@ def main():
     rows.sort(key=lambda r: (r["owned"] > 0, r["name"]))
     out_json = ROOT / "data" / "model" / "phase2" / "tokens.json"
     out_json.write_text(json.dumps(rows, ensure_ascii=False, indent=1), encoding="utf-8")
-    md = [f"# Tokens and emblems of the four decks after purchases ({date.today().isoformat()})", "",
+    md = [f"# Tokens, emblems and helper cards of the four decks ({date.today().isoformat()})", "",
           f"Lists: decks/phase2/<slug>.txt (the final lists, buys included). Owned tokens: token-set rows of `{csv_name}`, matched by "
           "name, type line, P/T, colors and rules text (Scryfall).", "",
           "| Token | Type | P/T | Colors | Owned | Made by |", "|---|---|---|---|---|---|"]
@@ -133,7 +165,7 @@ def main():
         made = "; ".join(f"{d}: {', '.join(c)}" for d, c in r["made_by"].items())
         md.append(f"| {r['name']} | {r['type_line']} | {r['pt']} | {r['colors']} | {r['owned'] or '**0**'} | {made} |")
     missing = [r for r in rows if not r["owned"]]
-    md += ["", f"{len(rows)} distinct tokens/emblems, {len(missing)} not owned."]
+    md += ["", f"{len(rows)} distinct tokens, emblems and helper cards, {len(missing)} not owned."]
     out_md = ROOT / "decks" / "reports" / f"tokens-{date.today().strftime('%Y%m%d')}.md"
     out_md.write_text("\n".join(md) + "\n", encoding="utf-8")
     progress.log(f"{len(rows)} tokens, {len(missing)} missing -> {out_md.relative_to(ROOT).as_posix()}")

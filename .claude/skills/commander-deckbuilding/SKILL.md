@@ -1,6 +1,6 @@
 ---
 name: commander-deckbuilding
-description: Expert method to build, upgrade, cut or review a 100-card Commander deck for 3 to 4 player pods, inside the Bracket 3 rules while aiming at Bracket 3 power OR HIGHER (Bracket 4 and 5 cards welcome). Use it to read a commander and derive its profile (one plan, the functions it needs with a count and a reason for each, land count, curve, win routes, interaction mix), to choose and cut cards, to judge a list's consistency, and to write or attack the plan file that scripts/plan_density.py checks.
+description: Expert method to build, upgrade, cut or review a 100-card Commander deck for 3 to 4 player pods, inside the rules of the target bracket (Bracket 4 since 2026-12-25) while aiming at Bracket 4 power OR HIGHER (cEDH cards welcome). Use it to read a commander and derive its profile (one plan, the functions it needs with a count and a reason for each, land count, curve, win routes, interaction mix), to choose and cut cards, to judge a list's consistency, and to write or attack the plan file that scripts/plan_density.py checks.
 ---
 
 # Commander deckbuilding method
@@ -27,17 +27,16 @@ in `.claude/skills/commander-deckbuilding/`: detail lives in `references/`, mach
 5. **Multiplayer changes the math.** Three opponents at 40 life is 120 life (notes/12 C3); one-for-one trades leave you
    behind the players who spent nothing (notes/04 S2); a kill that removes one player per trigger needs three resolutions
    (inference and [owner signal], notes/05 section 3).
-6. **Bracket 3 is a rules check, never a power cap.** Stay inside the bracket's rules (step 12) and nothing else: how
+6. **The target bracket (Bracket 4) is a rules check, never a power cap.** Stay inside the bracket's rules (step 12) and nothing else: how
    strong the deck is, and what bracket or power number a site or a bot labels it with, never limits a choice. A power score (Commander Salt) measures ideal draws; it is
    the second objective: once a list passes the consistency gate and the review, raise its score with swaps that keep both
    passing. Never trade consistency for points.
-7. **Aim at Bracket 3 power OR HIGHER, inside the Bracket 3 rules** (owner, 2026-11-07); the "or higher" is the point. Build like an expert of competitive
+7. **Aim at Bracket 4 power OR HIGHER, inside the Bracket 4 rules** (owner, 2026-12-25); the "or higher" is the point. Build like an expert of competitive
    Commander (cEDH) would if asked for the strongest list that obeys those rules: the Bracket 3 medians and EDHREC averages quoted below
    describe typical casual decks, so use them as floors and sanity checks, never as targets. Where the plan allows, take
-   the competitive option: fill the three Game Changer slots with the best ones the deck can get, run tutors toward the
-   win lines, prefer cheap efficient interaction and protection, keep the curve low, and favour fast mana that is not a
-   Game Changer. Actively consider the cards of Bracket 4 and Bracket 5 (cEDH)
-   lists for every slot: they are welcome whenever the deck still breaks no Bracket 3 rule, and leaving out a stronger legal
+   the competitive option: play the best Game Changers the deck can get (up to six) and the two-card combos whose pieces also work alone, run tutors toward the
+   win lines, prefer cheap efficient interaction and protection, keep the curve low, and favour fast mana. Actively consider the cards of Bracket 4 and Bracket 5 (cEDH)
+   lists for every slot: they are welcome whenever the deck still breaks no rule of its bracket, and leaving out a stronger legal
    card needs a reason.
 
 ## Champion standard (2026-11-08)
@@ -46,7 +45,7 @@ Every build and review also applies `docs/research/commander-deckbuilding/champi
 sourced, with a checklist of what a world-class multiplayer and high-power builder applies) and, for a known commander, its
 primer `docs/research/commander-deckbuilding/commanders/<slug>-primers-20261108.md` (strongest known lines, engines, ratios
 of Bracket 4 and cEDH lists, must-haves with pool status, traps, lines that break Bracket 3). These raise the bar; they never
-relax the Bracket 3 rules (step 12), the consistency gate (a floor), the language rules or the ban on reversible cards. Key
+relax the bracket's rules (step 12; notes that call a line illegal "in Bracket 3" are out of date), the consistency gate (a floor), the language rules or the ban on reversible cards. Key
 steps, in order (addendum section 3):
 1. Read the primer, then **choose the win before the cards**: score each route on cards, mana on the win turn, tutor access,
    pieces useful alone and failure points; no failure point (commander dead, wipe, counter, graveyard exile, artifact or
@@ -410,6 +409,11 @@ Read `references/evaluation-and-cuts.md`.
 
 ## 11. Cut discipline
 
+**The verdict rule (owner, 2026-12-25).** No card of the pool stays out without a written reason that names the card of the list that
+does its job better and says why, judged from the Oracle text with this commander on the battlefield. "No room", "enough already" and
+"lower synergy" are not reasons: compare the card with the weakest card doing that job, and if it wins, it goes in. Every card in the list
+names the best left-out rival it beats. `scripts/check_verdicts.py` checks it.
+
 **Never cut** (without a written reason the owner reviews):
 - a piece that takes a function below its min;
 - the only answer to a permanent type (the only artifact or enchantment removal, the only graveyard hate);
@@ -423,22 +427,23 @@ a second plan's cards.
 **Justify every cut** in the cut log: the function it served, that function's count after the cut against its min, and
 the card that replaces it. "Lower score" or "lower inclusion" alone is never a reason.
 
-## 12. Bracket 3
+## 12. The target bracket: Bracket 4
 
-Source: `docs/research/commander-brackets-rules-snapshot.md` (beta system, snapshot of 2026-02-09, checked 2026-10-31).
+Source: `docs/power-scale.md`, Layer A table ([Wizards, 2026-12-14](https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026), read 2026-12-25). Research notes that quote
+Bracket 3 limits describe older rules.
 
 **What this step is for.** It checks the RULES the bracket sets (the bullets below) so the deck does not break them. It is
-not a power limit: the strongest list that obeys the rules is the goal. A power score, a bracket label or a "this looks like
-Bracket 4 or 5 or competitive" verdict from Commander Salt, a bot or a site is irrelevant, and a higher one is welcome. Never
+not a power limit: the strongest list that obeys the rules is the goal. A power score, a bracket label or a "this looks
+competitive" verdict from Commander Salt, a bot or a site is irrelevant, and a higher one is welcome. Never
 cut a card, hold back a combo or pick a weaker plan because of such a label. Only a broken rule below is a reason.
-- At most **three Game Changers**, lands included. The list changes, so never trust memory or a list stored here: check
+- At most **six Game Changers**, lands included, and at most three of them "permanent fast mana" (list in the source). The list changes, so never trust memory or a list stored here: check
   every card against the LIVE Scryfall search `is:gamechanger` (API `https://api.scryfall.com/cards/search?q=is:gamechanger`)
   or the card field `game_changer` when you build; offline, mark a suspected Game Changer "unverified".
-- **No mass land denial.** Extra turns only in low quantity, never chained or looped.
-- **No intentional early-game two-card infinite combo.** Wizards' test is whether it "tends to happen" in the first six
-  turns; "not reachable in the first six turns" is the project's working convention, and holding the combo back does not
-  make it acceptable (snapshot, line 39). Late-game lines are allowed.
-- Games last at least six turns; wins come in one big turn from earlier resources (notes/05 S1). Global locks and griefer
+- **No mass land denial.**
+- Extra turns and two-card infinite combos are allowed at any speed. A combo still earns its slots under the consistency
+  gate: its pieces do something alone or serve the plan.
+- Expect about five turns of setup before a player can lose: cheap interaction and early development weigh more than the
+  Bracket 3 medians quoted here suggest. Global locks and griefer
   cards are legal but draw the table against you (notes/11 S8). Project checks on top: Layer A and `scripts/check_list.py`.
 
 ## 13. Using numbers from EDHREC, Commander Salt and other tools
@@ -451,7 +456,7 @@ Read `references/tools.md`.
   inclusion" or "high synergy" as the reason for a pick or a cut.
 - **Commander Salt** power is the second objective: measured on every list that passes the gate and the review, then raised by swaps that keep both passing; it never overrides consistency (principle 6).
 - **Scryfall oracle tags** (`otag:`) cross-check your function tags (community-made, imperfect). **Commander Spellbook**
-  finds combos in the list; check each against Bracket 3 and the organic-combo rule.
+  finds combos in the list; check each against the bracket's rules and the organic-combo rule.
 
 ## 14. The plan file for `scripts/plan_density.py`
 
@@ -485,8 +490,7 @@ Answer each in writing before handing the list over.
 6. Both reference boards: which cards win through eight chump blockers, which through two bigger creatures?
 7. Routes: two or more, disjoint, one not combat, each beating three opponents.
 8. Attacking decks: haste, team evasion, protection, defense while tapped, toughness profile.
-9. Bracket 3: Game Changers 3 or fewer (live Scryfall check), no mass land denial, no chained extra turns, no early
-   two-card infinite.
+9. Bracket 4: Game Changers 6 or fewer, 3 or fewer of them permanent fast mana (live Scryfall check), no mass land denial.
 10. Every cut logged with function and replacement; every proven role-player kept or its cut justified; every rules
     point confirmed or flagged "not checked".
 
@@ -513,7 +517,7 @@ A reviewer reads only the list, the plan file and the commander's text, and trie
 3. Looks for undeclared packages: card types or mechanics with one to three cards that serve no declared function.
 4. Plays the two reference boards and one sweeper turn against the list; checks the routes (disjoint closers, axis, how
    each beats three opponents, organic combos only), the card-flow budget and the curve on turns 2 to 5.
-5. Reads the cut log (proven role-players, functions pushed under min, cuts by score), Bracket 3 (live Game Changer
+5. Reads the cut log (proven role-players, functions pushed under min, cuts by score), the bracket (live Game Changer
    search) and the rules points to verify.
 6. Reports findings as: the failure, the evidence (card names and counts), the fix, and whether it is sourced or [J].
 

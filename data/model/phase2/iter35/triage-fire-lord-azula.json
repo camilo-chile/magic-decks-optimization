@@ -1,0 +1,3900 @@
+{
+ "plan_functions": {
+  "spell_density": "Instants, flash cards and other spells that can be cast while she attacks, the critical mass her copy trigger converts.",
+  "spell_payoffs": "Cards that reward casting or copying spells, or add further copies on top of hers.",
+  "window_mana": "Mana she or other cards make, bank, keep between steps or untap so spells can be cast while she attacks.",
+  "flash_enabler": "Lets a sorcery or permanent spell be cast during her attack, so it gets copied.",
+  "cost_reducer": "Makes the deck's instants and sorceries cheaper.",
+  "through_wide_board": "Wins or keeps attacking past many small chump blockers: flight, fear, unblockability, tapping blockers, sweeps or damage that ignores them.",
+  "through_big_creatures": "Gets past two or more creatures bigger than hers: instant removal, neutralizing auras, taps, pump with trample."
+ },
+ "cards": {
+  "Aang's Journey": {
+   "class": "no",
+   "functions": [
+    "ramp",
+    "lifegain"
+   ],
+   "why": "A sorcery that only puts a basic land in hand, so it never fires in her combat window and adds no mana; the copy just finds another basic."
+  },
+  "Abandon Attachments": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "spell_density"
+   ],
+   "why": "Two-mana instant loot that becomes discard two, draw four when copied during her attack."
+  },
+  "Abrade": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "spell_density",
+    "through_big_creatures"
+   ],
+   "why": "Cheap instant that kills a blocker or an artifact, and the copy does it twice."
+  },
+  "Abstergo Entertainment": {
+   "class": "serious",
+   "functions": [
+    "land",
+    "graveyard_hate",
+    "recursion"
+   ],
+   "why": "A land slot that can exile all graveyards and buy back an artifact or legend; colorless mana is its price."
+  },
+  "Adrestia": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "creature_body"
+   ],
+   "why": "Vehicle that needs an Assassin crewing to draw, and this spell deck runs almost no Assassins."
+  },
+  "Adéwalé, Breaker of Chains": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "creature_body"
+   ],
+   "why": "Owner-listed card: a three-drop that digs six for an Assassin, Pirate or Vehicle; the builder must judge it."
+  },
+  "Aether Gale": {
+   "class": "serious",
+   "functions": [
+    "wipe",
+    "spell_density",
+    "through_big_creatures"
+   ],
+   "why": "Owner-listed: with a flash enabler the copy bounces twelve permanents; at sorcery speed it still clears six."
+  },
+  "Agate-Blade Assassin": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "lifegain"
+   ],
+   "why": "Two-mana attacker that drains one per attack; it neither touches spells nor makes mana, and dies to any blocker."
+  },
+  "Airship Engine Room": {
+   "class": "no",
+   "functions": [
+    "land",
+    "draw"
+   ],
+   "why": "Enters tapped every time for a late card draw, behind the blue-red duals that can enter untapped."
+  },
+  "Alexios, Deimos of Kosmos": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A must-attack body that changes controller every upkeep, so it swings for opponents as often as for this deck."
+  },
+  "Amphibian Downpour": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "through_big_creatures",
+    "spell_density"
+   ],
+   "why": "Flash aura with storm: cast while she attacks it is copied and storm-copied, shrinking several blockers to 1/1."
+  },
+  "Apple of Eden, Isu Relic": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "other"
+   ],
+   "why": "Sorcery-speed activation that costs four life and borrows one opponent's hand; never copied and far too slow."
+  },
+  "Arcane Signet": {
+   "class": "serious",
+   "functions": [
+    "ramp"
+   ],
+   "why": "Untapped two-mana source of any of her colors that puts Azula out a turn early."
+  },
+  "Archmage Emeritus": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "spell_payoffs"
+   ],
+   "why": "Draws on every cast and every copy, so each spell in her combat window draws two cards."
+  },
+  "Arno Dorian": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Assassin anthem and deathtouch body; the deck has no Assassin army for it to pump."
+  },
+  "Artful Takedown": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "spell_density",
+    "through_big_creatures"
+   ],
+   "why": "Instant with tap and -2/-4 modes; copied, it shrinks two blockers to death or taps one and kills another."
+  },
+  "Assassin Den": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "evasion"
+   ],
+   "why": "A wall that grants evasion only at sorcery speed for four mana, one creature at a time."
+  },
+  "Assassin Gauntlet": {
+   "class": "no",
+   "functions": [
+    "through_wide_board",
+    "draw"
+   ],
+   "why": "Taps only one opponent's board once, and usually before combat as a sorcery-speed artifact."
+  },
+  "Assassin Initiate": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "One-mana body that pays mana to get one keyword; it supports no spell, mana or draw function."
+  },
+  "Astral Cornucopia": {
+   "class": "no",
+   "functions": [
+    "ramp"
+   ],
+   "why": "Triple-X rock: at any affordable size it is a worse Signet, and it competes with her combat turn."
+  },
+  "Astral Wingspan": {
+   "class": "no",
+   "functions": [
+    "evasion",
+    "draw"
+   ],
+   "why": "Five-mana aura for flying and one card, weak against the removal this commander draws."
+  },
+  "Auditore Ambush": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "tutor"
+   ],
+   "why": "Sorcery bounce of one creature; its search mode names a card this deck does not contain."
+  },
+  "Aven Heartstabber": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "draw"
+   ],
+   "why": "Small flyer that only grows with a stocked graveyard and replaces itself on death; not part of the plan."
+  },
+  "Azula Always Lies": {
+   "class": "no",
+   "functions": [
+    "combat_trick",
+    "spell_density"
+   ],
+   "why": "A -1/-1 and a single counter for two mana kills only X/1s, too small even when copied."
+  },
+  "Azula, On the Hunt": {
+   "class": "serious",
+   "functions": [
+    "window_mana",
+    "draw",
+    "creature_body"
+   ],
+   "why": "Attacking beside Azula it adds two more red combat mana and a Clue every turn."
+  },
+  "Banefire": {
+   "class": "serious",
+   "functions": [
+    "win_line",
+    "spell_density",
+    "removal"
+   ],
+   "why": "Uncounterable X burn that a copy doubles; needs a flash enabler to be cast in combat."
+  },
+  "Barrels of Blasting Jelly": {
+   "class": "no",
+   "functions": [
+    "ramp",
+    "removal"
+   ],
+   "why": "Filters one mana a turn without adding mana, and its kill costs five and a sacrifice."
+  },
+  "Barrier of Bones": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A small defender with one surveil; it neither ramps, draws nor interacts."
+  },
+  "Basim Ibn Ishaq": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "creature_body"
+   ],
+   "why": "Draws at most once a turn off historic spells only, which an instant-based list barely casts."
+  },
+  "Become Anonymous": {
+   "class": "no",
+   "functions": [
+    "protection"
+   ],
+   "why": "Four mana to turn your own creature into a tapped face-down 2/2 that pays again to flip back."
+  },
+  "Beetle-Headed Merchants": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "creature_body"
+   ],
+   "why": "Five-drop that must attack and feed it other permanents to draw a single card."
+  },
+  "Bender's Waterskin": {
+   "class": "serious",
+   "functions": [
+    "ramp"
+   ],
+   "why": "Three-mana rock that untaps in every opponent's untap step, so it funds held instants four times a round."
+  },
+  "Benevolent River Spirit": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Needs waterbend five on top of two blue mana for a small flyer with scry two."
+  },
+  "Big Score": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "window_mana",
+    "spell_density"
+   ],
+   "why": "Instant: the copy draws two more and makes two more Treasures without a second discard."
+  },
+  "Bitter Triumph": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "spell_density"
+   ],
+   "why": "Two-mana instant that kills any creature or planeswalker; the copy takes a second one."
+  },
+  "Black Market Connections": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "ramp"
+   ],
+   "why": "Every main phase it gives a card and a Treasure for life; one of the best engines for refilling the hand."
+  },
+  "Blasphemous Act": {
+   "class": "serious",
+   "functions": [
+    "wipe"
+   ],
+   "why": "Board wipe that often costs one red mana; it also kills Azula unless she is pumped."
+  },
+  "Blazing Crescendo": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "combat_trick",
+    "spell_density"
+   ],
+   "why": "Two-mana instant: copied, it gives two exiled cards to play and pumps Azula out of blocks."
+  },
+  "Boar-q-pine": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A body that only grows its own counters from casting; copies do not even trigger it."
+  },
+  "Boiling Rock Rioter": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "graveyard_hate"
+   ],
+   "why": "Firebending one and exile effects that depend on tapping Allies, which this deck does not field."
+  },
+  "Boneyard Desecrator": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Menace body that eats creatures for counters; the deck has no fodder to give it."
+  },
+  "Boompile": {
+   "class": "no",
+   "functions": [
+    "wipe"
+   ],
+   "why": "A coin flip that half the time destroys your own rocks and engines too, and otherwise does nothing."
+  },
+  "Brainstone": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "A three-mana one-shot Brainstorm from an activated ability, which Azula cannot copy."
+  },
+  "Brainstorm": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "spell_density"
+   ],
+   "why": "One-mana instant; the copy draws three more before putting cards back."
+  },
+  "Brotherhood Ambushers": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A vanilla five-drop whose only text is a discount after an Assassin or commander connects."
+  },
+  "Brotherhood Headquarters": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "Colorless land whose colored mana only casts Assassin or freerunning spells the deck does not run."
+  },
+  "Brotherhood Patriarch": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "lifegain"
+   ],
+   "why": "Four-drop that drains two only when it dies, with no sacrifice plan to trigger it."
+  },
+  "Brotherhood Spy": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "evasion"
+   ],
+   "why": "Gets through only while you control a legendary Assassin, which the deck cannot count on."
+  },
+  "Brute Suit": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A vigilant vehicle that needs crew and offers nothing to spells or to Azula's survival."
+  },
+  "Bucolic Ranch": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "Colorless land whose color mana and search only serve Mounts, and there are none here."
+  },
+  "Bumi Bash": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Sorcery that damages a creature by land count or breaks a land; instant removal does this better."
+  },
+  "Buried Ruin": {
+   "class": "no",
+   "functions": [
+    "land",
+    "recursion"
+   ],
+   "why": "Colorless land that rebuys an artifact for two mana and a land drop; too narrow for three colors."
+  },
+  "Burnished Hart": {
+   "class": "no",
+   "functions": [
+    "ramp"
+   ],
+   "why": "Six mana over two turns for two tapped basics, far too slow for this curve."
+  },
+  "Buzzard-Wasp Colony": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "draw"
+   ],
+   "why": "Four-mana flyer that draws once by sacrificing something; the deck has no sacrifice theme."
+  },
+  "Cabaretti Courtyard": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "Sacrifices itself for a tapped basic and only Mountain is in her colors, so it fixes almost nothing."
+  },
+  "Callous Inspector": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A one-drop whose death gives a Clue; it does nothing for the spell plan."
+  },
+  "Canyon Crawler": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "land"
+   ],
+   "why": "Six-drop whose real use is swampcycling; a land or cheap draw does that job better."
+  },
+  "Canyon Slough": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Black-red dual with both basic types that cycles when flooded; it enters tapped."
+  },
+  "Capital Guard": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A creature with no abilities at all."
+  },
+  "Cascade Bluffs": {
+   "class": "serious",
+   "functions": [
+    "land",
+    "window_mana"
+   ],
+   "why": "Filter land that turns one firebending red into two blue or mixed mana mid-combat."
+  },
+  "Cat-Gator": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "creature_body"
+   ],
+   "why": "Seven mana to deal Swamp-count damage; three colors never field enough Swamps."
+  },
+  "Cathartic Reunion": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "spell_density"
+   ],
+   "why": "Owner-listed: two-mana discard two draw three; the copy draws three more without discarding, with a flash enabler."
+  },
+  "Chain Reaction": {
+   "class": "no",
+   "functions": [
+    "wipe"
+   ],
+   "why": "X equals the creature count, so any board of four or more creatures takes Azula with it."
+  },
+  "Champion's Helm": {
+   "class": "serious",
+   "functions": [
+    "protection"
+   ],
+   "why": "Gives the legendary commander hexproof and +2/+2 for one equip, so blockers and removal both get worse."
+  },
+  "Chaos Warp": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "spell_density"
+   ],
+   "why": "Instant answer to any permanent type, copied into two answers during her attack."
+  },
+  "Choked Estuary": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Blue-black land that enters untapped with an Island or Swamp card in hand."
+  },
+  "Chromatic Lantern": {
+   "class": "serious",
+   "functions": [
+    "ramp"
+   ],
+   "why": "Owner-listed: a three-mana rock that also makes every land tap for any of her colors."
+  },
+  "Chromatic Star": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "ramp"
+   ],
+   "why": "A one-mana filter that replaces itself; it adds no mana and no real card advantage."
+  },
+  "Chrome Host Seedshark": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Incubates only off cast spells, not copies, and each token then costs two mana to wake up."
+  },
+  "Cleaving Reaper": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Five-mana flyer whose recursion needs Angels or Berserkers this deck does not run."
+  },
+  "Cloud Key": {
+   "class": "no",
+   "functions": [
+    "cost_reducer"
+   ],
+   "why": "Three mana to discount one card type by one, behind two-mana reducers that cover both types."
+  },
+  "Coastal Piracy": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "Four mana before any card, and a deck with few creatures rarely connects with more than one."
+  },
+  "Cobbled Wings": {
+   "class": "no",
+   "functions": [
+    "evasion"
+   ],
+   "why": "Three mana in all to give flight, behind the one-mana glider that does the same."
+  },
+  "Combustion Man": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "creature_body"
+   ],
+   "why": "The permanent's controller can take the damage instead, so a five-drop gives only a soft answer."
+  },
+  "Comet Storm": {
+   "class": "serious",
+   "functions": [
+    "win_line",
+    "spell_density",
+    "removal"
+   ],
+   "why": "Instant X damage to many targets; her copy doubles it, a clean table-wide closer."
+  },
+  "Coming In Hot": {
+   "class": "no",
+   "functions": [
+    "combat_trick",
+    "spell_density"
+   ],
+   "why": "First strike and one power for a turn; it neither draws nor answers anything when copied."
+  },
+  "Command Bridge": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "Enters tapped and dies unless you tap another permanent, a shaky way to fix colors."
+  },
+  "Command Tower": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Untapped land of any of her three colors."
+  },
+  "Command the Storm": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Five mana to deal five to one creature, far above the instant removal the pool offers."
+  },
+  "Commander's Sphere": {
+   "class": "serious",
+   "functions": [
+    "ramp",
+    "draw"
+   ],
+   "why": "Owner-listed: any-color rock that trades itself for a card when mana is no longer needed."
+  },
+  "Consider": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "spell_density"
+   ],
+   "why": "One-mana instant cantrip that nets a card when copied."
+  },
+  "Consuming Aetherborn": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "lifegain"
+   ],
+   "why": "Four-mana lifelink body with a one-off counter; no spell, mana or draw text."
+  },
+  "Contentious Plan": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "other"
+   ],
+   "why": "Sorcery proliferate with a cantrip, and the deck has no counters worth multiplying."
+  },
+  "Coretapper": {
+   "class": "no",
+   "functions": [
+    "other"
+   ],
+   "why": "Charge-counter support for artifacts that this deck does not build around."
+  },
+  "Corrupt": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "win_line"
+   ],
+   "why": "Six mana at sorcery speed for Swamp-count damage that three colors cannot supply."
+  },
+  "Corrupt Court Official": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A two-drop that strips one card from one opponent."
+  },
+  "Cover of Darkness": {
+   "class": "serious",
+   "functions": [
+    "through_wide_board",
+    "evasion"
+   ],
+   "why": "Owner-listed: naming Human gives Azula fear, so most chump blockers cannot touch her."
+  },
+  "Cramped Vents // Access Maze": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "other"
+   ],
+   "why": "Six mana-class doors for a single kill or once-a-turn life payment; too slow to matter."
+  },
+  "Crescent Island Temple": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A Shrine that makes one prowess token when it is your only Shrine."
+  },
+  "Cruel Administrator": {
+   "class": "no",
+   "functions": [
+    "window_mana",
+    "creature_body"
+   ],
+   "why": "Five mana and it must attack itself before the first firebending token exists to help."
+  },
+  "Cryogen Relic": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "Cantrip artifact with a four-mana stun rider; neither card advantage nor real removal."
+  },
+  "Crystal Skull, Isu Spyglass": {
+   "class": "no",
+   "functions": [
+    "other",
+    "draw"
+   ],
+   "why": "Lets you play only historic cards from the top, which an instant-based list rarely has."
+  },
+  "Crystalline Crawler": {
+   "class": "serious",
+   "functions": [
+    "window_mana",
+    "ramp"
+   ],
+   "why": "Stores counters each turn and cashes them for any-color mana mid-combat, whenever needed."
+  },
+  "Cunning Maneuver": {
+   "class": "no",
+   "functions": [
+    "combat_trick",
+    "draw"
+   ],
+   "why": "A pump whose card is a Clue costing two more mana, behind the pump that exiles a card."
+  },
+  "Cursed Recording": {
+   "class": "serious",
+   "functions": [
+    "spell_payoffs"
+   ],
+   "why": "Taps to copy the next instant or sorcery even outside combat, stacking with her own copy."
+  },
+  "Cyberdrive Awakener": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Six-mana artifact army enabler for a deck that holds only a few rocks."
+  },
+  "Dai Li Indoctrination": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "other"
+   ],
+   "why": "Sorcery that takes one card or earthbends a land; a copy of either adds little here."
+  },
+  "Darkblade Agent": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "creature_body"
+   ],
+   "why": "Needs a surveil every turn before it draws; the list has too few surveil effects."
+  },
+  "Darksteel Citadel": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "A colorless land in a three-color deck with heavy blue, black and red needs."
+  },
+  "Darksteel Reactor": {
+   "class": "no",
+   "functions": [
+    "win_line"
+   ],
+   "why": "Needs twenty upkeeps of charge counters to win, far beyond a normal game."
+  },
+  "Darkwater Catacombs": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Filter land that turns colorless or firebending mana into blue-black."
+  },
+  "Day of Black Sun": {
+   "class": "serious",
+   "functions": [
+    "wipe"
+   ],
+   "why": "With X three or less it clears small creatures and leaves Azula, who costs four."
+  },
+  "Dazzling Lights": {
+   "class": "no",
+   "functions": [
+    "combat_trick"
+   ],
+   "why": "Only shrinks one attacker's power with a surveil; it does not remove a threat."
+  },
+  "Deadeye Navigator": {
+   "class": "serious",
+   "functions": [
+    "other",
+    "protection"
+   ],
+   "why": "Owner-listed: a soulbond blink engine that can re-enter Azula to dodge removal."
+  },
+  "Deadly Derision": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "window_mana"
+   ],
+   "why": "Instant kill for four that leaves a Treasure; copied it takes two threats and two Treasures."
+  },
+  "Deadly Precision": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Sorcery removal that demands a sacrifice or four extra mana."
+  },
+  "Deadly Visit": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Five-mana sorcery for one creature, never copied without a flash source."
+  },
+  "Decree of Pain": {
+   "class": "serious",
+   "functions": [
+    "wipe",
+    "draw"
+   ],
+   "why": "Cycling is an instant-speed -2/-2 sweep that Azula survives; hard cast it wipes and draws."
+  },
+  "Deepglow Skate": {
+   "class": "no",
+   "functions": [
+    "other"
+   ],
+   "why": "Five mana to double counters the deck barely uses."
+  },
+  "Deflecting Swat": {
+   "class": "serious",
+   "functions": [
+    "protection",
+    "spell_density"
+   ],
+   "why": "Free with Azula out: redirects the removal aimed at her, or steals a counterspell's target."
+  },
+  "Deny Entry": {
+   "class": "no",
+   "functions": [
+    "counterspell"
+   ],
+   "why": "Three mana to counter only creature spells, narrower and costlier than the two-mana counters."
+  },
+  "Depthshaker Titan": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Seven mana to animate artifacts that are sacrificed at end of turn."
+  },
+  "Desert's Due": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Gives -2/-2 and more only with Deserts, which the deck does not play."
+  },
+  "Deserter's Disciple": {
+   "class": "no",
+   "functions": [
+    "evasion"
+   ],
+   "why": "Grants unblockability only to creatures of power two or less, never to Azula."
+  },
+  "Desmond Miles": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Menace Assassin that grows with other Assassins, none of which the plan needs."
+  },
+  "Desperate Plea": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Sorcery that needs a creature sacrificed, and the deck has no spare bodies."
+  },
+  "Diabolic Tutor": {
+   "class": "serious",
+   "functions": [
+    "tutor"
+   ],
+   "why": "Four-mana sorcery tutor for any card; a fallback way to find the flash enabler or finisher."
+  },
+  "Dimir Informant": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Three-mana body with surveil two and nothing else."
+  },
+  "Dimir Locket": {
+   "class": "no",
+   "functions": [
+    "ramp",
+    "draw"
+   ],
+   "why": "Three-mana two-color rock, a step behind Signets, Talismans and any-color rocks."
+  },
+  "Dimir Signet": {
+   "class": "serious",
+   "functions": [
+    "ramp"
+   ],
+   "why": "Two-mana rock that fixes blue and black and accelerates Azula a turn."
+  },
+  "Dimir Spybug": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A small evasive body that only grows on surveil, with no tie to spells or mana."
+  },
+  "Disinformation Campaign": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "other"
+   ],
+   "why": "Draws one and strips a card from each opponent once; without steady surveil it never returns."
+  },
+  "Dismal Backwater": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "Plain tapped gain-land; duals that can enter untapped do the same work faster."
+  },
+  "Divination": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "spell_density"
+   ],
+   "why": "Sorcery draw two at three mana, far behind the instant draw that can be copied."
+  },
+  "Dragon Moose": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A vanilla hasty body with no spell, mana or draw text."
+  },
+  "Dragonfly Swarm": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A body with no spell or mana text that only grows late, beside better finishers."
+  },
+  "Dragonskull Summit": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Black-red land that usually enters untapped."
+  },
+  "Dreg Recycler": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "win_line"
+   ],
+   "why": "Drains one per tap only by sacrificing fodder the deck does not produce."
+  },
+  "Drill Too Deep": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Only destroys artifacts in this list, which flexible answers already cover."
+  },
+  "Drowned Catacomb": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Blue-black land that usually enters untapped."
+  },
+  "Dualcaster Mage": {
+   "class": "serious",
+   "functions": [
+    "spell_payoffs",
+    "win_line"
+   ],
+   "why": "Flash copier that doubles a key spell, is itself copied, and powers the Snap loop."
+  },
+  "Eagle Vision": {
+   "class": "serious",
+   "functions": [
+    "draw"
+   ],
+   "why": "Owner-listed: draw three for two once Azula connects, cast in the second main phase."
+  },
+  "Electro, Assaulting Battery": {
+   "class": "serious",
+   "functions": [
+    "window_mana",
+    "spell_payoffs",
+    "win_line"
+   ],
+   "why": "Keeps all red mana past combat and makes red on each instant or sorcery."
+  },
+  "Electrodominance": {
+   "class": "serious",
+   "functions": [
+    "win_line",
+    "flash_enabler",
+    "removal"
+   ],
+   "why": "Instant X damage that also casts a free spell, so a sorcery enters combat and gets copied."
+  },
+  "Elephant-Rat": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A vanilla menace two-drop."
+  },
+  "Elsewhere Flask": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "Cantrip artifact whose sacrifice only changes land types, which three colors rarely need."
+  },
+  "Ember Island Production": {
+   "class": "serious",
+   "functions": [
+    "spell_payoffs",
+    "win_line"
+   ],
+   "why": "Copying Azula makes a non-legendary second one, so each later spell is copied twice."
+  },
+  "Embodiment of Fury": {
+   "class": "serious",
+   "functions": [
+    "creature_body",
+    "other"
+   ],
+   "why": "Owner-listed: landfall animation and trample for land creatures; thin here, the builder must judge it."
+  },
+  "Empowered Autogenerator": {
+   "class": "no",
+   "functions": [
+    "ramp"
+   ],
+   "why": "A four-mana rock that enters tapped and starts at one mana, too slow to matter."
+  },
+  "Emry, Lurker of the Loch": {
+   "class": "no",
+   "functions": [
+    "recursion",
+    "creature_body"
+   ],
+   "why": "Recasts artifacts from the graveyard, and this deck carries only a few rocks."
+  },
+  "Enduring Tenacity": {
+   "class": "no",
+   "functions": [
+    "lifegain"
+   ],
+   "why": "Turns lifegain into loss, but the deck gains almost no life."
+  },
+  "Energybending": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "spell_density"
+   ],
+   "why": "Two mana to replace itself; the fixing rarely matters and other instants net more cards."
+  },
+  "Enter the Enigma": {
+   "class": "no",
+   "functions": [
+    "evasion",
+    "draw"
+   ],
+   "why": "A sorcery, so no copy without flash; one creature is unblockable for one turn only."
+  },
+  "Enthusiastic Mechanaut": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "cost_reducer"
+   ],
+   "why": "Discounts artifact spells only, not the instants this deck casts."
+  },
+  "Entomb": {
+   "class": "serious",
+   "functions": [
+    "tutor"
+   ],
+   "why": "Instant that bins any card for flashback or recursion; the copy bins a second one."
+  },
+  "Epic Downfall": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Sorcery exile limited to mana value three or more."
+  },
+  "Escape Detection": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "draw",
+    "spell_density"
+   ],
+   "why": "Instant bounce with a card; copied it removes two blockers and draws two."
+  },
+  "Etched Oracle": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "Its draw needs four counters, so four different colors of mana, which this mana base rarely gives."
+  },
+  "Etherium Sculptor": {
+   "class": "no",
+   "functions": [
+    "cost_reducer"
+   ],
+   "why": "Discounts artifact spells only, not instants or sorceries."
+  },
+  "Etrata, Deadly Fugitive": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Cloaks only when Assassins connect, and the deck has no Assassin package."
+  },
+  "Etrata, the Silencer": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "removal"
+   ],
+   "why": "An unblockable slow exile that shuffles herself back after one hit, far from the plan."
+  },
+  "Everflowing Chalice": {
+   "class": "no",
+   "functions": [
+    "ramp"
+   ],
+   "why": "To give two mana it costs four, worse than any two-mana rock here."
+  },
+  "Evie Frye": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "evasion"
+   ],
+   "why": "Owner-listed: cheap repeatable looting that can also make Azula unblockable after a creature discard."
+  },
+  "Evolving Wilds": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Fetches any basic of her colors at the cost of one tapped turn."
+  },
+  "Exotic Orchard": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Usually untapped access to all three colors in a multiplayer game."
+  },
+  "Expedite": {
+   "class": "serious",
+   "functions": [
+    "spell_density",
+    "haste",
+    "draw"
+   ],
+   "why": "One-red instant cantrip; hasty after a recast, or two cards when copied in combat."
+  },
+  "Experimental Augury": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "spell_density"
+   ],
+   "why": "Two mana to swap itself for one of three cards; the proliferate does nothing here."
+  },
+  "Explosive Shot": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Sorcery damage to one creature, where instant burn does the same and gets copied."
+  },
+  "Ezio, Blade of Vengeance": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "draw"
+   ],
+   "why": "Draws only off Assassins that connect, and there is no Assassin plan."
+  },
+  "Faceless Haven": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "Needs snow mana that the collection's lands do not supply."
+  },
+  "Fact or Fiction": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "spell_density"
+   ],
+   "why": "Instant card advantage; the copy digs a second five cards."
+  },
+  "Failed Fording": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "spell_density"
+   ],
+   "why": "Two-mana instant bounce of any nonland permanent, doubled during her attack."
+  },
+  "Faithless Looting": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "Sorcery looting that nets no cards unless flashed back, and rarely copied."
+  },
+  "Fatal Fissure": {
+   "class": "no",
+   "functions": [
+    "other"
+   ],
+   "why": "Kills nothing by itself; it only pays off if the creature dies some other way."
+  },
+  "Fatal Push": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "spell_density"
+   ],
+   "why": "One-mana instant that kills cheap commanders and blockers."
+  },
+  "Fear of Failed Tests": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "creature_body"
+   ],
+   "why": "Five-mana creature that draws only if it connects, too slow and fragile."
+  },
+  "Feed the Swarm": {
+   "class": "serious",
+   "functions": [
+    "removal"
+   ],
+   "why": "One of the few ways these colors destroy an enchantment, though at sorcery speed."
+  },
+  "Fellwar Stone": {
+   "class": "serious",
+   "functions": [
+    "ramp"
+   ],
+   "why": "Two-mana rock that usually fixes what the pod's lands produce."
+  },
+  "Fire Nation Ambushers": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A vanilla flash body; copying it gives two small creatures with no abilities."
+  },
+  "Fire Nation Archers": {
+   "class": "no",
+   "functions": [
+    "win_line",
+    "creature_body"
+   ],
+   "why": "Five mana per activation for two damage each, a slow sink compared with X spells."
+  },
+  "Fire Nation Attacks": {
+   "class": "serious",
+   "functions": [
+    "window_mana",
+    "creature_body",
+    "spell_density"
+   ],
+   "why": "Instant army of firebending soldiers, four when copied, each feeding red combat mana."
+  },
+  "Fire Nation Cadets": {
+   "class": "no",
+   "functions": [
+    "window_mana"
+   ],
+   "why": "Firebends only with a Lesson already in the graveyard and dies to any blocker."
+  },
+  "Fire Nation Engineer": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Puts one counter a turn on another creature; irrelevant to spells and mana."
+  },
+  "Fire Nation Palace": {
+   "class": "serious",
+   "functions": [
+    "land",
+    "window_mana"
+   ],
+   "why": "Red land that can give Azula firebending four for a turn, a big combat mana boost."
+  },
+  "Fire Nation Raider": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "draw"
+   ],
+   "why": "Four-drop that leaves one Clue."
+  },
+  "Fire Nation Sentinels": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A pump payoff that needs opposing creatures to die, for a deck with few bodies."
+  },
+  "Fire Nation Soldier": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A vanilla haste body that touches neither spells nor mana."
+  },
+  "Fire Nation Warship": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A vehicle with reach that needs two power to crew."
+  },
+  "Fire Nation's Conquest": {
+   "class": "no",
+   "functions": [
+    "other"
+   ],
+   "why": "A one-power anthem for a deck with few creatures."
+  },
+  "Fire Navy Trebuchet": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Temporary flying Construct each attack; chip damage that does not advance the spell plan."
+  },
+  "Fire Sages": {
+   "class": "no",
+   "functions": [
+    "window_mana",
+    "creature_body"
+   ],
+   "why": "One red per attack from a small body that rarely survives combat."
+  },
+  "Firebender Ascension": {
+   "class": "serious",
+   "functions": [
+    "window_mana",
+    "engine"
+   ],
+   "why": "Copies attack triggers once charged, doubling firebending's red mana."
+  },
+  "Firebending Lesson": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "spell_density"
+   ],
+   "why": "One-mana instant burn that becomes five damage late, and is doubled."
+  },
+  "First-Time Flyer": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "evasion"
+   ],
+   "why": "A small flyer with no spell or mana role."
+  },
+  "Fists of Flame": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "combat_trick",
+    "spell_density"
+   ],
+   "why": "Instant cantrip with trample and a big pump after copying; also a finisher on Azula."
+  },
+  "Flexible Waterbender": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A vigilant body that pays three to change size."
+  },
+  "Flying Dolphin-Fish": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A vanilla flyer that does nothing for the spell plan."
+  },
+  "Flywheel Racer": {
+   "class": "no",
+   "functions": [
+    "ramp"
+   ],
+   "why": "A rock that only works while crewed by another creature."
+  },
+  "Foggy Swamp Hunters": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Gets menace and lifelink only after two draws, and does nothing else."
+  },
+  "Foggy Swamp Spirit Keeper": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Spirit tokens that cannot block normal creatures are weak bodies for a four-toughness plan."
+  },
+  "Foreboding Ruins": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Black-red land untapped with a Swamp or Mountain to reveal."
+  },
+  "Forecasting Fortune Teller": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "draw"
+   ],
+   "why": "A body with one Clue, a slow cantrip that is never copied."
+  },
+  "Foundry Inspector": {
+   "class": "no",
+   "functions": [
+    "cost_reducer"
+   ],
+   "why": "Discounts artifact spells only."
+  },
+  "Frantic Search": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "window_mana",
+    "spell_density"
+   ],
+   "why": "Instant that untaps three lands; copied during her attack it untaps six and loots twice."
+  },
+  "Frostboil Snarl": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Blue-red land untapped with an Island or Mountain to reveal."
+  },
+  "Frostcliff Siege": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "haste",
+    "evasion"
+   ],
+   "why": "Owner-listed: Temur gives haste and trample to the team, Jeskai draws on combat damage."
+  },
+  "Furnace Host Charger": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "land"
+   ],
+   "why": "Six-drop whose practical use is fetching a Mountain."
+  },
+  "Furnace Reins": {
+   "class": "no",
+   "functions": [
+    "other"
+   ],
+   "why": "Sorcery threaten that rarely happens during an attack and only borrows one creature."
+  },
+  "Gavel of the Righteous": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Voltron equipment that needs turns to charge, not part of a spell plan."
+  },
+  "Get Out": {
+   "class": "serious",
+   "functions": [
+    "counterspell",
+    "protection",
+    "spell_density"
+   ],
+   "why": "Counters creatures or enchantments, or bounces your own to dodge a wipe."
+  },
+  "Geyser Leaper": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "draw"
+   ],
+   "why": "Five-mana flyer with a costly loot ability."
+  },
+  "Giant Koi": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "land"
+   ],
+   "why": "Six-drop whose practical use is islandcycling."
+  },
+  "Gift of Compleation": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A slow incubator body that needs mana to wake up and only surveils on Phyrexian deaths."
+  },
+  "Gilacorn": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A one-mana deathtouch body with no spell, mana or draw role."
+  },
+  "Gisa's Bidding": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Sorcery for two plain zombies, never copied without flash."
+  },
+  "Glamdring, Foe-hammer // Gleam of Death": {
+   "class": "serious",
+   "functions": [
+    "cost_reducer",
+    "draw"
+   ],
+   "why": "Equipped on Azula it cuts four or more generic mana from every instant, and its adventure refills spells."
+  },
+  "Glassworks // Shattered Yard": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "win_line"
+   ],
+   "why": "Sorcery-speed room with one removal shot and a slow ping of one per opponent."
+  },
+  "Glimpse the Cosmos": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "Sorcery that nets no extra card without a Giant."
+  },
+  "Go for the Throat": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "spell_density"
+   ],
+   "why": "Two-mana instant kill, doubled when copied."
+  },
+  "Goblin Bombardment": {
+   "class": "no",
+   "functions": [
+    "win_line"
+   ],
+   "why": "A sacrifice outlet for a deck that makes very few spare creatures to feed it."
+  },
+  "Goblin Electromancer": {
+   "class": "serious",
+   "functions": [
+    "cost_reducer"
+   ],
+   "why": "Two-mana reducer for every instant and sorcery, cheapening the whole combat turn."
+  },
+  "Godo, Bandit Warlord": {
+   "class": "serious",
+   "functions": [
+    "tutor",
+    "win_line"
+   ],
+   "why": "Fetches Helm of the Host and attacks again each turn, a combat finisher."
+  },
+  "Golem Foundry": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Charges only off artifact spells, which this deck casts rarely."
+  },
+  "Gran-Gran": {
+   "class": "no",
+   "functions": [
+    "cost_reducer",
+    "draw"
+   ],
+   "why": "Discount waits for three Lessons in the graveyard, too many for this list."
+  },
+  "Gravblade Heavy": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A vanilla body that needs an artifact to gain deathtouch."
+  },
+  "Great Furnace": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "An artifact land that makes only red, no better than a Mountain here."
+  },
+  "Halo-Charged Skaab": {
+   "class": "no",
+   "functions": [
+    "recursion",
+    "creature_body"
+   ],
+   "why": "Five-mana body that returns a spell to the top of the library, slow card flow."
+  },
+  "Hama, the Bloodbender": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "creature_body"
+   ],
+   "why": "Five mana to borrow one opposing spell, payable again by waterbending."
+  },
+  "Hangarback Walker": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A counters body for decks with sacrifice or proliferate."
+  },
+  "Haunted Cloak": {
+   "class": "serious",
+   "functions": [
+    "haste",
+    "protection",
+    "evasion"
+   ],
+   "why": "One equip gives Azula haste, trample and vigilance, so she attacks at once and still blocks."
+  },
+  "Headsplitter": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A menace token with a tiny equipment bonus."
+  },
+  "Heartless Act": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "spell_density"
+   ],
+   "why": "Two-mana instant that kills most commanders, doubled when copied."
+  },
+  "Helm of the Host": {
+   "class": "serious",
+   "functions": [
+    "win_line",
+    "spell_payoffs"
+   ],
+   "why": "Makes hasty non-legendary Azula copies each combat, so spells are copied again and again."
+  },
+  "Hemlock Vial": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "A cantrip artifact that costs life, with a deathtouch rider that needs equipment."
+  },
+  "Hero's Downfall": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "spell_density"
+   ],
+   "why": "Instant answer to creatures and planeswalkers, doubled when copied."
+  },
+  "Hidden Blade": {
+   "class": "no",
+   "functions": [
+    "combat_trick"
+   ],
+   "why": "Flash equipment giving first strike and one power, a weak combat buff."
+  },
+  "Hidden Footblade": {
+   "class": "no",
+   "functions": [
+    "haste"
+   ],
+   "why": "A one-turn first strike with haste and one power, behind the Boots whose haste comes with hexproof."
+  },
+  "Hired Blade": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A vanilla flash body; copying it only adds a second blank creature."
+  },
+  "Hog-Monkey": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Grants menace only to creatures with counters, which this deck lacks."
+  },
+  "Honest Work": {
+   "class": "serious",
+   "functions": [
+    "removal"
+   ],
+   "why": "One-mana aura that strips an opposing commander of abilities and shrinks it."
+  },
+  "Hookblade Veteran": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A one-drop flyer on your turn that does not touch the plan."
+  },
+  "Horizon Stone": {
+   "class": "serious",
+   "functions": [
+    "window_mana"
+   ],
+   "why": "Keeps firebending and ritual mana as colorless instead of losing it."
+  },
+  "House Guildmage": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A small utility body whose tap effects cost mana and are slow."
+  },
+  "How to Start a Riot": {
+   "class": "no",
+   "functions": [
+    "combat_trick"
+   ],
+   "why": "Menace and a power pump that also boosts every creature of the chosen player."
+  },
+  "Hullcarver": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A one-mana deathtouch robot with nothing else."
+  },
+  "Huskburster Swarm": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Needs a graveyard full of creatures that a spell deck never has."
+  },
+  "Ice Tunnel": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "A tapped snow dual with no extra use, behind every other blue-black land."
+  },
+  "Ichor Wellspring": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "Artifact that draws one card on entry and one on death, without a sacrifice plan."
+  },
+  "Iguana Parrot": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A small flying vigilant body; prowess ignores Azula's copies."
+  },
+  "Imp's Mischief": {
+   "class": "serious",
+   "functions": [
+    "protection",
+    "spell_density"
+   ],
+   "why": "Two-mana instant redirect for removal or a counterspell aimed at your spells."
+  },
+  "Imprisoned in the Moon": {
+   "class": "serious",
+   "functions": [
+    "removal"
+   ],
+   "why": "Owner-listed: turns a commander or threat into a colorless land permanently."
+  },
+  "Infernal Grasp": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "spell_density"
+   ],
+   "why": "Two-mana instant kills any creature; the copy takes a second one."
+  },
+  "Inga Rune-Eyes": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "draw"
+   ],
+   "why": "Four-drop scry body whose draw needs three deaths the same turn."
+  },
+  "Insight Engine": {
+   "class": "serious",
+   "functions": [
+    "draw"
+   ],
+   "why": "Instant-speed activated draw that grows, a sink for firebending or idle mana."
+  },
+  "Intruder Alarm": {
+   "class": "no",
+   "functions": [
+    "other"
+   ],
+   "why": "Lockdown-style untap rules that help opponents' creatures as much as yours."
+  },
+  "Inundate": {
+   "class": "serious",
+   "functions": [
+    "wipe",
+    "through_big_creatures"
+   ],
+   "why": "Bounces every nonblue creature, and blue Azula stays on the board."
+  },
+  "Invasion Submersible": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "creature_body"
+   ],
+   "why": "Three-mana vehicle with one bounce; it needs flash to be copied and waterbend to fight."
+  },
+  "Iroh, Firebending Instructor": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A +1/+1 attack anthem for a deck with few attackers."
+  },
+  "It'll Quench Ya!": {
+   "class": "serious",
+   "functions": [
+    "counterspell",
+    "spell_density"
+   ],
+   "why": "Two-mana soft counter that protects Azula early and in combat."
+  },
+  "Izzet Signet": {
+   "class": "serious",
+   "functions": [
+    "ramp"
+   ],
+   "why": "Two-mana rock fixing blue and red."
+  },
+  "Jacob Frye": {
+   "class": "serious",
+   "functions": [
+    "recursion",
+    "other"
+   ],
+   "why": "Owner-listed: Assassin partner that recasts freerunning spells on Assassin combat damage."
+  },
+  "Jasmine Dragon Tea Shop": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "Colored mana only for Ally spells, none of which the deck leans on."
+  },
+  "Jet's Brainwashing": {
+   "class": "no",
+   "functions": [
+    "other",
+    "draw"
+   ],
+   "why": "Sorcery threaten with a Clue, never copied without flash."
+  },
+  "Jhoira, Weatherlight Captain": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "Draws only off historic spells, few in an instant-heavy list."
+  },
+  "Joo Dee, One of Many": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Sorcery-speed token copying that needs sacrifices."
+  },
+  "Joyful Stormsculptor": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "win_line"
+   ],
+   "why": "Its ping triggers only off convoke spells, which the pool barely offers."
+  },
+  "June, Bounty Hunter": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "creature_body"
+   ],
+   "why": "Unblockable only after two draws and draws by eating other creatures."
+  },
+  "Kappa Cannoneer": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Artifact-count payoff for a deck with a handful of rocks."
+  },
+  "Karn's Bastion": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "Colorless land that proliferates counters the deck does not use."
+  },
+  "Karn's Sylex": {
+   "class": "serious",
+   "functions": [
+    "wipe"
+   ],
+   "why": "Colorless sweep of cheap permanents, including enchantments, that can spare Azula at X three."
+  },
+  "Karsus Depthguard": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A defender that needs its power pumped to five before it can attack."
+  },
+  "Katara, Bending Prodigy": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "creature_body"
+   ],
+   "why": "Draws only for waterbend six, far too costly."
+  },
+  "Kavaron Harrier": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A small robot token each attack for two mana, gone at end of combat."
+  },
+  "Kitesail": {
+   "class": "no",
+   "functions": [
+    "evasion"
+   ],
+   "why": "Flying equipment costing two to equip, a worse version of the cheaper flight equipments here."
+  },
+  "Knowledge Seeker": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Grows on a second draw, a counter body with no spell payoff."
+  },
+  "Koh, the Face Stealer": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "creature_body"
+   ],
+   "why": "Six mana at sorcery speed to exile one creature and borrow abilities."
+  },
+  "Kolaghan's Command": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "recursion",
+    "spell_density"
+   ],
+   "why": "Instant with two modes, both doubled by the copy: burn, artifact kill, discard or regrowth."
+  },
+  "Koma's Faithful": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "lifegain"
+   ],
+   "why": "A small lifelinker that mills everyone when it dies."
+  },
+  "Komodo Rhino": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A vanilla trampler with no tie to spells or combat mana."
+  },
+  "Kyoshi Battle Fan": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A tiny token with a one-power equipment."
+  },
+  "Labyrinth Adversary": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "through_wide_board"
+   ],
+   "why": "Stops only one blocker per attack, useless against a wide board, on a four-mana body."
+  },
+  "Lava Coil": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Sorcery-speed removal for one creature, behind the instant burn and kill spells."
+  },
+  "Leonardo da Vinci": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "draw"
+   ],
+   "why": "Artifact-discard engine for Thopters, a plan this deck does not have."
+  },
+  "Lightning Axe": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "spell_density"
+   ],
+   "why": "One-mana instant for five damage; the copy kills another creature without a second discard."
+  },
+  "Lightning Strike": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "spell_density"
+   ],
+   "why": "Instant burn to any target, doubled for two creatures or six face damage."
+  },
+  "Lilah, Undefeated Slickshot": {
+   "class": "no",
+   "functions": [
+    "engine",
+    "creature_body"
+   ],
+   "why": "Plots only multicolored spells for sorcery timing, when the copy wants instant timing."
+  },
+  "Lion Vulture": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "creature_body"
+   ],
+   "why": "Owner-listed: a flyer that draws at end step after any opponent loses life."
+  },
+  "Liquimetal Coating": {
+   "class": "no",
+   "functions": [
+    "other"
+   ],
+   "why": "Turns a permanent into an artifact, a trick that needs a follow-up the deck rarely has."
+  },
+  "Lithoform Engine": {
+   "class": "serious",
+   "functions": [
+    "spell_payoffs",
+    "window_mana"
+   ],
+   "why": "Copies Azula's own copy trigger or firebending trigger, or any instant, for a few mana."
+  },
+  "Lo and Li, Twin Tutors": {
+   "class": "no",
+   "functions": [
+    "tutor",
+    "creature_body"
+   ],
+   "why": "Five mana at sorcery speed to fetch only a Lesson or Noble, a narrow and slow tutor."
+  },
+  "Lonely Sandbar": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "A tapped blue-only land in a three-color deck with better duals."
+  },
+  "Long-Range Sensor": {
+   "class": "no",
+   "functions": [
+    "other"
+   ],
+   "why": "Slow discover engine that works only at sorcery speed after several attacks."
+  },
+  "Lost Days": {
+   "class": "serious",
+   "functions": [
+    "removal"
+   ],
+   "why": "Instant tuck of a creature or enchantment without destroying it, copied onto a second target."
+  },
+  "Lost in the Spirit World": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Sorcery bounce of one creature with a near-useless Spirit token."
+  },
+  "Loyal Fire Sage": {
+   "class": "no",
+   "functions": [
+    "window_mana",
+    "creature_body"
+   ],
+   "why": "One firebending red and a five-mana token ability, too little for a fragile body."
+  },
+  "Loyal Inventor": {
+   "class": "serious",
+   "functions": [
+    "tutor",
+    "creature_body"
+   ],
+   "why": "Owner-listed: a vigilant three-drop that tutors an artifact such as Horizon Stone or a mana rock."
+  },
+  "Lux Artillery": {
+   "class": "no",
+   "functions": [
+    "win_line"
+   ],
+   "why": "Ten-damage alternate win that needs thirty counters on board."
+  },
+  "Lux Cannon": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Destroys one permanent every few turns after a long charge."
+  },
+  "Lydia Frye": {
+   "class": "serious",
+   "functions": [
+    "creature_body",
+    "draw"
+   ],
+   "why": "Owner-listed: cheap Assassin that slips past big blockers and surveils when tapped."
+  },
+  "Mai, Jaded Edge": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A small prowess attacker whose copies never trigger prowess."
+  },
+  "Malcolm, the Eyes": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "creature_body"
+   ],
+   "why": "Cheap hasty flyer that investigates on the second spell each turn, any turn."
+  },
+  "Mana Leak": {
+   "class": "serious",
+   "functions": [
+    "counterspell",
+    "spell_density"
+   ],
+   "why": "Owner-listed: a two-mana soft counter that protects Azula and the combo turn."
+  },
+  "Mask of Griselbrand": {
+   "class": "serious",
+   "functions": [
+    "evasion",
+    "draw",
+    "protection"
+   ],
+   "why": "Flying and lifelink on Azula, and a big draw if she dies."
+  },
+  "Master Pakku": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Mills by Lesson count, which this deck cannot turn into a win."
+  },
+  "Mechan Assembler": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Makes robots off artifacts, and the deck has few artifacts to enter."
+  },
+  "Mechanical Glider": {
+   "class": "serious",
+   "functions": [
+    "evasion",
+    "through_wide_board"
+   ],
+   "why": "One mana gives a creature flying on arrival, lifting Azula over ground blockers."
+  },
+  "Mephitic Vapors": {
+   "class": "serious",
+   "functions": [
+    "wipe",
+    "through_wide_board"
+   ],
+   "why": "A three-mana -1/-1 sweep that kills a chump wall while Azula survives."
+  },
+  "Merchant of Many Hats": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A two-drop that keeps returning itself, with nothing to sacrifice it to."
+  },
+  "Merciless Harlequin": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "creature_body"
+   ],
+   "why": "Owner-listed: a card on entry, cheap after Azula connects."
+  },
+  "Messenger Hawk": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "draw"
+   ],
+   "why": "A small flyer with one Clue, a cantrip body."
+  },
+  "Meteor Sword": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "creature_body"
+   ],
+   "why": "Seven mana to destroy one permanent and buff a creature."
+  },
+  "Mind Stone": {
+   "class": "serious",
+   "functions": [
+    "ramp",
+    "draw"
+   ],
+   "why": "Two-mana rock that cashes in for a card late."
+  },
+  "Mindless Automaton": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "creature_body"
+   ],
+   "why": "Slow counter-to-card conversion with discards, outclassed by instant draw."
+  },
+  "Mindslaver": {
+   "class": "no",
+   "functions": [
+    "other"
+   ],
+   "why": "Ten total mana for one stolen turn."
+  },
+  "Mirrodin Avenged": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "draw"
+   ],
+   "why": "Needs the target damaged first, so it often sits dead in hand."
+  },
+  "Mishra's Bauble": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "A delayed cantrip artifact that does not count as a spell to copy."
+  },
+  "Misthios's Fury": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Three damage only to a creature for two mana; the burn that also hits players is better."
+  },
+  "Mongoose Lizard": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "land"
+   ],
+   "why": "Six-drop whose useful mode is mountaincycling."
+  },
+  "Moraug, Fury of Akoum": {
+   "class": "no",
+   "functions": [
+    "other",
+    "haste"
+   ],
+   "why": "Six mana, then a land drop, for one extra combat: too slow to build around."
+  },
+  "Most Valuable Slayer": {
+   "class": "no",
+   "functions": [
+    "combat_trick",
+    "creature_body"
+   ],
+   "why": "A four-drop that grants one first strike per attack."
+  },
+  "Moxite Refinery": {
+   "class": "no",
+   "functions": [
+    "other"
+   ],
+   "why": "Moves counters at sorcery speed, and the deck has none worth moving."
+  },
+  "Murder": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Plain kill for three mana, strictly behind the two-mana instants that do the same here."
+  },
+  "Murderous Cut": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "spell_density"
+   ],
+   "why": "Delve makes it a cheap instant kill in a spell-filled graveyard, and it copies."
+  },
+  "Murky Sewer": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "A blue-black land that stays tapped until a player is low on life."
+  },
+  "Mutinous Massacre": {
+   "class": "no",
+   "functions": [
+    "wipe",
+    "win_line"
+   ],
+   "why": "Seven-mana sorcery that is never copied without flash, too expensive here."
+  },
+  "Mycosynth Wellspring": {
+   "class": "no",
+   "functions": [
+    "land",
+    "draw"
+   ],
+   "why": "Fetches a basic to hand twice; it neither accelerates nor draws real cards."
+  },
+  "Mystical Teachings": {
+   "class": "serious",
+   "functions": [
+    "tutor",
+    "spell_density"
+   ],
+   "why": "Owner-listed: instant tutor for any instant or flash card, copied for two and flashed back."
+  },
+  "Narset's Reversal": {
+   "class": "serious",
+   "functions": [
+    "spell_payoffs",
+    "protection",
+    "win_line"
+   ],
+   "why": "Copies a spell and returns it, stacking with Azula and enabling loops."
+  },
+  "Narset, Parter of Veils": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "other"
+   ],
+   "why": "Game Changer: stops opponents drawing extra cards and digs for spells twice."
+  },
+  "Nebelgast Herald": {
+   "class": "serious",
+   "functions": [
+    "through_wide_board",
+    "evasion"
+   ],
+   "why": "Flash flyer taps a blocker on entry, and its token copy taps another."
+  },
+  "Negate": {
+   "class": "serious",
+   "functions": [
+    "counterspell",
+    "spell_density"
+   ],
+   "why": "Two-mana hard counter against noncreature spells, protecting Azula from wipes."
+  },
+  "Nekrataal": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "creature_body"
+   ],
+   "why": "Four-mana creature removal at sorcery speed with color and artifact limits."
+  },
+  "Neonate's Rush": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "draw"
+   ],
+   "why": "Three mana for one damage and a card, too weak for what it costs."
+  },
+  "Nightmares and Daydreams": {
+   "class": "no",
+   "functions": [
+    "other"
+   ],
+   "why": "A slow mill saga that does nothing toward winning."
+  },
+  "Nightscape Familiar": {
+   "class": "serious",
+   "functions": [
+    "cost_reducer"
+   ],
+   "why": "Two-mana reducer on blue and red spells, cutting most of the combat turn."
+  },
+  "Nightshade Assassin": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "creature_body"
+   ],
+   "why": "Four-drop whose -X/-X needs other black cards in hand, unreliable in a three-color list."
+  },
+  "Nocturnal Hunger": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Instant kill that costs three and gives a Food or two life, a step behind the two-mana kills."
+  },
+  "North Pole Patrol": {
+   "class": "no",
+   "functions": [
+    "other",
+    "creature_body"
+   ],
+   "why": "Untaps or taps one permanent per tap, slow and fragile support."
+  },
+  "Northern Air Temple": {
+   "class": "no",
+   "functions": [
+    "win_line"
+   ],
+   "why": "A Shrine drain worth one life with no other Shrines."
+  },
+  "Notion Rain": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "Sorcery draw two with self-damage, rarely copied."
+  },
+  "Nutrient Block": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "lifegain"
+   ],
+   "why": "A food that draws one card when it leaves; no role here."
+  },
+  "Octopus Form": {
+   "class": "serious",
+   "functions": [
+    "protection",
+    "spell_density"
+   ],
+   "why": "Owner-listed: one-mana hexproof and untap that lets Azula survive removal and block again."
+  },
+  "Opt": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "spell_density"
+   ],
+   "why": "One-mana instant cantrip that nets a card when copied."
+  },
+  "Oreplate Pangolin": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Grows off artifacts entering, which happens too rarely."
+  },
+  "Origin of the Hidden Ones": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "creature_body"
+   ],
+   "why": "Sorcery-speed saga for one burn shot and Assassin tokens."
+  },
+  "Orvar, the All-Form": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Copies your permanents only when spells target them; legend rule blocks copying Azula."
+  },
+  "Otter-Penguin": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Small creature that grows only on a second draw."
+  },
+  "Ovalchase Dragster": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A vanilla hasty vehicle that needs crew from another creature."
+  },
+  "Overpowering Attack": {
+   "class": "serious",
+   "functions": [
+    "win_line",
+    "other"
+   ],
+   "why": "Owner-listed: extra combat that untaps attackers, giving a second spell-copy window."
+  },
+  "Overwhelming Remorse": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Exile that costs five unless the graveyard holds creatures, rare here."
+  },
+  "Ozai's Cruelty": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "other"
+   ],
+   "why": "Sorcery for two damage and a discard, never copied without flash."
+  },
+  "Ozai, the Phoenix King": {
+   "class": "serious",
+   "functions": [
+    "window_mana",
+    "creature_body",
+    "win_line"
+   ],
+   "why": "Firebending four with haste that keeps all unspent mana as red."
+  },
+  "Path of Ancestry": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Any color of the commander, entering tapped, with an occasional scry."
+  },
+  "Pentad Prism": {
+   "class": "no",
+   "functions": [
+    "ramp"
+   ],
+   "why": "A one-shot store of two mana on an artifact, weaker than a permanent rock."
+  },
+  "Petty Larceny": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "other"
+   ],
+   "why": "Sorcery that borrows two random cards, rarely copied."
+  },
+  "Phantom Blade": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Five mana at sorcery speed for one kill and a small buff."
+  },
+  "Phyrexian Metamorph": {
+   "class": "no",
+   "functions": [
+    "other"
+   ],
+   "why": "Azula stays legendary when copied, and the deck has few other permanents worth a four-mana copy."
+  },
+  "Pirate Peddlers": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Deathtouch body that grows on sacrifices the deck does not make."
+  },
+  "Planetarium of Wan Shi Tong": {
+   "class": "no",
+   "functions": [
+    "other",
+    "draw"
+   ],
+   "why": "Six mana before it casts one free card a turn."
+  },
+  "Poison-Blade Mentor": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Supports only other Assassins, which the plan lacks."
+  },
+  "Ponder": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "spell_density"
+   ],
+   "why": "Cheap sorcery selection that sets up the next land or enabler, though not copied."
+  },
+  "Pristine Talisman": {
+   "class": "no",
+   "functions": [
+    "ramp",
+    "lifegain"
+   ],
+   "why": "Three mana for one colorless and a point of life."
+  },
+  "Professor Zei, Anthropologist": {
+   "class": "no",
+   "functions": [
+    "recursion",
+    "draw"
+   ],
+   "why": "A slow tap loot and a one-time rebuy that only works on your own turn, on a fragile body."
+  },
+  "Propaganda": {
+   "class": "serious",
+   "functions": [
+    "tax_defense"
+   ],
+   "why": "Owner-listed: taxes attacks so Azula can attack while the table aims elsewhere."
+  },
+  "Psychic Drain": {
+   "class": "no",
+   "functions": [
+    "win_line",
+    "lifegain"
+   ],
+   "why": "A sorcery mill-and-gain that does not win without huge mana and no pressure."
+  },
+  "Pull from Tomorrow": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "spell_density"
+   ],
+   "why": "Instant X draw: firebending mana fuels it and the copy draws X again."
+  },
+  "Purple Pentapus": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A recursive one-drop that needs a tapped creature to return."
+  },
+  "Quick-Draw Katana": {
+   "class": "no",
+   "functions": [
+    "combat_trick"
+   ],
+   "why": "Small equipment pump and first strike on your turn."
+  },
+  "Rags // Riches": {
+   "class": "serious",
+   "functions": [
+    "wipe",
+    "spell_density"
+   ],
+   "why": "A -2/-2 sweep Azula survives, and later steals one creature from each opponent."
+  },
+  "Rakdos Signet": {
+   "class": "serious",
+   "functions": [
+    "ramp"
+   ],
+   "why": "Two-mana rock fixing black and red."
+  },
+  "Rakdos, the Muscle": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "draw"
+   ],
+   "why": "Five-drop that needs sacrifices to do anything."
+  },
+  "Ramses, Assassin Lord": {
+   "class": "no",
+   "functions": [
+    "win_line"
+   ],
+   "why": "Alternate win that requires Assassin attackers the deck does not have."
+  },
+  "Ran and Shaw": {
+   "class": "serious",
+   "functions": [
+    "window_mana",
+    "through_wide_board"
+   ],
+   "why": "A flying firebender that adds two more red combat mana."
+  },
+  "Ravenloft Adventurer": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Takes the initiative, but its drain needs a finished dungeon."
+  },
+  "Reckless Fireweaver": {
+   "class": "no",
+   "functions": [
+    "win_line"
+   ],
+   "why": "Pings only on artifacts entering, which the deck does too rarely."
+  },
+  "Reckless Handling": {
+   "class": "serious",
+   "functions": [
+    "tutor"
+   ],
+   "why": "Two-mana search for Helm of the Host or Horizon Stone, with a random discard risk."
+  },
+  "Redirect": {
+   "class": "serious",
+   "functions": [
+    "protection",
+    "spell_density"
+   ],
+   "why": "Instant that redirects a removal spell or counter for two blue."
+  },
+  "Redirect Lightning": {
+   "class": "serious",
+   "functions": [
+    "protection",
+    "spell_density"
+   ],
+   "why": "One-red instant redirect of spells or abilities aimed at Azula."
+  },
+  "Relic of Legends": {
+   "class": "no",
+   "functions": [
+    "ramp"
+   ],
+   "why": "Three-mana rock whose legend bonus is rarely free, since Azula is attacking when mana matters."
+  },
+  "Restart Sequence": {
+   "class": "no",
+   "functions": [
+    "recursion"
+   ],
+   "why": "Sorcery reanimation of one creature, a plan this deck lacks."
+  },
+  "Return the Favor": {
+   "class": "serious",
+   "functions": [
+    "spell_payoffs",
+    "protection",
+    "spell_density"
+   ],
+   "why": "Owner-listed: copies a spell or trigger or redirects, scaling with her copy."
+  },
+  "Ripples of Potential": {
+   "class": "no",
+   "functions": [
+    "protection"
+   ],
+   "why": "Phases out only permanents with counters, and Azula has none."
+  },
+  "Rise from the Tides": {
+   "class": "no",
+   "functions": [
+    "win_line"
+   ],
+   "why": "Six-mana sorcery making tapped zombies, slow to kill and never copied without flash."
+  },
+  "Rise of the Dread Marn": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Tokens only for creatures that died this turn, rare here."
+  },
+  "Ritual of Soot": {
+   "class": "serious",
+   "functions": [
+    "wipe"
+   ],
+   "why": "Sweeps creatures of mana value three or less and spares Azula."
+  },
+  "Rogue's Passage": {
+   "class": "serious",
+   "functions": [
+    "land",
+    "evasion",
+    "through_wide_board"
+   ],
+   "why": "Land that makes Azula unblockable, using combat mana."
+  },
+  "Roku's Mastery": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "spell_density"
+   ],
+   "why": "Instant X burn on a creature, a sink for surplus mana, doubled when copied."
+  },
+  "Rooftop Assassin": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "creature_body"
+   ],
+   "why": "Kills only a creature already damaged this turn."
+  },
+  "Rooftop Bypass": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Needs nontoken creatures connecting to make small menace tokens."
+  },
+  "Roshan, Hidden Magister": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Turns creatures into Assassins for payoffs the deck does not play."
+  },
+  "Rough Rhino Cavalry": {
+   "class": "no",
+   "functions": [
+    "window_mana",
+    "creature_body"
+   ],
+   "why": "A five-mana vanilla firebender with no evasion, expensive mana for two red."
+  },
+  "Rowdy Snowballers": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "creature_body"
+   ],
+   "why": "Stuns one creature on entry, too little for three mana."
+  },
+  "Royal Assassin": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "tax_defense"
+   ],
+   "why": "Owner-listed: repeatable kill on any creature that attacked or became tapped."
+  },
+  "Rumble Arena": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "Colorless land that filters one mana into color at a cost."
+  },
+  "Run Amok": {
+   "class": "serious",
+   "functions": [
+    "combat_trick",
+    "through_big_creatures",
+    "spell_density"
+   ],
+   "why": "Instant +3/+3 and trample, doubled, so Azula crushes big blockers."
+  },
+  "Sabotender": {
+   "class": "no",
+   "functions": [
+    "win_line"
+   ],
+   "why": "Landfall ping of one per land drop, too slow without extra land drops."
+  },
+  "Seat of the Synod": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "Artifact land that makes only blue."
+  },
+  "Secret Tunnel": {
+   "class": "no",
+   "functions": [
+    "land",
+    "evasion"
+   ],
+   "why": "Unblockability needs two creatures sharing a type, unlike Rogue's Passage."
+  },
+  "Serpent of the Pass": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Flash depends on three Lessons in the graveyard, which the deck rarely has."
+  },
+  "Serpent's Pass": {
+   "class": "no",
+   "functions": [
+    "land",
+    "draw"
+   ],
+   "why": "Enters tapped every time for a late sacrifice draw, behind the untapped duals."
+  },
+  "Shadowblood Ridge": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Filter land that turns any mana into black-red without entering tapped."
+  },
+  "Shao Jun": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "win_line"
+   ],
+   "why": "Pings only by tapping two artifacts, which the deck rarely has spare."
+  },
+  "Shivan Reef": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Untapped blue-red land at the cost of a little life."
+  },
+  "Shred Memory": {
+   "class": "serious",
+   "functions": [
+    "graveyard_hate",
+    "tutor"
+   ],
+   "why": "Instant graveyard exile of four cards, copied for eight, or transmute to find a two-drop."
+  },
+  "Siege Zombie": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Needs three untapped creatures to drain one."
+  },
+  "Silumgar Assassin": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "creature_body"
+   ],
+   "why": "Megamorph creature kill limited to power three or less."
+  },
+  "Silverbluff Bridge": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "Always enters tapped, behind the blue-red lands that usually enter untapped."
+  },
+  "Skyblinder Staff": {
+   "class": "no",
+   "functions": [
+    "evasion"
+   ],
+   "why": "Three-mana equip that only dodges flying blockers."
+  },
+  "Slag Strider": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Affinity payoff for artifacts the deck barely runs."
+  },
+  "Smoldering Marsh": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Black-red land with basic types that is often untapped with two basics."
+  },
+  "Snap": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "window_mana",
+    "spell_density"
+   ],
+   "why": "Instant bounce that untaps lands, copied into four untaps and the Dualcaster loop."
+  },
+  "Sokka, Bold Boomeranger": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "draw"
+   ],
+   "why": "One-time loot with counters only off artifact or Lesson spells."
+  },
+  "Sol Ring": {
+   "class": "serious",
+   "functions": [
+    "ramp"
+   ],
+   "why": "The best fast mana, two colorless from turn one."
+  },
+  "Solar Array": {
+   "class": "no",
+   "functions": [
+    "ramp"
+   ],
+   "why": "Three-mana rock whose sunburst bonus needs artifact spells."
+  },
+  "Sold Out": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "draw"
+   ],
+   "why": "Four mana to exile one creature, with a Clue only if it was damaged first."
+  },
+  "Solemn Simulacrum": {
+   "class": "no",
+   "functions": [
+    "ramp",
+    "creature_body"
+   ],
+   "why": "Four mana at sorcery speed for one tapped basic."
+  },
+  "Solstice Revelations": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "spell_density"
+   ],
+   "why": "Instant card advantage with flashback, copied for two cards each time."
+  },
+  "Solve the Equation": {
+   "class": "serious",
+   "functions": [
+    "tutor"
+   ],
+   "why": "Three-mana sorcery tutor for an instant or sorcery, the line finder."
+  },
+  "Soul-Guide Lantern": {
+   "class": "serious",
+   "functions": [
+    "graveyard_hate"
+   ],
+   "why": "One-mana graveyard hate that draws a card when not needed."
+  },
+  "Spartan Veteran": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A one-drop with no role beyond pumping itself."
+  },
+  "Spectral Snatcher": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "land"
+   ],
+   "why": "Six-drop whose use is swampcycling."
+  },
+  "Spell Pierce": {
+   "class": "serious",
+   "functions": [
+    "counterspell",
+    "spell_density"
+   ],
+   "why": "One-mana soft counter, strong early and copied in combat."
+  },
+  "Spire of Industry": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "Colored mana only with an artifact and at life, unreliable in this list."
+  },
+  "Spy Network": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "other"
+   ],
+   "why": "Looks at hands and reorders, without gaining cards."
+  },
+  "Steel Overseer": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Counters on artifact creatures the deck does not field."
+  },
+  "Sterling Hound": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Three-mana body that surveils two once and then only attacks."
+  },
+  "Storm-Kiln Artist": {
+   "class": "serious",
+   "functions": [
+    "window_mana",
+    "spell_payoffs"
+   ],
+   "why": "Every cast and copy makes a Treasure, so each combat spell pays for two more."
+  },
+  "Stormcatch Mentor": {
+   "class": "serious",
+   "functions": [
+    "cost_reducer",
+    "haste"
+   ],
+   "why": "Hasty two-mana reducer for every instant and sorcery."
+  },
+  "Strionic Resonator": {
+   "class": "serious",
+   "functions": [
+    "spell_payoffs",
+    "engine"
+   ],
+   "why": "Copies Azula's copy trigger or firebending, triggering another spell copy."
+  },
+  "Submerged Boneyard": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "A plain tapped blue-black land with no extra use."
+  },
+  "Sulfur Falls": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Blue-red land that usually enters untapped."
+  },
+  "Sulfurous Springs": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Black-red painland that always enters untapped."
+  },
+  "Sunken Hollow": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Blue-black land with basic types, untapped with two basics."
+  },
+  "Sunken Ruins": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Filter land that turns one mana into two blue or black."
+  },
+  "Surge Conductor": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Proliferates off artifacts entering, with nothing to proliferate."
+  },
+  "Survivors' Encampment": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "Colored mana needs a creature to tap, which the deck often lacks."
+  },
+  "Swampsnare Trap": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Three-mana aura that shrinks but leaves many big creatures alive."
+  },
+  "Swan Song": {
+   "class": "serious",
+   "functions": [
+    "counterspell",
+    "protection",
+    "spell_density"
+   ],
+   "why": "One-mana counter that shields Azula from wipes and removal."
+  },
+  "Swarm Culler": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "draw"
+   ],
+   "why": "Flyer that draws only by sacrificing other permanents."
+  },
+  "Swiftfoot Boots": {
+   "class": "serious",
+   "functions": [
+    "protection",
+    "haste"
+   ],
+   "why": "Hexproof and haste on a recast Azula for a one-mana equip."
+  },
+  "Tekuthal, Inquiry Dominus": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A proliferate doubler with nothing to proliferate here."
+  },
+  "Temple of Deceit": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "A tapped dual whose scry is small value next to untapped duals."
+  },
+  "Temple of Epiphany": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "A tapped blue-red dual with a single scry, behind the other blue-red lands."
+  },
+  "Temple of Malice": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "A tapped black-red dual with a single scry, behind the other black-red lands."
+  },
+  "Teo, Spirited Glider": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "creature_body"
+   ],
+   "why": "Four-drop that loots when flyers attack, with only a few flyers around."
+  },
+  "Terminate": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "spell_density"
+   ],
+   "why": "Two-mana instant kills any creature, copied for two."
+  },
+  "Terramorphic Expanse": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Fetches any basic of her colors, entering tapped."
+  },
+  "Tezzeret's Gambit": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "Four-mana sorcery draw two, its proliferate idle."
+  },
+  "The Animus": {
+   "class": "no",
+   "functions": [
+    "other"
+   ],
+   "why": "Becomes a copy of a graveyard legend, a plan the deck lacks."
+  },
+  "The Capitoline Triad": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A ten-mana legend that needs a historic graveyard."
+  },
+  "The Cave of Two Lovers": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "draw"
+   ],
+   "why": "Four-mana saga for tiny tokens and a Mountain to hand."
+  },
+  "The Last Agni Kai": {
+   "class": "serious",
+   "functions": [
+    "window_mana",
+    "removal",
+    "spell_density"
+   ],
+   "why": "Instant fight that keeps red mana between steps, two fights when copied."
+  },
+  "The Mycosynth Gardens": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "Colorless land that copies an artifact, rarely worth a color source."
+  },
+  "The Revelations of Ezio": {
+   "class": "serious",
+   "functions": [
+    "removal"
+   ],
+   "why": "Owner-listed: kills a tapped creature, with Assassin clauses this deck barely uses."
+  },
+  "The Stasis Coffin": {
+   "class": "serious",
+   "functions": [
+    "protection",
+    "tax_defense"
+   ],
+   "why": "Owner-listed: protection from everything for a turn, stopping the crack-back."
+  },
+  "The Terror of Serpent's Pass": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A seven-mana vanilla hexproof body."
+  },
+  "Theater of Horrors": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "Gives at most one playable card a turn and only after an opponent has lost life."
+  },
+  "Thermo-Alchemist": {
+   "class": "serious",
+   "functions": [
+    "win_line",
+    "creature_body"
+   ],
+   "why": "Pings every opponent and untaps with each instant or sorcery, a non-combat closer."
+  },
+  "Thirst for Knowledge": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "spell_density"
+   ],
+   "why": "Instant draw three, the copy drawing another three."
+  },
+  "Thorn of the Black Rose": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "creature_body"
+   ],
+   "why": "Brings the monarch, one extra card every turn."
+  },
+  "Thought Monitor": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "creature_body"
+   ],
+   "why": "Affinity for artifacts that the deck lacks, leaving it a seven-drop."
+  },
+  "Threefold Thunderhulk": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Seven mana for Gnome tokens, too slow."
+  },
+  "Thrill of Possibility": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "spell_density"
+   ],
+   "why": "Two-mana instant draw, the copy drawing two more without discarding."
+  },
+  "Thriving Bluff": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "A tapped two-color land, behind the other red duals."
+  },
+  "Thriving Isle": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "A tapped two-color land, behind the other blue duals."
+  },
+  "Thriving Moor": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "A tapped two-color land, behind the other black duals."
+  },
+  "Thrummingbird": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Proliferates on combat damage with nothing to proliferate."
+  },
+  "Ticket Booth // Tunnel of Hate": {
+   "class": "no",
+   "functions": [
+    "other"
+   ],
+   "why": "Six mana door for double strike, too expensive."
+  },
+  "Tiger-Dillo": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Needs another four-power creature just to attack or block."
+  },
+  "Titan Forge": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Three activations of three mana before one golem."
+  },
+  "Tome of Legends": {
+   "class": "serious",
+   "functions": [
+    "draw"
+   ],
+   "why": "Owner-listed: fills with counters whenever Azula enters or attacks and cashes them for cards."
+  },
+  "Torrential Gearhulk": {
+   "class": "serious",
+   "functions": [
+    "spell_payoffs",
+    "creature_body",
+    "draw"
+   ],
+   "why": "Owner-listed: flash body that recasts an instant free, and both bodies from the copy do it."
+  },
+  "Towering Viewpoint": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "evasion"
+   ],
+   "why": "A defender that grants flying for three mana each time."
+  },
+  "Tranquilize": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Sorcery tap with stun counters, never copied without flash."
+  },
+  "Treetop Freedom Fighters": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Two tiny hasty bodies for three mana."
+  },
+  "Trophy Mage": {
+   "class": "no",
+   "functions": [
+    "tutor",
+    "creature_body"
+   ],
+   "why": "Finds only three-mana artifacts, a narrow tutor on a weak body."
+  },
+  "Trusty Boomerang": {
+   "class": "no",
+   "functions": [
+    "other"
+   ],
+   "why": "One-shot creature tap after sorcery-speed equipping."
+  },
+  "Turn Inside Out": {
+   "class": "no",
+   "functions": [
+    "combat_trick",
+    "protection"
+   ],
+   "why": "A small power pump whose death rider leaves a random face-down body, not Azula."
+  },
+  "Turnabout": {
+   "class": "serious",
+   "functions": [
+    "window_mana",
+    "through_wide_board",
+    "spell_density"
+   ],
+   "why": "Instant that untaps all your lands mid-combat, twice when copied, or taps blockers."
+  },
+  "Turtle-Seals": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A vanilla vigilant four-drop."
+  },
+  "Ty Lee, Artful Acrobat": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "through_wide_board"
+   ],
+   "why": "Stops one blocker per attack for a mana, too little against a wide board."
+  },
+  "Ty Lee, Chi Blocker": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "A legendary three-drop whose lock ends the moment this fragile body dies."
+  },
+  "Ultimate Price": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "spell_density"
+   ],
+   "why": "Two-mana instant kill of monocolored creatures, copied for two."
+  },
+  "Unable to Scream": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "through_big_creatures"
+   ],
+   "why": "One-mana aura that strips a commander or big blocker down to 0/2."
+  },
+  "Underground River": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Untapped blue-black painland."
+  },
+  "Undying Malice": {
+   "class": "serious",
+   "functions": [
+    "protection",
+    "spell_density"
+   ],
+   "why": "One-mana instant that returns Azula if she dies, saving the recast tax."
+  },
+  "Unexplained Disappearance": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Two-mana creature bounce, behind the bounce that also untaps lands or hits any permanent."
+  },
+  "Universal Surveillance": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "Sorcery X draw with triple blue, weaker than the instant X draw."
+  },
+  "Unleash Fury": {
+   "class": "serious",
+   "functions": [
+    "combat_trick",
+    "win_line",
+    "spell_density"
+   ],
+   "why": "Owner-listed: doubles power, and the copy doubles again for commander damage."
+  },
+  "Unstoppable Slasher": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A combat body with no spell, mana or draw function."
+  },
+  "Urza's Cave": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "Colorless land that trades itself for another land at three mana."
+  },
+  "Uthros Research Craft": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "Spacecraft that needs artifact spells and creature station power."
+  },
+  "Valakut Exploration": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "A landfall engine for a deck that makes one land drop a turn, with cards expiring the same turn."
+  },
+  "Venser, Shaper Savant": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "counterspell"
+   ],
+   "why": "Flash bounce of a spell or permanent, doubled by the token copy."
+  },
+  "Vibrant Cityscape": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "why": "Fetches any basic of her colors, entering tapped."
+  },
+  "Vicious Rumors": {
+   "class": "no",
+   "functions": [
+    "other",
+    "win_line"
+   ],
+   "why": "One damage and one discard per opponent at sorcery speed."
+  },
+  "Vindictive Warden": {
+   "class": "no",
+   "functions": [
+    "win_line",
+    "window_mana"
+   ],
+   "why": "Three mana buys only one damage per opponent, on a small body that adds one red."
+  },
+  "Voidforged Titan": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "creature_body"
+   ],
+   "why": "Five-mana body whose draw needs a permanent to leave."
+  },
+  "Volt Charge": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Three mana for three damage with an idle proliferate, a mana more than the other burn."
+  },
+  "War-Trained Slasher": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A menace body whose bonus needs battles."
+  },
+  "Warship Scout": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A vanilla one-drop with no abilities."
+  },
+  "Water Whip": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "draw"
+   ],
+   "why": "Sorcery that needs waterbend five on top of its cost."
+  },
+  "Waterbender Ascension": {
+   "class": "serious",
+   "functions": [
+    "evasion",
+    "draw"
+   ],
+   "why": "Draws after four connections, and can make Azula unblockable."
+  },
+  "Waterbending Lesson": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "spell_density"
+   ],
+   "why": "Owner-listed: draw three at sorcery speed, copied only with a flash source."
+  },
+  "Waterbending Scroll": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "Six mana per card, too slow even with Islands."
+  },
+  "Watery Grasp": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Keeps a creature tapped only after it taps, and removes it only for five more mana."
+  },
+  "Wayfarer's Bauble": {
+   "class": "no",
+   "functions": [
+    "ramp"
+   ],
+   "why": "Three mana across two turns for one tapped basic, behind the two-mana rocks."
+  },
+  "Whisper Agent": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A flash body with a single surveil."
+  },
+  "White Lotus Hideout": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "why": "Colorless unless a Lesson or Shrine, with a paid filter otherwise."
+  },
+  "White Lotus Tile": {
+   "class": "no",
+   "functions": [
+    "ramp"
+   ],
+   "why": "Four-mana rock that needs a creature type shared by many creatures."
+  },
+  "Wicked Slumber": {
+   "class": "no",
+   "functions": [
+    "through_big_creatures",
+    "through_wide_board"
+   ],
+   "why": "Four mana to stun two creatures without removing them, weaker than a sweep or a kill."
+  },
+  "Wolfbat": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Recurs only on a second draw each turn."
+  },
+  "Wrenn's Resolve": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "why": "Sorcery impulse draw that runs out next turn and is never copied without flash."
+  },
+  "Wurmwall Sweeper": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "draw"
+   ],
+   "why": "Station spacecraft that needs creatures to become a flyer."
+  },
+  "Xerex Strobe-Knight": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Flyer that makes tokens only after two casts in a turn."
+  },
+  "Yue, the Moon Spirit": {
+   "class": "serious",
+   "functions": [
+    "flash_enabler",
+    "creature_body"
+   ],
+   "why": "Her ability casts a sorcery free mid-attack, so it gets copied."
+  },
+  "Yuyan Archers": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A reach body with one rummage."
+  },
+  "Zephyr Charge": {
+   "class": "no",
+   "functions": [
+    "evasion"
+   ],
+   "why": "Flying costs blue mana every time and does not use firebending."
+  },
+  "Zhao, Ruthless Admiral": {
+   "class": "no",
+   "functions": [
+    "window_mana",
+    "creature_body"
+   ],
+   "why": "Four mana for a second firebender whose other text is only a small power pump on sacrifices."
+  },
+  "Zhao, the Seething Flame": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "A vanilla menace five-drop."
+  },
+  "Zuko's Exile": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Five mana to exile one permanent, too costly beside Chaos Warp even with its copy."
+  },
+  "Zuko's Offense": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "why": "Sorcery two damage, never copied without flash."
+  },
+  "Zuko, Avatar Hunter": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "why": "Tokens only off red spells cast, on a five-mana body."
+  },
+  "Zuko, Conflicted": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "creature_body"
+   ],
+   "why": "Pays two life per small mode and can give itself away."
+  },
+  "Zuko, Exiled Prince": {
+   "class": "serious",
+   "functions": [
+    "window_mana",
+    "draw",
+    "creature_body"
+   ],
+   "why": "Three red combat mana and an exile-and-play sink whose casts are copied."
+  },
+  "Zuran Orb": {
+   "class": "no",
+   "functions": [
+    "other",
+    "lifegain"
+   ],
+   "why": "Lifegain for sacrificed lands, meaningful only in a landfall plan."
+  }
+ }
+}

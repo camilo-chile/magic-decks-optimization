@@ -50,10 +50,12 @@ history). Power is now measured with Commander Salt
 | D17 | Speed bands | Superseded |
 | D18 | Language is a per-deck setting (es, en, both) | **Kept** |
 | D19 | Power first: only official conditions of the target bracket limit a deck | **Kept** |
-| D20 | Target bracket per deck; all three are 3 | **Kept** |
+| D20 | Target bracket per deck; all three are 3 | Superseded by D25 |
 | D21 | Commander Salt is the yardstick, used by hand in the browser, no email, no scripting (2026-10-13) | **New** |
 | D22 | Model policy (2026-10-25): only Opus 5.5 high, Sonnet 5.5 xhigh and Haiku 5.5 max; Opus high for the critical work (deck-building judgment, adversarial review, final review before paying), Sonnet xhigh for planning, orchestration and chat, Haiku max for repetitive work (stock, prices, Salt reading, cleanup); the model is announced before each different task; enforced by `.claude/hooks/check-agent-model.sh`. Supersedes the Opus xhigh rule of 2026-10-18 | **New** |
-| D23 | Model policy pairs changed (owner, 2026-11-07): Sonnet 5.5 xhigh replaced by Opus 5.5 medium for medium work (main session, planning, code), Haiku 5.5 max replaced by Haiku 5.5 xhigh for simple work; Opus 5.5 high unchanged | **Current**; supersedes the pairs of D22 and the `max` effort of D9 |
+| D23 | Model policy pairs changed (owner, 2026-11-07): Sonnet 5.5 xhigh replaced by Opus 5.5 medium for medium work (main session, planning, code), Haiku 5.5 max replaced by Haiku 5.5 xhigh for simple work; Opus 5.5 high unchanged | Superseded by D24 for the versions; the pairs stand |
+| D24 | Model versions (owner, 2026-12-25): Opus 5.6 and Sonnet 5.6 replace 5.5; Haiku stays 5.5 until its 5.6 exists; Sonnet 5.6 high allowed only for the `pool-classifier` agent | **Current** |
+| D25 | Target bracket (owner, 2026-12-25): every deck moves to Bracket 4 under Wizards' rules of 2026-12-14, because Bracket 3 now bars every two-card combo | **Current** |
 
 ## Open items
 | ID | Question | When |
