@@ -485,6 +485,12 @@ def test_a_variant_the_owner_reviewed_drops_to_floor_3_with_its_reason():
         mod.REVIEWED.update(saved)
 
 
+def test_a_legal_card_wins_a_repeated_name():
+    theme = {"name": "Earth Rumble", "layout": "front_card", "legalities": {"commander": "not_legal"}}
+    real = {"name": "Earth Rumble", "layout": "normal", "legalities": {"commander": "legal"}}
+    assert mod.build_index([theme, real])[mod.normalize("Earth Rumble")] is real
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_") and callable(fn):

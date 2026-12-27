@@ -6,8 +6,8 @@
   "type": "Legendary Artifact — Spacecraft",
   "copies": 1,
   "spanish_copies": 1,
-  "pool_es": 197,
-  "pool_any": 511,
+  "pool_es": 202,
+  "pool_any": 513,
   "held_by": {
    "spanish-deck": 1
   }
@@ -19,10 +19,24 @@
   "type": "Legendary Artifact Creature — Robot Artificer",
   "copies": 1,
   "spanish_copies": 1,
-  "pool_es": 197,
-  "pool_any": 511,
+  "pool_es": 202,
+  "pool_any": 513,
   "held_by": {
    "spanish-deck": 1
+  }
+ },
+ {
+  "name": "Ratonhnhaké꞉ton",
+  "oracle_id": "a37f8381-83a4-4b6b-8176-c90f6a61da74",
+  "color_identity": "BUW",
+  "type": "Legendary Creature — Human Assassin",
+  "copies": 2,
+  "spanish_copies": 1,
+  "pool_es": 200,
+  "pool_any": 513,
+  "held_by": {
+   "ezio-auditore-da-firenze": 1,
+   "free": 1
   }
  },
  {
@@ -32,10 +46,23 @@
   "type": "Legendary Creature — Human Assassin Warrior",
   "copies": 1,
   "spanish_copies": 1,
-  "pool_es": 156,
-  "pool_any": 483,
+  "pool_es": 159,
+  "pool_any": 486,
   "held_by": {
    "free": 1
+  }
+ },
+ {
+  "name": "Sokrates, Athenian Teacher",
+  "oracle_id": "f4a9d567-513b-487e-afed-c6e6513a7862",
+  "color_identity": "UW",
+  "type": "Legendary Creature — Human Advisor",
+  "copies": 2,
+  "spanish_copies": 1,
+  "pool_es": 149,
+  "pool_any": 347,
+  "held_by": {
+   "free": 2
   }
  },
  {
@@ -43,11 +70,12 @@
   "oracle_id": "e30d9e08-cf88-4e2d-95e1-7144d8fea5c7",
   "color_identity": "BU",
   "type": "Legendary Creature — Human Assassin Pirate",
-  "copies": 3,
-  "spanish_copies": 1,
-  "pool_es": 145,
-  "pool_any": 372,
+  "copies": 4,
+  "spanish_copies": 2,
+  "pool_es": 147,
+  "pool_any": 374,
   "held_by": {
+   "ezio-auditore-da-firenze": 1,
    "free": 3
   }
  },
@@ -58,8 +86,8 @@
   "type": "Legendary Creature — Human Assassin",
   "copies": 1,
   "spanish_copies": 1,
-  "pool_es": 145,
-  "pool_any": 372,
+  "pool_es": 147,
+  "pool_any": 374,
   "held_by": {
    "ezio-auditore-da-firenze": 1
   }
@@ -71,8 +99,8 @@
   "type": "Legendary Creature — Human Artificer",
   "copies": 1,
   "spanish_copies": 1,
-  "pool_es": 138,
-  "pool_any": 352,
+  "pool_es": 141,
+  "pool_any": 353,
   "held_by": {
    "spanish-deck": 1
   }
@@ -84,8 +112,8 @@
   "type": "Legendary Creature — Kraken",
   "copies": 2,
   "spanish_copies": 2,
-  "pool_es": 130,
-  "pool_any": 333,
+  "pool_es": 131,
+  "pool_any": 334,
   "held_by": {
    "free": 2
   }
@@ -97,8 +125,8 @@
   "type": "Legendary Artifact Creature — Golem",
   "copies": 1,
   "spanish_copies": 1,
-  "pool_es": 127,
-  "pool_any": 349,
+  "pool_es": 130,
+  "pool_any": 351,
   "held_by": {
    "spanish-deck": 1
   }
@@ -108,10 +136,10 @@
   "oracle_id": "a383ef16-1af8-4b3a-956c-c10a93768617",
   "color_identity": "RW",
   "type": "Legendary Creature — Human Assassin",
-  "copies": 1,
-  "spanish_copies": 1,
-  "pool_es": 127,
-  "pool_any": 349,
+  "copies": 2,
+  "spanish_copies": 2,
+  "pool_es": 130,
+  "pool_any": 351,
   "held_by": {
    "toph-the-first-metalbender": 1,
    "ezio-auditore-da-firenze": 1
@@ -124,8 +152,21 @@
   "type": "Legendary Creature — Human",
   "copies": 5,
   "spanish_copies": 1,
-  "pool_es": 127,
-  "pool_any": 349,
+  "pool_es": 130,
+  "pool_any": 351,
+  "held_by": {
+   "free": 5
+  }
+ },
+ {
+  "name": "Shay Cormac",
+  "oracle_id": "95892392-2ed3-4c1a-bbaa-4083f526769c",
+  "color_identity": "BW",
+  "type": "Legendary Creature — Human Knight Rogue",
+  "copies": 5,
+  "spanish_copies": 1,
+  "pool_es": 126,
+  "pool_any": 336,
   "held_by": {
    "free": 5
   }
@@ -137,7 +178,7 @@
   "type": "Legendary Creature — Merfolk Wizard",
   "copies": 1,
   "spanish_copies": 1,
-  "pool_es": 104,
+  "pool_es": 105,
   "pool_any": 226,
   "held_by": {
    "spanish-deck": 1
@@ -150,7 +191,7 @@
   "type": "Legendary Creature — Human Assassin",
   "copies": 1,
   "spanish_copies": 1,
-  "pool_es": 104,
+  "pool_es": 105,
   "pool_any": 226,
   "held_by": {
    "ezio-auditore-da-firenze": 1
@@ -163,7 +204,7 @@
   "type": "Legendary Creature — Human Warrior Ally",
   "copies": 2,
   "spanish_copies": 1,
-  "pool_es": 104,
+  "pool_es": 105,
   "pool_any": 226,
   "held_by": {
    "free": 2
@@ -176,7 +217,7 @@
   "type": "Legendary Creature — Phyrexian Horror",
   "copies": 1,
   "spanish_copies": 1,
-  "pool_es": 104,
+  "pool_es": 105,
   "pool_any": 226,
   "held_by": {
    "spanish-deck": 1
@@ -189,7 +230,7 @@
   "type": "Legendary Creature — Human Pilot Ally",
   "copies": 3,
   "spanish_copies": 1,
-  "pool_es": 104,
+  "pool_es": 105,
   "pool_any": 226,
   "held_by": {
    "free": 3
@@ -202,8 +243,8 @@
   "type": "Legendary Creature — Human Avatar Ally",
   "copies": 3,
   "spanish_copies": 1,
-  "pool_es": 88,
-  "pool_any": 208,
+  "pool_es": 89,
+  "pool_any": 209,
   "held_by": {
    "free": 3
   }
@@ -215,8 +256,8 @@
   "type": "Legendary Creature — Human Warrior Ally",
   "copies": 3,
   "spanish_copies": 1,
-  "pool_es": 88,
-  "pool_any": 208,
+  "pool_es": 89,
+  "pool_any": 209,
   "held_by": {
    "free": 3
   }
@@ -228,8 +269,8 @@
   "type": "Legendary Creature — Lemur Bat Ally",
   "copies": 1,
   "spanish_copies": 1,
-  "pool_es": 88,
-  "pool_any": 208,
+  "pool_es": 89,
+  "pool_any": 209,
   "held_by": {
    "free": 1
   }
@@ -241,8 +282,8 @@
   "type": "Legendary Creature — Shapeshifter Spirit",
   "copies": 1,
   "spanish_copies": 1,
-  "pool_es": 82,
-  "pool_any": 214,
+  "pool_es": 83,
+  "pool_any": 216,
   "held_by": {
    "free": 1
   }
@@ -254,8 +295,8 @@
   "type": "Legendary Creature — Human Advisor",
   "copies": 2,
   "spanish_copies": 1,
-  "pool_es": 82,
-  "pool_any": 214,
+  "pool_es": 83,
+  "pool_any": 216,
   "held_by": {
    "free": 2
   }
@@ -267,10 +308,11 @@
   "type": "Legendary Creature — Human Noble",
   "copies": 2,
   "spanish_copies": 1,
-  "pool_es": 79,
-  "pool_any": 210,
+  "pool_es": 81,
+  "pool_any": 211,
   "held_by": {
-   "free": 2
+   "spanish-deck": 1,
+   "free": 1
   }
  },
  {
@@ -281,7 +323,7 @@
   "copies": 1,
   "spanish_copies": 1,
   "pool_es": 77,
-  "pool_any": 207,
+  "pool_any": 208,
   "held_by": {
    "free": 1
   }
@@ -300,27 +342,14 @@
   }
  },
  {
-  "name": "Ratonhnhaké꞉ton",
-  "oracle_id": "a37f8381-83a4-4b6b-8176-c90f6a61da74",
-  "color_identity": "BUW",
-  "type": "Legendary Creature — Human Assassin",
-  "copies": 1,
-  "spanish_copies": 0,
-  "pool_es": 194,
-  "pool_any": 510,
-  "held_by": {
-   "ezio-auditore-da-firenze": 1
-  }
- },
- {
   "name": "Fire Lord Azula",
   "oracle_id": "2631130e-63e2-43a3-914a-648e76722203",
   "color_identity": "BRU",
   "type": "Legendary Creature — Human Noble",
   "copies": 2,
   "spanish_copies": 0,
-  "pool_es": 185,
-  "pool_any": 518,
+  "pool_es": 189,
+  "pool_any": 521,
   "held_by": {
    "fire-lord-azula": 1,
    "free": 1
@@ -333,8 +362,8 @@
   "type": "Legendary Creature — Human Assassin",
   "copies": 1,
   "spanish_copies": 0,
-  "pool_es": 167,
-  "pool_any": 496,
+  "pool_es": 173,
+  "pool_any": 500,
   "held_by": {
    "ezio-auditore-da-firenze": 1
   }
@@ -346,8 +375,8 @@
   "type": "Legendary Creature — Human Noble Ally",
   "copies": 1,
   "spanish_copies": 0,
-  "pool_es": 167,
-  "pool_any": 496,
+  "pool_es": 173,
+  "pool_any": 500,
   "held_by": {
    "free": 1
   }
@@ -359,8 +388,8 @@
   "type": "Legendary Creature — Human Assassin",
   "copies": 1,
   "spanish_copies": 0,
-  "pool_es": 167,
-  "pool_any": 496,
+  "pool_es": 173,
+  "pool_any": 500,
   "held_by": {
    "ezio-auditore-da-firenze": 1
   }
@@ -372,8 +401,8 @@
   "type": "Legendary Creature — Human Noble Ally",
   "copies": 1,
   "spanish_copies": 0,
-  "pool_es": 166,
-  "pool_any": 475,
+  "pool_es": 169,
+  "pool_any": 477,
   "held_by": {
    "free": 1
   }
@@ -385,8 +414,8 @@
   "type": "Legendary Creature — God Warrior",
   "copies": 1,
   "spanish_copies": 0,
-  "pool_es": 157,
-  "pool_any": 483,
+  "pool_es": 160,
+  "pool_any": 486,
   "held_by": {
    "free": 1
   }
@@ -398,8 +427,8 @@
   "type": "Legendary Creature — Human Warrior",
   "copies": 1,
   "spanish_copies": 0,
-  "pool_es": 157,
-  "pool_any": 483,
+  "pool_es": 160,
+  "pool_any": 486,
   "held_by": {
    "free": 1
   }
@@ -411,8 +440,8 @@
   "type": "Legendary Creature — Human Warrior Ally",
   "copies": 1,
   "spanish_copies": 0,
-  "pool_es": 157,
-  "pool_any": 483,
+  "pool_es": 160,
+  "pool_any": 486,
   "held_by": {
    "toph-the-first-metalbender": 1
   }
@@ -424,8 +453,8 @@
   "type": "Legendary Creature — Human Knight",
   "copies": 1,
   "spanish_copies": 0,
-  "pool_es": 147,
-  "pool_any": 346,
+  "pool_es": 150,
+  "pool_any": 347,
   "held_by": {
    "free": 1
   }
@@ -437,23 +466,10 @@
   "type": "Legendary Creature — Human Warrior Ally",
   "copies": 2,
   "spanish_copies": 0,
-  "pool_es": 147,
-  "pool_any": 346,
+  "pool_es": 150,
+  "pool_any": 347,
   "held_by": {
    "free": 2
-  }
- },
- {
-  "name": "Sokrates, Athenian Teacher",
-  "oracle_id": "f4a9d567-513b-487e-afed-c6e6513a7862",
-  "color_identity": "UW",
-  "type": "Legendary Creature — Human Advisor",
-  "copies": 1,
-  "spanish_copies": 0,
-  "pool_es": 147,
-  "pool_any": 346,
-  "held_by": {
-   "free": 1
   }
  },
  {
@@ -463,8 +479,8 @@
   "type": "Legendary Creature — Bird Spirit",
   "copies": 2,
   "spanish_copies": 0,
-  "pool_es": 147,
-  "pool_any": 346,
+  "pool_es": 150,
+  "pool_any": 347,
   "held_by": {
    "free": 2
   }
@@ -476,8 +492,8 @@
   "type": "Legendary Creature — Human Assassin",
   "copies": 1,
   "spanish_copies": 0,
-  "pool_es": 146,
-  "pool_any": 372,
+  "pool_es": 148,
+  "pool_any": 374,
   "held_by": {
    "ezio-auditore-da-firenze": 1
   }
@@ -489,8 +505,8 @@
   "type": "Legendary Creature — Vampire Assassin",
   "copies": 1,
   "spanish_copies": 0,
-  "pool_es": 146,
-  "pool_any": 372,
+  "pool_es": 148,
+  "pool_any": 374,
   "held_by": {
    "ezio-auditore-da-firenze": 1
   }
@@ -502,8 +518,8 @@
   "type": "Legendary Creature — Vampire Assassin",
   "copies": 1,
   "spanish_copies": 0,
-  "pool_es": 146,
-  "pool_any": 372,
+  "pool_es": 148,
+  "pool_any": 374,
   "held_by": {
    "ezio-auditore-da-firenze": 1
   }
@@ -515,8 +531,8 @@
   "type": "Legendary Creature — Human Warlock",
   "copies": 1,
   "spanish_copies": 0,
-  "pool_es": 146,
-  "pool_any": 372,
+  "pool_es": 148,
+  "pool_any": 374,
   "held_by": {
    "free": 1
   }
@@ -528,8 +544,8 @@
   "type": "Legendary Creature — Human Assassin",
   "copies": 2,
   "spanish_copies": 0,
-  "pool_es": 146,
-  "pool_any": 372,
+  "pool_es": 148,
+  "pool_any": 374,
   "held_by": {
    "free": 2
   }
@@ -541,8 +557,8 @@
   "type": "Legendary Creature — Human Assassin",
   "copies": 1,
   "spanish_copies": 0,
-  "pool_es": 146,
-  "pool_any": 372,
+  "pool_es": 148,
+  "pool_any": 374,
   "held_by": {
    "ezio-auditore-da-firenze": 1
   }
@@ -554,8 +570,8 @@
   "type": "Legendary Creature — Human Rogue",
   "copies": 1,
   "spanish_copies": 0,
-  "pool_es": 139,
-  "pool_any": 352,
+  "pool_es": 142,
+  "pool_any": 353,
   "held_by": {
    "free": 1
   }
@@ -567,8 +583,8 @@
   "type": "Legendary Creature — Siren Pirate",
   "copies": 1,
   "spanish_copies": 0,
-  "pool_es": 139,
-  "pool_any": 352,
+  "pool_es": 142,
+  "pool_any": 353,
   "held_by": {
    "free": 1
   }
@@ -580,8 +596,8 @@
   "type": "Legendary Creature — Human Advisor Ally",
   "copies": 1,
   "spanish_copies": 0,
-  "pool_es": 139,
-  "pool_any": 352,
+  "pool_es": 142,
+  "pool_any": 353,
   "held_by": {
    "free": 1
   }
@@ -593,8 +609,8 @@
   "type": "Legendary Creature — Human Assassin",
   "copies": 3,
   "spanish_copies": 0,
-  "pool_es": 139,
-  "pool_any": 352,
+  "pool_es": 142,
+  "pool_any": 353,
   "held_by": {
    "ezio-auditore-da-firenze": 1,
    "free": 2
@@ -607,8 +623,8 @@
   "type": "Legendary Creature — Human Warrior Ally",
   "copies": 1,
   "spanish_copies": 0,
-  "pool_es": 139,
-  "pool_any": 352,
+  "pool_es": 142,
+  "pool_any": 353,
   "held_by": {
    "free": 1
   }
@@ -620,8 +636,8 @@
   "type": "Legendary Creature — Phyrexian Elf Warrior",
   "copies": 1,
   "spanish_copies": 0,
-  "pool_es": 131,
-  "pool_any": 333,
+  "pool_es": 132,
+  "pool_any": 334,
   "held_by": {
    "free": 1
   }
@@ -633,8 +649,8 @@
   "type": "Legendary Creature — Human Assassin",
   "copies": 1,
   "spanish_copies": 0,
-  "pool_es": 128,
-  "pool_any": 349,
+  "pool_es": 131,
+  "pool_any": 351,
   "held_by": {
    "ezio-auditore-da-firenze": 1
   }
@@ -646,8 +662,8 @@
   "type": "Legendary Creature — Human Assassin",
   "copies": 1,
   "spanish_copies": 0,
-  "pool_es": 128,
-  "pool_any": 349,
+  "pool_es": 131,
+  "pool_any": 351,
   "held_by": {
    "ezio-auditore-da-firenze": 1
   }
@@ -659,8 +675,8 @@
   "type": "Legendary Creature — Human Citizen Ally",
   "copies": 1,
   "spanish_copies": 0,
-  "pool_es": 128,
-  "pool_any": 349,
+  "pool_es": 131,
+  "pool_any": 351,
   "held_by": {
    "free": 1
   }
@@ -672,8 +688,8 @@
   "type": "Legendary Creature — Human Rebel Ally",
   "copies": 1,
   "spanish_copies": 0,
-  "pool_es": 128,
-  "pool_any": 349,
+  "pool_es": 131,
+  "pool_any": 351,
   "held_by": {
    "free": 1
   }
@@ -685,8 +701,8 @@
   "type": "Legendary Creature — Lobster Citizen",
   "copies": 1,
   "spanish_copies": 0,
-  "pool_es": 128,
-  "pool_any": 349,
+  "pool_es": 131,
+  "pool_any": 351,
   "held_by": {
    "toph-the-first-metalbender": 1
   }
@@ -698,8 +714,8 @@
   "type": "Legendary Creature — Human Artificer",
   "copies": 1,
   "spanish_copies": 0,
-  "pool_es": 128,
-  "pool_any": 349,
+  "pool_es": 131,
+  "pool_any": 351,
   "held_by": {
    "free": 1
   }
@@ -711,23 +727,10 @@
   "type": "Legendary Creature — Bear Spirit",
   "copies": 1,
   "spanish_copies": 0,
-  "pool_es": 123,
-  "pool_any": 333,
+  "pool_es": 127,
+  "pool_any": 336,
   "held_by": {
    "free": 1
-  }
- },
- {
-  "name": "Shay Cormac",
-  "oracle_id": "95892392-2ed3-4c1a-bbaa-4083f526769c",
-  "color_identity": "BW",
-  "type": "Legendary Creature — Human Knight Rogue",
-  "copies": 4,
-  "spanish_copies": 0,
-  "pool_es": 123,
-  "pool_any": 333,
-  "held_by": {
-   "free": 4
   }
  },
  {
@@ -737,8 +740,8 @@
   "type": "Legendary Creature — Human Assassin Villain",
   "copies": 1,
   "spanish_copies": 0,
-  "pool_es": 123,
-  "pool_any": 333,
+  "pool_es": 127,
+  "pool_any": 336,
   "held_by": {
    "free": 1
   }
@@ -750,8 +753,8 @@
   "type": "Legendary Creature — Dinosaur Vampire",
   "copies": 1,
   "spanish_copies": 0,
-  "pool_es": 116,
-  "pool_any": 321,
+  "pool_es": 117,
+  "pool_any": 323,
   "held_by": {
    "free": 1
   }
@@ -763,8 +766,8 @@
   "type": "Legendary Creature — Human Warrior Ally",
   "copies": 2,
   "spanish_copies": 0,
-  "pool_es": 116,
-  "pool_any": 321,
+  "pool_es": 117,
+  "pool_any": 323,
   "held_by": {
    "free": 2
   }
@@ -776,8 +779,8 @@
   "type": "Legendary Creature — Human Assassin",
   "copies": 3,
   "spanish_copies": 0,
-  "pool_es": 113,
-  "pool_any": 338,
+  "pool_es": 116,
+  "pool_any": 341,
   "held_by": {
    "ezio-auditore-da-firenze": 1,
    "free": 2
@@ -790,8 +793,8 @@
   "type": "Legendary Creature — Human Noble",
   "copies": 1,
   "spanish_copies": 0,
-  "pool_es": 113,
-  "pool_any": 338,
+  "pool_es": 116,
+  "pool_any": 341,
   "held_by": {
    "fire-lord-azula": 1
   }
@@ -803,8 +806,8 @@
   "type": "Legendary Creature — Demon Mercenary",
   "copies": 1,
   "spanish_copies": 0,
-  "pool_es": 113,
-  "pool_any": 338,
+  "pool_es": 116,
+  "pool_any": 341,
   "held_by": {
    "free": 1
   }
@@ -816,8 +819,8 @@
   "type": "Legendary Creature — Human Soldier",
   "copies": 1,
   "spanish_copies": 0,
-  "pool_es": 113,
-  "pool_any": 338,
+  "pool_es": 116,
+  "pool_any": 341,
   "held_by": {
    "free": 1
   }
@@ -829,8 +832,8 @@
   "type": "Legendary Creature — Human Rogue",
   "copies": 1,
   "spanish_copies": 0,
-  "pool_es": 113,
-  "pool_any": 338,
+  "pool_es": 116,
+  "pool_any": 341,
   "held_by": {
    "free": 1
   }
@@ -842,8 +845,8 @@
   "type": "Legendary Creature — Human Assassin",
   "copies": 2,
   "spanish_copies": 0,
-  "pool_es": 112,
-  "pool_any": 332,
+  "pool_es": 113,
+  "pool_any": 336,
   "held_by": {
    "free": 2
   }
@@ -855,8 +858,8 @@
   "type": "Legendary Creature — Human Noble",
   "copies": 1,
   "spanish_copies": 0,
-  "pool_es": 112,
-  "pool_any": 332,
+  "pool_es": 113,
+  "pool_any": 336,
   "held_by": {
    "free": 1
   }
@@ -868,10 +871,24 @@
   "type": "Legendary Creature — Human Advisor",
   "copies": 3,
   "spanish_copies": 0,
-  "pool_es": 112,
-  "pool_any": 332,
+  "pool_es": 113,
+  "pool_any": 336,
   "held_by": {
    "free": 3
+  }
+ },
+ {
+  "name": "Bumi, Unleashed",
+  "oracle_id": "1fef13d8-5da2-46a6-91ed-7a31bd46e538",
+  "color_identity": "GR",
+  "type": "Legendary Creature — Human Noble Ally",
+  "copies": 2,
+  "spanish_copies": 0,
+  "pool_es": 106,
+  "pool_any": 329,
+  "held_by": {
+   "toph-the-first-metalbender": 1,
+   "free": 1
   }
  },
  {
@@ -881,7 +898,7 @@
   "type": "Legendary Creature — Human Peasant Ally",
   "copies": 2,
   "spanish_copies": 0,
-  "pool_es": 105,
+  "pool_es": 106,
   "pool_any": 226,
   "held_by": {
    "free": 2
@@ -894,7 +911,7 @@
   "type": "Legendary Creature — Human Wizard",
   "copies": 1,
   "spanish_copies": 0,
-  "pool_es": 105,
+  "pool_es": 106,
   "pool_any": 226,
   "held_by": {
    "free": 1
@@ -907,7 +924,7 @@
   "type": "Legendary Creature — Human Artificer",
   "copies": 1,
   "spanish_copies": 0,
-  "pool_es": 105,
+  "pool_es": 106,
   "pool_any": 226,
   "held_by": {
    "free": 1
@@ -920,89 +937,10 @@
   "type": "Legendary Creature — Human Advisor Ally",
   "copies": 2,
   "spanish_copies": 0,
-  "pool_es": 105,
+  "pool_es": 106,
   "pool_any": 226,
   "held_by": {
    "free": 2
-  }
- },
- {
-  "name": "Orvar, the All-Form",
-  "oracle_id": "276c4643-13ad-43bf-840b-08c025ebc065",
-  "color_identity": "U",
-  "type": "Legendary Creature — Shapeshifter",
-  "copies": 1,
-  "spanish_copies": 0,
-  "pool_es": 105,
-  "pool_any": 226,
-  "held_by": {
-   "free": 1
-  }
- },
- {
-  "name": "The Terror of Serpent's Pass",
-  "oracle_id": "771bf51d-cb32-4240-936c-f9d1e0c90cf0",
-  "color_identity": "U",
-  "type": "Legendary Creature — Serpent",
-  "copies": 1,
-  "spanish_copies": 0,
-  "pool_es": 105,
-  "pool_any": 226,
-  "held_by": {
-   "free": 1
-  }
- },
- {
-  "name": "Ty Lee, Chi Blocker",
-  "oracle_id": "081ad4e3-cda3-41cc-890f-412611dc9ea0",
-  "color_identity": "U",
-  "type": "Legendary Creature — Human Performer Ally",
-  "copies": 1,
-  "spanish_copies": 0,
-  "pool_es": 105,
-  "pool_any": 226,
-  "held_by": {
-   "free": 1
-  }
- },
- {
-  "name": "Venser, Shaper Savant",
-  "oracle_id": "0f41cefc-d6ff-4db7-ba35-502b7e081de1",
-  "color_identity": "U",
-  "type": "Legendary Creature — Human Wizard",
-  "copies": 1,
-  "spanish_copies": 0,
-  "pool_es": 105,
-  "pool_any": 226,
-  "held_by": {
-   "fire-lord-azula": 1
-  }
- },
- {
-  "name": "Yue, the Moon Spirit",
-  "oracle_id": "961f1883-2f97-4249-90f9-416279d7a9dd",
-  "color_identity": "U",
-  "type": "Legendary Creature — Spirit Ally",
-  "copies": 1,
-  "spanish_copies": 0,
-  "pool_es": 105,
-  "pool_any": 226,
-  "held_by": {
-   "free": 1
-  }
- },
- {
-  "name": "Bumi, Unleashed",
-  "oracle_id": "1fef13d8-5da2-46a6-91ed-7a31bd46e538",
-  "color_identity": "GR",
-  "type": "Legendary Creature — Human Noble Ally",
-  "copies": 2,
-  "spanish_copies": 0,
-  "pool_es": 104,
-  "pool_any": 327,
-  "held_by": {
-   "toph-the-first-metalbender": 1,
-   "free": 1
   }
  },
  {
@@ -1012,8 +950,21 @@
   "type": "Legendary Creature — Elemental",
   "copies": 1,
   "spanish_copies": 0,
-  "pool_es": 104,
-  "pool_any": 327,
+  "pool_es": 106,
+  "pool_any": 329,
+  "held_by": {
+   "free": 1
+  }
+ },
+ {
+  "name": "Orvar, the All-Form",
+  "oracle_id": "276c4643-13ad-43bf-840b-08c025ebc065",
+  "color_identity": "U",
+  "type": "Legendary Creature — Shapeshifter",
+  "copies": 1,
+  "spanish_copies": 0,
+  "pool_es": 106,
+  "pool_any": 226,
   "held_by": {
    "free": 1
   }
@@ -1025,10 +976,23 @@
   "type": "Legendary Creature — Kavu Pilot",
   "copies": 1,
   "spanish_copies": 0,
-  "pool_es": 104,
-  "pool_any": 327,
+  "pool_es": 106,
+  "pool_any": 329,
   "held_by": {
    "toph-the-first-metalbender": 1
+  }
+ },
+ {
+  "name": "The Terror of Serpent's Pass",
+  "oracle_id": "771bf51d-cb32-4240-936c-f9d1e0c90cf0",
+  "color_identity": "U",
+  "type": "Legendary Creature — Serpent",
+  "copies": 1,
+  "spanish_copies": 0,
+  "pool_es": 106,
+  "pool_any": 226,
+  "held_by": {
+   "free": 1
   }
  },
  {
@@ -1038,10 +1002,23 @@
   "type": "Legendary Creature — Human Warrior Ally",
   "copies": 1,
   "spanish_copies": 0,
-  "pool_es": 104,
-  "pool_any": 327,
+  "pool_es": 106,
+  "pool_any": 329,
   "held_by": {
    "toph-the-first-metalbender": 1
+  }
+ },
+ {
+  "name": "Ty Lee, Chi Blocker",
+  "oracle_id": "081ad4e3-cda3-41cc-890f-412611dc9ea0",
+  "color_identity": "U",
+  "type": "Legendary Creature — Human Performer Ally",
+  "copies": 1,
+  "spanish_copies": 0,
+  "pool_es": 106,
+  "pool_any": 226,
+  "held_by": {
+   "free": 1
   }
  },
  {
@@ -1051,10 +1028,36 @@
   "type": "Legendary Creature — Human Noble Ally",
   "copies": 2,
   "spanish_copies": 0,
-  "pool_es": 104,
-  "pool_any": 327,
+  "pool_es": 106,
+  "pool_any": 329,
   "held_by": {
    "free": 2
+  }
+ },
+ {
+  "name": "Venser, Shaper Savant",
+  "oracle_id": "0f41cefc-d6ff-4db7-ba35-502b7e081de1",
+  "color_identity": "U",
+  "type": "Legendary Creature — Human Wizard",
+  "copies": 1,
+  "spanish_copies": 0,
+  "pool_es": 106,
+  "pool_any": 226,
+  "held_by": {
+   "free": 1
+  }
+ },
+ {
+  "name": "Yue, the Moon Spirit",
+  "oracle_id": "961f1883-2f97-4249-90f9-416279d7a9dd",
+  "color_identity": "U",
+  "type": "Legendary Creature — Spirit Ally",
+  "copies": 1,
+  "spanish_copies": 0,
+  "pool_es": 106,
+  "pool_any": 226,
+  "held_by": {
+   "free": 1
   }
  },
  {
@@ -1064,8 +1067,8 @@
   "type": "Legendary Creature — Human Avatar Ally",
   "copies": 1,
   "spanish_copies": 0,
-  "pool_es": 89,
-  "pool_any": 208,
+  "pool_es": 90,
+  "pool_any": 209,
   "held_by": {
    "free": 1
   }
@@ -1077,8 +1080,8 @@
   "type": "Legendary Creature — Bison Ally",
   "copies": 2,
   "spanish_copies": 0,
-  "pool_es": 89,
-  "pool_any": 208,
+  "pool_es": 90,
+  "pool_any": 209,
   "held_by": {
    "free": 2
   }
@@ -1090,8 +1093,8 @@
   "type": "Legendary Creature — Bison Ally",
   "copies": 2,
   "spanish_copies": 0,
-  "pool_es": 89,
-  "pool_any": 208,
+  "pool_es": 90,
+  "pool_any": 209,
   "held_by": {
    "free": 2
   }
@@ -1103,8 +1106,8 @@
   "type": "Legendary Creature — Bison Ally",
   "copies": 1,
   "spanish_copies": 0,
-  "pool_es": 89,
-  "pool_any": 208,
+  "pool_es": 90,
+  "pool_any": 209,
   "held_by": {
    "free": 1
   }
@@ -1116,8 +1119,8 @@
   "type": "Legendary Creature — Human Warrior Ally",
   "copies": 1,
   "spanish_copies": 0,
-  "pool_es": 89,
-  "pool_any": 208,
+  "pool_es": 90,
+  "pool_any": 209,
   "held_by": {
    "ezio-auditore-da-firenze": 1
   }
@@ -1129,8 +1132,8 @@
   "type": "Legendary Creature — Human Warrior Ally",
   "copies": 1,
   "spanish_copies": 0,
-  "pool_es": 89,
-  "pool_any": 208,
+  "pool_es": 90,
+  "pool_any": 209,
   "held_by": {
    "free": 1
   }
@@ -1142,8 +1145,8 @@
   "type": "Legendary Creature — Human Assassin",
   "copies": 1,
   "spanish_copies": 0,
-  "pool_es": 89,
-  "pool_any": 208,
+  "pool_es": 90,
+  "pool_any": 209,
   "held_by": {
    "ezio-auditore-da-firenze": 1
   }
@@ -1155,8 +1158,8 @@
   "type": "Legendary Creature — Lemur Bat Ally",
   "copies": 2,
   "spanish_copies": 0,
-  "pool_es": 89,
-  "pool_any": 208,
+  "pool_es": 90,
+  "pool_any": 209,
   "held_by": {
    "free": 2
   }
@@ -1168,8 +1171,8 @@
   "type": "Legendary Creature — Lemur Bat Ally",
   "copies": 1,
   "spanish_copies": 0,
-  "pool_es": 89,
-  "pool_any": 208,
+  "pool_es": 90,
+  "pool_any": 209,
   "held_by": {
    "free": 1
   }
@@ -1181,8 +1184,8 @@
   "type": "Legendary Creature — Bird Scout",
   "copies": 1,
   "spanish_copies": 0,
-  "pool_es": 89,
-  "pool_any": 208,
+  "pool_es": 90,
+  "pool_any": 209,
   "held_by": {
    "free": 1
   }
@@ -1194,8 +1197,8 @@
   "type": "Legendary Creature — Human Warrior Ally",
   "copies": 1,
   "spanish_copies": 0,
-  "pool_es": 89,
-  "pool_any": 208,
+  "pool_es": 90,
+  "pool_any": 209,
   "held_by": {
    "free": 1
   }
@@ -1207,8 +1210,8 @@
   "type": "Legendary Creature — Human Noble",
   "copies": 2,
   "spanish_copies": 0,
-  "pool_es": 83,
-  "pool_any": 214,
+  "pool_es": 84,
+  "pool_any": 216,
   "held_by": {
    "free": 2
   }
@@ -1220,8 +1223,8 @@
   "type": "Legendary Creature — Human Assassin",
   "copies": 2,
   "spanish_copies": 0,
-  "pool_es": 83,
-  "pool_any": 214,
+  "pool_es": 84,
+  "pool_any": 216,
   "held_by": {
    "ezio-auditore-da-firenze": 1,
    "free": 1
@@ -1234,8 +1237,8 @@
   "type": "Legendary Creature — Human Assassin",
   "copies": 2,
   "spanish_copies": 0,
-  "pool_es": 83,
-  "pool_any": 214,
+  "pool_es": 84,
+  "pool_any": 216,
   "held_by": {
    "ezio-auditore-da-firenze": 1,
    "free": 1
@@ -1248,8 +1251,8 @@
   "type": "Legendary Creature — Human Mercenary",
   "copies": 2,
   "spanish_copies": 0,
-  "pool_es": 83,
-  "pool_any": 214,
+  "pool_es": 84,
+  "pool_any": 216,
   "held_by": {
    "free": 2
   }
@@ -1261,8 +1264,8 @@
   "type": "Legendary Creature — Human Assassin",
   "copies": 1,
   "spanish_copies": 0,
-  "pool_es": 83,
-  "pool_any": 214,
+  "pool_es": 84,
+  "pool_any": 216,
   "held_by": {
    "free": 1
   }
@@ -1274,8 +1277,8 @@
   "type": "Legendary Creature — Human Berserker",
   "copies": 3,
   "spanish_copies": 0,
-  "pool_es": 80,
-  "pool_any": 210,
+  "pool_es": 82,
+  "pool_any": 211,
   "held_by": {
    "free": 3
   }
@@ -1287,8 +1290,8 @@
   "type": "Legendary Creature — Human Assassin",
   "copies": 2,
   "spanish_copies": 0,
-  "pool_es": 80,
-  "pool_any": 210,
+  "pool_es": 82,
+  "pool_any": 211,
   "held_by": {
    "free": 2
   }
@@ -1300,8 +1303,8 @@
   "type": "Legendary Creature — Human Villain",
   "copies": 1,
   "spanish_copies": 0,
-  "pool_es": 80,
-  "pool_any": 210,
+  "pool_es": 82,
+  "pool_any": 211,
   "held_by": {
    "fire-lord-azula": 1
   }
@@ -1313,8 +1316,8 @@
   "type": "Legendary Creature — Human Barbarian",
   "copies": 1,
   "spanish_copies": 0,
-  "pool_es": 80,
-  "pool_any": 210,
+  "pool_es": 82,
+  "pool_any": 211,
   "held_by": {
    "fire-lord-azula": 1
   }
@@ -1326,8 +1329,8 @@
   "type": "Legendary Creature — Human Noble Ally",
   "copies": 1,
   "spanish_copies": 0,
-  "pool_es": 80,
-  "pool_any": 210,
+  "pool_es": 82,
+  "pool_any": 211,
   "held_by": {
    "free": 1
   }
@@ -1339,8 +1342,8 @@
   "type": "Legendary Creature — Human Noble",
   "copies": 1,
   "spanish_copies": 0,
-  "pool_es": 80,
-  "pool_any": 210,
+  "pool_es": 82,
+  "pool_any": 211,
   "held_by": {
    "free": 1
   }
@@ -1352,8 +1355,8 @@
   "type": "Legendary Creature — Minotaur Warrior",
   "copies": 1,
   "spanish_copies": 0,
-  "pool_es": 80,
-  "pool_any": 210,
+  "pool_es": 82,
+  "pool_any": 211,
   "held_by": {
    "free": 1
   }
@@ -1365,8 +1368,8 @@
   "type": "Legendary Creature — Dragon",
   "copies": 1,
   "spanish_copies": 0,
-  "pool_es": 80,
-  "pool_any": 210,
+  "pool_es": 82,
+  "pool_any": 211,
   "held_by": {
    "free": 1
   }
@@ -1378,8 +1381,8 @@
   "type": "Legendary Creature — Human Performer",
   "copies": 3,
   "spanish_copies": 0,
-  "pool_es": 80,
-  "pool_any": 210,
+  "pool_es": 82,
+  "pool_any": 211,
   "held_by": {
    "free": 3
   }
@@ -1391,8 +1394,8 @@
   "type": "Legendary Creature — Human Soldier",
   "copies": 1,
   "spanish_copies": 0,
-  "pool_es": 80,
-  "pool_any": 210,
+  "pool_es": 82,
+  "pool_any": 211,
   "held_by": {
    "free": 1
   }
@@ -1404,8 +1407,8 @@
   "type": "Legendary Creature — Human Noble",
   "copies": 1,
   "spanish_copies": 0,
-  "pool_es": 80,
-  "pool_any": 210,
+  "pool_es": 82,
+  "pool_any": 211,
   "held_by": {
    "free": 1
   }
@@ -1418,7 +1421,7 @@
   "copies": 2,
   "spanish_copies": 0,
   "pool_es": 78,
-  "pool_any": 207,
+  "pool_any": 208,
   "held_by": {
    "free": 2
   }
@@ -1431,7 +1434,7 @@
   "copies": 1,
   "spanish_copies": 0,
   "pool_es": 78,
-  "pool_any": 207,
+  "pool_any": 208,
   "held_by": {
    "toph-the-first-metalbender": 1
   }
@@ -1444,7 +1447,7 @@
   "copies": 1,
   "spanish_copies": 0,
   "pool_es": 78,
-  "pool_any": 207,
+  "pool_any": 208,
   "held_by": {
    "free": 1
   }
@@ -1457,7 +1460,7 @@
   "copies": 2,
   "spanish_copies": 0,
   "pool_es": 78,
-  "pool_any": 207,
+  "pool_any": 208,
   "held_by": {
    "free": 2
   }
@@ -1470,7 +1473,7 @@
   "copies": 3,
   "spanish_copies": 0,
   "pool_es": 78,
-  "pool_any": 207,
+  "pool_any": 208,
   "held_by": {
    "free": 3
   }
@@ -1483,7 +1486,7 @@
   "copies": 1,
   "spanish_copies": 0,
   "pool_es": 78,
-  "pool_any": 207,
+  "pool_any": 208,
   "held_by": {
    "free": 1
   }
@@ -1496,7 +1499,7 @@
   "copies": 1,
   "spanish_copies": 0,
   "pool_es": 78,
-  "pool_any": 207,
+  "pool_any": 208,
   "held_by": {
    "free": 1
   }
@@ -1509,7 +1512,7 @@
   "copies": 1,
   "spanish_copies": 0,
   "pool_es": 78,
-  "pool_any": 207,
+  "pool_any": 208,
   "held_by": {
    "toph-the-first-metalbender": 1
   }
@@ -1522,7 +1525,7 @@
   "copies": 1,
   "spanish_copies": 0,
   "pool_es": 78,
-  "pool_any": 207,
+  "pool_any": 208,
   "held_by": {
    "free": 1
   }
@@ -1535,10 +1538,9 @@
   "copies": 2,
   "spanish_copies": 0,
   "pool_es": 78,
-  "pool_any": 207,
+  "pool_any": 208,
   "held_by": {
-   "toph-the-first-metalbender": 1,
-   "free": 1
+   "free": 2
   }
  },
  {

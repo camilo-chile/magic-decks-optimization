@@ -3,6 +3,27 @@
 Decisions the owner took on the builders' questions, plus the lead's resolution of the scarce copies, for the reviewers and
 the next build round. Newest first.
 
+## 2026-12-25 (iteration 3.5)
+
+| Deck | Question | Decision |
+|---|---|---|
+| All | Iteration 3.5 | Full re-optimization of the same four decks (same commanders, Kilo included) from the whole collection, no purchases. The decks are open again; nothing is dismantled before he approves the changes (step 6). Brief: `docs/proposals/iteration-3.5-brief-20261225.md`. |
+| All | The verdict rule | Every card left out of a deck needs a written justification, and why the cards that stayed are better, so that he never again corrects by hand what the optimizer should have done. Enforced by `scripts/check_verdicts.py`; the cards that always need a full comparison are in `decks/phase2/mandatory-verdicts.json`. |
+| All | Target bracket | **Bracket 4** for the four decks. Wizards' update of 2026-12-14 bars every two-card combo in Bracket 3 (it hit Godo + Helm of the Host in Azula and Bumi + Ashaya in Toph) and gives Bracket 4 up to six Game Changers. |
+| Toph | Mindslaver | He played it and did not like it: it turned the whole table against him. No problem if it stays out; it still gets a written verdict. |
+| All | Scarce copies | "No me importa qué carta se quede en qué mazo": each one goes where it is used best, as long as the four decks end stronger than in iteration 3. Claude decides them; universal answers in Toph included. |
+| All | Priority between decks (2026-12-26) | Ezio is the deck he most wants to rise; Azula is already powerful enough and Kilo is rarely played, so for those two equal to iteration 3 is enough. He also asked for a before and after simulation of Ezio, and for the reviews to run in parallel. |
+| All | No deck weaker than today | None of the four decks may end weaker than it is today; if making one stronger weakens another, the change is not worth it. |
+| All | Final lists of iteration 3.5 (2026-12-26) | APPROVED: the four lists of `decks/phase2/iter35/` go to Moxfield (public, "Iter 3.5 - <Deck>") and are measured on Commander Salt; the change sheet of 2026-12-26 is the guide to rebuild. |
+| Azula | Entomb for Abrade (2026-12-26, after the approval) | Changed by Claude while comparing every version, under his standing order (Claude decides the cards, each deck must end as its best version ever): his second Entomb was free and lifts the wins by turn 8 from 30.6 to 33.0 % in the model (iteration 3: 26.0 %). Reported to him; Abrade is the way back if he prefers it. |
+| Ezio | Adéwalé and Thorn of the Black Rose for Haytham Kenway and Haystack (2026-12-26, after the approval) | Changed by Claude while comparing every version, under the same order: 53.3 % of games won by turn 15 against 50.0 (iteration 3: 44.9). Reported to him. |
+| Ezio | Etrata, the Silencer and Lion Vulture (2026-12-26) | He found it very odd that Etrata would leave and Lion Vulture come in, and asked for the reasons. Tested head to head: Etrata stays, the Vulture stays out (`decks/reports/versions-iter35-20261226.md`). |
+| All | Loans from the Standard decks | Stay closed until iteration 4 (the one with purchases): the card budget is spent, iteration 3.5 uses only the scanned collection. |
+| All | Parallel runs | For iteration 3.5 he allows Ezio and Toph in parallel, and Kilo after them, so that nothing is cut by the 5 h limit. |
+| Ezio, Azula | Cover of Darkness | The only copy goes to Ezio first: Azula does not need to connect, Ezio does. |
+| All | Models | Opus 5.6 and Sonnet 5.6; no 5.5 except Haiku, which has no 5.6 yet. Sonnet 5.6 high only classifies the pools. |
+| All | Collection | 14 Assassin's Creed cards in Spanish from two gift boosters (export `ManaBox_Collection_2026-12-25_gift.csv`). The foil Arbaaz Mir replaces the copy Toph had borrowed from his Standard deck. |
+
 ## 2026-11-14 (purchase received, collection frozen)
 
 | Deck | Question | Decision |

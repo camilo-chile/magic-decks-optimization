@@ -1,0 +1,938 @@
+{
+ "plan": "Seed charge and +1/+1 counters on cheap artifacts, then tap Kilo every turn (attack, Relic of Legends, station, improvise) to proliferate: rocks that grow pay for engines that draw and destroy. Close against the whole table with Darksteel Reactor or Lux Artillery, or with an evasive artifact attack (Kappa Cannoneer, Cyberdrive Awakener, Alibou).",
+ "functions": {
+  "lands": {
+   "needed": 35,
+   "why": "Three colors and Kilo with only colored pips on turn 3; 35 plus Angel of the Ruins as a cycled Plains is enough because the cheap ramp is dense."
+  },
+  "ramp_and_fixing": {
+   "needed": 13,
+   "why": "Kilo should land on turn 3 or before, and rocks with counters are also the best targets of his trigger."
+  },
+  "counter_seeds_and_holders": {
+   "needed": 16,
+   "why": "Proliferate does nothing on an empty board, so a holder must be in play when Kilo first taps; at least two by turn 5."
+  },
+  "extra_proliferate_and_doublers": {
+   "needed": 10,
+   "why": "Kilo gives one proliferate a turn; more sources speed the win and keep the plan going when he is removed."
+  },
+  "kilo_tap_outlets": {
+   "needed": 6,
+   "why": "A 3/3 without evasion cannot attack every turn; free ways to tap him (Relic, stations, improvise) and one untap keep the trigger."
+  },
+  "card_draw": {
+   "needed": 10,
+   "why": "The deck empties its hand on cheap artifacts by turn 5; engines that grow with counters refill it."
+  },
+  "tutors": {
+   "needed": 2,
+   "why": "Trophy Mage reaches the many three-mana engines and Loyal Inventor any artifact, which covers a missing function."
+  },
+  "spot_answers": {
+   "needed": 10,
+   "why": "Bracket 4 pods win early; cheap instants and two counterspells keep tempo while the counters grow."
+  },
+  "wipes": {
+   "needed": 2,
+   "why": "The value sits on noncreature artifacts, so a creature wipe hurts opponents more; two are enough with Lux Cannon."
+  },
+  "protection_and_recovery": {
+   "needed": 5,
+   "why": "Kilo and the charged artifacts attract removal: phasing, indestructible, counterspells, Inspirit's shield and Emry's recasts."
+  },
+  "finishers": {
+   "needed": 7,
+   "why": "Two noncombat wins and several evasive or large attackers, so neither a wide board nor bigger creatures stops all of them."
+  }
+ },
+ "list": {
+  "Adarkar Wastes": 1,
+  "Airbending Lesson": 1,
+  "Alibou, Ancient Witness": 1,
+  "Ancient Den": 1,
+  "Angel of the Ruins": 1,
+  "Arcane Signet": 1,
+  "Astral Cornucopia": 1,
+  "Battlefield Forge": 1,
+  "Cascade Bluffs": 1,
+  "Chaos Warp": 1,
+  "Chrome Host Seedshark": 1,
+  "Clifftop Retreat": 1,
+  "Command Tower": 1,
+  "Contentious Plan": 1,
+  "Coretapper": 1,
+  "Crystalline Crawler": 1,
+  "Cyberdrive Awakener": 1,
+  "Darksteel Reactor": 1,
+  "Deepglow Skate": 1,
+  "Dispatch": 1,
+  "Empowered Autogenerator": 1,
+  "Emry, Lurker of the Loch": 1,
+  "Enthusiastic Mechanaut": 1,
+  "Etched Oracle": 1,
+  "Etherium Sculptor": 1,
+  "Everflowing Chalice": 1,
+  "Exotic Orchard": 1,
+  "Experimental Augury": 1,
+  "Fateful Absence": 1,
+  "Gavel of the Righteous": 1,
+  "Glacial Fortress": 1,
+  "Golem Foundry": 1,
+  "Great Furnace": 1,
+  "Hangarback Walker": 1,
+  "Insight Engine": 1,
+  "Inspirit, Flagship Vessel": 1,
+  "Jhoira, Weatherlight Captain": 1,
+  "Kappa Cannoneer": 1,
+  "Karn's Bastion": 1,
+  "Long-Range Sensor": 1,
+  "Loyal Inventor": 1,
+  "Lux Artillery": 1,
+  "Lux Cannon": 1,
+  "Make a Stand": 1,
+  "Mind Stone": 1,
+  "Mystic Monastery": 1,
+  "Negate": 1,
+  "North Pole Patrol": 1,
+  "Organic Extinction": 1,
+  "Path to Exile": 1,
+  "Patrolling Peacemaker": 1,
+  "Pentad Prism": 1,
+  "Phyrexian Metamorph": 1,
+  "Radiant Summit": 1,
+  "Razortide Bridge": 1,
+  "Reckless Fireweaver": 1,
+  "Relic of Legends": 1,
+  "Ripples of Potential": 1,
+  "Rugged Prairie": 1,
+  "Rustvale Bridge": 1,
+  "Seat of the Synod": 1,
+  "Shivan Reef": 1,
+  "Silverbluff Bridge": 1,
+  "Skycloud Expanse": 1,
+  "Sol Ring": 1,
+  "Solar Array": 1,
+  "Soul-Guide Lantern": 1,
+  "Spire of Industry": 1,
+  "Starfall Invocation": 1,
+  "Steel Overseer": 1,
+  "Strionic Resonator": 1,
+  "Sulfur Falls": 1,
+  "Surge Conductor": 1,
+  "Swan Song": 1,
+  "Swords to Plowshares": 1,
+  "Tekuthal, Inquiry Dominus": 1,
+  "Tezzeret's Gambit": 1,
+  "The Mycosynth Gardens": 1,
+  "Thirst for Knowledge": 1,
+  "Thought Monitor": 1,
+  "Thrummingbird": 1,
+  "Titan Forge": 1,
+  "Trophy Mage": 1,
+  "Universal Surveillance": 1,
+  "Uthros Research Craft": 1,
+  "Volt Charge": 1,
+  "Island": 6,
+  "Plains": 4,
+  "Mountain": 3
+ },
+ "cards": {
+  "Aang's Journey": {
+   "verdict": "out",
+   "reason": "Two mana to put a basic in hand adds no mana source on the battlefield and no counter; the Shrine half has only one target in the pool."
+  },
+  "Aang, the Last Airbender": {
+   "verdict": "out",
+   "reason": "A four-mana flyer whose airbend answers one permanent only for a while. It is neither an artifact nor a counter holder, and Airbending Lesson does the same answer at instant speed with a card attached."
+  },
+  "Adarkar Wastes": {
+   "verdict": "in",
+   "reason": "Untapped on turn 1 for white or blue, which Kilo needs together with red by turn 3, and it gives painless colorless for the rocks. Argument against: the damage adds up in long games."
+  },
+  "Adrestia": {
+   "verdict": "out",
+   "reason": "Crewing it with Kilo is a safe proliferate each turn, but it holds no counter, islandwalk is unreliable and the draw needs Assassins. Relic of Legends, Uthros and Inspirit tap Kilo and also give mana, cards or protection."
+  },
+  "Aether Gale": {
+   "verdict": "close",
+   "reason": "A one-sided bounce of six permanents buys the turn that Darksteel Reactor or an artifact alpha strike needs. At five mana and sorcery speed it removes nothing for good, and Organic Extinction covers the big one-sided turn against creatures."
+  },
+  "Airbending Lesson": {
+   "verdict": "in",
+   "reason": "Instant answer to any nonland permanent that replaces itself, and it can save my own artifact or Kilo from a removal spell. It covers the artifact and enchantment gap that the white one-mana removal leaves. Argument against: three mana for an answer the owner can recast for two."
+  },
+  "Airship Engine Room": {
+   "verdict": "out",
+   "reason": "Always tapped and only two colors; the bridges have the same drawback but count as artifacts for affinity, improvise and metalcraft."
+  },
+  "Alibou, Ancient Witness": {
+   "verdict": "in",
+   "reason": "Artifact finisher: tapped rocks and artifact lands all count in X, so one attack with Kilo or a Golem usually deals five or more to any target and digs. It gives haste to Golems, Hangarback and Steel Overseer the turn they arrive. Argument against: five mana, needs an attack, and without other artifacts it is only a 4/5."
+  },
+  "Ancient Den": {
+   "verdict": "in",
+   "reason": "Untapped white source that is also an artifact for Emry, Thought Monitor, Dispatch, improvise, Alibou and Uthros. Argument against: it dies to artifact sweepers, the same hate that already hurts the rest of the board."
+  },
+  "Angel of the Ruins": {
+   "verdict": "in",
+   "reason": "Early it is a two-mana plainscycler that fixes white and supports the 35 lands; late it exiles two artifacts or enchantments with a 5/7 flyer attached. It is one of few answers to several noncreature permanents. Argument against: seven mana is rarely paid before the rocks have grown."
+  },
+  "Arbaaz Mir": {
+   "verdict": "close",
+   "reason": "Almost every spell and artifact land here is historic, so it drains the whole table steadily without combat. It dies easily, sees no tokens, and costs two colored mana when rocks should be cast; Reckless Fireweaver does the job and also counts Golems, Thopters and Incubators."
+  },
+  "Arcane Signet": {
+   "verdict": "in",
+   "reason": "Fixes any of Kilo's three colors on turn 2, so the commander arrives with mana to spare. Argument against: holds no counters, so it never grows with proliferate."
+  },
+  "Assassin Den": {
+   "verdict": "out",
+   "reason": "A defender with a four-mana sorcery-speed activation is a slow counter seed; Steel Overseer or Hangarback put counters for less and are artifacts."
+  },
+  "Assassin Gauntlet": {
+   "verdict": "out",
+   "reason": "Tapping one opponent's team and looting on one attacker is a small tempo gain; there is no equipment theme and it seeds no counter."
+  },
+  "Astral Cornucopia": {
+   "verdict": "in",
+   "reason": "The best use of Kilo: cast for X=1 it is a rock that adds one more colored mana with every proliferate, and late it takes a large X. Argument against: three mana for one mana at first, and dead if cast for zero without Coretapper or Inspirit."
+  },
+  "Astral Wingspan": {
+   "verdict": "out",
+   "reason": "Convoke can tap Kilo and the aura replaces itself, but putting five mana on one creature invites a two-for-one and the counters gain nothing."
+  },
+  "Barrels of Blasting Jelly": {
+   "verdict": "out",
+   "reason": "It filters mana instead of adding it, and five more mana for damage is slow; Pentad Prism fixes colors at two mana and grows."
+  },
+  "Battlefield Forge": {
+   "verdict": "in",
+   "reason": "Untapped red or white on any turn; Kilo needs both on turn 3. Argument against: it does not make blue, the heaviest color of the list."
+  },
+  "Battlefield Improvisation": {
+   "verdict": "out",
+   "reason": "A small combat trick with almost no equipment to attach; it neither protects from removal nor adds counters."
+  },
+  "Boar-q-pine": {
+   "verdict": "out",
+   "reason": "It grows with noncreature spells and takes proliferate, but it is a ground body without evasion or any other effect; Hangarback, Kappa and the Seedshark tokens turn counters into something that survives or connects."
+  },
+  "Brotherhood Headquarters": {
+   "verdict": "out",
+   "reason": "Its colored mana works only for Assassins, so here it is a colorless land in a three-color deck."
+  },
+  "Brotherhood Spy": {
+   "verdict": "out",
+   "reason": "Needs a legendary Assassin to do anything, and the deck has none."
+  },
+  "Brute Suit": {
+   "verdict": "close",
+   "reason": "Crew 1 lets Kilo proliferate without attacking into blockers, vigilance keeps a 4/3 home, and Trophy Mage finds it. It adds no mana, cards or counters of its own, which Relic, Uthros and Inspirit do for the same three mana while tapping Kilo."
+  },
+  "Bumi Bash": {
+   "verdict": "out",
+   "reason": "Four mana at sorcery speed for one creature or land, and not one clause touches artifacts or counters; Lux Cannon destroys any permanent repeatedly at the same cost."
+  },
+  "Buried Ruin": {
+   "verdict": "close",
+   "reason": "Recovers a destroyed Lux Cannon, Reactor or Uthros from a land slot, the kind of recovery an artifact deck wants. It is a third colorless-only land beside Karn's Bastion and The Mycosynth Gardens in a deck that casts UU and WW cards and a three-color commander."
+  },
+  "Burnished Hart": {
+   "verdict": "close",
+   "reason": "Artifact body that turns into two lands, which survive artifact sweepers, and Emry can cast it again. The full six mana lands on the turns meant for Kilo and the counter engines, so growing rocks ramp faster here."
+  },
+  "Cascade Bluffs": {
+   "verdict": "in",
+   "reason": "Turns any red, blue or hybrid-paying mana into UU for Tekuthal or into the blue plus red that Kilo asks. Argument against: colorless when it is the only colored source in hand."
+  },
+  "Cat-Owl": {
+   "verdict": "close",
+   "reason": "Attacking beside Kilo it untaps him after the first proliferate, so Relic or a station taps him again, or it untaps the largest rock. It must survive a turn and attack each time at four mana, while North Pole Patrol gives the untap for three mana without combat."
+  },
+  "Cathartic Reunion": {
+   "verdict": "out",
+   "reason": "Discarding two cards as a cost is a disaster against a counterspell and the deck uses its graveyard only through Emry; it draws no card advantage."
+  },
+  "Chain Reaction": {
+   "verdict": "close",
+   "reason": "A cheap wipe that keeps rocks, Reactor and Cannon intact and scales against tokens. Damage fails against the large creatures this deck struggles to block, and it kills Kilo and the small makers; Organic Extinction and Starfall leave more behind."
+  },
+  "Chaos Warp": {
+   "verdict": "in",
+   "reason": "Red instant answer to any permanent type, commanders and indestructible things included. It covers what Swords, Path and Dispatch cannot hit. Argument against: three mana and it can turn up something good for the opponent."
+  },
+  "Chromatic Star": {
+   "verdict": "close",
+   "reason": "One-mana artifact that fixes, replaces itself and is recast with Emry; it triggers Surge Conductor, Uthros, Jhoira and Fireweaver. Alone it neither adds mana nor holds counters, so without those engines it only spins in place."
+  },
+  "Chrome Host Seedshark": {
+   "verdict": "in",
+   "reason": "Every rock, engine and removal spell leaves an artifact token whose +1/+1 counters grow with each proliferate, so development also becomes an army. A 2/4 flyer also defends early. Argument against: Incubators need two mana each to become creatures, and the Shark draws removal."
+  },
+  "Clifftop Retreat": {
+   "verdict": "in",
+   "reason": "Untapped with any basic Mountain or Plains, Radiant Summit included; gives the red and white halves of Kilo. Argument against: tapped beside only artifact or pain lands."
+  },
+  "Cloud Key": {
+   "verdict": "close",
+   "reason": "Naming artifact it discounts more than half of the spells and stacks with Etherium Sculptor and Mechanaut; Trophy Mage finds it. It comes on Kilo's turn, gives no mana for the commander's colors and has no counter to grow, while the two creature reducers cost one less and can station."
+  },
+  "Coastal Piracy": {
+   "verdict": "out",
+   "reason": "Four mana that asks for several creatures connecting; the deck wins with a few big or noncombat pieces, and Insight Engine draws more without combat."
+  },
+  "Cobbled Wings": {
+   "verdict": "out",
+   "reason": "Flying for Kilo at a cheap equip makes attacks safer, but station and Relic already tap him with no combat risk, and this has no counter or value alone."
+  },
+  "Coming In Hot": {
+   "verdict": "out",
+   "reason": "First strike for one creature and scry 1 is a trick with no lasting effect on the board."
+  },
+  "Command Tower": {
+   "verdict": "in",
+   "reason": "All three colors, untapped, every turn; best land for a UWR commander on turn 3. Argument against: none beyond not being an artifact."
+  },
+  "Commander's Sphere": {
+   "verdict": "close",
+   "reason": "Fixes all colors and cashes in for a card late; Trophy Mage can take it. At three mana it competes with Kilo himself and never grows, where Solar Array gives the same mana and seeds counters and Relic taps Kilo for value."
+  },
+  "Consider": {
+   "verdict": "close",
+   "reason": "One mana to smooth a draw and fill the yard for Emry. It neither nets a card nor adds a counter, and Contentious Plan and Experimental Augury do the selection while they proliferate for one mana more."
+  },
+  "Contentious Plan": {
+   "verdict": "in",
+   "reason": "Two mana, a card and a proliferate even when Kilo is gone; good from turn 4 with one charged rock. Argument against: with no counters on the board it is only a slow cantrip."
+  },
+  "Coretapper": {
+   "verdict": "in",
+   "reason": "The cheapest repeatable seed: it charges Reactor, Cannon, Insight Engine, Titan Forge or a zero-cost Chalice, and sacrifices for two at instant speed in response to removal. Argument against: 1/1 body that does nothing without a target."
+  },
+  "Crescent Island Temple": {
+   "verdict": "out",
+   "reason": "A single Monk for four mana with no other Shrine to support it."
+  },
+  "Crystalline Crawler": {
+   "verdict": "in",
+   "reason": "Three colors make it a 4/4 that stores mana of any color; proliferate and its own tap refill it, so it is ramp, fixing and a station body in one card. Argument against: four mana and it dies to both creature and artifact removal."
+  },
+  "Cunning Maneuver": {
+   "verdict": "out",
+   "reason": "A pump and a Clue; the Clue is a small artifact, but the trick answers nothing the plan fears."
+  },
+  "Cyberdrive Awakener": {
+   "verdict": "in",
+   "reason": "Rocks, artifact lands, Reactor and Cannon become 4/4 flyers for one attack, enough to kill a player or two over chump blockers with no setup turn. The most direct combat finish in the pool. Argument against: six mana, and an instant sweeper then costs all the lands and rocks."
+  },
+  "Darksteel Reactor": {
+   "verdict": "in",
+   "reason": "Indestructible and wins against the whole table without combat; upkeep counter plus one or two proliferates a turn, Coretapper or a Skate doubling closes it in a few turns. Argument against: slow when drawn late, and exile or a tutor-equipped combo player can beat it."
+  },
+  "Deepglow Skate": {
+   "verdict": "in",
+   "reason": "Doubles counters on Reactor, all growing rocks, Cannon and Hangarback at once, the biggest single step toward any win of this deck. Argument against: five mana that does nothing on an empty board and only once."
+  },
+  "Depthshaker Titan": {
+   "verdict": "close",
+   "reason": "All artifacts attack as trampling hasty 3/3 with melee, a true one-turn kill against several players. It sacrifices the animated artifacts afterwards and costs seven with double red, so Cyberdrive Awakener is safer for one mana less, with flying and no sacrifice."
+  },
+  "Deserter's Disciple": {
+   "verdict": "out",
+   "reason": "It can only make power 2 or less unblockable, which excludes Kilo and the grown tokens; good only for Thrummingbird."
+  },
+  "Detained by Legionnaires": {
+   "verdict": "out",
+   "reason": "Leaves abilities and commanders' engines working for the price of a real removal; Swords, Path and Dispatch are cheaper and final."
+  },
+  "Dispatch": {
+   "verdict": "in",
+   "reason": "With the artifact lands and cheap rocks three artifacts by turn 4 is normal, and then it is a one-mana exile with no gift to the opponent. Argument against: only a tap effect in the first turns or after an artifact sweep."
+  },
+  "Divination": {
+   "verdict": "out",
+   "reason": "Three mana for two cards and nothing else; Tezzeret's Gambit draws the same and proliferates, Thirst digs deeper at instant speed."
+  },
+  "Dragonfly Swarm": {
+   "verdict": "out",
+   "reason": "It wants a graveyard full of noncreature cards and a Lesson, and this deck keeps its artifacts on the battlefield."
+  },
+  "Elsewhere Flask": {
+   "verdict": "close",
+   "reason": "A two-mana artifact that replaces itself for Uthros, Surge Conductor, affinity and Emry's recasts. It gives no mana and no counters, so on turn 2 it loses to any rock and later it is only a trigger."
+  },
+  "Embodiment of Fury": {
+   "verdict": "out",
+   "reason": "A landfall creature; the deck makes one land drop a turn and wants its lands safe."
+  },
+  "Empowered Autogenerator": {
+   "verdict": "in",
+   "reason": "It grows by itself each time it is tapped and again with each proliferate, so two turns later it pays for the entire top end. Argument against: enters tapped at four mana, so it only pays back if it survives a round."
+  },
+  "Emry, Lurker of the Loch": {
+   "verdict": "in",
+   "reason": "Often costs one blue, then recasts a destroyed or milled Reactor, Cannon, Hangarback or rock every turn; the main recovery against artifact removal. Her tap ability runs while Kilo proliferates. Argument against: fragile, summoning sick, and the mill may miss."
+  },
+  "Enter the Enigma": {
+   "verdict": "out",
+   "reason": "One unblockable attack and a card; Kilo's trigger comes from tapping, not from connecting, so the evasion buys little."
+  },
+  "Enthusiastic Mechanaut": {
+   "verdict": "in",
+   "reason": "Two-mana artifact flyer that discounts about half the nonland cards, takes Overseer counters and can station. Argument against: gives no mana for Kilo and dies to any ping."
+  },
+  "Escarpment Fortress": {
+   "verdict": "out",
+   "reason": "A five-mana defender that needs two attackers to draw; no artifact, no counters."
+  },
+  "Etched Oracle": {
+   "verdict": "in",
+   "reason": "Three colors plus one proliferate and it draws three cards for one mana, and Overseer or Inspirit reload it. Colored rocks can even give a fourth color. Argument against: four mana for a 3/3 that must wait for Kilo, and the sweepers catch it with its counters unspent."
+  },
+  "Etherium Sculptor": {
+   "verdict": "in",
+   "reason": "Turn 2 artifact body that makes rocks, engines and Kappa cheaper for the whole game and stacks with Mechanaut. Argument against: a 1/2 that is a weak late draw and gives no colored mana."
+  },
+  "Everflowing Chalice": {
+   "verdict": "in",
+   "reason": "For two mana a rock on turn 2 that adds one colorless with every proliferate; later it takes several kicks, or enters free as an artifact for metalcraft. Argument against: only colorless, so it does not help cast Kilo's colors."
+  },
+  "Evie Frye": {
+   "verdict": "out",
+   "reason": "A paid looter with an absent partner; card selection without counters, artifacts or real draw."
+  },
+  "Evolving Wilds": {
+   "verdict": "out",
+   "reason": "Fixes one color but always costs tempo; duals, filter lands and pain lands give two colors without it, and nothing here profits from landfall or a land in the graveyard."
+  },
+  "Exotic Orchard": {
+   "verdict": "in",
+   "reason": "In a pod of three or four it almost always makes two or three of my colors untapped. Argument against: weak as the first land and against opponents of other colors."
+  },
+  "Experimental Augury": {
+   "verdict": "in",
+   "reason": "Instant dig of three cards plus a proliferate for two mana, playable at end of turn with counter mana held up. Argument against: does not net a card, and early the proliferate is empty."
+  },
+  "Ezio, Brash Novice": {
+   "verdict": "out",
+   "reason": "It grows only by attacking as a 1/1 on the ground; proliferate helps, but Hangarback and Overseer grow without risking combat."
+  },
+  "Fall of the First Civilization": {
+   "verdict": "out",
+   "reason": "Proliferate speeds up its third chapter, which destroys most of my own permanents: this deck has more nonland permanents than any opponent."
+  },
+  "Fateful Absence": {
+   "verdict": "in",
+   "reason": "Two-mana instant that kills any creature or planeswalker without metalcraft, the third and fourth cheap answer beside Swords and Path. Argument against: gives a Clue and does not stop indestructible creatures."
+  },
+  "Firebender Ascension": {
+   "verdict": "close",
+   "reason": "Two mana for a 2/2 station body, and Kilo tapping to attack should add quest counters that proliferate raises to four quickly, after which each attack doubles his trigger. It needs Kilo to attack every turn and the interaction with his tapped trigger was not checked in rulings; Strionic Resonator copies him with any tap."
+  },
+  "Firebending Lesson": {
+   "verdict": "out",
+   "reason": "Two damage is too little against this level of creatures and five mana for five damage too much; the white one-mana removal covers the job."
+  },
+  "Flexible Waterbender": {
+   "verdict": "out",
+   "reason": "Waterbend can tap Kilo, but the payoff is only a change of size on a ground creature."
+  },
+  "Forecasting Fortune Teller": {
+   "verdict": "out",
+   "reason": "A small body plus a Clue; one artifact token and four mana in total for a card is slow and holds no counters."
+  },
+  "Fumigate": {
+   "verdict": "close",
+   "reason": "Resets creatures while the rocks, Reactor and Cannon stay, and the life buys Reactor turns. My creature half also dies with Kilo; Starfall Invocation for the same mana returns the best creature and Organic Extinction spares the artifacts."
+  },
+  "Gavel of the Righteous": {
+   "verdict": "in",
+   "reason": "It charges itself every combat, Kilo adds another, and it equips by spending a counter, so by the third turn it gives a flying or unblockable body double strike, or makes Kilo a commander damage threat. A two-mana seed that needs no help. Argument against: equipped to a ground creature it meets chump blockers."
+  },
+  "Geyser Leaper": {
+   "verdict": "out",
+   "reason": "Five mana for a flyer whose looting uses the artifacts I need for mana; it draws no extra card."
+  },
+  "Glacial Fortress": {
+   "verdict": "in",
+   "reason": "White or blue, untapped with a basic Island or Plains, the two largest groups of basics. Argument against: tapped in an opening of artifact lands only."
+  },
+  "Glider Kids": {
+   "verdict": "out",
+   "reason": "A 2/3 flyer with scry 1 does no job of the plan."
+  },
+  "Glider Staff": {
+   "verdict": "out",
+   "reason": "Temporary creature answer and a flying equipment; at sorcery speed and three mana it is worse removal than the instants and seeds nothing."
+  },
+  "Glittering Massif": {
+   "verdict": "out",
+   "reason": "Always tapped; its cycling is nice late but the deck already accepts its tapped lands in the artifact bridges and Mystic Monastery."
+  },
+  "Goblin Bombardment": {
+   "verdict": "close",
+   "reason": "Free sacrifice outlet that cashes in a big Hangarback, Thopters, Golems and stolen or exiled-anyway creatures, and hits any target through blockers. Without a steady flow of tokens it is one or two damage, and Lux Artillery or Alibou deal the noncombat damage from counters and artifacts the deck always has."
+  },
+  "Golem Foundry": {
+   "verdict": "in",
+   "reason": "Each artifact spell charges it and proliferate adds more, so it makes 3/3 artifact bodies for free that block, station and grow Alibou's X. Trophy Mage finds it. Argument against: slow if drawn after most of the artifacts are cast."
+  },
+  "Great Furnace": {
+   "verdict": "in",
+   "reason": "Untapped red that is an artifact for affinity, metalcraft and Cyberdrive; red is the color with fewest sources. Argument against: vulnerable to artifact sweepers."
+  },
+  "Hangarback Walker": {
+   "verdict": "in",
+   "reason": "Takes any amount of mana, grows with Kilo and Overseer, and leaves a flying army after a wipe, so it is both seed, mana sink and insurance. Argument against: exile and bounce leave nothing, and it is small when cast on turn 2."
+  },
+  "Headsplitter": {
+   "verdict": "out",
+   "reason": "A 1/1 with a weak equipment; no counters and no equipment plan."
+  },
+  "Helm of the Host": {
+   "verdict": "close",
+   "reason": "Equipped to Kilo it creates one extra hasty nonlegendary Kilo each combat, and each one proliferates when tapped, which soon wins. Nine mana before the first copy and a removal in response wastes the turn; Strionic Resonator starts doubling for two mana."
+  },
+  "Hookblade": {
+   "verdict": "close",
+   "reason": "Two mana that puts Kilo in the air on my turn, so his attack trigger is safe and the Gavel connects. It has no other use, and the relic and station outlets tap him with no attack, therefore it only matters when those are missing."
+  },
+  "Hookblade Veteran": {
+   "verdict": "out",
+   "reason": "A one-mana 1/2 attacker without artifact type or counters; only a weak early body."
+  },
+  "Insight Engine": {
+   "verdict": "in",
+   "reason": "Each activation draws more than the last, and each proliferate adds one more card to every later activation: the best draw engine of the pool, and Trophy Mage finds it. Argument against: five mana in total for the first card, so it must survive one turn."
+  },
+  "Inspiring Overseer": {
+   "verdict": "out",
+   "reason": "A fair flyer that draws one card, but it adds nothing to counters or artifacts, and the draw slots are filled by engines that repeat."
+  },
+  "Inspirit, Flagship Vessel": {
+   "verdict": "in",
+   "reason": "Kilo taps to station it for three and proliferates at once, it seeds two charge counters on another artifact every turn, and at eight it gives every other artifact hexproof and indestructible. Seed, tap outlet, protection and 5/5 flyer in one three-mana card. Argument against: useless without creatures to station, and it cannot protect itself."
+  },
+  "Irrigated Farmland": {
+   "verdict": "out",
+   "reason": "Always tapped; the types help the check lands and cycling helps late, but blue and white are already the best supplied colors."
+  },
+  "Jasmine Dragon Tea Shop": {
+   "verdict": "out",
+   "reason": "Colorless for nearly every spell here; the Ally clause has no support."
+  },
+  "Jhoira, Weatherlight Captain": {
+   "verdict": "in",
+   "reason": "Around half of the list is historic, so each rock and engine replaces itself and the hand never empties; as a legend she also taps for Relic. Argument against: four mana, draws nothing immediately and is removed on sight."
+  },
+  "Kappa Cannoneer": {
+   "verdict": "in",
+   "reason": "Improvise taps Kilo and the rocks, so it often costs three or four; it then grows with each artifact and proliferate, cannot be blocked that turn and ward 4 makes it hard to answer. The best combat threat. Argument against: wipes and edicts ignore ward, and improvise uses rocks better tapped for several mana."
+  },
+  "Karn's Bastion": {
+   "verdict": "in",
+   "reason": "A land that proliferates every turn once the rocks have grown, and it works when Kilo is dead or an opponent counters every spell. Argument against: colorless in a three-color deck."
+  },
+  "Katara, Bending Prodigy": {
+   "verdict": "close",
+   "reason": "Her waterbend taps Kilo and idle artifacts for a card a turn, and the counter on her grows. She uses six artifacts for one card, artifacts that otherwise make several mana, where Insight Engine and Uthros draw more for less."
+  },
+  "Keen-Eyed Raven": {
+   "verdict": "out",
+   "reason": "Three mana for a 2/2 flyer and one +1/+1 counter; one small seed on a creature is the weakest seed available."
+  },
+  "Knowledge Seeker": {
+   "verdict": "out",
+   "reason": "Second draw each turn is met sometimes, but the body has no evasion and the counters do nothing else."
+  },
+  "Kyoshi Battle Fan": {
+   "verdict": "out",
+   "reason": "A 1/1 with a tiny equipment; no link to counters."
+  },
+  "Kyoshi Warriors": {
+   "verdict": "out",
+   "reason": "Four mana for two vanilla bodies, neither an artifact."
+  },
+  "Labyrinth Adversary": {
+   "verdict": "out",
+   "reason": "Paying each attack to remove one blocker fails against wide boards and has no tie to the engine."
+  },
+  "Lithoform Engine": {
+   "verdict": "close",
+   "reason": "Copies Kilo's trigger, a Skate trigger, an Insight Engine draw or a finisher spell; always useful once five or six mana is available. Four mana to cast and two more each turn where Strionic Resonator copies the most important trigger for half, and the list already has seven other artifacts at mana value four."
+  },
+  "Lonely Sandbar": {
+   "verdict": "out",
+   "reason": "Tapped single-color land; an Island is better until very late."
+  },
+  "Long-Range Sensor": {
+   "verdict": "in",
+   "reason": "Kilo attacks, the Sensor gets its counter and the proliferate adds the second, so for one mana each turn it discovers 4: a free rock, engine or removal every combat. Trophy Mage finds it. Argument against: does nothing if nobody can attack safely."
+  },
+  "Loyal Inventor": {
+   "verdict": "in",
+   "reason": "Tutors any artifact, so it finds Reactor, Cannon, Kappa or Hangarback when the hand lacks a route; its 2/3 vigilant body can station. Argument against: with no Assassin the card goes on top, which costs a draw unless a cantrip follows."
+  },
+  "Lux Artillery": {
+   "verdict": "in",
+   "reason": "Second noncombat win: with thirty counters over the rocks, Reactor, creatures and spacecraft it deals ten to each opponent every turn, and meanwhile each artifact creature enters with three +1/+1 counters. Argument against: thirty counters is late, and an artifact wipe resets the count."
+  },
+  "Lux Cannon": {
+   "verdict": "in",
+   "reason": "Destroys any permanent, and with Kilo it reloads every turn or two instead of every fourth. Repeatable answer to lands, engines and blockers that costs no cards. Argument against: four mana and at least one turn without effect, and indestructible things survive."
+  },
+  "Make a Stand": {
+   "verdict": "in",
+   "reason": "Saves every creature from a destroy wipe and lets Cyberdrive's animated rocks attack through removal; the list has few protections for its board. Argument against: does not stop exile or bounce, and it costs three mana held up."
+  },
+  "Master Piandao": {
+   "verdict": "out",
+   "reason": "The deck has almost no Allies, Equipment or Lessons to find, so it is a five-mana ground attacker."
+  },
+  "Meteor Sword": {
+   "verdict": "out",
+   "reason": "Seven mana for one destruction and a bonus; Lux Cannon makes the same effect every turn or two for four."
+  },
+  "Meticulous Excavation": {
+   "verdict": "out",
+   "reason": "Returning my own permanents resets their counters; only a slow reuse of Skate or Angel for three extra mana."
+  },
+  "Mind Stone": {
+   "verdict": "in",
+   "reason": "Turn 2 rock that leads to Kilo on turn 3 with mana left and becomes a card late. Argument against: colorless and with no counters to grow."
+  },
+  "Mindless Automaton": {
+   "verdict": "close",
+   "reason": "Enters with two counters and turns every two proliferates into a card with no mana, and it discards spare artifacts for Emry. At four mana it gives one card per two or three turns with Kilo, while Etched Oracle gives three at once and Insight Engine more every turn."
+  },
+  "Misthios's Fury": {
+   "verdict": "out",
+   "reason": "Three damage to one creature with a clause that needs Equipment; Volt Charge deals the same to any target and proliferates."
+  },
+  "Momo, Playful Pet": {
+   "verdict": "out",
+   "reason": "A 1/1 flyer whose rewards come only when it leaves; one counter or scry 2 does not move the plan."
+  },
+  "Mongoose Lizard": {
+   "verdict": "out",
+   "reason": "Mountaincycling fixes red, but the late half is a six-mana vanilla body; Angel of the Ruins gives the same land option with a real late effect."
+  },
+  "Moxite Refinery": {
+   "verdict": "close",
+   "reason": "It moves the station counters of a spacecraft or the +1/+1 counters of Kappa onto Darksteel Reactor, which can win on the spot. With no Reactor and no large holder it only moves counters around, so it depends on a pair; Coretapper and Skate add counters instead of moving them."
+  },
+  "Mystic Monastery": {
+   "verdict": "in",
+   "reason": "All of Kilo's colors from one land, worth the tapped turn on turn 1 or 2. Argument against: the fourth always-tapped land after the bridges, bad on turn 3 or 4."
+  },
+  "Narset's Reversal": {
+   "verdict": "close",
+   "reason": "Two-mana answer that bounces a removal, wipe or extra-turn spell and keeps a copy, the kind of stack interaction this table demands. Double blue and dead against permanents already on the board; Swan Song and Negate really counter the spell and cost less colored mana to hold."
+  },
+  "Negate": {
+   "verdict": "in",
+   "reason": "Stops artifact wipes, combo pieces and removal on the engine for two mana; the counters on my board make protecting it worth more than one card. Argument against: does nothing against creatures and must be held up."
+  },
+  "North Pole Patrol": {
+   "verdict": "in",
+   "reason": "Untaps Kilo after his first tap, so Relic, a station or a waterbend cost gives a second proliferate each turn, or it untaps the largest Cornucopia for net mana. With waterbend it can also tap an attacker. Argument against: 2/3 that waits a turn and needs a second outlet for Kilo."
+  },
+  "Organic Extinction": {
+   "verdict": "in",
+   "reason": "Improvise with the artifact lands, idle engines and Kilo brings the cost down, and Kilo, Golems, Hangarback and Kappa survive: a one-sided wipe on a stalled board. Argument against: ten mana without artifacts, and it kills Tekuthal, Jhoira, Emry and the Seedshark."
+  },
+  "Ovalchase Dragster": {
+   "verdict": "out",
+   "reason": "Crew 1 with Kilo taps him for value, but a 6/1 trampler dies to any blocker and the card gives nothing else."
+  },
+  "Overpowering Attack": {
+   "verdict": "out",
+   "reason": "Needs Kilo to connect to be cheap, and one extra combat gives one or two more proliferates; without damage it is five mana for a small effect."
+  },
+  "Path of Ancestry": {
+   "verdict": "close",
+   "reason": "Three colors, and Robots and Artificers give an occasional scry. Always tapped, and that budget is already spent on the three artifact bridges and Mystic Monastery; it would be the first land to add if colors fail in tests."
+  },
+  "Path to Exile": {
+   "verdict": "in",
+   "reason": "One mana, instant, exiles any creature including an indestructible commander, so I can develop and answer in the same turn. Argument against: gives the opponent a land."
+  },
+  "Patrolling Peacemaker": {
+   "verdict": "in",
+   "reason": "It enters with counters and opponents commit crimes often in a pod full of removal, so it proliferates on other players' turns when Kilo is still tapped. Argument against: no control over the trigger, and it is a small body when nobody targets anything."
+  },
+  "Pentad Prism": {
+   "verdict": "in",
+   "reason": "Turn 2, stores two mana of any color, so Kilo can come on turn 3 with two extra mana, and each proliferate stores one more. Argument against: runs empty if the counters are spent before Kilo works."
+  },
+  "Phyrexian Metamorph": {
+   "verdict": "in",
+   "reason": "Three mana and two life for a second copy of the best artifact or an opponent's best creature, and it is itself an artifact. Copying an Autogenerator, Kappa or Angel is always good. Argument against: a copy starts without the original's counters, and copying Kilo breaks the legend rule."
+  },
+  "Planar Cleansing": {
+   "verdict": "out",
+   "reason": "Destroys my rocks and engines; this deck loses more than anyone."
+  },
+  "Planar Outburst": {
+   "verdict": "out",
+   "reason": "A plain wipe that also hits Kilo and my makers; Starfall returns a creature and Organic Extinction spares the artifacts for a similar effort, and awaken at eight mana risks a land."
+  },
+  "Planetarium of Wan Shi Tong": {
+   "verdict": "close",
+   "reason": "One mana a turn to scry 2 and cast the top card free is strong with a deck full of four-drops, and Alibou's scry also triggers it. Six mana before any effect, X cards are cast for zero from it, and it neither seeds nor uses counters; the Sensor gives a free spell from three mana."
+  },
+  "Pull from Tomorrow": {
+   "verdict": "close",
+   "reason": "Grown rocks turn it into a hand of six or more at the end of an opponent's turn. Early it is a bad draw and it cannot use artifact tapping; Universal Surveillance pays X with idle artifacts and Kilo himself, although at sorcery speed."
+  },
+  "Rabaroo Troop": {
+   "verdict": "out",
+   "reason": "Plainscycling is its only use here; Angel of the Ruins cycles the same way and matters late."
+  },
+  "Radiant Summit": {
+   "verdict": "in",
+   "reason": "Mountain and Plains in one land, which turns on the three check lands, and it gives two of Kilo's colors. Argument against: with thirteen basics it often enters tapped in the first three turns."
+  },
+  "Raven Clan War-Axe": {
+   "verdict": "out",
+   "reason": "The search target is not in the pool and the equipment alone is a small bonus for two colors."
+  },
+  "Razortide Bridge": {
+   "verdict": "in",
+   "reason": "White-blue artifact land that survives artifact wipes, feeding affinity, improvise and metalcraft. Argument against: always tapped."
+  },
+  "Reckless Fireweaver": {
+   "verdict": "in",
+   "reason": "Each rock, artifact land, Golem, Thopter or Incubator deals damage to every opponent, which wears down the table without combat from turn 2. Argument against: a 1/3 that does little if drawn late, the weakest card of my 99 and the first to test against Lithoform Engine or Threefold Thunderhulk."
+  },
+  "Relic of Legends": {
+   "verdict": "in",
+   "reason": "It taps Kilo for mana the turn he enters, with a free proliferate and no attack, and it is a fixing rock at the same time; Jhoira, Emry and Tekuthal can tap too. The best tap outlet of the pool. Argument against: three mana, on the same turn as Kilo."
+  },
+  "Resourceful Defense": {
+   "verdict": "close",
+   "reason": "When a removal hits a charged rock or Hangarback the counters move to Reactor or another engine, and late it moves any number for five mana. It does nothing on arrival and only softens a loss; the slots for protection go to cards that prevent it."
+  },
+  "Ripples of Potential": {
+   "verdict": "in",
+   "reason": "Two mana at instant speed: proliferate, and every chosen permanent with a counter phases out of a wipe or removal, exile included. The best protection for this board and never dead with counters around. Argument against: Kilo himself needs a counter to be saved, and phased rocks give no mana until my turn."
+  },
+  "Rowdy Snowballers": {
+   "verdict": "close",
+   "reason": "The stun counter on an opponent's creature grows with every proliferate, so one 2/2 locks the best attacker for as long as Kilo works. It leaves static and triggered abilities on, stops one creature only and gives no artifact; the one-mana exiles end the problem."
+  },
+  "Rugged Prairie": {
+   "verdict": "in",
+   "reason": "Makes RR, RW or WW from one colored source and helps Alibou, Starfall and Kilo. Argument against: no blue, and colorless alone."
+  },
+  "Rustvale Bridge": {
+   "verdict": "in",
+   "reason": "Red-white indestructible artifact land, the two colors with fewest basics. Argument against: always tapped."
+  },
+  "Sandbenders' Storm": {
+   "verdict": "out",
+   "reason": "Four mana for conditional removal; the earthbend mode seeds counters on a land but risks my mana for small damage."
+  },
+  "Seat of the Synod": {
+   "verdict": "in",
+   "reason": "Untapped blue and an artifact on turn 1, the heaviest color. Argument against: only one color and weak to artifact sweepers."
+  },
+  "Secluded Steppe": {
+   "verdict": "out",
+   "reason": "Tapped single-color land; a Plains is better in the turns that decide."
+  },
+  "Settlement Blacksmith": {
+   "verdict": "out",
+   "reason": "Draws only with an Equipment and the deck runs one."
+  },
+  "Shivan Reef": {
+   "verdict": "in",
+   "reason": "Untapped blue or red, the pair for Volt Charge, Jhoira and Mechanaut. Argument against: small damage over the game."
+  },
+  "Silverbluff Bridge": {
+   "verdict": "in",
+   "reason": "Blue-red indestructible artifact land for affinity and improvise. Argument against: always tapped."
+  },
+  "Skycloud Expanse": {
+   "verdict": "in",
+   "reason": "Turns colorless mana from Chalice, Sol Ring or Mind Stone into white and blue, something the growing rocks make in excess. Argument against: makes nothing alone on turn 1."
+  },
+  "Sokrates, Athenian Teacher": {
+   "verdict": "out",
+   "reason": "Its draw prevents my own damage and also feeds an opponent; a defensive wall with no link to artifacts or counters."
+  },
+  "Sol Ring": {
+   "verdict": "in",
+   "reason": "The strongest start: the generic costs of the engines, Cornucopia and Kappa come two turns earlier, and it is an artifact for affinity and metalcraft. Argument against: Kilo costs only colored mana, so it never speeds him up."
+  },
+  "Solar Array": {
+   "verdict": "in",
+   "reason": "A fixing rock that makes the next artifact enter with about three charge counters: Lux Cannon fires at once, Insight Engine starts at three and Reactor or the Gavel jump ahead. Argument against: a three-drop on Kilo's turn, and the bonus needs an artifact to cast after it."
+  },
+  "Solve the Equation": {
+   "verdict": "out",
+   "reason": "Finds only instants and sorceries, and the wins and engines of this deck are artifacts; Trophy Mage and Loyal Inventor find those."
+  },
+  "Soul-Guide Lantern": {
+   "verdict": "in",
+   "reason": "The only graveyard hate of the pool: one mana, an artifact for metalcraft and Emry's loop, and it draws a card when not needed. Argument against: low impact against decks that do not use the graveyard."
+  },
+  "Spartan Veteran": {
+   "verdict": "out",
+   "reason": "A one-mana 1/1 for combat only; no artifact, no counters."
+  },
+  "Spire of Industry": {
+   "verdict": "in",
+   "reason": "Any color with one artifact on the battlefield, which this list has on turn 1 or 2. Argument against: costs life each time and is colorless without artifacts."
+  },
+  "Starfall Invocation": {
+   "verdict": "in",
+   "reason": "Wipes the board and returns the best creature of mine, a Kappa, Cyberdrive or Kilo himself, while rocks and Reactor stay. It is the reset when I fall behind to a creature deck. Argument against: loses my other bodies and gives an opponent a card."
+  },
+  "Steel Overseer": {
+   "verdict": "in",
+   "reason": "Puts counters on Kilo and every artifact creature each turn, which proliferate then multiplies; it also makes Kilo station for more. Argument against: must survive until it can tap, with a 1/1 body."
+  },
+  "Stone Quarry": {
+   "verdict": "out",
+   "reason": "Always tapped with no artifact type; Rustvale Bridge does this better and is indestructible."
+  },
+  "Strionic Resonator": {
+   "verdict": "in",
+   "reason": "For two mana each turn it copies Kilo's proliferate, also Skate, Alibou or Kappa triggers, and it costs only two to cast. Argument against: dead without a trigger worth copying, so it is bad when Kilo is away."
+  },
+  "Sulfur Falls": {
+   "verdict": "in",
+   "reason": "Blue or red, untapped with an Island or Mountain. Argument against: tapped next to only artifact lands."
+  },
+  "Surge Conductor": {
+   "verdict": "in",
+   "reason": "Each nontoken artifact that enters, artifact lands included, proliferates: with half the deck as artifacts it is a second Kilo with no tapping. Trophy Mage finds it. Argument against: a 3/2 that dies to everything and wants artifacts still in hand."
+  },
+  "Swan Song": {
+   "verdict": "in",
+   "reason": "One blue protects the engine from a wipe, a counterspell or an enchantment and leaves the rest of the mana for development. Argument against: gives a 2/2 flyer and misses artifacts and creatures."
+  },
+  "Swords to Plowshares": {
+   "verdict": "in",
+   "reason": "Best cheap creature answer: one white, instant, exile. Lets the deck keep building its counters. Argument against: only creatures."
+  },
+  "Tekuthal, Inquiry Dominus": {
+   "verdict": "in",
+   "reason": "Doubles every proliferate from Kilo, Bastion, Surge Conductor and the spells, and a 3/5 flyer defends; with him Reactor grows two or more per tap and he can buy indestructible with spare counters. Argument against: four mana with double blue and no effect until something proliferates."
+  },
+  "Temple of Enlightenment": {
+   "verdict": "out",
+   "reason": "Always tapped with no artifact type; scry 1 does not repay the tempo while blue and white already have the most sources."
+  },
+  "Temple of Epiphany": {
+   "verdict": "out",
+   "reason": "Always tapped; Silverbluff Bridge gives the same colors as an indestructible artifact."
+  },
+  "Temple of Triumph": {
+   "verdict": "out",
+   "reason": "Always tapped; Rustvale Bridge gives the same colors and counts for affinity and metalcraft."
+  },
+  "Teo, Spirited Glider": {
+   "verdict": "out",
+   "reason": "Loots and places a counter when flyers attack, but the list has few early flyers and four mana for selection is slow."
+  },
+  "Terramorphic Expanse": {
+   "verdict": "out",
+   "reason": "Fixes one color a turn late; no landfall or shuffle payoff to compensate."
+  },
+  "Tezzeret's Gambit": {
+   "verdict": "in",
+   "reason": "Two cards and a proliferate, payable with only colorless rock mana and two life; nets a card and moves the plan at once. Argument against: a sorcery on the turns when the big engines want the mana."
+  },
+  "The Mycosynth Gardens": {
+   "verdict": "in",
+   "reason": "Becomes a second Sol Ring for one mana, or a copy of Lux Cannon, Insight Engine or Solar Array, and filters any color before that. Argument against: colorless at first, and copies do not take over counters."
+  },
+  "Thirst for Knowledge": {
+   "verdict": "in",
+   "reason": "Instant dig of three that keeps two with an artifact to discard, and that artifact returns with Emry. Good while holding up answers. Argument against: does not proliferate, and discarding a good artifact hurts without Emry."
+  },
+  "Thought Monitor": {
+   "verdict": "in",
+   "reason": "With the artifact lands and rocks it costs one to three mana for two cards and a flying artifact body. Best refill for the middle game. Argument against: expensive after an artifact wipe, exactly when the hand needs it."
+  },
+  "Threefold Thunderhulk": {
+   "verdict": "close",
+   "reason": "Three Gnomes at once and more with each attack, and its counters grow with Kilo, so it rebuilds a board alone. Seven mana with no protection and the Gnomes are small; Cyberdrive and Kappa finish for less real mana with evasion."
+  },
+  "Thrill of Possibility": {
+   "verdict": "out",
+   "reason": "Trades two cards for two; no artifacts, no counters and no graveyard plan beyond Emry."
+  },
+  "Thrummingbird": {
+   "verdict": "in",
+   "reason": "Two-mana flyer that proliferates when it connects, so the plan starts before Kilo and continues without him. Argument against: a 1/1 that any flying blocker or ping stops."
+  },
+  "Titan Forge": {
+   "verdict": "in",
+   "reason": "One three-mana charge and then Kilo loads the rest; every three counters becomes a 9/9 artifact that dominates boards with creatures bigger than mine. Trophy Mage finds it. Argument against: six mana before any proliferate does something and Golems do not evade chump blockers."
+  },
+  "Torrential Gearhulk": {
+   "verdict": "close",
+   "reason": "Flash 5/6 artifact that casts Path, Chaos Warp, Ripples or Thirst again from the graveyard. Six mana with double blue, and the list has only thirteen instants, most of them costing one or two, so the free cast saves little; the top end is better used on cards that win."
+  },
+  "Towering Viewpoint": {
+   "verdict": "out",
+   "reason": "A 0/4 artifact blocker with a paid flying effect; it holds the ground but stationing with zero power gives nothing."
+  },
+  "Tranquil Cove": {
+   "verdict": "out",
+   "reason": "Always tapped with no artifact type; one life is not a payoff."
+  },
+  "Tranquilize": {
+   "verdict": "close",
+   "reason": "Three stun counters that proliferate keeps topped up lock one creature for two mana, practically until the end of the game. Sorcery speed, abilities stay on, and choosing it over Fateful Absence only pays when Kilo is active."
+  },
+  "Trophy Mage": {
+   "verdict": "in",
+   "reason": "Finds the missing piece at three mana: Relic, Uthros, Inspirit, Insight Engine, Surge Conductor, Sensor, Titan Forge or Golem Foundry. The best tutor here because so many engines share that cost. Argument against: six mana for the Mage and the target together."
+  },
+  "Universal Surveillance": {
+   "verdict": "in",
+   "reason": "Improvise pays X with idle engines, spent stations and Kilo, whose tap also proliferates, so late it draws five or more cards. Argument against: triple blue in a three-color deck and useless before turn 5."
+  },
+  "Uthros Research Craft": {
+   "verdict": "in",
+   "reason": "Kilo stations it for three at once, which turns on a card for each artifact spell for the rest of the game, and it is a safe way to tap him; later a huge flyer. Trophy Mage finds it. Argument against: needs a creature to start and draws only from artifact spells still to cast."
+  },
+  "Verge Rangers": {
+   "verdict": "out",
+   "reason": "Needs an opponent with more lands and gives only land drops; no artifact or counter value."
+  },
+  "Vibrant Cityscape": {
+   "verdict": "out",
+   "reason": "One basic a turn late, the same as Evolving Wilds; the deck prefers untapped duals."
+  },
+  "Volt Charge": {
+   "verdict": "in",
+   "reason": "Three damage to a creature, planeswalker or player and a proliferate at instant speed: interaction that also advances the plan. Argument against: three mana, and three damage does not kill large creatures."
+  },
+  "Wake the Past": {
+   "verdict": "close",
+   "reason": "Returns every destroyed artifact at once, creatures with haste, and turns an artifact wipe into a win. Seven mana with two colors after losing the rocks, and nearly dead if nothing was destroyed; X and charged artifacts also come back empty. Emry recovers one per turn from one mana."
+  },
+  "Wandering Musicians": {
+   "verdict": "out",
+   "reason": "A small attack bonus on a four-mana ground creature; the deck does not go wide enough."
+  },
+  "Waterbending Lesson": {
+   "verdict": "out",
+   "reason": "Three cards for four mana with waterbend that can tap Kilo, but at sorcery speed and with no lasting value; Tezzeret's Gambit and Universal Surveillance use the same turn better."
+  },
+  "Watery Grasp": {
+   "verdict": "close",
+   "reason": "One mana to lock a creature and later shuffle a commander away, with a cost that taps Kilo and idle artifacts, a real answer that needs no metalcraft. Until then the creature's abilities stay on, and Swords and Path finish the job for the same mana."
+  },
+  "Zuko, Exiled Prince": {
+   "verdict": "out",
+   "reason": "Attacks for combat-only red mana and exiles cards for three mana each; the rocks could pay for it, but Insight Engine and Uthros give more cards without risking an attack."
+  }
+ }
+}

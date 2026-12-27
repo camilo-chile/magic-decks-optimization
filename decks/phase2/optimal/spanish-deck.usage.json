@@ -1,0 +1,782 @@
+{
+ "status": "complete on engine 3, 2026-12-27",
+ "engine": "keep/engine3 (md5 in md5.txt); 281 unit tests, 0 failures",
+ "cards": {
+  "Aang's Journey": {
+   "ok": true,
+   "note": "585 of 600 games cast, mean turn 2.63. events: discard Aang's Journey 11. main ability read in the code against the Oracle text. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Aang, the Last Airbender": {
+   "ok": true,
+   "note": "336 of 600 games cast, mean turn 7.43. 5 used as an answer. 28 counters added by proliferate. 491 attacks. 101 blocks. events: Aang: #/# commander of opponent # 269, discard Aang 82, Aang: #/# of opponent # 19, Aang: engine of opponent # 13. main ability read in the code against the Oracle text. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Adarkar Wastes": {
+   "ok": true,
+   "note": "599 of 600 games in play, mean turn 1.67. 4953 mana spent from it. events: discard Adarkar Wastes 1. mana ability read in the code. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Adrestia": {
+   "ok": true,
+   "note": "502 of 600 games cast, mean turn 6.28. 10 used as an answer. 169 counters added by proliferate. 1147 attacks. events: Kilo tapped at home: Adrestia 1458, discard Adrestia 59, Etherium Sculptor crews Adrestia 30, Enthusiastic Mechanaut crews Adrestia 26. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Aether Gale": {
+   "ok": true,
+   "note": "312 of 600 games cast, mean turn 9.11. events: Aether Gale: #/# of opponent # 574, Aether Gale: #/# commander of opponent # 399, Aether Gale: engine of opponent # 286, Aether Gale: #/# engine of opponent # 179. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Airbending Lesson": {
+   "ok": true,
+   "note": "0 of 600 games cast, mean turn 0. 146 used as an answer. events: I answer with Airbending Lesson 146, discard Airbending Lesson 118, Airbending Lesson: #/# of opponent # 33, Airbending Lesson: #/# commander of opponent # 30. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Airship Engine Room": {
+   "ok": true,
+   "note": "599 of 600 games in play, mean turn 1.78. 4485 mana spent from it. events: discard Airship Engine Room 1. mana ability read in the code. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Alibou, Ancient Witness": {
+   "ok": true,
+   "note": "534 of 600 games cast, mean turn 6.88. 3 used as an answer. 445 counters added by proliferate. 661 attacks. 145 blocks. events: Alibou stations Uthros Research Craft (#) 17, Alibou stations Inspirit, Flagship Vessel (#) 4, # counters move from Alibou to Enthusiastic Mechanaut as +#/+# 1, # counters move from Alibou to Crystalline Crawler as +#/+# 1. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Ancient Den": {
+   "ok": true,
+   "note": "597 of 600 games in play, mean turn 2.52. 4981 mana spent from it. 23 counters added by proliferate. 21 attacks. events: Inspirit charges Ancient Den 5, discard Ancient Den 3. mana ability read in the code. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Angel of the Ruins": {
+   "ok": true,
+   "note": "218 of 600 games cast, mean turn 8.54. 7 used as an answer. 247 counters added by proliferate. 407 attacks. 78 blocks. events: Angel of the Ruins: engine of opponent # 274, discard Angel of the Ruins 14, Inspirit charges Angel of the Ruins 11, Angel of the Ruins stations Uthros Research Craft (#) 7. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Arbaaz Mir": {
+   "ok": true,
+   "note": "597 of 600 games cast, mean turn 3.03. 2 used as an answer. 5 counters added by proliferate. 1313 attacks. 247 blocks. events: ~act Arbaaz Arbaaz Mir 601, Arbaaz Mir stations Uthros Research Craft (#) 81, Arbaaz Mir stations Inspirit, Flagship Vessel (#) 29, discard Arbaaz Mir 1. main ability checked by a unit test. Three games read by hand: one trigger for each historic permanent, artifact lands and Kilo included. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Arcane Signet": {
+   "ok": true,
+   "note": "600 of 600 games cast, mean turn 2.04. 3200 mana spent from it. 27 counters added by proliferate. 59 attacks. events: Inspirit charges Arcane Signet 1. main ability read in the code against the Oracle text. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Assassin Den": {
+   "ok": true,
+   "note": "274 of 600 games cast, mean turn 7.74. 2 counters added by proliferate. 208 blocks. events: Assassin Den: Kilo, Apogee Mind 245, discard Assassin Den 144, Assassin Den: Tekuthal, Inquiry Dominus 66, Assassin Den: Crystalline Crawler 46. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Assassin Gauntlet": {
+   "ok": true,
+   "note": "537 of 600 games cast, mean turn 5.33. 26 counters added by proliferate. 119 attacks. events: Assassin Gauntlet equips Kilo, Apogee Mind 242, discard Assassin Gauntlet 46, Assassin Gauntlet equips Kappa Cannoneer 36, Assassin Gauntlet equips Golem #/# 33. main ability read in the code against the Oracle text. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Astral Cornucopia": {
+   "ok": true,
+   "note": "598 of 600 games cast, mean turn 3.79. 107 used as an answer. 8977 mana spent from it. 5237 counters added by proliferate. 19 attacks. events: ~act Coretapper on Astral Cornucopia 227, Inspirit charges Astral Cornucopia 94, # counters move from Astral Cornucopia to Darksteel Reactor as charge 26, # counters move from Astral Cornucopia to Insight Engine as charge 10. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Astral Wingspan": {
+   "ok": true,
+   "note": "327 of 600 games cast, mean turn 7.77. events: discard Astral Wingspan 79. main ability read in the code against the Oracle text. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Barrels of Blasting Jelly": {
+   "ok": true,
+   "note": "600 of 600 games cast, mean turn 1.35. 1 used as an answer. 405 mana spent from it. 20 counters added by proliferate. 63 attacks. events: Barrels of Blasting Jelly: #/# commander of opponent # 409, Barrels of Blasting Jelly: #/# engine of opponent # 25, Barrels of Blasting Jelly: #/# of opponent # 13, ~act Coretapper on Barrels of Blasting Jelly 3. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Battlefield Forge": {
+   "ok": true,
+   "note": "597 of 600 games in play, mean turn 2.16. 4538 mana spent from it. events: discard Battlefield Forge 3. mana ability read in the code. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Boar-q-pine": {
+   "ok": true,
+   "note": "381 of 600 games cast, mean turn 6.65. 33 used as an answer. 1123 counters added by proliferate. 672 attacks. 144 blocks. events: discard Boar-q-pine 114, Boar-q-pine stations Uthros Research Craft (#) 13, Boar-q-pine stations Inspirit, Flagship Vessel (#) 13, # counters move from Boar-q-pine to Titan Forge as charge 9. main ability read in the code against the Oracle text. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Brotherhood Headquarters": {
+   "ok": true,
+   "note": "548 of 600 games in play, mean turn 4.77. 3523 mana spent from it. events: discard Brotherhood Headquarters 29. mana ability read in the code. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Brotherhood Spy": {
+   "ok": false,
+   "note": "486 of 600 games cast, mean turn 4.45. 577 attacks. 331 blocks. events: discard Brotherhood Spy 64, Brotherhood Spy stations Uthros Research Craft (#) 32, Brotherhood Spy stations Inspirit, Flagship Vessel (#) 8. main ability read in the code against the Oracle text. Its bonus needs a legendary Assassin; the engine never gives it. This deck has none, so it plays as a 1/3 body. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Brute Suit": {
+   "ok": true,
+   "note": "510 of 600 games cast, mean turn 6.23. 2 used as an answer. 113 counters added by proliferate. 1070 attacks. events: Kilo tapped at home: Brute Suit 1497, discard Brute Suit 58, Enthusiastic Mechanaut crews Brute Suit 43, Etherium Sculptor crews Brute Suit 30. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Bumi Bash": {
+   "ok": true,
+   "note": "253 of 600 games cast, mean turn 8.23. events: Bumi Bash: #/# commander of opponent # 204, discard Bumi Bash 102, Bumi Bash: #/# of opponent # 10, Bumi Bash: #/# engine of opponent # 8. main ability read in the code against the Oracle text. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Buried Ruin": {
+   "ok": true,
+   "note": "560 of 600 games in play, mean turn 4.79. 3178 mana spent from it. events: discard Buried Ruin 25. mana ability read in the code. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Burnished Hart": {
+   "ok": true,
+   "note": "538 of 600 games cast, mean turn 4.73. 2 used as an answer. 116 counters added by proliferate. 212 attacks. 79 blocks. events: Burnished Hart stations Uthros Research Craft (#) 33, discard Burnished Hart 32, Burnished Hart stations Inspirit, Flagship Vessel (#) 2, # counters move from Burnished Hart to Thought Monitor as +#/+# 1. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Cascade Bluffs": {
+   "ok": true,
+   "note": "599 of 600 games in play, mean turn 1.72. 4964 mana spent from it. events: discard Cascade Bluffs 1. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Cat-Owl": {
+   "ok": true,
+   "note": "334 of 600 games cast, mean turn 7.37. 4 used as an answer. 18 counters added by proliferate. 635 attacks. 89 blocks. events: discard Cat-Owl 93, Cat-Owl stations Uthros Research Craft (#) 9, Cat-Owl stations Inspirit, Flagship Vessel (#) 3, # counters move from Steel Overseer to Cat-Owl as +#/+# 1. main ability read in the code against the Oracle text. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Cathartic Reunion": {
+   "ok": true,
+   "note": "564 of 600 games cast, mean turn 3.18. events: discard Cathartic Reunion 17. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Chain Reaction": {
+   "ok": true,
+   "note": "129 of 600 games cast, mean turn 9.95. events: discard Chain Reaction 138. main ability read in the code against the Oracle text. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Chaos Warp": {
+   "ok": true,
+   "note": "58 of 600 games cast, mean turn 9.64. 117 used as an answer. events: I answer with Chaos Warp 117, discard Chaos Warp 112, Chaos Warp: #/# commander of opponent # 82, Chaos Warp: engine of opponent # 21. main ability read in the code against the Oracle text. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Chromatic Star": {
+   "ok": true,
+   "note": "599 of 600 games cast, mean turn 1.37. 14 mana spent from it. 1 attacks. events: discard Chromatic Star 1. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Chrome Host Seedshark": {
+   "ok": true,
+   "note": "587 of 600 games cast, mean turn 5.19. 17 used as an answer. 61 counters added by proliferate. 1544 attacks. 238 blocks. events: Chrome Host Seedshark stations Uthros Research Craft (#) 24, Chrome Host Seedshark stations Inspirit, Flagship Vessel (#) 11, # counters move from Incubator to Chrome Host Seedshark as +#/+# 6, discard Chrome Host Seedshark 3. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Clifftop Retreat": {
+   "ok": true,
+   "note": "592 of 600 games in play, mean turn 2.72. 4024 mana spent from it. events: discard Clifftop Retreat 7. mana ability read in the code. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Cloud Key": {
+   "ok": true,
+   "note": "577 of 600 games cast, mean turn 5.16. 1 used as an answer. 26 counters added by proliferate. 116 attacks. events: discard Cloud Key 11, Cloud Key stations Uthros Research Craft (#) 2, # counters move from Cloud Key to Kilo, Apogee Mind as +#/+# 1. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Coastal Piracy": {
+   "ok": true,
+   "note": "250 of 600 games cast, mean turn 8.13. events: discard Coastal Piracy 166. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Cobbled Wings": {
+   "ok": true,
+   "note": "570 of 600 games cast, mean turn 3.47. 13 counters added by proliferate. 111 attacks. events: Cobbled Wings equips Kilo, Apogee Mind 830, Cobbled Wings equips Kappa Cannoneer 73, Cobbled Wings equips Golem #/# 52, Cobbled Wings equips Patrolling Peacemaker 39. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Command Tower": {
+   "ok": true,
+   "note": "600 of 600 games in play, mean turn 1.13. 4660 mana spent from it. mana ability read in the code. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Commander's Sphere": {
+   "ok": true,
+   "note": "595 of 600 games cast, mean turn 4.11. 2095 mana spent from it. 37 counters added by proliferate. 55 attacks. events: discard Commander's Sphere 3. main ability read in the code against the Oracle text. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Consider": {
+   "ok": true,
+   "note": "595 of 600 games cast, mean turn 1.82. events: discard Consider 1. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Contentious Plan": {
+   "ok": true,
+   "note": "581 of 600 games cast, mean turn 3.36. events: discard Contentious Plan 9, Lithoform copies Contentious Plan 1. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Coretapper": {
+   "ok": true,
+   "note": "573 of 600 games cast, mean turn 3.53. 4 used as an answer. 470 counters added by proliferate. 285 attacks. 15 blocks. events: ~act Coretapper on Darksteel Reactor 388, ~act Coretapper on Titan Forge 274, ~act Coretapper on Long-Range Sensor 238, ~act Coretapper on Everflowing Chalice 178. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Crystalline Crawler": {
+   "ok": true,
+   "note": "559 of 600 games cast, mean turn 5.83. 72 used as an answer. 4667 mana spent from it. 3092 counters added by proliferate. 38 blocks. events: Inspirit charges Crystalline Crawler 47, Crystalline Crawler stations Inspirit, Flagship Vessel (#) 16, Crystalline Crawler stations Uthros Research Craft (#) 10, # counters move from Crystalline Crawler to Titan Forge as charge 10. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Cunning Maneuver": {
+   "ok": true,
+   "note": "512 of 600 games cast, mean turn 4.15. events: discard Cunning Maneuver 55. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Cyberdrive Awakener": {
+   "ok": true,
+   "note": "471 of 600 games cast, mean turn 8.14. 2 used as an answer. 256 counters added by proliferate. 488 attacks. 101 blocks. events: discard Cyberdrive Awakener 10, Cyberdrive Awakener stations Uthros Research Craft (#) 10, Gardens becomes Cyberdrive Awakener 10, Inspirit charges Cyberdrive Awakener 9. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Darksteel Reactor": {
+   "ok": true,
+   "note": "598 of 600 games cast, mean turn 3.78. 119 used as an answer. 2814 counters added by proliferate. 53 attacks. events: ~act Coretapper on Darksteel Reactor 230, Inspirit charges Darksteel Reactor 172, Gardens becomes Darksteel Reactor 54, # counters move from Uthros Research Craft to Darksteel Reactor as charge 19. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Deepglow Skate": {
+   "ok": true,
+   "note": "290 of 600 games cast, mean turn 8.59. 20 counters added by proliferate. 133 attacks. 124 blocks. events: discard Deepglow Skate 119, Lithoform copies Deepglow Skate 8, Deepglow Skate stations Uthros Research Craft (#) 5, Deepglow Skate stations Inspirit, Flagship Vessel (#) 1. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Depthshaker Titan": {
+   "ok": true,
+   "note": "452 of 600 games cast, mean turn 8.16. 2 used as an answer. 208 counters added by proliferate. 847 attacks. 8 blocks. events: discard Depthshaker Titan 17, Gardens becomes Depthshaker Titan 9, Ripples protects Depthshaker Titan 2, Lithoform copies Depthshaker Titan 2. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Deserter's Disciple": {
+   "ok": true,
+   "note": "501 of 600 games cast, mean turn 4.14. 811 attacks. 225 blocks. events: discard Deserter's Disciple 56, Deserter's Disciple stations Uthros Research Craft (#) 38, Deserter's Disciple stations Inspirit, Flagship Vessel (#) 13. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Detained by Legionnaires": {
+   "ok": true,
+   "note": "414 of 600 games cast, mean turn 6.69. events: Detained by Legionnaires: #/# commander of opponent # 380, discard Detained by Legionnaires 69, Detained by Legionnaires: #/# of opponent # 10, Detained by Legionnaires: #/# engine of opponent # 6. main ability read in the code against the Oracle text. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Dispatch": {
+   "ok": true,
+   "note": "82 of 600 games cast, mean turn 9.13. 135 used as an answer. events: I answer with Dispatch 135, discard Dispatch 115, Dispatch: #/# commander of opponent # 115, Dispatch: #/# of opponent # 44. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Divination": {
+   "ok": true,
+   "note": "545 of 600 games cast, mean turn 5.44. events: discard Divination 35, Lithoform copies Divination 1. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Elsewhere Flask": {
+   "ok": true,
+   "note": "598 of 600 games cast, mean turn 2.5. 1 used as an answer. 64 counters added by proliferate. 104 attacks. events: ~act Coretapper on Elsewhere Flask 7, discard Elsewhere Flask 2, Inspirit charges Elsewhere Flask 2, Elsewhere Flask stations Inspirit, Flagship Vessel (#) 1. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Embodiment of Fury": {
+   "ok": true,
+   "note": "398 of 600 games cast, mean turn 7.06. 4 used as an answer. 5 counters added by proliferate. 475 attacks. 125 blocks. events: discard Embodiment of Fury 37, Embodiment of Fury stations Uthros Research Craft (#) 16, Embodiment of Fury stations Inspirit, Flagship Vessel (#) 7, # counters move from Uthros Research Craft to Embodiment of Fury as +#/+# 1. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Empowered Autogenerator": {
+   "ok": true,
+   "note": "574 of 600 games cast, mean turn 4.16. 98 used as an answer. 8710 mana spent from it. 4441 counters added by proliferate. 19 attacks. events: ~act Coretapper on Empowered Autogenerator 176, Inspirit charges Empowered Autogenerator 93, # counters move from Empowered Autogenerator to Darksteel Reactor as charge 26, Gardens becomes Empowered Autogenerator 21. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Emry, Lurker of the Loch": {
+   "ok": true,
+   "note": "589 of 600 games cast, mean turn 3.91. 326 attacks. 118 blocks. events: Emry stations Uthros Research Craft (#) 10, discard Emry 7, Emry stations Inspirit, Flagship Vessel (#) 5. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Enter the Enigma": {
+   "ok": true,
+   "note": "595 of 600 games cast, mean turn 1.93. events: discard Enter the Enigma 1. main ability read in the code against the Oracle text. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Enthusiastic Mechanaut": {
+   "ok": true,
+   "note": "594 of 600 games cast, mean turn 3.0. 21 used as an answer. 706 counters added by proliferate. 2466 attacks. 98 blocks. events: Inspirit charges Enthusiastic Mechanaut 41, Enthusiastic Mechanaut stations Uthros Research Craft (#) 25, Gardens becomes Enthusiastic Mechanaut 10, # counters move from Uthros Research Craft to Enthusiastic Mechanaut as +#/+# 5. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Escarpment Fortress": {
+   "ok": true,
+   "note": "289 of 600 games cast, mean turn 8.14. 1 counters added by proliferate. 284 blocks. events: discard Escarpment Fortress 70, Escarpment Fortress stations Uthros Research Craft (#) 12, Escarpment Fortress stations Inspirit, Flagship Vessel (#) 7. main ability read in the code against the Oracle text. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Etched Oracle": {
+   "ok": true,
+   "note": "507 of 600 games cast, mean turn 6.46. 23 used as an answer. 1009 counters added by proliferate. 244 attacks. 56 blocks. events: Etched Oracle stations Uthros Research Craft (#) 12, discard Etched Oracle 10, Inspirit charges Etched Oracle 7, Etched Oracle stations Inspirit, Flagship Vessel (#) 5. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Etherium Sculptor": {
+   "ok": true,
+   "note": "599 of 600 games cast, mean turn 2.61. 10 used as an answer. 695 counters added by proliferate. 1221 attacks. 243 blocks. events: Etherium Sculptor stations Uthros Research Craft (#) 58, Etherium Sculptor stations Inspirit, Flagship Vessel (#) 14, # counters move from Etherium Sculptor to Hangarback Walker as +#/+# 2, # counters move from Etherium Sculptor to Everflowing Chalice as charge 2. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Everflowing Chalice": {
+   "ok": true,
+   "note": "600 of 600 games cast, mean turn 1.94. 122 used as an answer. 14953 mana spent from it. 5830 counters added by proliferate. 5 attacks. events: ~act Coretapper on Everflowing Chalice 207, Inspirit charges Everflowing Chalice 104, # counters move from Everflowing Chalice to Darksteel Reactor as charge 26, # counters move from Patrolling Peacemaker to Everflowing Chalice as charge 12. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Evie Frye": {
+   "ok": true,
+   "note": "580 of 600 games cast, mean turn 3.13. 1 used as an answer. 2 counters added by proliferate. 602 attacks. 40 blocks. events: Evie Frye stations Uthros Research Craft (#) 50, Evie Frye stations Inspirit, Flagship Vessel (#) 16, discard Evie Frye 8, # counters move from Golem #/# to Evie Frye as +#/+# 1. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Evolving Wilds": {
+   "ok": true,
+   "note": "560 of 600 games in play, mean turn 4.47. 0 mana spent from it. events: discard Evolving Wilds 22. mana ability read in the code. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Exotic Orchard": {
+   "ok": true,
+   "note": "599 of 600 games in play, mean turn 1.57. 4812 mana spent from it. events: discard Exotic Orchard 1. mana ability read in the code. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Experimental Augury": {
+   "ok": true,
+   "note": "588 of 600 games cast, mean turn 3.14. events: discard Experimental Augury 5. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Ezio, Brash Novice": {
+   "ok": true,
+   "note": "511 of 600 games cast, mean turn 4.06. 41 used as an answer. 1594 counters added by proliferate. 1551 attacks. 78 blocks. events: discard Ezio 57, Ezio stations Uthros Research Craft (#) 13, # counters move from Ezio to Darksteel Reactor as charge 10, # counters move from Ezio to Insight Engine as charge 8. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Fall of the First Civilization": {
+   "ok": false,
+   "note": "331 of 600 games cast, mean turn 6.9. events: discard Fall of the First Civilization 144. main ability checked by a unit test. Declared blind before measuring (overvalued by the model): Chapter I gives two cards to an opponent of our choice and chapter III lets each player choose three permanents; what the opponent does with either is not modelled. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Fateful Absence": {
+   "ok": true,
+   "note": "80 of 600 games cast, mean turn 8.96. 140 used as an answer. events: I answer with Fateful Absence 140, discard Fateful Absence 117, Fateful Absence: #/# commander of opponent # 109, Fateful Absence: #/# of opponent # 39. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Firebender Ascension": {
+   "ok": true,
+   "note": "571 of 600 games cast, mean turn 3.25. 5940 counters added by proliferate. events: discard Firebender Ascension 14. main ability read in the code against the Oracle text. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Firebending Lesson": {
+   "ok": true,
+   "note": "16 of 600 games cast, mean turn 9.88. 12 used as an answer. events: discard Firebending Lesson 119, Firebending Lesson: #/# commander of opponent # 22, I answer with Firebending Lesson 12, Firebending Lesson: #/# engine of opponent # 2. main ability checked by a unit test. Repaired: it answers combos and pays the kicker. Rarely used because two damage kill few creatures that matter and the kicked spell costs five. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Flexible Waterbender": {
+   "ok": true,
+   "note": "297 of 600 games cast, mean turn 7.44. 1 used as an answer. 7 counters added by proliferate. 366 attacks. 278 blocks. events: discard Flexible Waterbender 129, Flexible Waterbender is a #/# 83, Flexible Waterbender stations Uthros Research Craft (#) 20, Flexible Waterbender stations Inspirit, Flagship Vessel (#) 5. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Forecasting Fortune Teller": {
+   "ok": true,
+   "note": "572 of 600 games cast, mean turn 3.23. 1 used as an answer. 2 counters added by proliferate. 852 attacks. 406 blocks. events: Forecasting Fortune Teller stations Uthros Research Craft (#) 52, discard Forecasting Fortune Teller 16, Forecasting Fortune Teller stations Inspirit, Flagship Vessel (#) 14, # counters move from Astral Cornucopia to Forecasting Fortune Teller as +#/+# 1. main ability read in the code against the Oracle text. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Fumigate": {
+   "ok": true,
+   "note": "125 of 600 games cast, mean turn 10.11. events: discard Fumigate 140. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Gavel of the Righteous": {
+   "ok": true,
+   "note": "587 of 600 games cast, mean turn 3.47. 34 used as an answer. 3808 counters added by proliferate. 52 attacks. events: Gavel of the Righteous equips Kilo, Apogee Mind 724, ~act Coretapper on Gavel of the Righteous 137, Inspirit charges Gavel of the Righteous 102, Gavel of the Righteous equips Enthusiastic Mechanaut 67. main ability checked by a unit test. Three games read by hand: cast on turn 2, one counter at each of my combats plus the proliferates, equipped by removing a counter or for {3}, double strike from four counters. Opponents remove it like any artifact. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Geyser Leaper": {
+   "ok": true,
+   "note": "298 of 600 games cast, mean turn 8.04. 4 used as an answer. 8 counters added by proliferate. 414 attacks. 69 blocks. events: discard Geyser Leaper 65, Geyser Leaper stations Uthros Research Craft (#) 5, Geyser Leaper stations Inspirit, Flagship Vessel (#) 4, # counters move from Steel Overseer to Geyser Leaper as +#/+# 2. main ability read in the code against the Oracle text. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Glacial Fortress": {
+   "ok": true,
+   "note": "598 of 600 games in play, mean turn 2.13. 4545 mana spent from it. events: discard Glacial Fortress 2. mana ability read in the code. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Glider Kids": {
+   "ok": true,
+   "note": "395 of 600 games cast, mean turn 6.53. 6 used as an answer. 16 counters added by proliferate. 852 attacks. 162 blocks. events: discard Glider Kids 112, Glider Kids stations Uthros Research Craft (#) 11, Glider Kids stations Inspirit, Flagship Vessel (#) 8, # counters move from Uthros Research Craft to Glider Kids as +#/+# 2. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Glider Staff": {
+   "ok": true,
+   "note": "465 of 600 games cast, mean turn 6.76. 11 counters added by proliferate. 71 attacks. events: Glider Staff: #/# commander of opponent # 401, Glider Staff equips Kilo, Apogee Mind 358, discard Glider Staff 60, Glider Staff: #/# of opponent # 45. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Glittering Massif": {
+   "ok": true,
+   "note": "588 of 600 games in play, mean turn 1.72. 4538 mana spent from it. events: cycle Glittering Massif 11, discard Glittering Massif 1. mana ability read in the code. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Goblin Bombardment": {
+   "ok": true,
+   "note": "526 of 600 games cast, mean turn 4.03. events: discard Goblin Bombardment 39. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Golem Foundry": {
+   "ok": true,
+   "note": "499 of 600 games cast, mean turn 6.16. 16 used as an answer. 2062 counters added by proliferate. 83 attacks. events: ~act Coretapper on Golem Foundry 133, Inspirit charges Golem Foundry 83, discard Golem Foundry 46, # counters move from Golem Foundry to Titan Forge as charge 6. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Great Furnace": {
+   "ok": true,
+   "note": "596 of 600 games in play, mean turn 2.48. 5016 mana spent from it. 27 counters added by proliferate. 19 attacks. events: discard Great Furnace 4, Inspirit charges Great Furnace 4, ~act Coretapper on Great Furnace 3. mana ability read in the code. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Hangarback Walker": {
+   "ok": true,
+   "note": "578 of 600 games cast, mean turn 3.67. 53 used as an answer. 2607 counters added by proliferate. 987 attacks. 55 blocks. events: Hangarback Walker stations Uthros Research Craft (#) 31, Inspirit charges Hangarback Walker 27, # counters move from Hangarback Walker to Darksteel Reactor as charge 14, # counters move from Hangarback Walker to Titan Forge as charge 9. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Helm of the Host": {
+   "ok": true,
+   "note": "464 of 600 games cast, mean turn 7.21. 18 counters added by proliferate. 73 attacks. events: discard Helm of the Host 70, Helm of the Host stations Uthros Research Craft (#) 1. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Hookblade": {
+   "ok": true,
+   "note": "557 of 600 games cast, mean turn 3.92. 14 counters added by proliferate. 100 attacks. events: Hookblade equips Kilo, Apogee Mind 405, Hookblade equips Golem #/# 43, discard Hookblade 36, Hookblade equips Kappa Cannoneer 31. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Hookblade Veteran": {
+   "ok": true,
+   "note": "585 of 600 games cast, mean turn 2.45. 3 used as an answer. 2 counters added by proliferate. 1754 attacks. 204 blocks. events: Hookblade Veteran stations Uthros Research Craft (#) 47, Hookblade Veteran stations Inspirit, Flagship Vessel (#) 13, discard Hookblade Veteran 8, # counters move from Steel Overseer to Hookblade Veteran as +#/+# 1. main ability read in the code against the Oracle text. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Insight Engine": {
+   "ok": true,
+   "note": "594 of 600 games cast, mean turn 4.47. 124 used as an answer. 3136 counters added by proliferate. 20 attacks. events: Insight Engine: # cards 1678, ~act Coretapper on Insight Engine 287, Inspirit charges Insight Engine 155, # counters move from Incubator to Insight Engine as charge 26. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Inspiring Overseer": {
+   "ok": true,
+   "note": "459 of 600 games cast, mean turn 5.92. 10 used as an answer. 46 counters added by proliferate. 1042 attacks. 86 blocks. events: discard Inspiring Overseer 80, Inspiring Overseer stations Uthros Research Craft (#) 19, Inspiring Overseer stations Inspirit, Flagship Vessel (#) 10, # counters move from Inspirit, Flagship Vessel to Inspiring Overseer as +#/+# 3. main ability read in the code against the Oracle text. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Inspirit, Flagship Vessel": {
+   "ok": true,
+   "note": "559 of 600 games cast, mean turn 6.14. 75 used as an answer. 1947 counters added by proliferate. 666 attacks. 24 blocks. events: Kilo tapped at home: Inspirit 985, ~act Coretapper on Inspirit 42, Loyal Inventor stations Inspirit (#) 29, Trophy Mage stations Inspirit (#) 19. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Irrigated Farmland": {
+   "ok": true,
+   "note": "589 of 600 games in play, mean turn 1.71. 4655 mana spent from it. events: cycle Irrigated Farmland 10, discard Irrigated Farmland 1. mana ability read in the code. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Jasmine Dragon Tea Shop": {
+   "ok": true,
+   "note": "548 of 600 games in play, mean turn 4.77. 3525 mana spent from it. events: discard Jasmine Dragon Tea Shop 29. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Jhoira, Weatherlight Captain": {
+   "ok": true,
+   "note": "554 of 600 games cast, mean turn 5.73. 427 attacks. 148 blocks. events: Jhoira stations Uthros Research Craft (#) 43, Jhoira stations Inspirit, Flagship Vessel (#) 18, discard Jhoira 3. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Kappa Cannoneer": {
+   "ok": true,
+   "note": "587 of 600 games cast, mean turn 5.65. 75 used as an answer. 2108 counters added by proliferate. 1466 attacks. 157 blocks. events: Kappa Cannoneer stations Uthros Research Craft (#) 35, Inspirit charges Kappa Cannoneer 29, Gardens becomes Kappa Cannoneer 21, Kappa Cannoneer stations Inspirit, Flagship Vessel (#) 17. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Karn's Bastion": {
+   "ok": true,
+   "note": "593 of 600 games in play, mean turn 4.19. 3991 mana spent from it. events: discard Karn's Bastion 7. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Katara, Bending Prodigy": {
+   "ok": true,
+   "note": "438 of 600 games cast, mean turn 6.32. 21 used as an answer. 1051 counters added by proliferate. 699 attacks. 189 blocks. events: discard Katara 74, Katara stations Uthros Research Craft (#) 20, Katara stations Inspirit, Flagship Vessel (#) 7, # counters move from Katara to Titan Forge as charge 5. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Keen-Eyed Raven": {
+   "ok": true,
+   "note": "395 of 600 games cast, mean turn 6.53. 6 used as an answer. 15 counters added by proliferate. 827 attacks. 134 blocks. events: discard Keen-Eyed Raven 112, Keen-Eyed Raven stations Uthros Research Craft (#) 10, Keen-Eyed Raven stations Inspirit, Flagship Vessel (#) 8, # counters move from Uthros Research Craft to Keen-Eyed Raven as +#/+# 2. main ability read in the code against the Oracle text. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Knowledge Seeker": {
+   "ok": true,
+   "note": "545 of 600 games cast, mean turn 3.7. 30 used as an answer. 1429 counters added by proliferate. 1328 attacks. 292 blocks. events: Knowledge Seeker stations Uthros Research Craft (#) 111, Knowledge Seeker stations Inspirit, Flagship Vessel (#) 37, discard Knowledge Seeker 29, # counters move from Knowledge Seeker to Darksteel Reactor as charge 8. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Kyoshi Warriors": {
+   "ok": true,
+   "note": "303 of 600 games cast, mean turn 7.43. 2 used as an answer. 6 counters added by proliferate. 277 attacks. 121 blocks. events: discard Kyoshi Warriors 127, Kyoshi Warriors stations Uthros Research Craft (#) 9, Kyoshi Warriors stations Inspirit, Flagship Vessel (#) 3, # counters move from Steel Overseer to Kyoshi Warriors as +#/+# 1. main ability read in the code against the Oracle text. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Labyrinth Adversary": {
+   "ok": true,
+   "note": "299 of 600 games cast, mean turn 7.41. 3 used as an answer. 7 counters added by proliferate. 334 attacks. 114 blocks. events: discard Labyrinth Adversary 128, Labyrinth Adversary: a blocker less for opponent # 119, Labyrinth Adversary stations Uthros Research Craft (#) 9, Labyrinth Adversary stations Inspirit, Flagship Vessel (#) 4. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Lithoform Engine": {
+   "ok": true,
+   "note": "372 of 600 games cast, mean turn 7.53. 16 counters added by proliferate. 20 attacks. events: Lithoform Engine copies the trigger 353, discard Lithoform Engine 103. main ability checked by a unit test. Three games read by hand: it copies triggers, abilities and a permanent spell (Darksteel Reactor, Thunderhulk). [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Lonely Sandbar": {
+   "ok": true,
+   "note": "570 of 600 games in play, mean turn 2.76. 4412 mana spent from it. events: cycle Lonely Sandbar 25, discard Lonely Sandbar 5. mana ability read in the code. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Long-Range Sensor": {
+   "ok": true,
+   "note": "598 of 600 games cast, mean turn 4.29. 10 used as an answer. 4151 counters added by proliferate. 82 attacks. events: ~act Coretapper on Long-Range Sensor 215, Inspirit charges Long-Range Sensor 109, Gardens becomes Long-Range Sensor 20, # counters move from Long-Range Sensor to Darksteel Reactor as charge 9. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Loyal Inventor": {
+   "ok": true,
+   "note": "577 of 600 games cast, mean turn 5.5. 2 counters added by proliferate. 780 attacks. 483 blocks. events: Loyal Inventor stations Uthros Research Craft (#) 62, Loyal Inventor stations Inspirit, Flagship Vessel (#) 26, discard Loyal Inventor 4. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Lux Artillery": {
+   "ok": true,
+   "note": "595 of 600 games cast, mean turn 5.36. 1 used as an answer. 77 counters added by proliferate. 60 attacks. events: ~dmg # # Lux Artillery 992, Lux Artillery fires x# (# counters) 490, *** opponent # dead (Lux Artillery) 176, *** TABLE DEAD turn # (Lux Artillery) 63. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Lux Cannon": {
+   "ok": true,
+   "note": "330 of 600 games cast, mean turn 7.35. 31 used as an answer. 1116 counters added by proliferate. 28 attacks. events: Lux Cannon: #/# commander of opponent # 384, discard Lux Cannon 129, ~act Coretapper on Lux Cannon 89, Inspirit charges Lux Cannon 68. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Make a Stand": {
+   "ok": true,
+   "note": "0 of 600 games cast, mean turn 0. 130 used as an answer. events: I answer with Make a Stand 130, discard Make a Stand 86. main ability checked by a unit test. Repaired: the pilot discarded it first (267 times); now it is kept like the other answers. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Master Piandao": {
+   "ok": true,
+   "note": "276 of 600 games cast, mean turn 8.16. 324 attacks. 102 blocks. events: discard Master Piandao 113, Master Piandao stations Uthros Research Craft (#) 7, Master Piandao stations Inspirit, Flagship Vessel (#) 2. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Meteor Sword": {
+   "ok": true,
+   "note": "253 of 600 games cast, mean turn 8.98. 4 counters added by proliferate. 15 attacks. events: Meteor Sword: #/# commander of opponent # 221, Meteor Sword equips Kilo, Apogee Mind 161, discard Meteor Sword 86, Meteor Sword equips Tekuthal, Inquiry Dominus 26. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Meticulous Excavation": {
+   "ok": true,
+   "note": "578 of 600 games cast, mean turn 2.62. events: discard Meticulous Excavation 19. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Mind Stone": {
+   "ok": true,
+   "note": "600 of 600 games cast, mean turn 2.07. 4073 mana spent from it. 23 counters added by proliferate. 15 attacks. events: Inspirit charges Mind Stone 3, ~act Coretapper on Mind Stone 2. main ability read in the code against the Oracle text. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Mindless Automaton": {
+   "ok": true,
+   "note": "386 of 600 games cast, mean turn 7.23. 35 used as an answer. 1982 counters added by proliferate. 459 attacks. 105 blocks. events: discard Mindless Automaton 90, Mindless Automaton stations Uthros Research Craft (#) 26, Inspirit charges Mindless Automaton 26, # counters move from Inspirit, Flagship Vessel to Mindless Automaton as +#/+# 6. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Misthios's Fury": {
+   "ok": true,
+   "note": "17 of 600 games cast, mean turn 8.71. 53 used as an answer. events: discard Misthios's Fury 114, I answer with Misthios's Fury 53, Misthios's Fury: #/# commander of opponent # 33, Misthios's Fury: #/# of opponent # 12. main ability read in the code against the Oracle text. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Momo, Playful Pet": {
+   "ok": true,
+   "note": "590 of 600 games cast, mean turn 2.53. 7 used as an answer. 20 counters added by proliferate. 2515 attacks. 123 blocks. events: Momo stations Uthros Research Craft (#) 62, Momo stations Inspirit, Flagship Vessel (#) 27, discard Momo 8, # counters move from Inspirit, Flagship Vessel to Momo as +#/+# 2. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Mongoose Lizard": {
+   "ok": true,
+   "note": "188 of 600 games cast, mean turn 8.39. 252 attacks. 104 blocks. events: discard Mongoose Lizard 37, Mongoose Lizard stations Uthros Research Craft (#) 3, Mongoose Lizard stations Inspirit, Flagship Vessel (#) 1. main ability read in the code against the Oracle text. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Moxite Refinery": {
+   "ok": true,
+   "note": "581 of 600 games cast, mean turn 3.43. 6 counters added by proliferate. 77 attacks. events: discard Moxite Refinery 21, Inspirit charges Moxite Refinery 1. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Mystic Monastery": {
+   "ok": true,
+   "note": "600 of 600 games in play, mean turn 1.24. 4484 mana spent from it. mana ability read in the code. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Narset's Reversal": {
+   "ok": false,
+   "note": "0 of 600 games cast, mean turn 0. 299 used as an answer. events: I answer with Narset's Reversal 299, discard Narset's Reversal 66. main ability read in the code against the Oracle text. Declared blind before measuring (undervalued by the model): It copies an opponent's instant or sorcery, whose identity the model does not know; only the counterspell half is played. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Negate": {
+   "ok": true,
+   "note": "0 of 600 games cast, mean turn 0. 367 used as an answer. events: I answer with Negate 367, discard Negate 47. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "North Pole Patrol": {
+   "ok": true,
+   "note": "467 of 600 games cast, mean turn 6.0. 298 attacks. 162 blocks. events: discard North Pole Patrol 54, North Pole Patrol: a blocker less for opponent # 24, North Pole Patrol stations Uthros Research Craft (#) 18, North Pole Patrol stations Inspirit, Flagship Vessel (#) 7. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Organic Extinction": {
+   "ok": true,
+   "note": "250 of 600 games cast, mean turn 9.65. events: discard Organic Extinction 157. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Ovalchase Dragster": {
+   "ok": true,
+   "note": "415 of 600 games cast, mean turn 7.3. 8 used as an answer. 66 counters added by proliferate. 555 attacks. events: Kilo tapped at home: Ovalchase Dragster 858, discard Ovalchase Dragster 77, Etherium Sculptor crews Ovalchase Dragster 20, Chrome Host Seedshark crews Ovalchase Dragster 15. main ability read in the code against the Oracle text. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Overpowering Attack": {
+   "ok": true,
+   "note": "175 of 600 games cast, mean turn 8.7. events: discard Overpowering Attack 137. main ability checked by a unit test. Repaired: mana is kept for the freerunning cost when Kilo can connect, and it is not the first discard any more. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Path of Ancestry": {
+   "ok": true,
+   "note": "600 of 600 games in play, mean turn 1.22. 4526 mana spent from it. events: Path of Ancestry: scry # 1507. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Path to Exile": {
+   "ok": true,
+   "note": "134 of 600 games cast, mean turn 8.83. 145 used as an answer. events: Path to Exile: #/# commander of opponent # 168, I answer with Path to Exile 145, discard Path to Exile 110, Path to Exile: #/# of opponent # 43. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Patrolling Peacemaker": {
+   "ok": true,
+   "note": "529 of 600 games cast, mean turn 6.06. 60 used as an answer. 3278 counters added by proliferate. 822 attacks. 101 blocks. events: proliferate (Patrolling Peacemaker) 1120, discard Patrolling Peacemaker 36, Patrolling Peacemaker stations Uthros Research Craft (#) 27, # counters move from Patrolling Peacemaker to Titan Forge as charge 16. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Pentad Prism": {
+   "ok": true,
+   "note": "596 of 600 games cast, mean turn 2.66. 7 used as an answer. 2088 mana spent from it. 1051 counters added by proliferate. 139 attacks. events: ~act Coretapper on Pentad Prism 194, Inspirit charges Pentad Prism 116, discard Pentad Prism 3, # counters move from Pentad Prism to Everflowing Chalice as charge 2. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Phyrexian Metamorph": {
+   "ok": true,
+   "note": "536 of 600 games cast, mean turn 6.04. events: discard Phyrexian Metamorph 31. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Planar Cleansing": {
+   "ok": true,
+   "note": "44 of 600 games cast, mean turn 10.8. events: discard Planar Cleansing 148. main ability read in the code against the Oracle text. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Planar Outburst": {
+   "ok": true,
+   "note": "127 of 600 games cast, mean turn 10.31. events: discard Planar Outburst 143. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Planetarium of Wan Shi Tong": {
+   "ok": true,
+   "note": "500 of 600 games cast, mean turn 6.98. 13 counters added by proliferate. 4 attacks. events: discard Planetarium of Wan Shi Tong 2. main ability checked by a unit test. Three games read by hand: one free cast in each turn, also in the turns of the opponents, and any scry starts it. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Pull from Tomorrow": {
+   "ok": true,
+   "note": "422 of 600 games cast, mean turn 6.49. events: discard Pull from Tomorrow 71, Lithoform copies Pull from Tomorrow 1. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Rabaroo Troop": {
+   "ok": true,
+   "note": "188 of 600 games cast, mean turn 8.09. 251 attacks. 118 blocks. events: discard Rabaroo Troop 77, Rabaroo Troop stations Uthros Research Craft (#) 1. main ability read in the code against the Oracle text. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Radiant Summit": {
+   "ok": true,
+   "note": "593 of 600 games in play, mean turn 2.94. 3853 mana spent from it. events: discard Radiant Summit 6. mana ability read in the code. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Razortide Bridge": {
+   "ok": true,
+   "note": "600 of 600 games in play, mean turn 1.59. 4765 mana spent from it. 45 counters added by proliferate. 40 attacks. events: Inspirit charges Razortide Bridge 5, ~act Coretapper on Razortide Bridge 4. mana ability read in the code. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Reckless Fireweaver": {
+   "ok": true,
+   "note": "595 of 600 games cast, mean turn 3.03. 1 counters added by proliferate. 669 attacks. 313 blocks. events: Reckless Fireweaver stations Uthros Research Craft (#) 41, Reckless Fireweaver stations Inspirit, Flagship Vessel (#) 10, discard Reckless Fireweaver 1. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Relic of Legends": {
+   "ok": true,
+   "note": "597 of 600 games cast, mean turn 3.98. 2504 mana spent from it. 27 counters added by proliferate. 61 attacks. events: discard Relic of Legends 1. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Resourceful Defense": {
+   "ok": true,
+   "note": "413 of 600 games cast, mean turn 6.46. events: discard Resourceful Defense 90. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Ripples of Potential": {
+   "ok": true,
+   "note": "226 of 600 games cast, mean turn 7.19. events: discard Ripples of Potential 42. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Rowdy Snowballers": {
+   "ok": true,
+   "note": "361 of 600 games cast, mean turn 7.16. 275 attacks. 155 blocks. events: Rowdy Snowballers: #/# commander of opponent # 309, discard Rowdy Snowballers 82, Rowdy Snowballers: #/# of opponent # 30, Rowdy Snowballers stations Uthros Research Craft (#) 19. main ability read in the code against the Oracle text. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Rugged Prairie": {
+   "ok": true,
+   "note": "597 of 600 games in play, mean turn 2.14. 4585 mana spent from it. events: discard Rugged Prairie 3. mana ability read in the code. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Rustvale Bridge": {
+   "ok": true,
+   "note": "600 of 600 games in play, mean turn 1.62. 4609 mana spent from it. 20 counters added by proliferate. 27 attacks. events: ~act Coretapper on Rustvale Bridge 3, Inspirit charges Rustvale Bridge 1. mana ability read in the code. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Sandbenders' Storm": {
+   "ok": true,
+   "note": "35 of 600 games cast, mean turn 10.09. 11 used as an answer. events: discard Sandbenders' Storm 102, Sandbenders' Storm: #/# commander of opponent # 38, I answer with Sandbenders' Storm 11, Sandbenders' Storm: #/# engine of opponent # 3. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Seat of the Synod": {
+   "ok": true,
+   "note": "599 of 600 games in play, mean turn 1.83. 5337 mana spent from it. 1 used as an answer. 44 counters added by proliferate. 20 attacks. events: ~act Coretapper on Seat of the Synod 3, Inspirit charges Seat of the Synod 3, discard Seat of the Synod 1, # counters move from Seat of the Synod to Insight Engine as charge 1. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Secluded Steppe": {
+   "ok": true,
+   "note": "556 of 600 games in play, mean turn 3.24. 3980 mana spent from it. events: cycle Secluded Steppe 39, discard Secluded Steppe 5. mana ability read in the code. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Settlement Blacksmith": {
+   "ok": true,
+   "note": "370 of 600 games cast, mean turn 6.68. 1 used as an answer. 4 counters added by proliferate. 374 attacks. 188 blocks. events: discard Settlement Blacksmith 118, Settlement Blacksmith stations Uthros Research Craft (#) 18, Settlement Blacksmith stations Inspirit, Flagship Vessel (#) 8, # counters move from Inspirit, Flagship Vessel to Settlement Blacksmith as +#/+# 1. main ability read in the code against the Oracle text. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Shivan Reef": {
+   "ok": true,
+   "note": "599 of 600 games in play, mean turn 1.65. 4982 mana spent from it. events: discard Shivan Reef 1. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Silverbluff Bridge": {
+   "ok": true,
+   "note": "600 of 600 games in play, mean turn 1.59. 4724 mana spent from it. 52 counters added by proliferate. 35 attacks. events: ~act Coretapper on Silverbluff Bridge 7, Inspirit charges Silverbluff Bridge 4. mana ability read in the code. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Skycloud Expanse": {
+   "ok": true,
+   "note": "600 of 600 games in play, mean turn 1.9. 5612 mana spent from it. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Sokrates, Athenian Teacher": {
+   "ok": false,
+   "note": "419 of 600 games cast, mean turn 6.62. 376 blocks. events: discard Sokrates 78. main ability checked by a unit test. Declared blind before measuring (undervalued by the model): Sokratic Dialogue shares cards with the attacker and changes whom the table attacks (politics); the model only prevents one attack a turn. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Sol Ring": {
+   "ok": true,
+   "note": "600 of 600 games cast, mean turn 1.0. 4 used as an answer. 10409 mana spent from it. 31 counters added by proliferate. 19 attacks. events: Gardens becomes Sol Ring 90, ~act Coretapper on Sol Ring 6, # counters move from Sol Ring to Patrolling Peacemaker as +#/+# 2, # counters move from Sol Ring to Lux Cannon as charge 1. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Solar Array": {
+   "ok": true,
+   "note": "594 of 600 games cast, mean turn 4.01. 1271 mana spent from it. 26 counters added by proliferate. 40 attacks. events: discard Solar Array 3, Inspirit charges Solar Array 1. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Solve the Equation": {
+   "ok": true,
+   "note": "446 of 600 games cast, mean turn 6.36. events: discard Solve the Equation 78. main ability read in the code against the Oracle text. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Soul-Guide Lantern": {
+   "ok": true,
+   "note": "599 of 600 games cast, mean turn 1.48. 15 counters added by proliferate. 33 attacks. events: discard Soul-Guide Lantern 1, Inspirit charges Soul-Guide Lantern 1. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Spire of Industry": {
+   "ok": true,
+   "note": "597 of 600 games in play, mean turn 2.93. 4079 mana spent from it. events: discard Spire of Industry 3. mana ability read in the code. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Starfall Invocation": {
+   "ok": true,
+   "note": "242 of 600 games cast, mean turn 9.26. events: discard Starfall Invocation 126. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Steel Overseer": {
+   "ok": true,
+   "note": "594 of 600 games cast, mean turn 2.93. 53 used as an answer. 2397 counters added by proliferate. 8 blocks. events: # counters move from Steel Overseer to Darksteel Reactor as charge 11, # counters move from Steel Overseer to Titan Forge as charge 9, discard Steel Overseer 5, # counters move from Steel Overseer to Everflowing Chalice as charge 5. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Stone Quarry": {
+   "ok": true,
+   "note": "599 of 600 games in play, mean turn 1.8. 4575 mana spent from it. events: discard Stone Quarry 1. mana ability read in the code. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Strionic Resonator": {
+   "ok": true,
+   "note": "567 of 600 games cast, mean turn 3.65. 24 counters added by proliferate. 91 attacks. events: Strionic Resonator copies the trigger 885, discard Strionic Resonator 29, ~act Coretapper on Strionic Resonator 2, Inspirit charges Strionic Resonator 1. main ability checked by a unit test. Three games read by hand. It now copies small triggers too when the plan leaves {2} free, and it keeps the copy for Kilo when that one is worth more. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Sulfur Falls": {
+   "ok": true,
+   "note": "598 of 600 games in play, mean turn 2.12. 4599 mana spent from it. events: discard Sulfur Falls 2. mana ability read in the code. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Surge Conductor": {
+   "ok": true,
+   "note": "594 of 600 games cast, mean turn 5.06. 3 used as an answer. 958 counters added by proliferate. 722 attacks. 150 blocks. events: proliferate (Surge Conductor) 2882, Surge Conductor stations Uthros Research Craft (#) 38, Surge Conductor stations Inspirit, Flagship Vessel (#) 13, Gardens becomes Surge Conductor 12. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Swan Song": {
+   "ok": true,
+   "note": "0 of 600 games cast, mean turn 0. 418 used as an answer. events: I answer with Swan Song 418, discard Swan Song 44. main ability read in the code against the Oracle text. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Swords to Plowshares": {
+   "ok": true,
+   "note": "129 of 600 games cast, mean turn 8.68. 129 used as an answer. events: Swords to Plowshares: #/# commander of opponent # 163, I answer with Swords to Plowshares 129, discard Swords to Plowshares 101, Swords to Plowshares: #/# of opponent # 32. main ability checked by a unit test. Held for a combo creature, an engine or a commander. Checked: a pilot that uses it 3, 6 or 12 times more eagerly loses 0.08 to 0.10 W (36,000 games, seed 93100, 99 % interval includes 0). [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Tekuthal, Inquiry Dominus": {
+   "ok": true,
+   "note": "490 of 600 games cast, mean turn 7.26. 20 used as an answer. 78 counters added by proliferate. 864 attacks. 273 blocks. events: discard Tekuthal 10, Tekuthal stations Inspirit, Flagship Vessel (#) 10, Tekuthal stations Uthros Research Craft (#) 6, # counters move from Patrolling Peacemaker to Tekuthal as +#/+# 3. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Temple of Enlightenment": {
+   "ok": true,
+   "note": "599 of 600 games in play, mean turn 1.79. 4644 mana spent from it. events: discard Temple of Enlightenment 1. mana ability read in the code. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Temple of Epiphany": {
+   "ok": true,
+   "note": "599 of 600 games in play, mean turn 1.78. 4652 mana spent from it. events: discard Temple of Epiphany 1. mana ability read in the code. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Temple of Triumph": {
+   "ok": true,
+   "note": "599 of 600 games in play, mean turn 1.8. 4544 mana spent from it. events: discard Temple of Triumph 1. mana ability read in the code. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Teo, Spirited Glider": {
+   "ok": true,
+   "note": "355 of 600 games cast, mean turn 7.34. 7 used as an answer. 265 counters added by proliferate. 814 attacks. 102 blocks. events: discard Teo 54, Teo stations Uthros Research Craft (#) 5, Teo stations Inspirit, Flagship Vessel (#) 2, # counters move from Teo to Kappa Cannoneer as +#/+# 2. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Terramorphic Expanse": {
+   "ok": true,
+   "note": "560 of 600 games in play, mean turn 4.47. 0 mana spent from it. events: discard Terramorphic Expanse 22. mana ability read in the code. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Tezzeret's Gambit": {
+   "ok": true,
+   "note": "511 of 600 games cast, mean turn 6.16. events: discard Tezzeret's Gambit 24, Lithoform copies Tezzeret's Gambit 2. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "The Mycosynth Gardens": {
+   "ok": true,
+   "note": "563 of 600 games in play, mean turn 4.59. 2863 mana spent from it. events: discard The Mycosynth Gardens 22. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Thirst for Knowledge": {
+   "ok": true,
+   "note": "516 of 600 games cast, mean turn 5.76. events: discard Thirst for Knowledge 50. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Thought Monitor": {
+   "ok": true,
+   "note": "570 of 600 games cast, mean turn 6.14. 8 used as an answer. 708 counters added by proliferate. 1250 attacks. 146 blocks. events: Thought Monitor stations Uthros Research Craft (#) 22, Inspirit charges Thought Monitor 15, Thought Monitor stations Inspirit, Flagship Vessel (#) 10, discard Thought Monitor 8. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Threefold Thunderhulk": {
+   "ok": true,
+   "note": "354 of 600 games cast, mean turn 8.23. 35 used as an answer. 918 counters added by proliferate. 369 attacks. 62 blocks. events: Inspirit charges Threefold Thunderhulk 9, # counters move from Uthros Research Craft to Threefold Thunderhulk as +#/+# 9, Threefold Thunderhulk stations Uthros Research Craft (#) 8, discard Threefold Thunderhulk 5. main ability checked by a unit test. Three games read by hand. The sacrifice ability is used before an attack or in the last end step, never after combat (its Gnomes stay as blockers). [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Thrill of Possibility": {
+   "ok": true,
+   "note": "567 of 600 games cast, mean turn 3.38. events: discard Thrill of Possibility 18. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Thrummingbird": {
+   "ok": true,
+   "note": "528 of 600 games cast, mean turn 4.39. 10 used as an answer. 39 counters added by proliferate. 1688 attacks. 44 blocks. events: proliferate (Thrummingbird) 1678, Thrummingbird hits 1678, discard Thrummingbird 43, Thrummingbird stations Uthros Research Craft (#) 20. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Titan Forge": {
+   "ok": true,
+   "note": "574 of 600 games cast, mean turn 5.16. 106 used as an answer. 1690 counters added by proliferate. 64 attacks. events: Titan Forge makes a #/# 803, Titan Forge charges 682, ~act Coretapper on Titan Forge 274, Inspirit charges Titan Forge 182. main ability checked by a unit test. Three games read by hand: charged when mana is left, by proliferate, Coretapper and Inspirit; three counters make a 9/9. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Torrential Gearhulk": {
+   "ok": true,
+   "note": "370 of 600 games cast, mean turn 8.15. 3 used as an answer. 305 counters added by proliferate. 523 attacks. 171 blocks. events: discard Torrential Gearhulk 13, Torrential Gearhulk stations Uthros Research Craft (#) 9, Torrential Gearhulk stations Inspirit, Flagship Vessel (#) 8, # counters move from Torrential Gearhulk to Titan Forge as charge 1. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Towering Viewpoint": {
+   "ok": true,
+   "note": "568 of 600 games cast, mean turn 3.41. 6 used as an answer. 554 counters added by proliferate. 884 blocks. events: discard Towering Viewpoint 28, Towering Viewpoint stations Uthros Research Craft (#) 10, Inspirit charges Towering Viewpoint 7, Towering Viewpoint stations Inspirit, Flagship Vessel (#) 5. main ability checked by a unit test. Three games read by hand; its flying was given to Kilo about 190 times in 600 games, and it blocks. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Tranquil Cove": {
+   "ok": true,
+   "note": "599 of 600 games in play, mean turn 1.79. 4690 mana spent from it. events: discard Tranquil Cove 1. mana ability read in the code. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Tranquilize": {
+   "ok": true,
+   "note": "404 of 600 games cast, mean turn 6.69. 17 used as an answer. events: Tranquilize: #/# commander of opponent # 384, discard Tranquilize 67, Tranquilize: #/# of opponent # 22, I answer with Tranquilize 17. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Trophy Mage": {
+   "ok": true,
+   "note": "577 of 600 games cast, mean turn 5.3. 1 used as an answer. 25 counters added by proliferate. 626 attacks. 273 blocks. events: Trophy Mage stations Uthros Research Craft (#) 206, Trophy Mage stations Inspirit, Flagship Vessel (#) 35, discard Trophy Mage 4, # counters move from Uthros Research Craft to Trophy Mage as +#/+# 1. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Universal Surveillance": {
+   "ok": true,
+   "note": "474 of 600 games cast, mean turn 6.6. events: discard Universal Surveillance 48, Lithoform copies Universal Surveillance 2. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Uthros Research Craft": {
+   "ok": true,
+   "note": "598 of 600 games cast, mean turn 3.28. 151 used as an answer. 3348 counters added by proliferate. 983 attacks. 35 blocks. events: Kilo tapped at home: Uthros Research Craft 1401, ~act Coretapper on Uthros Research Craft 80, Etherium Sculptor stations Uthros Research Craft (#) 57, Hangarback Walker stations Uthros Research Craft (#) 44. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Verge Rangers": {
+   "ok": true,
+   "note": "395 of 600 games cast, mean turn 6.53. 453 attacks. 188 blocks. events: Verge Rangers: a land from the top 404, discard Verge Rangers 112, Verge Rangers stations Uthros Research Craft (#) 23, Verge Rangers stations Inspirit, Flagship Vessel (#) 9. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Vibrant Cityscape": {
+   "ok": true,
+   "note": "560 of 600 games in play, mean turn 4.47. 0 mana spent from it. events: discard Vibrant Cityscape 22. mana ability read in the code. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Volt Charge": {
+   "ok": true,
+   "note": "493 of 600 games cast, mean turn 6.75. 4 used as an answer. events: Volt Charge: #/# commander of opponent # 210, ~dmg # # Volt Charge 184, Volt Charge: #/# engine of opponent # 54, Volt Charge: #/# of opponent # 32. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Wake the Past": {
+   "ok": true,
+   "note": "295 of 600 games cast, mean turn 9.2. events: Wake the Past returns # artifacts 220, discard Wake the Past 105. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Wandering Musicians": {
+   "ok": true,
+   "note": "281 of 600 games cast, mean turn 7.67. 322 attacks. 178 blocks. events: discard Wandering Musicians 140, Wandering Musicians stations Uthros Research Craft (#) 5, Wandering Musicians stations Inspirit, Flagship Vessel (#) 2. main ability read in the code against the Oracle text. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Waterbending Lesson": {
+   "ok": true,
+   "note": "537 of 600 games cast, mean turn 5.7. events: discard Waterbending Lesson 13, Lithoform copies Waterbending Lesson 2. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Watery Grasp": {
+   "ok": true,
+   "note": "545 of 600 games cast, mean turn 6.27. events: Watery Grasp: #/# commander of opponent # 512, discard Watery Grasp 28, Watery Grasp: #/# engine of opponent # 15, Watery Grasp: #/# of opponent # 2. main ability checked by a unit test. Counts read; no game read by hand. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Zuko, Exiled Prince": {
+   "ok": true,
+   "note": "452 of 600 games cast, mean turn 6.87. 4 used as an answer. 2 counters added by proliferate. 550 attacks. 132 blocks. events: discard Zuko 24, Zuko stations Uthros Research Craft (#) 17, Zuko stations Inspirit, Flagship Vessel (#) 12, # counters move from Zuko to Tekuthal, Inquiry Dominus as +#/+# 1. main ability checked by a unit test. Three games read by hand. 2,000 more games (seed 93001): of 4,505 cards exiled 644 were lands with the drop used and 940 spells never cast, 35 % lost (48 % before the repair); the pilot now waits with the land and digs before it. What is left is in the card: two lands in one turn, or a spell of six or more mana. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Island": {
+   "ok": true,
+   "note": "Basic land: only mana, in play in every game of the audit. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Plains": {
+   "ok": true,
+   "note": "Basic land: only mana, in play in every game of the audit. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  },
+  "Mountain": {
+   "ok": true,
+   "note": "Basic land: only mana, in play in every game of the audit. [engine 3, seed 93000, 600 games (150 per pod), card put in the list and in the opening hand]"
+  }
+ }
+}

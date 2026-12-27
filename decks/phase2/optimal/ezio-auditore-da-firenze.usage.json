@@ -1,0 +1,1601 @@
+{
+ "status": "Engine of 2026-12-27 after the use fixes and the 67 new models (patch8 and patch9, md5 in data/cache/optimality/ezio/engine.md5), seed 55000001. ok false = the engine gives no trustworthy number for the card.",
+ "cards": {
+  "Aang's Iceberg": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 54 %, mean turn 7.6; before combat 36 %, after combat 0 %, on an opponent's turn 64 %. main ability works in 98 % of the games cast. left castable in hand 4.7 turns per game, discarded in 16 %. -0.4 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Held for real threats. [games read by hand]."
+  },
+  "Aang, Air Nomad": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 55 %, mean turn 8.1; before combat 69 %, after combat 31 %, on an opponent's turn 0 %. 1.7 attacks and 1.8 hits per game cast. main ability works in 78 % of the games cast. left castable in hand 2.7 turns per game, discarded in 1 %. +1.5 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Abrade": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 62 %, mean turn 7.0; before combat 24 %, after combat 0 %, on an opponent's turn 76 %. main ability works in 100 % of the games cast. left castable in hand 5.7 turns per game, discarded in 17 %. +0.0 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). It is cast on a real target; the low number comes from the model, which pays answers little, not from the pilot. Counts only, no game read by hand."
+  },
+  "Abstergo Entertainment": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 86 %, mean turn 4.5, tapped 0 %, gives mana in 97 %. Counts only, no game read by hand."
+  },
+  "Abundant Growth": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 83 %, mean turn 3.7; before combat 50 %, after combat 50 %, on an opponent's turn 0 %. main ability works in 100 % of the games cast. left castable in hand 3.3 turns per game, discarded in 10 %. +3.4 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Adarkar Wastes": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 96 %, mean turn 2.5, tapped 0 %, gives mana in 100 %. Counts only, no game read by hand."
+  },
+  "Adéwalé, Breaker of Chains": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 87 %, mean turn 5.0; before combat 25 %, after combat 75 %, on an opponent's turn 0 %; for freerunning or another discount 61 %. 1.7 attacks and 1.7 hits per game cast. main ability works in 95 % of the games cast. left castable in hand 1.6 turns per game, discarded in 2 %. +3.6 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Adrestia": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 72 %, mean turn 6.1; before combat 30 %, after combat 70 %, on an opponent's turn 0 %. main ability works in 84 % of the games cast. second use (equip, second ability) in 77 %. left castable in hand 3.2 turns per game, discarded in 5 %. +5.1 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Crewed and draws in most games. [games read by hand]."
+  },
+  "Aether Gale": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 61 %, mean turn 6.4; before combat 61 %, after combat 39 %, on an opponent's turn 0 %. main ability works in 93 % of the games cast. left castable in hand 1.3 turns per game, discarded in 12 %. +0.3 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). It is cast on a real target; the low number comes from the model, which pays answers little, not from the pilot. Counts only, no game read by hand."
+  },
+  "Agate-Blade Assassin": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 84 %, mean turn 5.0; before combat 34 %, after combat 66 %, on an opponent's turn 0 %. 2.3 attacks and 1.9 hits per game cast. main ability works in 76 % of the games cast. left castable in hand 3.1 turns per game, discarded in 9 %. +1.5 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Airbender's Reversal": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 46 %, mean turn 6.8; before combat 0 %, after combat 0 %, on an opponent's turn 100 %. main ability works in 100 % of the games cast. left castable in hand 4.7 turns per game, discarded in 26 %. +0.5 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). It is cast on a real target; the low number comes from the model, which pays answers little, not from the pilot. Counts only, no game read by hand."
+  },
+  "Alibou, Ancient Witness": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 46 %, mean turn 8.1; before combat 47 %, after combat 53 %, on an opponent's turn 0 %. 1.9 attacks and 1.6 hits per game cast. main ability works in 78 % of the games cast. left castable in hand 2.8 turns per game, discarded in 2 %. +0.4 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Altaïr Ibn-La'Ahad": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 80 %, mean turn 6.2; before combat 29 %, after combat 71 %, on an opponent's turn 0 %; for freerunning or another discount 57 %. 2.2 attacks and 1.9 hits per game cast. main ability works in 53 % of the games cast. second use (equip, second ability) in 77 %. left castable in hand 3.0 turns per game, discarded in 1 %. +6.3 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Amphibian Downpour": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 56 %, mean turn 7.1; before combat 14 %, after combat 78 %, on an opponent's turn 8 %. main ability works in 97 % of the games cast. left castable in hand 4.1 turns per game, discarded in 16 %. +0.3 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Storm counts our spells of the turn; on an opponent turn one spell is assumed. An enchanted commander stays as a 1/1. [counts and unit tests]."
+  },
+  "Angelic Intervention": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 48 %, mean turn 6.7; before combat 35 %, after combat 0 %, on an opponent's turn 65 %. main ability works in 100 % of the games cast. left castable in hand 4.6 turns per game, discarded in 25 %. +1.7 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Annie Joins Up": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 67 %, mean turn 6.7; before combat 57 %, after combat 43 %, on an opponent's turn 0 %. main ability works in 93 % of the games cast. left castable in hand 2.8 turns per game, discarded in 1 %. -0.3 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Removal on arrival, always with a target. [games read by hand]."
+  },
+  "Appa, Aang's Companion": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 51 %, mean turn 7.4; before combat 34 %, after combat 66 %, on an opponent's turn 0 %. 2.2 attacks and 2.4 hits per game cast. main ability works in 4 % of the games cast. left castable in hand 3.4 turns per game, discarded in 6 %. +1.2 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Appa, Steadfast Guardian": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 44 %, mean turn 7.7; before combat 33 %, after combat 55 %, on an opponent's turn 13 %. 2.2 attacks and 2.4 hits per game cast. main ability works in 17 % of the games cast. left castable in hand 3.8 turns per game, discarded in 6 %. +0.6 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Arbaaz Mir": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 97 %, mean turn 4.1; before combat 25 %, after combat 75 %, on an opponent's turn 0 %. 2.3 attacks and 2.1 hits per game cast. main ability works in 100 % of the games cast. left castable in hand 1.9 turns per game, discarded in 0 %. +1.1 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Arcane Signet": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 98 %, mean turn 2.6; before combat 76 %, after combat 24 %, on an opponent's turn 0 %. main ability works in 88 % of the games cast. left castable in hand 0.6 turns per game, discarded in 0 %. +5.0 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Arno Dorian": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 78 %, mean turn 5.2; before combat 74 %, after combat 26 %, on an opponent's turn 0 %; for freerunning or another discount 25 %. 1.9 attacks and 1.8 hits per game cast. main ability works in 78 % of the games cast. second use (equip, second ability) in 4 %. left castable in hand 1.0 turns per game, discarded in 0 %. +0.9 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Assassin Den": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 34 %, mean turn 7.6; before combat 22 %, after combat 78 %, on an opponent's turn 0 %. 0.0 attacks and 0.0 hits per game cast. second use (equip, second ability) in 41 %. left castable in hand 3.3 turns per game, discarded in 23 %. +0.6 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). its effect has no counter of its own; it is checked by the unit tests. Counts only, no game read by hand."
+  },
+  "Assassin Gauntlet": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 86 %, mean turn 4.4; before combat 99 %, after combat 1 %, on an opponent's turn 0 %. main ability works in 92 % of the games cast. second use (equip, second ability) in 92 %. left castable in hand 1.4 turns per game, discarded in 3 %. +1.0 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Cast before combat and worn at once; the loot on each hit works. [games read by hand]."
+  },
+  "Assassin Initiate": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 98 %, mean turn 2.0; before combat 81 %, after combat 19 %, on an opponent's turn 0 %. 3.1 attacks and 3.1 hits per game cast. main ability works in 24 % of the games cast. second use (equip, second ability) in 4 %. left castable in hand 0.7 turns per game, discarded in 2 %. +1.7 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). FIXED (patch9): the three modes, flying, deathtouch and lifelink. [counts and unit tests]."
+  },
+  "Assassin's Trophy": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 63 %, mean turn 7.2; before combat 32 %, after combat 0 %, on an opponent's turn 68 %. main ability works in 100 % of the games cast. left castable in hand 5.8 turns per game, discarded in 17 %. +0.0 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). It is cast on a real target; the low number comes from the model, which pays answers little, not from the pilot. Counts only, no game read by hand."
+  },
+  "Auditore Ambush": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 76 %, mean turn 5.5; before combat 37 %, after combat 63 %, on an opponent's turn 0 %. main ability works in 93 % of the games cast. left castable in hand 1.6 turns per game, discarded in 1 %. +3.7 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Aveline de Grandpré": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 56 %, mean turn 6.2; before combat 14 %, after combat 86 %, on an opponent's turn 0 %; for freerunning or another discount 80 %. 2.3 attacks and 2.1 hits per game cast. main ability works in 80 % of the games cast. second use (equip, second ability) in 10 %. left castable in hand 2.5 turns per game, discarded in 1 %. +4.1 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Aven Heartstabber": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 79 %, mean turn 5.7; before combat 36 %, after combat 64 %, on an opponent's turn 0 %. 2.3 attacks and 2.3 hits per game cast. main ability works in 53 % of the games cast. second use (equip, second ability) in 12 %. left castable in hand 4.1 turns per game, discarded in 5 %. +1.9 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Aya of Alexandria": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 75 %, mean turn 5.8; before combat 21 %, after combat 79 %, on an opponent's turn 0 %; for freerunning or another discount 72 %. 2.2 attacks and 2.1 hits per game cast. main ability works in 78 % of the games cast. left castable in hand 1.9 turns per game, discarded in 0 %. +7.5 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Banefire": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 61 %, mean turn 7.2; before combat 43 %, after combat 57 %, on an opponent's turn 0 %. main ability works in 100 % of the games cast. left castable in hand 6.5 turns per game, discarded in 20 %. -1.0 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). It is cast on a real target; the low number comes from the model, which pays answers little, not from the pilot. Counts only, no game read by hand."
+  },
+  "Barrels of Blasting Jelly": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 99 %, mean turn 1.6; before combat 86 %, after combat 14 %, on an opponent's turn 0 %. main ability works in 60 % of the games cast. left castable in hand 0.5 turns per game, discarded in 1 %. +1.8 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Basim Ibn Ishaq": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 96 %, mean turn 4.9; before combat 34 %, after combat 66 %, on an opponent's turn 0 %. 2.7 attacks and 2.9 hits per game cast. main ability works in 84 % of the games cast. second use (equip, second ability) in 68 %. left castable in hand 2.8 turns per game, discarded in 0 %. +9.3 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Battlefield Forge": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 97 %, mean turn 2.5, tapped 0 %, gives mana in 99 %. Counts only, no game read by hand."
+  },
+  "Bayek of Siwa": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 73 %, mean turn 5.3; before combat 54 %, after combat 46 %, on an opponent's turn 0 %; for freerunning or another discount 45 %. 2.7 attacks and 4.4 hits per game cast. main ability works in 84 % of the games cast. second use (equip, second ability) in 4 %. left castable in hand 0.5 turns per game, discarded in 0 %. +7.2 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Beast Within": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 25 %, mean turn 9.0; before combat 19 %, after combat 0 %, on an opponent's turn 81 %. main ability works in 99 % of the games cast. left castable in hand 6.0 turns per game, discarded in 20 %. -0.7 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Held for an engine. Often not castable: one green source in few lands. [games read by hand]."
+  },
+  "Bender's Waterskin": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 71 %, mean turn 4.5; before combat 28 %, after combat 72 %, on an opponent's turn 0 %. main ability works in 32 % of the games cast. left castable in hand 2.4 turns per game, discarded in 7 %. +1.1 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Big Score": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 63 %, mean turn 6.6; before combat 28 %, after combat 72 %, on an opponent's turn 0 %. main ability works in 93 % of the games cast. left castable in hand 2.8 turns per game, discarded in 2 %. +2.1 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Bitter Triumph": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 73 %, mean turn 6.5; before combat 20 %, after combat 0 %, on an opponent's turn 80 %. main ability works in 100 % of the games cast. left castable in hand 5.0 turns per game, discarded in 15 %. +0.1 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). It is cast on a real target; the low number comes from the model, which pays answers little, not from the pilot. Counts only, no game read by hand."
+  },
+  "Black Market Connections": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 88 %, mean turn 4.4; before combat 29 %, after combat 71 %, on an opponent's turn 0 %. main ability works in 84 % of the games cast. second use (equip, second ability) in 83 %. left castable in hand 1.5 turns per game, discarded in 0 %. +9.4 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Blasphemous Act": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 48 %, mean turn 5.9; before combat 51 %, after combat 49 %, on an opponent's turn 0 %. main ability works in 95 % of the games cast. left castable in hand 0.4 turns per game, discarded in 17 %. +0.2 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). It is cast on a real target; the low number comes from the model, which pays answers little, not from the pilot. Counts only, no game read by hand."
+  },
+  "Bleeding Effect": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 40 %, mean turn 7.8; before combat 42 %, after combat 58 %, on an opponent's turn 0 %. main ability works in 59 % of the games cast. left castable in hand 3.3 turns per game, discarded in 24 %. +0.4 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Blossoming Tortoise": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 49 %, mean turn 6.9; before combat 45 %, after combat 55 %, on an opponent's turn 0 %. 1.5 attacks and 1.2 hits per game cast. main ability works in 95 % of the games cast. left castable in hand 3.5 turns per game, discarded in 3 %. +1.4 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Boros Guildmage": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 57 %, mean turn 6.2; before combat 34 %, after combat 66 %, on an opponent's turn 0 %. 1.5 attacks and 1.4 hits per game cast. second use (equip, second ability) in 31 %. left castable in hand 4.6 turns per game, discarded in 24 %. +0.3 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). its effect has no counter of its own; it is checked by the unit tests. Counts only, no game read by hand."
+  },
+  "Brainstone": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 99 %, mean turn 2.0; before combat 79 %, after combat 21 %, on an opponent's turn 0 %. main ability works in 2 % of the games cast. second use (equip, second ability) in 72 %. left castable in hand 0.5 turns per game, discarded in 2 %. +2.8 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). its effect has no counter of its own; it is checked by the unit tests. Counts only, no game read by hand."
+  },
+  "Brainstorm": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 86 %, mean turn 3.5; before combat 52 %, after combat 48 %, on an opponent's turn 0 %. main ability works in 100 % of the games cast. left castable in hand 2.9 turns per game, discarded in 9 %. +3.7 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Brotherhood Ambushers": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 59 %, mean turn 6.6; before combat 17 %, after combat 83 %, on an opponent's turn 0 %; for freerunning or another discount 83 %. 1.7 attacks and 1.4 hits per game cast. left castable in hand 1.8 turns per game, discarded in 2 %. +1.4 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). its effect has no counter of its own; it is checked by the unit tests. Counts only, no game read by hand."
+  },
+  "Brotherhood Headquarters": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 99 %, mean turn 1.7, tapped 0 %, gives mana in 100 %. Counts only, no game read by hand."
+  },
+  "Brotherhood Patriarch": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 50 %, mean turn 6.7; before combat 21 %, after combat 79 %, on an opponent's turn 0 %; for freerunning or another discount 71 %. 1.3 attacks and 1.2 hits per game cast. main ability works in 68 % of the games cast. left castable in hand 2.7 turns per game, discarded in 15 %. +1.0 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Brotherhood Spy": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 88 %, mean turn 5.1; before combat 35 %, after combat 65 %, on an opponent's turn 0 %. 2.8 attacks and 2.8 hits per game cast. main ability works in 78 % of the games cast. left castable in hand 3.3 turns per game, discarded in 3 %. +2.0 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Burnished Hart": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 73 %, mean turn 5.7; before combat 33 %, after combat 67 %, on an opponent's turn 0 %. 1.0 attacks and 1.0 hits per game cast. second use (equip, second ability) in 39 %. left castable in hand 2.9 turns per game, discarded in 5 %. -0.1 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Cabaretti Courtyard": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 96 %, mean turn 2.9, tapped 0 %, gives mana in 0 %. its effect has no counter of its own; it is checked by the unit tests. Counts only, no game read by hand."
+  },
+  "Caduceus, Staff of Hermes": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 64 %, mean turn 6.3; before combat 33 %, after combat 67 %, on an opponent's turn 0 %. main ability works in 60 % of the games cast. second use (equip, second ability) in 63 %. left castable in hand 3.7 turns per game, discarded in 10 %. +2.3 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Canyon Slough": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 73 %, mean turn 1.4, tapped 100 %, gives mana in 100 %. Counts only, no game read by hand."
+  },
+  "Cascade Bluffs": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 96 %, mean turn 2.5, tapped 0 %, gives mana in 100 %. Counts only, no game read by hand."
+  },
+  "Cathartic Reunion": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 77 %, mean turn 4.9; before combat 38 %, after combat 62 %, on an opponent's turn 0 %. main ability works in 100 % of the games cast. left castable in hand 3.5 turns per game, discarded in 11 %. +3.5 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Champion's Helm": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 74 %, mean turn 6.1; before combat 32 %, after combat 68 %, on an opponent's turn 0 %. main ability works in 84 % of the games cast. second use (equip, second ability) in 89 %. left castable in hand 3.2 turns per game, discarded in 5 %. +0.9 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Chaos Warp": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 52 %, mean turn 7.7; before combat 33 %, after combat 0 %, on an opponent's turn 67 %. main ability works in 98 % of the games cast. left castable in hand 4.8 turns per game, discarded in 17 %. -0.6 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). It is cast on a real target; the low number comes from the model, which pays answers little, not from the pilot. Counts only, no game read by hand."
+  },
+  "Choked Estuary": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 98 %, mean turn 1.6, tapped 23 %, gives mana in 100 %. Counts only, no game read by hand."
+  },
+  "Chord of Calling": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 30 %, mean turn 8.4; before combat 28 %, after combat 72 %, on an opponent's turn 0 %. main ability works in 95 % of the games cast. left castable in hand 6.1 turns per game, discarded in 8 %. +2.3 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Chromatic Lantern": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 76 %, mean turn 4.0; before combat 27 %, after combat 73 %, on an opponent's turn 0 %. main ability works in 78 % of the games cast. left castable in hand 1.8 turns per game, discarded in 6 %. +2.0 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Cleopatra, Exiled Pharaoh": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 40 %, mean turn 7.7; before combat 32 %, after combat 68 %, on an opponent's turn 0 %. 1.5 attacks and 1.4 hits per game cast. main ability works in 96 % of the games cast. left castable in hand 3.5 turns per game, discarded in 17 %. +1.0 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Clifftop Retreat": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 74 %, mean turn 4.5, tapped 36 %, gives mana in 95 %. Counts only, no game read by hand."
+  },
+  "Cloud Key": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 62 %, mean turn 6.2; before combat 28 %, after combat 72 %, on an opponent's turn 0 %. main ability works in 10 % of the games cast. left castable in hand 3.3 turns per game, discarded in 17 %. -0.3 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Coastal Piracy": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 51 %, mean turn 7.7; before combat 19 %, after combat 81 %, on an opponent's turn 0 %. main ability works in 78 % of the games cast. left castable in hand 3.8 turns per game, discarded in 3 %. +3.1 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Cobbled Wings": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 83 %, mean turn 4.8; before combat 37 %, after combat 63 %, on an opponent's turn 0 %. main ability works in 84 % of the games cast. second use (equip, second ability) in 92 %. left castable in hand 3.0 turns per game, discarded in 12 %. +2.0 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Collective Resistance": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 62 %, mean turn 6.6; before combat 0 %, after combat 0 %, on an opponent's turn 100 %. main ability works in 100 % of the games cast. left castable in hand 4.8 turns per game, discarded in 17 %. +0.9 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Combustion Man": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 69 %, mean turn 5.8; before combat 13 %, after combat 87 %, on an opponent's turn 0 %; for freerunning or another discount 83 %. 2.8 attacks and 2.3 hits per game cast. main ability works in 83 % of the games cast. second use (equip, second ability) in 34 %. left castable in hand 1.3 turns per game, discarded in 0 %. +3.5 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Cast for freerunning after a hit in 83 %. [games read by hand]."
+  },
+  "Comet Storm": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 53 %, mean turn 7.8; before combat 57 %, after combat 43 %, on an opponent's turn 0 %. main ability works in 100 % of the games cast. left castable in hand 6.0 turns per game, discarded in 20 %. -0.9 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Cast late for a large X on several creatures. [games read by hand]."
+  },
+  "Command Bridge": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 86 %, mean turn 1.6, tapped 100 %, gives mana in 100 %. Counts only, no game read by hand."
+  },
+  "Command Tower": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 99 %, mean turn 1.0, tapped 0 %, gives mana in 100 %. Counts only, no game read by hand."
+  },
+  "Commander's Sphere": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 76 %, mean turn 4.2; before combat 26 %, after combat 74 %, on an opponent's turn 0 %. main ability works in 72 % of the games cast. left castable in hand 1.9 turns per game, discarded in 6 %. +1.6 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Concealed Courtyard": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 99 %, mean turn 1.4, tapped 0 %, gives mana in 100 %. Counts only, no game read by hand."
+  },
+  "Consider": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 87 %, mean turn 3.5; before combat 52 %, after combat 48 %, on an opponent's turn 0 %. main ability works in 100 % of the games cast. left castable in hand 2.9 turns per game, discarded in 9 %. +3.7 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Cover of Darkness": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 90 %, mean turn 4.7; before combat 59 %, after combat 41 %, on an opponent's turn 0 %. main ability works in 92 % of the games cast. left castable in hand 2.7 turns per game, discarded in 7 %. +6.7 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Crop Rotation": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 76 %, mean turn 3.9; before combat 50 %, after combat 50 %, on an opponent's turn 0 %. main ability works in 100 % of the games cast. left castable in hand 3.6 turns per game, discarded in 16 %. -0.9 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). It is cast on a real target; the low number comes from the model, which pays answers little, not from the pilot. Counts only, no game read by hand."
+  },
+  "Cryogen Relic": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 83 %, mean turn 4.9; before combat 35 %, after combat 65 %, on an opponent's turn 0 %. main ability works in 100 % of the games cast. second use (equip, second ability) in 67 %. left castable in hand 2.9 turns per game, discarded in 15 %. +3.9 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Crystal Skull, Isu Spyglass": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 54 %, mean turn 7.3; before combat 30 %, after combat 70 %, on an opponent's turn 0 %. main ability works in 77 % of the games cast. second use (equip, second ability) in 59 %. left castable in hand 3.6 turns per game, discarded in 1 %. +1.5 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Crystalline Crawler": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 56 %, mean turn 6.7; before combat 27 %, after combat 73 %, on an opponent's turn 0 %. 0.7 attacks and 0.8 hits per game cast. main ability works in 55 % of the games cast. left castable in hand 3.0 turns per game, discarded in 5 %. -0.4 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Mana from the turn after; slow at four mana. [games read by hand]."
+  },
+  "Curious Farm Animals": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 82 %, mean turn 3.5; before combat 52 %, after combat 48 %, on an opponent's turn 0 %. 1.2 attacks and 1.1 hits per game cast. second use (equip, second ability) in 54 %. left castable in hand 3.0 turns per game, discarded in 12 %. +0.6 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). its effect has no counter of its own; it is checked by the unit tests. Counts only, no game read by hand."
+  },
+  "Dai Li Agents": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 54 %, mean turn 7.4; before combat 41 %, after combat 59 %, on an opponent's turn 0 %. 2.0 attacks and 1.5 hits per game cast. main ability works in 94 % of the games cast. left castable in hand 2.3 turns per game, discarded in 1 %. +1.5 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Darkblade Agent": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 62 %, mean turn 6.4; before combat 28 %, after combat 72 %, on an opponent's turn 0 %; for freerunning or another discount 58 %. 1.7 attacks and 1.5 hits per game cast. main ability works in 5 % of the games cast. left castable in hand 3.7 turns per game, discarded in 6 %. -0.2 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). FIXED: the ability was missing. Little surveils in this deck before combat, so it draws in only 5 % of the games. [games read by hand]."
+  },
+  "Darkwater Catacombs": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 99 %, mean turn 1.9, tapped 0 %, gives mana in 100 %. Counts only, no game read by hand."
+  },
+  "Day of Black Sun": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 62 %, mean turn 6.5; before combat 72 %, after combat 28 %, on an opponent's turn 0 %. main ability works in 98 % of the games cast. left castable in hand 5.3 turns per game, discarded in 17 %. -0.0 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). It is cast on a real target; the low number comes from the model, which pays answers little, not from the pilot. Counts only, no game read by hand."
+  },
+  "Deadeye Navigator": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 36 %, mean turn 8.7; before combat 38 %, after combat 62 %, on an opponent's turn 0 %. 1.5 attacks and 1.2 hits per game cast. main ability works in 19 % of the games cast. second use (equip, second ability) in 15 %. left castable in hand 2.4 turns per game, discarded in 2 %. +0.6 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Deadly Derision": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 44 %, mean turn 8.2; before combat 49 %, after combat 0 %, on an opponent's turn 51 %. main ability works in 97 % of the games cast. left castable in hand 4.0 turns per game, discarded in 16 %. +0.3 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). It is cast on a real target; the low number comes from the model, which pays answers little, not from the pilot. Counts only, no game read by hand."
+  },
+  "Deathcap Cultivator": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 77 %, mean turn 4.9; before combat 36 %, after combat 64 %, on an opponent's turn 0 %. 1.1 attacks and 1.0 hits per game cast. main ability works in 58 % of the games cast. left castable in hand 3.7 turns per game, discarded in 6 %. +0.4 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Deflecting Swat": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 64 %, mean turn 4.9; before combat 0 %, after combat 0 %, on an opponent's turn 100 %. main ability works in 100 % of the games cast. left castable in hand 2.6 turns per game, discarded in 9 %. +5.0 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Deserter's Disciple": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 65 %, mean turn 5.6; before combat 34 %, after combat 66 %, on an opponent's turn 0 %. 1.6 attacks and 1.5 hits per game cast. main ability works in 17 % of the games cast. left castable in hand 4.1 turns per game, discarded in 20 %. +0.7 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Desmond Miles": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 94 %, mean turn 4.9; before combat 36 %, after combat 64 %, on an opponent's turn 0 %. 2.5 attacks and 2.5 hits per game cast. main ability works in 77 % of the games cast. left castable in hand 2.7 turns per game, discarded in 2 %. +5.2 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Diabolic Tutor": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 57 %, mean turn 7.1; before combat 26 %, after combat 74 %, on an opponent's turn 0 %. main ability works in 94 % of the games cast. left castable in hand 3.3 turns per game, discarded in 1 %. +9.7 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Dimir Locket": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 69 %, mean turn 4.7; before combat 30 %, after combat 70 %, on an opponent's turn 0 %. main ability works in 81 % of the games cast. left castable in hand 2.6 turns per game, discarded in 7 %. +1.3 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Dimir Signet": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 97 %, mean turn 3.6; before combat 36 %, after combat 64 %, on an opponent's turn 0 %. main ability works in 85 % of the games cast. left castable in hand 1.7 turns per game, discarded in 1 %. +2.8 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Disinformation Campaign": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 68 %, mean turn 5.6; before combat 28 %, after combat 72 %, on an opponent's turn 0 %. main ability works in 93 % of the games cast. second use (equip, second ability) in 11 %. left castable in hand 2.5 turns per game, discarded in 19 %. +0.0 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Same assumption for the discard as Vicious Rumors. Little surveil in this deck. [counts and unit tests]."
+  },
+  "Distract the Guards": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 63 %, mean turn 6.2; before combat 9 %, after combat 91 %, on an opponent's turn 0 %; for freerunning or another discount 90 %. main ability works in 97 % of the games cast. left castable in hand 3.2 turns per game, discarded in 17 %. +0.6 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). It is cast on a real target; the low number comes from the model, which pays answers little, not from the pilot. Counts only, no game read by hand."
+  },
+  "Divination": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 74 %, mean turn 5.9; before combat 31 %, after combat 69 %, on an opponent's turn 0 %. main ability works in 94 % of the games cast. left castable in hand 3.1 turns per game, discarded in 2 %. +2.4 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Dragonskull Summit": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 97 %, mean turn 1.9, tapped 66 %, gives mana in 100 %. Counts only, no game read by hand."
+  },
+  "Drannith Magistrate": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 77 %, mean turn 5.0; before combat 37 %, after combat 63 %, on an opponent's turn 0 %. 2.1 attacks and 1.9 hits per game cast. main ability works in 81 % of the games cast. left castable in hand 3.5 turns per game, discarded in 11 %. +3.3 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Delays a commander in 81 % of the games cast. [games read by hand]."
+  },
+  "Drowned Catacomb": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 97 %, mean turn 1.9, tapped 64 %, gives mana in 100 %. Counts only, no game read by hand."
+  },
+  "Dualcaster Mage": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 45 %, mean turn 7.3; before combat 35 %, after combat 53 %, on an opponent's turn 12 %. 1.2 attacks and 1.1 hits per game cast. main ability works in 12 % of the games cast. second use (equip, second ability) in 22 %. left castable in hand 4.2 turns per game, discarded in 21 %. -0.2 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Eagle Vision": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 79 %, mean turn 5.0; before combat 11 %, after combat 89 %, on an opponent's turn 0 %; for freerunning or another discount 88 %. main ability works in 94 % of the games cast. left castable in hand 0.4 turns per game, discarded in 0 %. +3.7 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Earth Kingdom Jailer": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 77 %, mean turn 4.6; before combat 43 %, after combat 57 %, on an opponent's turn 0 %. 2.0 attacks and 1.7 hits per game cast. main ability works in 92 % of the games cast. left castable in hand 1.6 turns per game, discarded in 11 %. -1.1 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Exiles on arrival in 92 %. Low number: it often dies and gives the permanent back. [games read by hand]."
+  },
+  "Eivor, Wolf-Kissed": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 79 %, mean turn 4.8; before combat 24 %, after combat 76 %, on an opponent's turn 0 %; for freerunning or another discount 75 %. 3.2 attacks and 3.5 hits per game cast. main ability works in 87 % of the games cast. second use (equip, second ability) in 88 %. left castable in hand 0.2 turns per game, discarded in 0 %. +17.7 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). FIXED: takes the best land of the milled cards and it enters tapped when its own text says so. [games read by hand]."
+  },
+  "Ember Island Production": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 43 %, mean turn 7.5; before combat 22 %, after combat 78 %, on an opponent's turn 0 %. main ability works in 93 % of the games cast. left castable in hand 2.3 turns per game, discarded in 17 %. +0.7 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Embodiment of Fury": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 52 %, mean turn 7.3; before combat 33 %, after combat 67 %, on an opponent's turn 0 %. 1.5 attacks and 1.5 hits per game cast. main ability works in 48 % of the games cast. left castable in hand 3.5 turns per game, discarded in 2 %. -0.1 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Embodiment of Insight": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 40 %, mean turn 8.1; before combat 36 %, after combat 64 %, on an opponent's turn 0 %. 1.8 attacks and 1.4 hits per game cast. main ability works in 52 % of the games cast. left castable in hand 2.9 turns per game, discarded in 3 %. +0.4 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Energybending": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 78 %, mean turn 4.8; before combat 33 %, after combat 67 %, on an opponent's turn 0 %. main ability works in 100 % of the games cast. left castable in hand 3.1 turns per game, discarded in 16 %. +2.8 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Enter the Avatar State": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 66 %, mean turn 6.2; before combat 40 %, after combat 0 %, on an opponent's turn 60 %. main ability works in 60 % of the games cast. left castable in hand 4.4 turns per game, discarded in 21 %. +2.8 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Enter the Enigma": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 70 %, mean turn 6.2; before combat 54 %, after combat 46 %, on an opponent's turn 0 %. main ability works in 100 % of the games cast. left castable in hand 5.4 turns per game, discarded in 21 %. +2.0 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Entomb": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 51 %, mean turn 5.4; before combat 37 %, after combat 63 %, on an opponent's turn 0 %. left castable in hand 5.9 turns per game, discarded in 24 %. +7.3 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). its effect has no counter of its own; it is checked by the unit tests. Counts only, no game read by hand."
+  },
+  "Epic Downfall": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 78 %, mean turn 6.0; before combat 14 %, after combat 86 %, on an opponent's turn 0 %. main ability works in 100 % of the games cast. left castable in hand 4.2 turns per game, discarded in 13 %. +0.9 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Escape Detection": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 18 %, mean turn 7.7; before combat 0 %, after combat 0 %, on an opponent's turn 100 %. main ability works in 100 % of the games cast. left castable in hand 4.9 turns per game, discarded in 26 %. -0.2 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). It is cast on a real target; the low number comes from the model, which pays answers little, not from the pilot. Counts only, no game read by hand."
+  },
+  "Etrata, Deadly Fugitive": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 82 %, mean turn 5.7; before combat 36 %, after combat 64 %, on an opponent's turn 0 %; for freerunning or another discount 51 %. 2.5 attacks and 2.5 hits per game cast. main ability works in 80 % of the games cast. second use (equip, second ability) in 21 %. left castable in hand 2.6 turns per game, discarded in 1 %. +5.9 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Etrata, the Silencer": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 75 %, mean turn 5.9; before combat 22 %, after combat 78 %, on an opponent's turn 0 %; for freerunning or another discount 71 %. 1.0 attacks and 1.0 hits per game cast. main ability works in 79 % of the games cast. second use (equip, second ability) in 2 %. left castable in hand 1.9 turns per game, discarded in 0 %. -0.8 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Attacks once, connects and exiles in 78 % of the games cast, then goes back to the library, as the card says. Well played; the engine pays little for an exile, so its number is low by the model. [games read by hand]."
+  },
+  "Everflowing Chalice": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 98 %, mean turn 3.7; before combat 37 %, after combat 63 %, on an opponent's turn 0 %. main ability works in 91 % of the games cast. left castable in hand 2.7 turns per game, discarded in 1 %. +1.9 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Evie Frye": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 97 %, mean turn 4.1; before combat 27 %, after combat 73 %, on an opponent's turn 0 %. 1.7 attacks and 1.8 hits per game cast. main ability works in 95 % of the games cast. second use (equip, second ability) in 26 %. left castable in hand 1.8 turns per game, discarded in 1 %. +3.0 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). FIXED: she looted at the end of a turn 0.2 times per game; now 0.4, with any free mana. In 95 % of the games she makes a creature unblockable before the attack (any creature, Ezio or Unstoppable Slasher included). Partner with finds Jacob Frye (tests). Also to be measured as a pair. [games read by hand]."
+  },
+  "Evolving Wilds": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 61 %, mean turn 3.4, tapped 100 %, gives mana in 0 %. Counts only, no game read by hand."
+  },
+  "Exorcise": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 70 %, mean turn 6.3; before combat 11 %, after combat 89 %, on an opponent's turn 0 %. main ability works in 100 % of the games cast. left castable in hand 4.7 turns per game, discarded in 16 %. +0.5 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). It is cast on a real target; the low number comes from the model, which pays answers little, not from the pilot. Counts only, no game read by hand."
+  },
+  "Exotic Orchard": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 99 %, mean turn 1.2, tapped 0 %, gives mana in 100 %. Counts only, no game read by hand."
+  },
+  "Expedite": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 68 %, mean turn 5.8; before combat 55 %, after combat 45 %, on an opponent's turn 0 %. main ability works in 100 % of the games cast. left castable in hand 5.2 turns per game, discarded in 21 %. +1.7 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Explore": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 66 %, mean turn 5.8; before combat 31 %, after combat 69 %, on an opponent's turn 0 %. main ability works in 100 % of the games cast. left castable in hand 4.4 turns per game, discarded in 19 %. +2.4 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Ezio, Blade of Vengeance": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 78 %, mean turn 5.2; before combat 19 %, after combat 81 %, on an opponent's turn 0 %; for freerunning or another discount 76 %. 2.8 attacks and 2.6 hits per game cast. main ability works in 85 % of the games cast. left castable in hand 0.6 turns per game, discarded in 0 %. +12.9 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Ezio, Brash Novice": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 77 %, mean turn 5.3; before combat 36 %, after combat 64 %, on an opponent's turn 0 %. 2.2 attacks and 1.9 hits per game cast. main ability works in 71 % of the games cast. second use (equip, second ability) in 52 %. left castable in hand 3.6 turns per game, discarded in 14 %. +2.2 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Fact or Fiction": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 67 %, mean turn 6.4; before combat 29 %, after combat 71 %, on an opponent's turn 0 %. main ability works in 94 % of the games cast. left castable in hand 2.6 turns per game, discarded in 0 %. +3.1 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Faithless Looting": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 87 %, mean turn 4.6; before combat 45 %, after combat 55 %, on an opponent's turn 0 %. main ability works in 100 % of the games cast. left castable in hand 2.9 turns per game, discarded in 10 %. +2.8 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Fall of the First Civilization": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 85 %, mean turn 4.9; before combat 32 %, after combat 68 %, on an opponent's turn 0 %. main ability works in 93 % of the games cast. left castable in hand 1.6 turns per game, discarded in 3 %. +0.6 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). It is cast on a real target; the low number comes from the model, which pays answers little, not from the pilot. Counts only, no game read by hand."
+  },
+  "Fatal Push": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 58 %, mean turn 6.1; before combat 16 %, after combat 0 %, on an opponent's turn 84 %. main ability works in 100 % of the games cast. left castable in hand 6.1 turns per game, discarded in 22 %. +0.3 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). It is cast on a real target; the low number comes from the model, which pays answers little, not from the pilot. Counts only, no game read by hand."
+  },
+  "Fateful Absence": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 66 %, mean turn 6.9; before combat 25 %, after combat 0 %, on an opponent's turn 75 %. main ability works in 100 % of the games cast. left castable in hand 5.5 turns per game, discarded in 17 %. +0.6 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). It is cast on a real target; the low number comes from the model, which pays answers little, not from the pilot. Counts only, no game read by hand."
+  },
+  "Feed the Swarm": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 79 %, mean turn 5.8; before combat 14 %, after combat 86 %, on an opponent's turn 0 %. main ability works in 100 % of the games cast. left castable in hand 4.1 turns per game, discarded in 12 %. -0.1 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). It is cast on a real target; the low number comes from the model, which pays answers little, not from the pilot. Counts only, no game read by hand."
+  },
+  "Fellwar Stone": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 98 %, mean turn 2.7; before combat 74 %, after combat 26 %, on an opponent's turn 0 %. main ability works in 88 % of the games cast. left castable in hand 0.7 turns per game, discarded in 0 %. +5.2 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Fire Lord Azula": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 52 %, mean turn 7.5; before combat 37 %, after combat 63 %, on an opponent's turn 0 %. 1.8 attacks and 1.6 hits per game cast. main ability works in 35 % of the games cast. second use (equip, second ability) in 70 %. left castable in hand 3.6 turns per game, discarded in 2 %. -0.1 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Copies the instants cast after she attacks (removal on two targets). Limit: the pilot does not keep mana or instants for her on purpose. [games read by hand]."
+  },
+  "Fire Nation's Conquest": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 71 %, mean turn 6.0; before combat 82 %, after combat 18 %, on an opponent's turn 0 %. main ability works in 89 % of the games cast. left castable in hand 2.8 turns per game, discarded in 15 %. -0.4 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). It is cast on a real target; the low number comes from the model, which pays answers little, not from the pilot. Counts only, no game read by hand."
+  },
+  "Firebender Ascension": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 82 %, mean turn 4.9; before combat 40 %, after combat 60 %, on an opponent's turn 0 %. main ability works in 100 % of the games cast. left castable in hand 3.2 turns per game, discarded in 12 %. +0.1 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Limit: Poison-Blade Mentor and Ty Lee are not copied. [counts and unit tests]."
+  },
+  "Foggy Bottom Swamp": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 79 %, mean turn 1.9, tapped 100 %, gives mana in 99 %. Counts only, no game read by hand."
+  },
+  "Foggy Swamp Spirit Keeper": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 61 %, mean turn 6.6; before combat 36 %, after combat 64 %, on an opponent's turn 0 %. 1.8 attacks and 1.6 hits per game cast. main ability works in 51 % of the games cast. left castable in hand 3.9 turns per game, discarded in 5 %. +0.8 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Foreboding Ruins": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 97 %, mean turn 1.6, tapped 31 %, gives mana in 100 %. Counts only, no game read by hand."
+  },
+  "Forest": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 96 %, mean turn 2.9, tapped 0 %, gives mana in 99 %. Counts only, no game read by hand."
+  },
+  "Fortified Village": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 80 %, mean turn 3.7, tapped 39 %, gives mana in 97 %. Counts only, no game read by hand."
+  },
+  "Frantic Search": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 47 %, mean turn 6.8; before combat 24 %, after combat 76 %, on an opponent's turn 0 %. main ability works in 95 % of the games cast. left castable in hand 4.0 turns per game, discarded in 23 %. +1.4 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Frostboil Snarl": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 83 %, mean turn 3.6, tapped 28 %, gives mana in 97 %. Counts only, no game read by hand."
+  },
+  "Frostcliff Siege": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 84 %, mean turn 5.1; before combat 97 %, after combat 3 %, on an opponent's turn 0 %. main ability works in 21 % of the games cast. second use (equip, second ability) in 68 %. left castable in hand 2.2 turns per game, discarded in 0 %. +5.7 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Fumigate": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 35 %, mean turn 7.1; before combat 56 %, after combat 44 %, on an opponent's turn 0 %. main ability works in 94 % of the games cast. left castable in hand 2.7 turns per game, discarded in 18 %. -0.1 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). It is cast on a real target; the low number comes from the model, which pays answers little, not from the pilot. Counts only, no game read by hand."
+  },
+  "Furycalm Snarl": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 79 %, mean turn 3.7, tapped 31 %, gives mana in 97 %. Counts only, no game read by hand."
+  },
+  "Game Trail": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 70 %, mean turn 4.2, tapped 52 %, gives mana in 96 %. Counts only, no game read by hand."
+  },
+  "Garruk's Uprising": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 61 %, mean turn 6.6; before combat 44 %, after combat 56 %, on an opponent's turn 0 %. main ability works in 73 % of the games cast. second use (equip, second ability) in 85 %. left castable in hand 3.5 turns per game, discarded in 18 %. +1.6 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Get Out": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 36 %, mean turn 7.1; before combat 0 %, after combat 0 %, on an opponent's turn 100 %. main ability works in 100 % of the games cast. left castable in hand 5.7 turns per game, discarded in 26 %. +0.2 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). It is cast on a real target; the low number comes from the model, which pays answers little, not from the pilot. Counts only, no game read by hand."
+  },
+  "Ghostly Prison": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 71 %, mean turn 6.1; before combat 28 %, after combat 72 %, on an opponent's turn 0 %. main ability works in 57 % of the games cast. second use (equip, second ability) in 40 %. left castable in hand 3.1 turns per game, discarded in 8 %. +1.5 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Gilacorn": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 97 %, mean turn 1.8; before combat 82 %, after combat 18 %, on an opponent's turn 0 %. 3.2 attacks and 3.1 hits per game cast. left castable in hand 0.9 turns per game, discarded in 2 %. +1.2 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). its effect has no counter of its own; it is checked by the unit tests. Counts only, no game read by hand."
+  },
+  "Glacial Fortress": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 82 %, mean turn 4.4, tapped 29 %, gives mana in 96 %. Counts only, no game read by hand."
+  },
+  "Glider Staff": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 72 %, mean turn 5.6; before combat 46 %, after combat 54 %, on an opponent's turn 0 %. main ability works in 96 % of the games cast. second use (equip, second ability) in 79 %. left castable in hand 2.6 turns per game, discarded in 13 %. +0.4 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). It is cast on a real target; the low number comes from the model, which pays answers little, not from the pilot. Counts only, no game read by hand."
+  },
+  "Go for the Throat": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 75 %, mean turn 6.4; before combat 27 %, after combat 0 %, on an opponent's turn 73 %. main ability works in 100 % of the games cast. left castable in hand 4.9 turns per game, discarded in 14 %. +0.4 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). It is cast on a real target; the low number comes from the model, which pays answers little, not from the pilot. Counts only, no game read by hand."
+  },
+  "Goblin Bombardment": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 66 %, mean turn 5.7; before combat 30 %, after combat 70 %, on an opponent's turn 0 %. main ability works in 20 % of the games cast. second use (equip, second ability) in 67 %. left castable in hand 4.1 turns per game, discarded in 21 %. -0.3 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). FIXED (patch9): a creature that removal, a sweeper or a burn effect takes away is sacrificed first (1 damage, and it goes to the graveyard, not to exile). It also finishes a player. [counts and unit tests]."
+  },
+  "Godo, Bandit Warlord": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 60 %, mean turn 7.4; before combat 47 %, after combat 53 %, on an opponent's turn 0 %. 2.3 attacks and 2.0 hits per game cast. main ability works in 93 % of the games cast. left castable in hand 1.1 turns per game, discarded in 1 %. +0.6 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). FIXED: with Helm of the Host it is now a win (endless combats, after one window for the opponents); traced games of the pair read. Alone he finds an equipment in 93 %. [games read by hand]."
+  },
+  "Gold-Forged Thopteryx": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 77 %, mean turn 5.9; before combat 38 %, after combat 62 %, on an opponent's turn 0 %. 2.5 attacks and 2.7 hits per game cast. main ability works in 22 % of the games cast. left castable in hand 4.4 turns per game, discarded in 5 %. +2.6 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Golgari Signet": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 98 %, mean turn 3.6; before combat 35 %, after combat 65 %, on an opponent's turn 0 %. main ability works in 82 % of the games cast. left castable in hand 1.6 turns per game, discarded in 1 %. +1.4 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Great Divide Guide": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 80 %, mean turn 5.1; before combat 40 %, after combat 60 %, on an opponent's turn 0 %. 1.0 attacks and 0.9 hits per game cast. main ability works in 72 % of the games cast. left castable in hand 3.8 turns per game, discarded in 4 %. +1.8 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Hakoda, Selfless Commander": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 49 %, mean turn 7.4; before combat 34 %, after combat 66 %, on an opponent's turn 0 %. 1.6 attacks and 1.3 hits per game cast. main ability works in 29 % of the games cast. second use (equip, second ability) in 15 %. left castable in hand 3.5 turns per game, discarded in 6 %. +2.3 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Hardened Scales": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 77 %, mean turn 3.9; before combat 50 %, after combat 50 %, on an opponent's turn 0 %. main ability works in 30 % of the games cast. left castable in hand 3.6 turns per game, discarded in 15 %. -0.3 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Hardlight Containment": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 68 %, mean turn 6.1; before combat 10 %, after combat 90 %, on an opponent's turn 0 %. main ability works in 100 % of the games cast. left castable in hand 5.8 turns per game, discarded in 15 %. +0.7 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Harrow": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 47 %, mean turn 7.0; before combat 26 %, after combat 74 %, on an opponent's turn 0 %. main ability works in 96 % of the games cast. left castable in hand 4.7 turns per game, discarded in 15 %. -0.1 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). It is cast on a real target; the low number comes from the model, which pays answers little, not from the pilot. Counts only, no game read by hand."
+  },
+  "Haunted Cloak": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 64 %, mean turn 6.3; before combat 40 %, after combat 60 %, on an opponent's turn 0 %. main ability works in 87 % of the games cast. second use (equip, second ability) in 92 %. left castable in hand 3.2 turns per game, discarded in 18 %. +1.2 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Haystack": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 68 %, mean turn 5.6; before combat 30 %, after combat 70 %, on an opponent's turn 0 %. main ability works in 45 % of the games cast. second use (equip, second ability) in 14 %. left castable in hand 4.1 turns per game, discarded in 21 %. +1.1 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). FIXED: it now also answers a removal spell during combat. It saves a creature in about half of the games cast. [games read by hand]."
+  },
+  "Haytham Kenway": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 69 %, mean turn 5.6; before combat 57 %, after combat 43 %, on an opponent's turn 0 %. 1.9 attacks and 1.7 hits per game cast. main ability works in 94 % of the games cast. left castable in hand 1.4 turns per game, discarded in 13 %. +0.2 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Exiles in 94 %; the creatures come back when he leaves. [games read by hand]."
+  },
+  "Haywire Mite": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 99 %, mean turn 2.1; before combat 80 %, after combat 20 %, on an opponent's turn 0 %. 2.1 attacks and 2.1 hits per game cast. second use (equip, second ability) in 50 %. left castable in hand 0.6 turns per game, discarded in 2 %. +1.3 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Headsplitter": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 81 %, mean turn 4.9; before combat 42 %, after combat 58 %, on an opponent's turn 0 %. main ability works in 100 % of the games cast. second use (equip, second ability) in 51 %. left castable in hand 3.1 turns per game, discarded in 14 %. +1.2 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Healer's Hawk": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 85 %, mean turn 3.4; before combat 52 %, after combat 48 %, on an opponent's turn 0 %. 3.4 attacks and 3.4 hits per game cast. left castable in hand 2.9 turns per game, discarded in 10 %. +1.6 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). its effect has no counter of its own; it is checked by the unit tests. Counts only, no game read by hand."
+  },
+  "Heartless Act": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 76 %, mean turn 6.4; before combat 27 %, after combat 0 %, on an opponent's turn 73 %. main ability works in 100 % of the games cast. left castable in hand 4.9 turns per game, discarded in 14 %. +0.6 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Helm of the Host": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 57 %, mean turn 7.1; before combat 26 %, after combat 74 %, on an opponent's turn 0 %. main ability works in 39 % of the games cast. second use (equip, second ability) in 47 %. left castable in hand 3.3 turns per game, discarded in 2 %. -0.1 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). FIXED together with Godo. Alone: cast on turn 7, equips and copies in under half of the games: slow, not misplayed. [games read by hand]."
+  },
+  "Hemlock Vial": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 84 %, mean turn 4.4; before combat 36 %, after combat 64 %, on an opponent's turn 0 %. main ability works in 100 % of the games cast. second use (equip, second ability) in 3 %. left castable in hand 2.5 turns per game, discarded in 14 %. +2.5 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Hero's Downfall": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 53 %, mean turn 7.7; before combat 40 %, after combat 0 %, on an opponent's turn 60 %. main ability works in 98 % of the games cast. left castable in hand 4.8 turns per game, discarded in 17 %. -0.5 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). It is cast on a real target; the low number comes from the model, which pays answers little, not from the pilot. Counts only, no game read by hand."
+  },
+  "Hidden Blade": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 94 %, mean turn 3.6; before combat 99 %, after combat 1 %, on an opponent's turn 0 %. main ability works in 97 % of the games cast. second use (equip, second ability) in 66 %. left castable in hand 1.6 turns per game, discarded in 5 %. -0.9 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). FIXED as Mechanical Glider. Cast before combat, worn at once, first strike used. [games read by hand]."
+  },
+  "Hidden Footblade": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 89 %, mean turn 4.0; before combat 93 %, after combat 7 %, on an opponent's turn 0 %. main ability works in 98 % of the games cast. second use (equip, second ability) in 77 %. left castable in hand 3.2 turns per game, discarded in 9 %. -0.0 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). It is cast on a real target; the low number comes from the model, which pays answers little, not from the pilot. Counts only, no game read by hand."
+  },
+  "Hinterland Harbor": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 78 %, mean turn 4.4, tapped 37 %, gives mana in 95 %. Counts only, no game read by hand."
+  },
+  "Hired Blade": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 65 %, mean turn 6.1; before combat 22 %, after combat 17 %, on an opponent's turn 62 %; for freerunning or another discount 15 %. 2.0 attacks and 1.7 hits per game cast. left castable in hand 2.7 turns per game, discarded in 14 %. +0.2 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). its effect has no counter of its own; it is checked by the unit tests. Counts only, no game read by hand."
+  },
+  "Honest Work": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 79 %, mean turn 5.9; before combat 19 %, after combat 81 %, on an opponent's turn 0 %. main ability works in 100 % of the games cast. left castable in hand 5.2 turns per game, discarded in 13 %. +0.6 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Hookblade": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 90 %, mean turn 4.3; before combat 98 %, after combat 2 %, on an opponent's turn 0 %. main ability works in 97 % of the games cast. second use (equip, second ability) in 64 %. left castable in hand 2.4 turns per game, discarded in 7 %. +1.3 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). FIXED as Mechanical Glider. Cast before combat and worn at once. [games read by hand]."
+  },
+  "Hookblade Veteran": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 97 %, mean turn 3.4; before combat 52 %, after combat 48 %, on an opponent's turn 0 %. 3.5 attacks and 3.5 hits per game cast. main ability works in 87 % of the games cast. left castable in hand 2.3 turns per game, discarded in 1 %. +1.9 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Horizon Stone": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 32 %, mean turn 8.0; before combat 26 %, after combat 74 %, on an opponent's turn 0 %. main ability works in 8 % of the games cast. left castable in hand 2.6 turns per game, discarded in 26 %. +0.1 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Horrid Vigor": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 51 %, mean turn 6.6; before combat 56 %, after combat 0 %, on an opponent's turn 44 %. main ability works in 44 % of the games cast. left castable in hand 4.7 turns per game, discarded in 24 %. +0.8 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "House Guildmage": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 61 %, mean turn 6.0; before combat 37 %, after combat 63 %, on an opponent's turn 0 %. 1.5 attacks and 1.5 hits per game cast. second use (equip, second ability) in 27 %. left castable in hand 4.4 turns per game, discarded in 22 %. +0.3 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). its effect has no counter of its own; it is checked by the unit tests. Counts only, no game read by hand."
+  },
+  "Hullcarver": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 98 %, mean turn 2.3; before combat 77 %, after combat 23 %, on an opponent's turn 0 %. 3.3 attacks and 3.4 hits per game cast. left castable in hand 0.7 turns per game, discarded in 2 %. +2.5 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). its effect has no counter of its own; it is checked by the unit tests. Counts only, no game read by hand."
+  },
+  "Hunter's Bow": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 77 %, mean turn 5.6; before combat 50 %, after combat 50 %, on an opponent's turn 0 %. main ability works in 100 % of the games cast. second use (equip, second ability) in 49 %. left castable in hand 3.9 turns per game, discarded in 15 %. +1.3 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Huskburster Swarm": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 41 %, mean turn 8.9; before combat 50 %, after combat 50 %, on an opponent's turn 0 %. 1.7 attacks and 1.5 hits per game cast. left castable in hand 0.7 turns per game, discarded in 1 %. +0.3 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). its effect has no counter of its own; it is checked by the unit tests. Counts only, no game read by hand."
+  },
+  "Ice Tunnel": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 76 %, mean turn 1.8, tapped 100 %, gives mana in 99 %. Counts only, no game read by hand."
+  },
+  "Imp's Mischief": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 31 %, mean turn 6.5; before combat 0 %, after combat 0 %, on an opponent's turn 100 %. main ability works in 100 % of the games cast. left castable in hand 4.7 turns per game, discarded in 25 %. +1.8 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Held for a removal spell or a counterspell; all its casts are redirections. [counts and unit tests]."
+  },
+  "Imprisoned in the Moon": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 58 %, mean turn 7.1; before combat 28 %, after combat 72 %, on an opponent's turn 0 %. main ability works in 95 % of the games cast. left castable in hand 4.1 turns per game, discarded in 16 %. -0.1 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). It is cast on a real target; the low number comes from the model, which pays answers little, not from the pilot. Counts only, no game read by hand."
+  },
+  "Infernal Grasp": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 73 %, mean turn 6.5; before combat 22 %, after combat 0 %, on an opponent's turn 78 %. main ability works in 100 % of the games cast. left castable in hand 5.1 turns per game, discarded in 14 %. +0.2 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). It is cast on a real target; the low number comes from the model, which pays answers little, not from the pilot. Counts only, no game read by hand."
+  },
+  "Inscription of Abundance": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 63 %, mean turn 6.9; before combat 93 %, after combat 7 %, on an opponent's turn 0 %. main ability works in 100 % of the games cast. left castable in hand 5.0 turns per game, discarded in 22 %. +0.3 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). It is cast on a real target; the low number comes from the model, which pays answers little, not from the pilot. Counts only, no game read by hand."
+  },
+  "Inspiring Overseer": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 79 %, mean turn 5.1; before combat 33 %, after combat 67 %, on an opponent's turn 0 %. 2.5 attacks and 2.4 hits per game cast. main ability works in 93 % of the games cast. left castable in hand 2.2 turns per game, discarded in 3 %. +1.5 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Intruder Alarm": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 48 %, mean turn 6.9; before combat 20 %, after combat 80 %, on an opponent's turn 0 %. main ability works in 89 % of the games cast. left castable in hand 3.8 turns per game, discarded in 25 %. -0.8 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). It is cast on a real target; the low number comes from the model, which pays answers little, not from the pilot. Counts only, no game read by hand."
+  },
+  "Invasion Submersible": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 76 %, mean turn 5.3; before combat 43 %, after combat 57 %, on an opponent's turn 0 %. main ability works in 92 % of the games cast. second use (equip, second ability) in 88 %. left castable in hand 2.1 turns per game, discarded in 14 %. -0.3 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). It is cast on a real target; the low number comes from the model, which pays answers little, not from the pilot. its effect has no counter of its own; it is checked by the unit tests. Counts only, no game read by hand."
+  },
+  "Iroh, Firebending Instructor": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 69 %, mean turn 6.4; before combat 42 %, after combat 58 %, on an opponent's turn 0 %. 1.9 attacks and 1.7 hits per game cast. main ability works in 73 % of the games cast. left castable in hand 3.5 turns per game, discarded in 5 %. +0.8 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Island": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 97 %, mean turn 4.0, tapped 0 %, gives mana in 100 %. Counts only, no game read by hand."
+  },
+  "Isolated Chapel": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 97 %, mean turn 1.9, tapped 65 %, gives mana in 100 %. Counts only, no game read by hand."
+  },
+  "It'll Quench Ya!": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 49 %, mean turn 6.1; before combat 0 %, after combat 0 %, on an opponent's turn 100 %. main ability works in 100 % of the games cast. left castable in hand 4.5 turns per game, discarded in 22 %. +0.3 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). It is cast on a real target; the low number comes from the model, which pays answers little, not from the pilot. Counts only, no game read by hand."
+  },
+  "Izzet Signet": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 98 %, mean turn 3.3; before combat 51 %, after combat 49 %, on an opponent's turn 0 %. main ability works in 80 % of the games cast. left castable in hand 1.3 turns per game, discarded in 1 %. +1.1 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Jacob Frye": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 91 %, mean turn 4.2; before combat 29 %, after combat 71 %, on an opponent's turn 0 %; for freerunning or another discount 59 %. 1.8 attacks and 1.6 hits per game cast. main ability works in 89 % of the games cast. second use (equip, second ability) in 30 %. left castable in hand 1.0 turns per game, discarded in 0 %. +1.1 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). FIXED: he exiled 1.5 cards per game and cast 0.3 copies; now nothing leaves the graveyard before its copy is cast, and a copy is cast in 30 % of the games. Partner with finds Evie Frye (tests). He must also be measured as a pair with Evie. [games read by hand]."
+  },
+  "Jhoira, Weatherlight Captain": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 68 %, mean turn 6.9; before combat 37 %, after combat 63 %, on an opponent's turn 0 %. 1.4 attacks and 1.3 hits per game cast. main ability works in 71 % of the games cast. left castable in hand 2.7 turns per game, discarded in 0 %. +1.9 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Draws from historic spells in 71 %. [games read by hand]."
+  },
+  "June, Bounty Hunter": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 78 %, mean turn 5.1; before combat 35 %, after combat 65 %, on an opponent's turn 0 %. 2.0 attacks and 2.0 hits per game cast. main ability works in 24 % of the games cast. left castable in hand 3.3 turns per game, discarded in 15 %. +0.8 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Jungle Shrine": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 53 %, mean turn 4.4, tapped 100 %, gives mana in 97 %. Counts only, no game read by hand."
+  },
+  "Justice Strike": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 58 %, mean turn 7.4; before combat 34 %, after combat 0 %, on an opponent's turn 66 %. main ability works in 100 % of the games cast. left castable in hand 6.0 turns per game, discarded in 19 %. +0.3 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). It is cast on a real target; the low number comes from the model, which pays answers little, not from the pilot. Counts only, no game read by hand."
+  },
+  "Kappa Cannoneer": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 48 %, mean turn 8.2; before combat 43 %, after combat 57 %, on an opponent's turn 0 %. 2.0 attacks and 1.9 hits per game cast. main ability works in 95 % of the games cast. left castable in hand 1.9 turns per game, discarded in 0 %. +0.6 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Improvise with artifacts that make no mana; every artifact gives a counter and unblockable. Few such artifacts here. [games read by hand]."
+  },
+  "Kaya, Ghost Assassin": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 69 %, mean turn 5.2; before combat 48 %, after combat 52 %, on an opponent's turn 0 %. main ability works in 93 % of the games cast. left castable in hand 1.1 turns per game, discarded in 13 %. +1.3 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Kindly Customer": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 82 %, mean turn 4.6; before combat 38 %, after combat 62 %, on an opponent's turn 0 %. 1.1 attacks and 1.1 hits per game cast. main ability works in 100 % of the games cast. left castable in hand 2.9 turns per game, discarded in 12 %. +3.0 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Kitesail": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 84 %, mean turn 4.8; before combat 37 %, after combat 63 %, on an opponent's turn 0 %. main ability works in 78 % of the games cast. second use (equip, second ability) in 84 %. left castable in hand 3.0 turns per game, discarded in 12 %. +2.6 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Kolaghan's Command": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 68 %, mean turn 5.8; before combat 35 %, after combat 65 %, on an opponent's turn 0 %. main ability works in 93 % of the games cast. left castable in hand 3.0 turns per game, discarded in 13 %. -0.8 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Both modes used. [games read by hand]."
+  },
+  "Kyoshi Battle Fan": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 83 %, mean turn 4.6; before combat 37 %, after combat 63 %, on an opponent's turn 0 %. main ability works in 100 % of the games cast. second use (equip, second ability) in 53 %. left castable in hand 2.8 turns per game, discarded in 13 %. +1.3 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Labyrinth Adversary": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 43 %, mean turn 7.5; before combat 37 %, after combat 63 %, on an opponent's turn 0 %. 1.6 attacks and 1.6 hits per game cast. main ability works in 58 % of the games cast. left castable in hand 3.3 turns per game, discarded in 17 %. +0.0 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Lava Coil": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 69 %, mean turn 6.4; before combat 17 %, after combat 83 %, on an opponent's turn 0 %. main ability works in 100 % of the games cast. left castable in hand 4.9 turns per game, discarded in 16 %. +0.2 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). It is cast on a real target; the low number comes from the model, which pays answers little, not from the pilot. Counts only, no game read by hand."
+  },
+  "Layla Hassan": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 69 %, mean turn 6.1; before combat 24 %, after combat 76 %, on an opponent's turn 0 %; for freerunning or another discount 66 %. 2.3 attacks and 2.1 hits per game cast. main ability works in 61 % of the games cast. second use (equip, second ability) in 51 %. left castable in hand 2.1 turns per game, discarded in 4 %. +5.1 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Lightning Axe": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 82 %, mean turn 5.5; before combat 13 %, after combat 0 %, on an opponent's turn 87 %. main ability works in 100 % of the games cast. left castable in hand 5.1 turns per game, discarded in 42 %. -0.3 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). It is cast on a real target; the low number comes from the model, which pays answers little, not from the pilot. Counts only, no game read by hand."
+  },
+  "Lion Vulture": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 65 %, mean turn 6.7; before combat 33 %, after combat 67 %, on an opponent's turn 0 %. 2.0 attacks and 1.9 hits per game cast. main ability works in 86 % of the games cast. left castable in hand 2.8 turns per game, discarded in 0 %. +4.0 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Lithoform Engine": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 47 %, mean turn 7.3; before combat 24 %, after combat 76 %, on an opponent's turn 0 %. main ability works in 10 % of the games cast. second use (equip, second ability) in 47 %. left castable in hand 3.2 turns per game, discarded in 16 %. -0.2 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). FIXED: copies the same triggers as Strionic Resonator (see there), and spells for {3}. Limit: it does not copy permanent spells, and triggers that do not draw are not copied. [counts and unit tests]."
+  },
+  "Long-Range Sensor": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 58 %, mean turn 6.7; before combat 30 %, after combat 70 %, on an opponent's turn 0 %. main ability works in 10 % of the games cast. second use (equip, second ability) in 60 %. left castable in hand 3.7 turns per game, discarded in 17 %. +0.8 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). its effect has no counter of its own; it is checked by the unit tests. Limit: a discovered instant, sorcery or Equipment goes to hand instead of being cast free. [counts and unit tests]."
+  },
+  "Lotus Cobra": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 77 %, mean turn 5.1; before combat 37 %, after combat 63 %, on an opponent's turn 0 %. 1.3 attacks and 1.2 hits per game cast. main ability works in 68 % of the games cast. left castable in hand 3.8 turns per game, discarded in 7 %. +0.3 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Loyal Inventor": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 72 %, mean turn 5.0; before combat 29 %, after combat 71 %, on an opponent's turn 0 %. 1.9 attacks and 1.7 hits per game cast. main ability works in 94 % of the games cast. left castable in hand 2.0 turns per game, discarded in 14 %. +2.4 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Lydia Frye": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 77 %, mean turn 5.8; before combat 34 %, after combat 66 %, on an opponent's turn 0 %; for freerunning or another discount 48 %. 2.2 attacks and 2.1 hits per game cast. main ability works in 87 % of the games cast. left castable in hand 2.8 turns per game, discarded in 2 %. +2.0 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). The surveil works in 87 %; attacks past big blockers. [games read by hand]."
+  },
+  "Magister Sphinx": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 58 %, mean turn 7.6; before combat 87 %, after combat 13 %, on an opponent's turn 0 %. 2.0 attacks and 2.1 hits per game cast. main ability works in 95 % of the games cast. left castable in hand 0.4 turns per game, discarded in 4 %. +4.1 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Make a Stand": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 58 %, mean turn 6.8; before combat 73 %, after combat 0 %, on an opponent's turn 27 %. main ability works in 27 % of the games cast. left castable in hand 3.5 turns per game, discarded in 17 %. -0.1 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Mana Leak": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 51 %, mean turn 6.0; before combat 0 %, after combat 0 %, on an opponent's turn 100 %. main ability works in 100 % of the games cast. left castable in hand 4.5 turns per game, discarded in 21 %. +1.0 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Mask of Griselbrand": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 69 %, mean turn 6.5; before combat 38 %, after combat 62 %, on an opponent's turn 0 %. main ability works in 59 % of the games cast. second use (equip, second ability) in 64 %. left castable in hand 3.7 turns per game, discarded in 5 %. +1.2 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Masked Vandal": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 75 %, mean turn 5.6; before combat 37 %, after combat 63 %, on an opponent's turn 0 %. 1.8 attacks and 1.6 hits per game cast. main ability works in 40 % of the games cast. left castable in hand 3.6 turns per game, discarded in 17 %. +0.5 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Mechanical Glider": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 95 %, mean turn 3.7; before combat 35 %, after combat 65 %, on an opponent's turn 0 %. main ability works in 87 % of the games cast. second use (equip, second ability) in 65 %. left castable in hand 2.6 turns per game, discarded in 5 %. +2.4 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). FIXED: it was cast on turn 1 with nobody to wear it; it now waits for a creature. [games read by hand]."
+  },
+  "Mephitic Vapors": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 27 %, mean turn 6.3; before combat 79 %, after combat 21 %, on an opponent's turn 0 %. main ability works in 95 % of the games cast. left castable in hand 5.1 turns per game, discarded in 25 %. -0.5 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). FIXED: the surveil 2 was missing. It also kills our own creatures of toughness 1; the pilot holds it for a board that pays. [counts and unit tests]."
+  },
+  "Merciless Harlequin": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 80 %, mean turn 4.8; before combat 19 %, after combat 81 %, on an opponent's turn 0 %; for freerunning or another discount 78 %. 1.6 attacks and 1.5 hits per game cast. main ability works in 97 % of the games cast. left castable in hand 1.6 turns per game, discarded in 9 %. +2.4 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Draws in 97 %, mostly for freerunning. [counts and unit tests]."
+  },
+  "Mind Stone": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 98 %, mean turn 3.7; before combat 34 %, after combat 66 %, on an opponent's turn 0 %. main ability works in 89 % of the games cast. second use (equip, second ability) in 28 %. left castable in hand 1.6 turns per game, discarded in 1 %. +2.2 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Mindslaver": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 37 %, mean turn 8.5; before combat 27 %, after combat 73 %, on an opponent's turn 0 %. main ability works in 76 % of the games cast. left castable in hand 2.4 turns per game, discarded in 4 %. -0.2 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Mishra's Bauble": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 100 %, mean turn 2.4; before combat 79 %, after combat 21 %, on an opponent's turn 0 %. main ability works in 100 % of the games cast. left castable in hand 0.0 turns per game, discarded in 0 %. +5.5 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Moraug, Fury of Akoum": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 45 %, mean turn 8.5; before combat 50 %, after combat 50 %, on an opponent's turn 0 %. 2.3 attacks and 1.8 hits per game cast. main ability works in 69 % of the games cast. second use (equip, second ability) in 1 %. left castable in hand 2.2 turns per game, discarded in 0 %. +4.9 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). FIXED: its bonus now counts the attacks made before it arrived. The land is held for the second main phase; extra combat in 68 % of the games cast. The opponents do not answer between the extra combats (slightly generous). [games read by hand]."
+  },
+  "Mortify": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 52 %, mean turn 7.8; before combat 38 %, after combat 0 %, on an opponent's turn 62 %. main ability works in 98 % of the games cast. left castable in hand 4.8 turns per game, discarded in 16 %. -0.5 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). It is cast on a real target; the low number comes from the model, which pays answers little, not from the pilot. Counts only, no game read by hand."
+  },
+  "Mountain": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 96 %, mean turn 3.0, tapped 0 %, gives mana in 99 %. Counts only, no game read by hand."
+  },
+  "Murder": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 53 %, mean turn 7.7; before combat 40 %, after combat 0 %, on an opponent's turn 60 %. main ability works in 98 % of the games cast. left castable in hand 4.8 turns per game, discarded in 17 %. -0.5 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). It is cast on a real target; the low number comes from the model, which pays answers little, not from the pilot. Counts only, no game read by hand."
+  },
+  "Murderous Cut": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 54 %, mean turn 7.8; before combat 32 %, after combat 0 %, on an opponent's turn 68 %. main ability works in 98 % of the games cast. left castable in hand 2.4 turns per game, discarded in 14 %. -0.1 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). It is cast on a real target; the low number comes from the model, which pays answers little, not from the pilot. Counts only, no game read by hand."
+  },
+  "Murky Sewer": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 89 %, mean turn 2.7, tapped 83 %, gives mana in 95 %. Counts only, no game read by hand."
+  },
+  "Mutinous Massacre": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 50 %, mean turn 8.1; before combat 100 %, after combat 0 %, on an opponent's turn 0 %. main ability works in 72 % of the games cast. left castable in hand 1.0 turns per game, discarded in 5 %. +0.4 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Cast before combat; attacks with the creatures of the three opponents. [games read by hand]."
+  },
+  "Mystic Monastery": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 48 %, mean turn 4.4, tapped 100 %, gives mana in 97 %. Counts only, no game read by hand."
+  },
+  "Mystical Teachings": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 48 %, mean turn 8.1; before combat 25 %, after combat 75 %, on an opponent's turn 0 %. main ability works in 97 % of the games cast. left castable in hand 3.6 turns per game, discarded in 9 %. -0.3 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). It is cast on a real target; the low number comes from the model, which pays answers little, not from the pilot. Counts only, no game read by hand."
+  },
+  "Narset's Reversal": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 25 %, mean turn 7.7; before combat 0 %, after combat 0 %, on an opponent's turn 100 %. main ability works in 100 % of the games cast. left castable in hand 5.9 turns per game, discarded in 27 %. +1.6 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Narset, Parter of Veils": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 71 %, mean turn 6.4; before combat 34 %, after combat 66 %, on an opponent's turn 0 %. main ability works in 94 % of the games cast. left castable in hand 3.6 turns per game, discarded in 2 %. +1.4 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Nebelgast Herald": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 62 %, mean turn 6.4; before combat 48 %, after combat 0 %, on an opponent's turn 52 %. 2.5 attacks and 2.4 hits per game cast. main ability works in 94 % of the games cast. left castable in hand 3.0 turns per game, discarded in 17 %. -0.2 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Negate": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 37 %, mean turn 6.8; before combat 0 %, after combat 0 %, on an opponent's turn 100 %. main ability works in 100 % of the games cast. left castable in hand 4.8 turns per game, discarded in 25 %. +2.3 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Neglected Manor": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 89 %, mean turn 2.7, tapped 84 %, gives mana in 95 %. Counts only, no game read by hand."
+  },
+  "Nekrataal": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 75 %, mean turn 5.1; before combat 38 %, after combat 62 %, on an opponent's turn 0 %; for freerunning or another discount 52 %. 2.1 attacks and 1.8 hits per game cast. main ability works in 94 % of the games cast. left castable in hand 1.0 turns per game, discarded in 10 %. -0.5 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Kills in 94 %, mostly for freerunning after a hit; timing right. [games read by hand]."
+  },
+  "Nightshade Assassin": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 70 %, mean turn 5.6; before combat 31 %, after combat 69 %, on an opponent's turn 0 %; for freerunning or another discount 62 %. 1.9 attacks and 1.7 hits per game cast. main ability works in 69 % of the games cast. left castable in hand 1.7 turns per game, discarded in 9 %. -0.3 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Kills in 69 %. [games read by hand]."
+  },
+  "Nocturnal Hunger": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 53 %, mean turn 7.5; before combat 33 %, after combat 0 %, on an opponent's turn 67 %. main ability works in 98 % of the games cast. left castable in hand 4.7 turns per game, discarded in 16 %. -0.5 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). It is cast on a real target; the low number comes from the model, which pays answers little, not from the pilot. Counts only, no game read by hand."
+  },
+  "Notion Rain": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 74 %, mean turn 5.8; before combat 31 %, after combat 69 %, on an opponent's turn 0 %. main ability works in 94 % of the games cast. left castable in hand 3.1 turns per game, discarded in 2 %. +2.1 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Octopus Form": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 57 %, mean turn 6.2; before combat 21 %, after combat 0 %, on an opponent's turn 79 %. main ability works in 79 % of the games cast. left castable in hand 4.6 turns per game, discarded in 22 %. +2.1 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Opt": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 87 %, mean turn 3.5; before combat 51 %, after combat 49 %, on an opponent's turn 0 %. main ability works in 100 % of the games cast. left castable in hand 2.9 turns per game, discarded in 9 %. +3.7 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Origin of Metalbending": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 60 %, mean turn 6.7; before combat 1 %, after combat 0 %, on an opponent's turn 99 %. main ability works in 100 % of the games cast. left castable in hand 4.9 turns per game, discarded in 18 %. +0.8 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Origin of the Hidden Ones": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 80 %, mean turn 5.6; before combat 52 %, after combat 48 %, on an opponent's turn 0 %. main ability works in 93 % of the games cast. second use (equip, second ability) in 66 %. left castable in hand 1.3 turns per game, discarded in 1 %. +3.5 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). All chapters work in order. [games read by hand]."
+  },
+  "Orvar, the All-Form": {
+   "ok": false,
+   "note": "placeholder in the engine: it is never cast"
+  },
+  "Orzhov Signet": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 97 %, mean turn 3.6; before combat 36 %, after combat 64 %, on an opponent's turn 0 %. main ability works in 84 % of the games cast. left castable in hand 1.7 turns per game, discarded in 1 %. +1.7 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Overpowering Attack": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 28 %, mean turn 9.1; before combat 0 %, after combat 100 %, on an opponent's turn 0 %; for freerunning or another discount 99 %. left castable in hand 3.6 turns per game, discarded in 14 %. +2.2 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). its effect has no counter of its own; it is checked by the unit tests. Only for a turn that kills (a tuned threshold), always for freerunning. [games read by hand]."
+  },
+  "Overwhelming Remorse": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 44 %, mean turn 8.4; before combat 41 %, after combat 0 %, on an opponent's turn 59 %. main ability works in 98 % of the games cast. left castable in hand 2.9 turns per game, discarded in 16 %. -0.2 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). It is cast on a real target; the low number comes from the model, which pays answers little, not from the pilot. Counts only, no game read by hand."
+  },
+  "Ozai, the Phoenix King": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 61 %, mean turn 7.5; before combat 98 %, after combat 2 %, on an opponent's turn 0 %. 3.0 attacks and 3.3 hits per game cast. main ability works in 88 % of the games cast. left castable in hand 1.3 turns per game, discarded in 0 %. +4.4 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Firebending 4, unspent mana kept as red mana (also for the opponents turns); flies and is indestructible from six unspent mana. [games read by hand]."
+  },
+  "Path of Ancestry": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 96 %, mean turn 1.1, tapped 100 %, gives mana in 100 %. Counts only, no game read by hand."
+  },
+  "Path to Exile": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 82 %, mean turn 5.5; before combat 14 %, after combat 0 %, on an opponent's turn 86 %. main ability works in 100 % of the games cast. left castable in hand 5.1 turns per game, discarded in 11 %. +0.8 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Path to Redemption": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 59 %, mean turn 7.4; before combat 36 %, after combat 64 %, on an opponent's turn 0 %. main ability works in 100 % of the games cast. left castable in hand 5.8 turns per game, discarded in 18 %. +0.5 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). It is cast on a real target; the low number comes from the model, which pays answers little, not from the pilot. Counts only, no game read by hand."
+  },
+  "Pentad Prism": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 93 %, mean turn 3.7; before combat 37 %, after combat 63 %, on an opponent's turn 0 %. main ability works in 100 % of the games cast. left castable in hand 2.0 turns per game, discarded in 4 %. +1.6 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Petty Larceny": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 76 %, mean turn 5.7; before combat 6 %, after combat 94 %, on an opponent's turn 0 %; for freerunning or another discount 94 %. main ability works in 96 % of the games cast. left castable in hand 1.7 turns per game, discarded in 3 %. +2.9 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Phantom Blade": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 77 %, mean turn 6.3; before combat 92 %, after combat 8 %, on an opponent's turn 0 %. main ability works in 94 % of the games cast. second use (equip, second ability) in 47 %. left castable in hand 0.9 turns per game, discarded in 1 %. -0.7 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Cast before combat on a real target. [games read by hand]."
+  },
+  "Phyrexian Metamorph": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 73 %, mean turn 6.1; before combat 33 %, after combat 67 %, on an opponent's turn 0 %. 0.0 attacks and 0.0 hits per game cast. main ability works in 93 % of the games cast. left castable in hand 1.9 turns per game, discarded in 4 %. +0.1 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Plains": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 97 %, mean turn 4.0, tapped 0 %, gives mana in 100 %. Counts only, no game read by hand."
+  },
+  "Poison-Blade Mentor": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 84 %, mean turn 5.0; before combat 33 %, after combat 67 %, on an opponent's turn 0 %. 1.5 attacks and 1.4 hits per game cast. main ability works in 53 % of the games cast. left castable in hand 3.1 turns per game, discarded in 9 %. +1.2 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Ponder": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 87 %, mean turn 3.4; before combat 52 %, after combat 48 %, on an opponent's turn 0 %. main ability works in 100 % of the games cast. left castable in hand 2.8 turns per game, discarded in 9 %. +3.6 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Prairie Stream": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 86 %, mean turn 4.5, tapped 23 %, gives mana in 97 %. Counts only, no game read by hand."
+  },
+  "Propaganda": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 72 %, mean turn 6.1; before combat 28 %, after combat 72 %, on an opponent's turn 0 %. main ability works in 57 % of the games cast. second use (equip, second ability) in 40 %. left castable in hand 3.1 turns per game, discarded in 8 %. +1.1 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Queen Marchesa": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 82 %, mean turn 5.1; before combat 56 %, after combat 44 %, on an opponent's turn 0 %; for freerunning or another discount 41 %. 2.4 attacks and 2.3 hits per game cast. main ability works in 95 % of the games cast. second use (equip, second ability) in 51 %. left castable in hand 1.0 turns per game, discarded in 0 %. +7.6 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Quick-Draw Katana": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 82 %, mean turn 4.8; before combat 36 %, after combat 64 %, on an opponent's turn 0 %. main ability works in 87 % of the games cast. second use (equip, second ability) in 89 %. left castable in hand 3.0 turns per game, discarded in 13 %. +1.6 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Radiant Summit": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 84 %, mean turn 4.5, tapped 24 %, gives mana in 96 %. Counts only, no game read by hand."
+  },
+  "Rakdos Signet": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 97 %, mean turn 3.6; before combat 37 %, after combat 63 %, on an opponent's turn 0 %. main ability works in 83 % of the games cast. left castable in hand 1.7 turns per game, discarded in 1 %. +1.7 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Rakdos, the Muscle": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 62 %, mean turn 7.3; before combat 45 %, after combat 55 %, on an opponent's turn 0 %. 2.5 attacks and 2.7 hits per game cast. main ability works in 49 % of the games cast. second use (equip, second ability) in 4 %. left castable in hand 2.0 turns per game, discarded in 0 %. +3.9 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Sacrifices a creature that would be lost anyway, or one to survive, and plays the exiled cards. [games read by hand]."
+  },
+  "Rally the Peasants": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 26 %, mean turn 9.4; before combat 100 %, after combat 0 %, on an opponent's turn 0 %. left castable in hand 5.8 turns per game, discarded in 26 %. +0.8 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). its effect has no counter of its own; it is checked by the unit tests. Counts only, no game read by hand."
+  },
+  "Rampant Growth": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 75 %, mean turn 5.1; before combat 35 %, after combat 65 %, on an opponent's turn 0 %. left castable in hand 4.0 turns per game, discarded in 9 %. +2.0 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). its effect has no counter of its own; it is checked by the unit tests. Counts only, no game read by hand."
+  },
+  "Ramses, Assassin Lord": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 86 %, mean turn 4.6; before combat 51 %, after combat 49 %, on an opponent's turn 0 %; for freerunning or another discount 45 %. 2.4 attacks and 2.2 hits per game cast. main ability works in 80 % of the games cast. second use (equip, second ability) in 50 %. left castable in hand 0.5 turns per game, discarded in 0 %. +26.3 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Ratonhnhaké꞉ton": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 84 %, mean turn 5.5; before combat 27 %, after combat 73 %, on an opponent's turn 0 %; for freerunning or another discount 63 %. 2.3 attacks and 2.3 hits per game cast. main ability works in 82 % of the games cast. second use (equip, second ability) in 77 %. left castable in hand 2.4 turns per game, discarded in 0 %. +1.9 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Raven Clan War-Axe": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 49 %, mean turn 7.1; before combat 30 %, after combat 70 %, on an opponent's turn 0 %. main ability works in 84 % of the games cast. second use (equip, second ability) in 90 %. left castable in hand 4.1 turns per game, discarded in 22 %. +0.0 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Raven Eagle": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 80 %, mean turn 5.6; before combat 33 %, after combat 67 %, on an opponent's turn 0 %. 2.5 attacks and 2.5 hits per game cast. main ability works in 54 % of the games cast. second use (equip, second ability) in 90 %. left castable in hand 2.5 turns per game, discarded in 1 %. +4.0 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Clue in 90 %, drain in 54 % of the games cast. [games read by hand]."
+  },
+  "Ravenloft Adventurer": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 80 %, mean turn 5.0; before combat 19 %, after combat 81 %, on an opponent's turn 0 %; for freerunning or another discount 75 %. 2.6 attacks and 2.2 hits per game cast. main ability works in 95 % of the games cast. second use (equip, second ability) in 60 %. left castable in hand 1.2 turns per game, discarded in 0 %. +11.0 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Reckless Fireweaver": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 64 %, mean turn 5.6; before combat 32 %, after combat 68 %, on an opponent's turn 0 %. 1.4 attacks and 1.3 hits per game cast. main ability works in 41 % of the games cast. left castable in hand 4.1 turns per game, discarded in 20 %. +0.6 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Reckless Handling": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 76 %, mean turn 5.4; before combat 33 %, after combat 67 %, on an opponent's turn 0 %. main ability works in 100 % of the games cast. left castable in hand 3.9 turns per game, discarded in 13 %. +1.2 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Redirect": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 18 %, mean turn 7.6; before combat 0 %, after combat 0 %, on an opponent's turn 100 %. main ability works in 100 % of the games cast. left castable in hand 6.0 turns per game, discarded in 28 %. +1.1 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Redirect Lightning": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 37 %, mean turn 6.2; before combat 0 %, after combat 0 %, on an opponent's turn 100 %. main ability works in 100 % of the games cast. left castable in hand 3.6 turns per game, discarded in 20 %. +1.6 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Relic of Legends": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 79 %, mean turn 4.7; before combat 27 %, after combat 73 %, on an opponent's turn 0 %. main ability works in 81 % of the games cast. left castable in hand 2.1 turns per game, discarded in 4 %. +3.8 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Restart Sequence": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 54 %, mean turn 6.9; before combat 25 %, after combat 75 %, on an opponent's turn 0 %; for freerunning or another discount 73 %. main ability works in 95 % of the games cast. left castable in hand 2.5 turns per game, discarded in 21 %. +2.8 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Return the Favor": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 16 %, mean turn 7.6; before combat 0 %, after combat 0 %, on an opponent's turn 100 %. main ability works in 100 % of the games cast. second use (equip, second ability) in 76 %. left castable in hand 4.8 turns per game, discarded in 22 %. +0.0 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). It is cast on a real target; the low number comes from the model, which pays answers little, not from the pilot. Counts only, no game read by hand."
+  },
+  "Return to Nature": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 50 %, mean turn 7.4; before combat 1 %, after combat 0 %, on an opponent's turn 99 %. main ability works in 100 % of the games cast. left castable in hand 6.1 turns per game, discarded in 20 %. -0.1 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). It is cast on a real target; the low number comes from the model, which pays answers little, not from the pilot. Counts only, no game read by hand."
+  },
+  "Rise of the Dread Marn": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 12 %, mean turn 8.1; before combat 0 %, after combat 13 %, on an opponent's turn 87 %. main ability works in 100 % of the games cast. second use (equip, second ability) in 100 %. left castable in hand 2.5 turns per game, discarded in 17 %. +0.3 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Foretold or held; cast only after two or more deaths, mostly after a sweeper. [counts and unit tests]."
+  },
+  "Ritual of Soot": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 34 %, mean turn 6.8; before combat 69 %, after combat 31 %, on an opponent's turn 0 %. main ability works in 93 % of the games cast. left castable in hand 3.8 turns per game, discarded in 17 %. -0.6 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). It is cast on a real target; the low number comes from the model, which pays answers little, not from the pilot. Counts only, no game read by hand."
+  },
+  "Rogue's Passage": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 87 %, mean turn 4.4, tapped 0 %, gives mana in 32 %. Counts only, no game read by hand."
+  },
+  "Rooftop Assassin": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 81 %, mean turn 5.4; before combat 23 %, after combat 73 %, on an opponent's turn 4 %; for freerunning or another discount 63 %. 2.7 attacks and 2.7 hits per game cast. main ability works in 48 % of the games cast. left castable in hand 1.2 turns per game, discarded in 1 %. +1.4 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Cheap by freerunning in 63 %; the kill needs a damaged creature and happens in 48 %. [games read by hand]."
+  },
+  "Rooftop Bypass": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 68 %, mean turn 6.3; before combat 29 %, after combat 71 %, on an opponent's turn 0 %. main ability works in 77 % of the games cast. left castable in hand 3.7 turns per game, discarded in 2 %. +1.0 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). A token in 77 % of the games cast. [games read by hand]."
+  },
+  "Rootbound Crag": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 67 %, mean turn 4.6, tapped 54 %, gives mana in 94 %. Counts only, no game read by hand."
+  },
+  "Roshan, Hidden Magister": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 69 %, mean turn 6.2; before combat 23 %, after combat 77 %, on an opponent's turn 0 %; for freerunning or another discount 67 %. 2.3 attacks and 2.0 hits per game cast. main ability works in 32 % of the games cast. left castable in hand 2.4 turns per game, discarded in 1 %. +2.3 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Royal Assassin": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 71 %, mean turn 5.9; before combat 28 %, after combat 72 %, on an opponent's turn 0 %; for freerunning or another discount 55 %. 0.4 attacks and 0.4 hits per game cast. main ability works in 64 % of the games cast. second use (equip, second ability) in 13 %. left castable in hand 3.2 turns per game, discarded in 2 %. +0.0 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Kills tapped creatures from the turn after it is cast; it does not attack. [games read by hand]."
+  },
+  "Rugged Prairie": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 96 %, mean turn 2.5, tapped 0 %, gives mana in 100 %. Counts only, no game read by hand."
+  },
+  "Rumble Arena": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 87 %, mean turn 4.4, tapped 0 %, gives mana in 97 %. Counts only, no game read by hand."
+  },
+  "Sakura-Tribe Elder": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 74 %, mean turn 5.0; before combat 36 %, after combat 64 %, on an opponent's turn 0 %. 0.0 attacks and 0.0 hits per game cast. left castable in hand 3.9 turns per game, discarded in 8 %. +2.0 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). its effect has no counter of its own; it is checked by the unit tests. Counts only, no game read by hand."
+  },
+  "Secret Tunnel": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 86 %, mean turn 4.5, tapped 0 %, gives mana in 37 %. Counts only, no game read by hand."
+  },
+  "Seismic Sense": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 81 %, mean turn 3.9; before combat 49 %, after combat 51 %, on an opponent's turn 0 %. main ability works in 100 % of the games cast. left castable in hand 3.6 turns per game, discarded in 12 %. +3.5 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Seismic Tutelage": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 65 %, mean turn 5.8; before combat 98 %, after combat 2 %, on an opponent's turn 0 %. main ability works in 93 % of the games cast. left castable in hand 1.8 turns per game, discarded in 13 %. +4.8 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Selesnya Signet": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 98 %, mean turn 3.0; before combat 59 %, after combat 41 %, on an opponent's turn 0 %. main ability works in 73 % of the games cast. left castable in hand 1.0 turns per game, discarded in 1 %. +0.1 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Senu, Keen-Eyed Protector": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 77 %, mean turn 5.4; before combat 37 %, after combat 63 %, on an opponent's turn 0 %. 2.8 attacks and 3.3 hits per game cast. main ability works in 20 % of the games cast. second use (equip, second ability) in 26 %. left castable in hand 3.7 turns per game, discarded in 12 %. +2.3 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Shadowblood Ridge": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 99 %, mean turn 1.9, tapped 0 %, gives mana in 99 %. Counts only, no game read by hand."
+  },
+  "Shao Jun": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 79 %, mean turn 5.9; before combat 29 %, after combat 71 %, on an opponent's turn 0 %; for freerunning or another discount 59 %. 2.3 attacks and 2.6 hits per game cast. main ability works in 27 % of the games cast. second use (equip, second ability) in 75 %. left castable in hand 2.9 turns per game, discarded in 1 %. +1.4 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Shared Roots": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 70 %, mean turn 5.5; before combat 33 %, after combat 67 %, on an opponent's turn 0 %. main ability works in 100 % of the games cast. left castable in hand 4.5 turns per game, discarded in 11 %. +1.9 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Shay Cormac": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 60 %, mean turn 6.0; before combat 33 %, after combat 67 %, on an opponent's turn 0 %. 1.3 attacks and 1.3 hits per game cast. main ability works in 37 % of the games cast. left castable in hand 4.3 turns per game, discarded in 24 %. +0.7 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). FIXED: counters only for creatures that die. Grows to 5/5 in the traced games. [games read by hand]."
+  },
+  "Shivan Reef": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 96 %, mean turn 2.5, tapped 0 %, gives mana in 100 %. Counts only, no game read by hand."
+  },
+  "Shred Memory": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 56 %, mean turn 6.6; before combat 30 %, after combat 70 %, on an opponent's turn 0 %. main ability works in 100 % of the games cast. left castable in hand 3.8 turns per game, discarded in 16 %. +1.3 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Silumgar Assassin": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 78 %, mean turn 4.9; before combat 29 %, after combat 71 %, on an opponent's turn 0 %. 2.4 attacks and 2.3 hits per game cast. second use (equip, second ability) in 11 %. left castable in hand 3.0 turns per game, discarded in 3 %. +0.9 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). FIXED: it was never turned up. It is now cast face down when a creature of power 3 or less is worth it and turned up in 11 % of the games; in the others it is a 2/1 on turn 2 to 4. [games read by hand]."
+  },
+  "Skyknight Legionnaire": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 68 %, mean turn 5.3; before combat 96 %, after combat 4 %, on an opponent's turn 0 %. 3.2 attacks and 3.1 hits per game cast. left castable in hand 2.5 turns per game, discarded in 12 %. -1.4 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Smoldering Marsh": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 95 %, mean turn 2.3, tapped 71 %, gives mana in 99 %. Counts only, no game read by hand."
+  },
+  "Snap": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 53 %, mean turn 7.0; before combat 37 %, after combat 0 %, on an opponent's turn 63 %. main ability works in 100 % of the games cast. left castable in hand 4.6 turns per game, discarded in 16 %. +1.5 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Sokka, Lateral Strategist": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 69 %, mean turn 6.4; before combat 36 %, after combat 64 %, on an opponent's turn 0 %. 2.3 attacks and 2.0 hits per game cast. main ability works in 74 % of the games cast. left castable in hand 3.6 turns per game, discarded in 2 %. +3.4 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Sokrates, Athenian Teacher": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 45 %, mean turn 7.0; before combat 26 %, after combat 74 %, on an opponent's turn 0 %. 0.0 attacks and 0.0 hits per game cast. main ability works in 45 % of the games cast. left castable in hand 4.0 turns per game, discarded in 22 %. -0.3 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Sol Ring": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 100 %, mean turn 1.5; before combat 97 %, after combat 3 %, on an opponent's turn 0 %. main ability works in 92 % of the games cast. left castable in hand 0.2 turns per game, discarded in 0 %. +10.5 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Solar Array": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 81 %, mean turn 4.3; before combat 26 %, after combat 74 %, on an opponent's turn 0 %. main ability works in 79 % of the games cast. left castable in hand 1.6 turns per game, discarded in 4 %. +0.9 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Sold Out": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 44 %, mean turn 8.1; before combat 45 %, after combat 0 %, on an opponent's turn 55 %. main ability works in 98 % of the games cast. left castable in hand 3.9 turns per game, discarded in 16 %. -0.2 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Limit: the Clue for a damaged creature is not modelled. [counts and unit tests]."
+  },
+  "Solemn Simulacrum": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 80 %, mean turn 5.2; before combat 42 %, after combat 58 %, on an opponent's turn 0 %. 1.6 attacks and 1.7 hits per game cast. main ability works in 94 % of the games cast. left castable in hand 1.0 turns per game, discarded in 1 %. +2.4 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Solve the Equation": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 63 %, mean turn 6.6; before combat 27 %, after combat 73 %, on an opponent's turn 0 %. main ability works in 95 % of the games cast. left castable in hand 3.9 turns per game, discarded in 6 %. +2.1 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Soul-Guide Lantern": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 99 %, mean turn 2.2; before combat 77 %, after combat 23 %, on an opponent's turn 0 %. main ability works in 2 % of the games cast. second use (equip, second ability) in 90 %. left castable in hand 0.6 turns per game, discarded in 2 %. +3.6 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Spell Pierce": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 45 %, mean turn 6.3; before combat 0 %, after combat 0 %, on an opponent's turn 100 %. main ability works in 100 % of the games cast. left castable in hand 4.8 turns per game, discarded in 22 %. +1.4 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Spire of Industry": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 92 %, mean turn 3.9, tapped 0 %, gives mana in 97 %. Counts only, no game read by hand."
+  },
+  "Starfall Invocation": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 35 %, mean turn 7.5; before combat 0 %, after combat 100 %, on an opponent's turn 0 %. main ability works in 94 % of the games cast. left castable in hand 2.8 turns per game, discarded in 18 %. +0.1 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). It is cast on a real target; the low number comes from the model, which pays answers little, not from the pilot. Counts only, no game read by hand."
+  },
+  "Strionic Resonator": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 83 %, mean turn 4.8; before combat 34 %, after combat 66 %, on an opponent's turn 0 %. main ability works in 8 % of the games cast. second use (equip, second ability) in 40 %. left castable in hand 3.0 turns per game, discarded in 12 %. +0.7 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). FIXED: it now copies the draw of Frostcliff Siege, Waterbender Ascension, Basim and the monarch too. Limit: triggers that do not draw (Aya, Desmond, Raven Eagle) are not copied. [games read by hand]."
+  },
+  "Stroke of Midnight": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 45 %, mean turn 7.9; before combat 12 %, after combat 0 %, on an opponent's turn 88 %. main ability works in 99 % of the games cast. left castable in hand 5.1 turns per game, discarded in 18 %. -0.7 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). It is cast on a real target; the low number comes from the model, which pays answers little, not from the pilot. Counts only, no game read by hand."
+  },
+  "Sulfur Falls": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 79 %, mean turn 4.4, tapped 30 %, gives mana in 96 %. Counts only, no game read by hand."
+  },
+  "Sulfurous Springs": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 99 %, mean turn 1.4, tapped 0 %, gives mana in 100 %. Counts only, no game read by hand."
+  },
+  "Sunken Hollow": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 95 %, mean turn 2.3, tapped 71 %, gives mana in 99 %. Counts only, no game read by hand."
+  },
+  "Sunken Ruins": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 99 %, mean turn 1.4, tapped 0 %, gives mana in 100 %. Counts only, no game read by hand."
+  },
+  "Sunpetal Grove": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 75 %, mean turn 4.6, tapped 45 %, gives mana in 95 %. Counts only, no game read by hand."
+  },
+  "Survivors' Encampment": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 87 %, mean turn 4.4, tapped 0 %, gives mana in 96 %. Counts only, no game read by hand."
+  },
+  "Swamp": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 100 %, mean turn 4.7, tapped 0 %, gives mana in 100 %. Counts only, no game read by hand."
+  },
+  "Swan Song": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 45 %, mean turn 6.3; before combat 0 %, after combat 0 %, on an opponent's turn 100 %. main ability works in 100 % of the games cast. left castable in hand 4.8 turns per game, discarded in 22 %. +2.7 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Swarm Culler": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 43 %, mean turn 7.4; before combat 30 %, after combat 70 %, on an opponent's turn 0 %. 2.1 attacks and 2.1 hits per game cast. main ability works in 12 % of the games cast. left castable in hand 3.2 turns per game, discarded in 16 %. +0.4 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Swiftfoot Boots": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 91 %, mean turn 4.5; before combat 39 %, after combat 61 %, on an opponent's turn 0 %. main ability works in 87 % of the games cast. second use (equip, second ability) in 93 %. left castable in hand 2.6 turns per game, discarded in 7 %. +1.3 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). FIXED (patch9): the cast now counts the mana to equip; with three mana it is cast before combat and worn by the creature that just came. [counts and unit tests]."
+  },
+  "Swords to Plowshares": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 72 %, mean turn 6.4; before combat 21 %, after combat 0 %, on an opponent's turn 79 %. main ability works in 100 % of the games cast. left castable in hand 6.1 turns per game, discarded in 14 %. +0.6 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). It is cast on a real target; the low number comes from the model, which pays answers little, not from the pilot. Counts only, no game read by hand."
+  },
+  "Talisman of Conviction": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 98 %, mean turn 3.2; before combat 54 %, after combat 46 %, on an opponent's turn 0 %. main ability works in 88 % of the games cast. left castable in hand 1.2 turns per game, discarded in 1 %. +1.4 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Talisman of Impulse": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 98 %, mean turn 3.1; before combat 58 %, after combat 42 %, on an opponent's turn 0 %. main ability works in 86 % of the games cast. left castable in hand 1.1 turns per game, discarded in 1 %. +1.2 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Talisman of Progress": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 98 %, mean turn 3.2; before combat 53 %, after combat 47 %, on an opponent's turn 0 %. main ability works in 90 % of the games cast. left castable in hand 1.2 turns per game, discarded in 1 %. +2.4 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Temple of Deceit": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 76 %, mean turn 1.8, tapped 100 %, gives mana in 99 %. Counts only, no game read by hand."
+  },
+  "Temple of Malady": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 79 %, mean turn 1.9, tapped 100 %, gives mana in 99 %. Counts only, no game read by hand."
+  },
+  "Temple of Malice": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 76 %, mean turn 1.8, tapped 100 %, gives mana in 99 %. Counts only, no game read by hand."
+  },
+  "Temple of Silence": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 76 %, mean turn 1.8, tapped 100 %, gives mana in 99 %. Counts only, no game read by hand."
+  },
+  "Terminate": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 65 %, mean turn 7.2; before combat 35 %, after combat 0 %, on an opponent's turn 65 %. main ability works in 100 % of the games cast. left castable in hand 5.7 turns per game, discarded in 16 %. +0.4 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). It is cast on a real target; the low number comes from the model, which pays answers little, not from the pilot. Counts only, no game read by hand."
+  },
+  "Terramorphic Expanse": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 61 %, mean turn 3.4, tapped 100 %, gives mana in 0 %. Counts only, no game read by hand."
+  },
+  "Tezzeret's Gambit": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 71 %, mean turn 5.6; before combat 26 %, after combat 74 %, on an opponent's turn 0 %; for freerunning or another discount 37 %. main ability works in 95 % of the games cast. left castable in hand 2.0 turns per game, discarded in 2 %. +2.2 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "The Animus": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 75 %, mean turn 5.0; before combat 33 %, after combat 67 %, on an opponent's turn 0 %. main ability works in 38 % of the games cast. left castable in hand 3.3 turns per game, discarded in 18 %. +1.3 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "The Cave of Two Lovers": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 69 %, mean turn 6.7; before combat 34 %, after combat 66 %, on an opponent's turn 0 %. main ability works in 94 % of the games cast. left castable in hand 2.6 turns per game, discarded in 2 %. +0.3 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). It is cast on a real target; the low number comes from the model, which pays answers little, not from the pilot. Counts only, no game read by hand."
+  },
+  "The Earth King": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 77 %, mean turn 5.6; before combat 47 %, after combat 53 %, on an opponent's turn 0 %. 1.5 attacks and 1.5 hits per game cast. main ability works in 94 % of the games cast. left castable in hand 1.6 turns per game, discarded in 0 %. +3.3 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "The Mycosynth Gardens": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 87 %, mean turn 4.4, tapped 0 %, gives mana in 96 %. Limit: copies only Sol Ring (X = 1). [counts and unit tests]."
+  },
+  "The Revelations of Ezio": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 76 %, mean turn 5.7; before combat 31 %, after combat 69 %, on an opponent's turn 0 %. main ability works in 85 % of the games cast. second use (equip, second ability) in 43 %. left castable in hand 2.3 turns per game, discarded in 15 %. +3.2 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "The Stasis Coffin": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 60 %, mean turn 6.4; before combat 28 %, after combat 72 %, on an opponent's turn 0 %. main ability works in 17 % of the games cast. second use (equip, second ability) in 15 %. left castable in hand 3.3 turns per game, discarded in 19 %. -0.6 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Kept for a lethal attack: used in 15 % of the games cast, as it is the only use it has. [games read by hand]."
+  },
+  "Theater of Horrors": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 73 %, mean turn 6.1; before combat 32 %, after combat 68 %, on an opponent's turn 0 %. main ability works in 83 % of the games cast. second use (equip, second ability) in 26 %. left castable in hand 3.3 turns per game, discarded in 1 %. +2.5 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Thirst for Knowledge": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 74 %, mean turn 5.9; before combat 31 %, after combat 69 %, on an opponent's turn 0 %. main ability works in 94 % of the games cast. left castable in hand 3.2 turns per game, discarded in 2 %. +2.6 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Thorn of the Black Rose": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 64 %, mean turn 5.5; before combat 16 %, after combat 84 %, on an opponent's turn 0 %; for freerunning or another discount 76 %. 1.7 attacks and 1.6 hits per game cast. main ability works in 98 % of the games cast. left castable in hand 1.7 turns per game, discarded in 12 %. +4.9 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Thriving Grove": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 75 %, mean turn 2.1, tapped 100 %, gives mana in 99 %. Counts only, no game read by hand."
+  },
+  "Thriving Heath": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 75 %, mean turn 2.1, tapped 100 %, gives mana in 99 %. Counts only, no game read by hand."
+  },
+  "Thriving Isle": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 75 %, mean turn 2.1, tapped 100 %, gives mana in 99 %. Counts only, no game read by hand."
+  },
+  "Thriving Moor": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 78 %, mean turn 1.9, tapped 100 %, gives mana in 99 %. Counts only, no game read by hand."
+  },
+  "Ticket Booth // Tunnel of Hate": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 64 %, mean turn 5.9; before combat 28 %, after combat 72 %, on an opponent's turn 0 %. main ability works in 95 % of the games cast. second use (equip, second ability) in 27 %. left castable in hand 3.0 turns per game, discarded in 16 %. +0.8 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Tome of Legends": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 92 %, mean turn 4.5; before combat 36 %, after combat 64 %, on an opponent's turn 0 %. main ability works in 91 % of the games cast. left castable in hand 2.7 turns per game, discarded in 4 %. +6.2 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Torrential Gearhulk": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 46 %, mean turn 8.5; before combat 42 %, after combat 33 %, on an opponent's turn 25 %. 2.0 attacks and 1.7 hits per game cast. main ability works in 58 % of the games cast. left castable in hand 1.9 turns per game, discarded in 1 %. +0.3 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Towering Viewpoint": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 76 %, mean turn 4.9; before combat 33 %, after combat 67 %, on an opponent's turn 0 %. 0.0 attacks and 0.0 hits per game cast. second use (equip, second ability) in 31 %. left castable in hand 3.1 turns per game, discarded in 16 %. +1.9 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). its effect has no counter of its own; it is checked by the unit tests. Counts only, no game read by hand."
+  },
+  "Trapped in the Screen": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 58 %, mean turn 7.0; before combat 23 %, after combat 77 %, on an opponent's turn 0 %. main ability works in 95 % of the games cast. left castable in hand 4.0 turns per game, discarded in 16 %. -0.3 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). It is cast on a real target; the low number comes from the model, which pays answers little, not from the pilot. Counts only, no game read by hand."
+  },
+  "Trophy Mage": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 76 %, mean turn 4.9; before combat 33 %, after combat 67 %, on an opponent's turn 0 %. 1.6 attacks and 1.5 hits per game cast. main ability works in 93 % of the games cast. left castable in hand 2.0 turns per game, discarded in 9 %. +0.3 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Turnabout": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 33 %, mean turn 8.4; before combat 100 %, after combat 0 %, on an opponent's turn 0 %. left castable in hand 4.2 turns per game, discarded in 22 %. -0.0 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). its effect has no counter of its own; it is checked by the unit tests. Counts only, no game read by hand."
+  },
+  "Ty Lee, Artful Acrobat": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 60 %, mean turn 6.5; before combat 38 %, after combat 62 %, on an opponent's turn 0 %. 1.8 attacks and 1.7 hits per game cast. main ability works in 63 % of the games cast. left castable in hand 3.5 turns per game, discarded in 14 %. -0.0 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Ty Lee, Chi Blocker": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 72 %, mean turn 5.5; before combat 48 %, after combat 48 %, on an opponent's turn 4 %. 1.6 attacks and 1.6 hits per game cast. main ability works in 94 % of the games cast. left castable in hand 2.3 turns per game, discarded in 15 %. +0.2 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Holds the best creature while she is there; flash and prowess work. [counts and unit tests]."
+  },
+  "Ultimate Price": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 67 %, mean turn 6.8; before combat 24 %, after combat 0 %, on an opponent's turn 76 %. main ability works in 100 % of the games cast. left castable in hand 5.4 turns per game, discarded in 16 %. +0.4 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). It is cast on a real target; the low number comes from the model, which pays answers little, not from the pilot. Counts only, no game read by hand."
+  },
+  "Unable to Scream": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 76 %, mean turn 5.9; before combat 12 %, after combat 88 %, on an opponent's turn 0 %. main ability works in 100 % of the games cast. left castable in hand 5.3 turns per game, discarded in 13 %. +0.9 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Underground River": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 99 %, mean turn 1.4, tapped 0 %, gives mana in 100 %. Counts only, no game read by hand."
+  },
+  "Undying Malice": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 50 %, mean turn 6.0; before combat 0 %, after combat 0 %, on an opponent's turn 100 %. main ability works in 100 % of the games cast. left castable in hand 4.3 turns per game, discarded in 24 %. +2.2 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Held as an answer to removal and sweepers; saves the creature every time it is cast. [games read by hand]."
+  },
+  "Unleash Fury": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 12 %, mean turn 9.2; before combat 100 %, after combat 0 %, on an opponent's turn 0 %. left castable in hand 7.4 turns per game, discarded in 31 %. +0.5 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). its effect has no counter of its own; it is checked by the unit tests. Counts only, no game read by hand."
+  },
+  "Unstoppable Slasher": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 88 %, mean turn 4.9; before combat 32 %, after combat 68 %, on an opponent's turn 0 %; for freerunning or another discount 56 %. 2.4 attacks and 1.9 hits per game cast. main ability works in 71 % of the games cast. second use (equip, second ability) in 62 %. left castable in hand 1.8 turns per game, discarded in 0 %. +3.8 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Urza's Cave": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 87 %, mean turn 4.4, tapped 0 %, gives mana in 96 %. Counts only, no game read by hand."
+  },
+  "Utter End": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 41 %, mean turn 8.3; before combat 44 %, after combat 0 %, on an opponent's turn 56 %. main ability works in 98 % of the games cast. left castable in hand 4.1 turns per game, discarded in 16 %. -0.3 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Held for real threats; when countered it is lost. [games read by hand]."
+  },
+  "Valakut Exploration": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 69 %, mean turn 6.2; before combat 30 %, after combat 70 %, on an opponent's turn 0 %. main ability works in 74 % of the games cast. second use (equip, second ability) in 63 %. left castable in hand 3.6 turns per game, discarded in 2 %. +1.8 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). The exiled card is played the same turn or becomes damage. [games read by hand]."
+  },
+  "Vega, the Watcher": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 49 %, mean turn 7.0; before combat 35 %, after combat 65 %, on an opponent's turn 0 %. 2.1 attacks and 2.3 hits per game cast. main ability works in 38 % of the games cast. left castable in hand 4.0 turns per game, discarded in 19 %. +0.3 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Venser, Shaper Savant": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 57 %, mean turn 6.3; before combat 61 %, after combat 39 %, on an opponent's turn 0 %. 1.6 attacks and 1.6 hits per game cast. main ability works in 94 % of the games cast. left castable in hand 2.2 turns per game, discarded in 14 %. -0.3 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Verge Rangers": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 55 %, mean turn 6.4; before combat 33 %, after combat 67 %, on an opponent's turn 0 %. 1.9 attacks and 1.6 hits per game cast. main ability works in 50 % of the games cast. left castable in hand 3.6 turns per game, discarded in 16 %. +0.7 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Vibrant Cityscape": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 61 %, mean turn 3.4, tapped 100 %, gives mana in 0 %. Counts only, no game read by hand."
+  },
+  "Vicious Rumors": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 97 %, mean turn 1.8; before combat 83 %, after combat 17 %, on an opponent's turn 0 %. main ability works in 100 % of the games cast. left castable in hand 0.8 turns per game, discarded in 2 %. +0.1 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Limit: the discard slows each opponent by half a card for one turn (an assumption fixed before measuring); the mill has no effect. [counts and unit tests]."
+  },
+  "Viewpoint Synchronization": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 53 %, mean turn 6.6; before combat 8 %, after combat 92 %, on an opponent's turn 0 %; for freerunning or another discount 91 %. left castable in hand 2.1 turns per game, discarded in 6 %. +2.0 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). its effect has no counter of its own; it is checked by the unit tests. Counts only, no game read by hand."
+  },
+  "Wandering Musicians": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 45 %, mean turn 7.4; before combat 36 %, after combat 64 %, on an opponent's turn 0 %. 2.1 attacks and 1.6 hits per game cast. main ability works in 76 % of the games cast. left castable in hand 3.2 turns per game, discarded in 16 %. +0.9 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Water Whip": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 62 %, mean turn 8.1; before combat 36 %, after combat 64 %, on an opponent's turn 0 %. main ability works in 100 % of the games cast. left castable in hand 6.7 turns per game, discarded in 3 %. +1.3 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Waterbender Ascension": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 81 %, mean turn 5.5; before combat 28 %, after combat 72 %, on an opponent's turn 0 %. main ability works in 67 % of the games cast. second use (equip, second ability) in 40 %. left castable in hand 3.9 turns per game, discarded in 8 %. +5.0 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Waterbending Lesson": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 71 %, mean turn 6.2; before combat 34 %, after combat 66 %, on an opponent's turn 0 %. main ability works in 93 % of the games cast. left castable in hand 2.3 turns per game, discarded in 0 %. +1.4 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Watery Grasp": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 42 %, mean turn 8.0; before combat 5 %, after combat 95 %, on an opponent's turn 0 %. main ability works in 100 % of the games cast. second use (equip, second ability) in 7 %. left castable in hand 7.7 turns per game, discarded in 21 %. -0.2 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). It is cast on a real target; the low number comes from the model, which pays answers little, not from the pilot. Counts only, no game read by hand."
+  },
+  "Wayfarer's Bauble": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 99 %, mean turn 1.4; before combat 88 %, after combat 12 %, on an opponent's turn 0 %. main ability works in 1 % of the games cast. second use (equip, second ability) in 82 %. left castable in hand 0.5 turns per game, discarded in 1 %. +3.4 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "What Must Be Done": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 41 %, mean turn 7.9; before combat 43 %, after combat 57 %, on an opponent's turn 0 %. main ability works in 94 % of the games cast. left castable in hand 2.6 turns per game, discarded in 17 %. +0.6 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). It is cast on a real target; the low number comes from the model, which pays answers little, not from the pilot. Counts only, no game read by hand."
+  },
+  "White Lotus Hideout": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 87 %, mean turn 4.4, tapped 0 %, gives mana in 97 %. Counts only, no game read by hand."
+  },
+  "White Lotus Tile": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 52 %, mean turn 6.9; before combat 20 %, after combat 80 %, on an opponent's turn 0 %. main ability works in 85 % of the games cast. left castable in hand 3.3 turns per game, discarded in 10 %. +0.5 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). It is cast on a real target; the low number comes from the model, which pays answers little, not from the pilot. Counts only, no game read by hand."
+  },
+  "Winter Soldier, Icy Assassin": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 91 %, mean turn 5.3; before combat 38 %, after combat 62 %, on an opponent's turn 0 %. 2.4 attacks and 2.5 hits per game cast. main ability works in 32 % of the games cast. second use (equip, second ability) in 23 %. left castable in hand 3.4 turns per game, discarded in 1 %. +1.6 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Wears an equipment in 26 % and comes back from the graveyard in 23 %: today's list has few equipment. [games read by hand]."
+  },
+  "Woodland Cemetery": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 97 %, mean turn 1.9, tapped 66 %, gives mana in 100 %. Counts only, no game read by hand."
+  },
+  "Woodland Chasm": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: played in 79 %, mean turn 1.9, tapped 100 %, gives mana in 99 %. Counts only, no game read by hand."
+  },
+  "Wrenn and Realmbreaker": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 53 %, mean turn 7.1; before combat 37 %, after combat 63 %, on an opponent's turn 0 %. main ability works in 95 % of the games cast. left castable in hand 4.8 turns per game, discarded in 3 %. +1.9 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Wrenn's Resolve": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 86 %, mean turn 5.2; before combat 37 %, after combat 63 %, on an opponent's turn 0 %. main ability works in 100 % of the games cast. left castable in hand 3.7 turns per game, discarded in 4 %. +3.5 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). Counts only, no game read by hand."
+  },
+  "Zephyr Charge": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 66 %, mean turn 5.8; before combat 27 %, after combat 73 %, on an opponent's turn 0 %. second use (equip, second ability) in 48 %. left castable in hand 4.2 turns per game, discarded in 21 %. +0.5 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). its effect has no counter of its own; it is checked by the unit tests. Counts only, no game read by hand."
+  },
+  "Zuko, Conflicted": {
+   "ok": true,
+   "note": "10000 games with the card in the opening hand: cast in 62 %, mean turn 6.1; before combat 39 %, after combat 61 %, on an opponent's turn 0 %. 1.4 attacks and 1.3 hits per game cast. main ability works in 80 % of the games cast. left castable in hand 4.4 turns per game, discarded in 22 %. +1.4 W against a blank card in that seat (99 % noise about 1.5; a use check, not a measure). FIXED: the four modes were missing (draw, mana, counter, leaves). [counts and unit tests]."
+  }
+ }
+}

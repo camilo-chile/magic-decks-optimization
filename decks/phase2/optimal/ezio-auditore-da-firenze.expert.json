@@ -1,0 +1,3568 @@
+{
+ "plan": "Connect every turn from turn two or three with cheap evasive Assassins or Ezio, deploy the bigger Assassins and payoffs for BB after damage through freerunning, and bring one opponent to 10 life so that a hit from Ezio plus WUBRG eliminates that player; with Ramses, Assassin Lord on the battlefield that single elimination wins the whole game. Backup with the same mana, tutor and Equipment: extra-combat damage (Overpowering Attack, Bayek, Arno Dorian), and Godo, Bandit Warlord fetching Helm of the Host for endless combats that need neither Ezio nor Ramses.",
+ "functions": {
+  "lands": {
+   "needed": 36,
+   "why": "Average mana value is about 2.75 and freerunning caps many costs at BB, but the kill needs five mana of five colours on top of the turn's plays, so 36 lands with nine mana rocks."
+  },
+  "ramp_and_fixing": {
+   "needed": 9,
+   "why": "Ezio costs two, so ramp is not needed to cast him; it is needed to pay BB plus another spell on turn four and WUBRG in combat. Every rock but Sol Ring therefore makes colours, and green sources are counted because green exists almost only for the kill."
+  },
+  "evasive_enablers": {
+   "needed": 10,
+   "why": "Freerunning starts only if an Assassin or commander has already dealt combat damage this turn. Ten or more cheap Assassins that connect alone (flying, unblockable, hard to block) make this true by turn three about two times in three without Ezio."
+  },
+  "assassin_bodies": {
+   "needed": 25,
+   "why": "The commander's discount, Cover of Darkness, Arno, Ramses, Ezio Blade of Vengeance and Etrata all count the type; the list has 27 Assassins, plus the commander and the changeling tokens."
+  },
+  "evasion_for_ezio": {
+   "needed": 6,
+   "why": "Ezio must connect himself for the elimination and menace fails against a wide board: Cover of Darkness, Hookblade, Enter the Avatar State, Evie Frye, Secret Tunnel and Swiftfoot Boots for haste, helped by removal on the blockers."
+  },
+  "card_flow": {
+   "needed": 11,
+   "why": "BB spells empty the hand at two cards a turn, so draw has to come from connecting (Coastal Piracy, Frostcliff Siege, Ezio Blade of Vengeance, Eagle Vision, Etrata) and also from sources that need no hit (Black Market Connections, Basim, Marchesa, the initiative, Adewale, Harlequin)."
+  },
+  "spot_answers": {
+   "needed": 8,
+   "why": "Cheap instants to remove the key blocker before damage or an opposing engine; seven spells and Nekrataal, five of them at one or two mana at instant speed, with one or two that reach artifacts and enchantments."
+  },
+  "protection": {
+   "needed": 6,
+   "why": "Ezio is an attack engine and Ramses must survive the winning turn: Swiftfoot Boots, Deflecting Swat, Swan Song, Imp's Mischief, Enter the Avatar State and Undying Malice, all at two mana or less, or free with Ezio in play."
+  },
+  "closers": {
+   "needed": 7,
+   "why": "Three opponents have 120 life together, so damage alone is slow: Ramses, Unstoppable Slasher, Overpowering Attack, Bayek, Arno Dorian and Godo with Helm of the Host multiply or replace it."
+  },
+  "rebuild": {
+   "needed": 5,
+   "why": "A creature deck will meet a wipe: Layla Hassan, Restart Sequence, The Revelations of Ezio, Jacob Frye, Winter Soldier and Kolaghan's Command bring the team back."
+  },
+  "tutors": {
+   "needed": 1,
+   "why": "Few unrestricted tutors are owned; Diabolic Tutor finds Ramses, Godo or Cover of Darkness, and Evie with Jacob fetch each other. The gap is covered by redundancy."
+  },
+  "wipe": {
+   "needed": 0,
+   "why": "A symmetrical wipe kills mostly my own creatures, so none is played; Blasphemous Act and Aether Gale are the ones to test in a very wide pod."
+  }
+ },
+ "list": {
+  "Adarkar Wastes": 1,
+  "Adéwalé, Breaker of Chains": 1,
+  "Arcane Signet": 1,
+  "Arno Dorian": 1,
+  "Assassin Initiate": 1,
+  "Assassin's Trophy": 1,
+  "Aven Heartstabber": 1,
+  "Basim Ibn Ishaq": 1,
+  "Battlefield Forge": 1,
+  "Bayek of Siwa": 1,
+  "Black Market Connections": 1,
+  "Brotherhood Headquarters": 1,
+  "Brotherhood Spy": 1,
+  "Choked Estuary": 1,
+  "Chromatic Lantern": 1,
+  "Coastal Piracy": 1,
+  "Command Tower": 1,
+  "Concealed Courtyard": 1,
+  "Cover of Darkness": 1,
+  "Deflecting Swat": 1,
+  "Desmond Miles": 1,
+  "Diabolic Tutor": 1,
+  "Dimir Signet": 1,
+  "Dragonskull Summit": 1,
+  "Drannith Magistrate": 1,
+  "Drowned Catacomb": 1,
+  "Eagle Vision": 1,
+  "Enter the Avatar State": 1,
+  "Etrata, Deadly Fugitive": 1,
+  "Evie Frye": 1,
+  "Evolving Wilds": 1,
+  "Exotic Orchard": 1,
+  "Ezio, Blade of Vengeance": 1,
+  "Feed the Swarm": 1,
+  "Fellwar Stone": 1,
+  "Foreboding Ruins": 1,
+  "Frostcliff Siege": 1,
+  "Go for the Throat": 1,
+  "Godo, Bandit Warlord": 1,
+  "Golgari Signet": 1,
+  "Helm of the Host": 1,
+  "Hookblade": 1,
+  "Hookblade Veteran": 1,
+  "Imp's Mischief": 1,
+  "Infernal Grasp": 1,
+  "Isolated Chapel": 1,
+  "Jacob Frye": 1,
+  "Kolaghan's Command": 1,
+  "Layla Hassan": 1,
+  "Lydia Frye": 1,
+  "Merciless Harlequin": 1,
+  "Nekrataal": 1,
+  "Orzhov Signet": 1,
+  "Overpowering Attack": 1,
+  "Path of Ancestry": 1,
+  "Path to Exile": 1,
+  "Queen Marchesa": 1,
+  "Rakdos Signet": 1,
+  "Ramses, Assassin Lord": 1,
+  "Ratonhnhaké꞉ton": 1,
+  "Raven Eagle": 1,
+  "Ravenloft Adventurer": 1,
+  "Relic of Legends": 1,
+  "Restart Sequence": 1,
+  "Rooftop Assassin": 1,
+  "Rooftop Bypass": 1,
+  "Secret Tunnel": 1,
+  "Shao Jun": 1,
+  "Silumgar Assassin": 1,
+  "Smoldering Marsh": 1,
+  "Sol Ring": 1,
+  "Sulfurous Springs": 1,
+  "Sunken Hollow": 1,
+  "Survivors' Encampment": 1,
+  "Swan Song": 1,
+  "Swiftfoot Boots": 1,
+  "Swords to Plowshares": 1,
+  "Terramorphic Expanse": 1,
+  "The Revelations of Ezio": 1,
+  "Thriving Moor": 1,
+  "Underground River": 1,
+  "Undying Malice": 1,
+  "Unstoppable Slasher": 1,
+  "Vibrant Cityscape": 1,
+  "Winter Soldier, Icy Assassin": 1,
+  "Woodland Cemetery": 1,
+  "Swamp": 7,
+  "Island": 2,
+  "Plains": 2,
+  "Mountain": 1,
+  "Forest": 1
+ },
+ "cards": {
+  "Aang's Defense": {
+   "verdict": "out",
+   "reason": "It only pumps a blocking creature, and this deck wants its Assassins attacking; the cantrip does not rescue a dead main clause."
+  },
+  "Aang's Iceberg": {
+   "verdict": "close",
+   "reason": "Flash exile of any nonland permanent for three clears a blocker or an engine and can be cashed for scry. It is a fair flexible answer, but the interaction here is built at one and two mana so it can be cast beside a freerunning spell, and an enchantment answer gives the permanent back when removed."
+  },
+  "Aang's Journey": {
+   "verdict": "out",
+   "reason": "Fetches one basic to hand for two mana, which neither ramps nor finds Ezio's five colours fast enough; the slow fetch lands already do that job without a spell slot."
+  },
+  "Aang, Air Nomad": {
+   "verdict": "out",
+   "reason": "Five mana for a flyer that is not an Assassin, so it never gets freerunning; team vigilance would help defence but arrives far too late for this curve."
+  },
+  "Aang, the Last Airbender": {
+   "verdict": "out",
+   "reason": "A four-mana flyer with a temporary exile that lets the opponent recast for two; not an Assassin, so it pays full price and enables nothing."
+  },
+  "Aardvark Sloth": {
+   "verdict": "out",
+   "reason": "A plain 3/3 lifelinker with no evasion and no Assassin type, which never connects."
+  },
+  "Abandon Attachments": {
+   "verdict": "out",
+   "reason": "Two mana to trade one card for two is card-neutral filtering, and the deck draws more by connecting."
+  },
+  "Abandoned Campground": {
+   "verdict": "out",
+   "reason": "A white-blue land that is usually tapped early and makes no black, while BB on turn three is the mana this deck cannot miss."
+  },
+  "Abrade": {
+   "verdict": "close",
+   "reason": "Flexible at two mana, killing a small blocker or an artifact. Red is only a support colour here and three damage misses the large blockers, so black spot removal does the main job and Kolaghan's Command covers artifacts while also returning an Assassin."
+  },
+  "Abstergo Entertainment": {
+   "verdict": "close",
+   "reason": "A legendary land that filters any colour and later returns Ezio's best dead legend or artifact. Its mana costs a mana, which hurts exactly when paying BB on curve or WUBRG in combat, so the untapped duals come first."
+  },
+  "Abundant Growth": {
+   "verdict": "out",
+   "reason": "Fixes one land and replaces itself, but it needs green on turn one or two in a deck with only a splash of green sources."
+  },
+  "Adarkar Wastes": {
+   "verdict": "in",
+   "reason": "Untapped white and blue from turn one supports Swords to Plowshares, Hookblade Veteran and Basim, and supplies two of the five colours of Ezio's kill. Against it: no black, so it slows the BB of the freerunning turn."
+  },
+  "Adrestia": {
+   "verdict": "close",
+   "reason": "A three-mana 4/3 crewed for one that becomes an Assassin when it attacks and draws a card each time. It also returns Adéwalé, but it has no evasion except against Islands and taps a creature that wanted to attack itself."
+  },
+  "Adéwalé, Breaker of Chains": {
+   "verdict": "in",
+   "reason": "Looks six cards deep and nearly always finds an Assassin (about 26 in the list), so it is a body plus Ramses or Unstoppable Slasher when needed, and costs BB after a hit. Against it: a 4/1 without evasion rarely survives combat, and the Vehicle recursion is dead text here."
+  },
+  "Aerial Boost": {
+   "verdict": "out",
+   "reason": "Gives flying once and convoke taps the attackers that should be swinging; a one-turn evasion trick without card replacement or protection is too little."
+  },
+  "Aether Gale": {
+   "verdict": "close",
+   "reason": "Bouncing six opposing permanents is a one-sided sweep that opens the whole table for a freerunning turn or Ezio's kill. Five mana at sorcery speed competes with the WUBRG payment the same turn, and Overpowering Attack or evasion does the closing job more cheaply."
+  },
+  "Agate-Blade Assassin": {
+   "verdict": "close",
+   "reason": "A two-drop Assassin that drains whenever it attacks, connected or not, which moves an opponent toward Ezio's 10-life line. It has no evasion, so it does not switch on freerunning, and the evasive two-drops do."
+  },
+  "Air Nomad Student": {
+   "verdict": "out",
+   "reason": "A four-mana 2/2 flyer outside the tribe that grows only when it stays home, the opposite of what this deck wants."
+  },
+  "Airbender Ascension": {
+   "verdict": "out",
+   "reason": "The first clause lets the opponent recast the creature for two and the blink clause needs four entries; there are few enter effects worth looping."
+  },
+  "Airbender's Reversal": {
+   "verdict": "out",
+   "reason": "Either kills an attacker or saves one creature by making me recast it for two; Undying Malice and hexproof do that for one mana without tempo loss."
+  },
+  "Airbending Lesson": {
+   "verdict": "out",
+   "reason": "Three mana removes a blocker for a turn cycle and cantrips, but the owner recasts it for two, so it is a tempo loss for a deck that needs the blocker gone for good."
+  },
+  "Airship Engine Room": {
+   "verdict": "out",
+   "reason": "A tapped blue-red land with no black that delays Ezio on turn two."
+  },
+  "Alexios, Deimos of Kosmos": {
+   "verdict": "out",
+   "reason": "He passes around the table pressing the others, but he is not under my control most turns, is not an Assassin and never enables freerunning."
+  },
+  "Alibou, Ancient Witness": {
+   "verdict": "out",
+   "reason": "Needs a board of artifact creatures; this deck has none."
+  },
+  "Allied Teamwork": {
+   "verdict": "out",
+   "reason": "An anthem for Allies, a type the deck does not play."
+  },
+  "Allies at Last": {
+   "verdict": "out",
+   "reason": "A green bite spell discounted by Allies that are not here; the bodies are too small for power-based removal."
+  },
+  "Altanak, the Thrice-Called": {
+   "verdict": "out",
+   "reason": "Seven mana of green fat with a land-recursion mode the deck does not need."
+  },
+  "Altaïr Ibn-La'Ahad": {
+   "verdict": "close",
+   "reason": "An Assassin that builds a copy army from the dead ones, reusing entry triggers such as Nekrataal and Ravenloft Adventurer. He must attack without evasion and needs a stocked graveyard first, so on a fresh board he is only a 3/3 first striker with a three-colour cost."
+  },
+  "Amphibian Downpour": {
+   "verdict": "close",
+   "reason": "A flash answer that turns one or two commanders or blockers into frogs, better after a couple of freerunning spells. Normally it has storm for one at three mana, and exile removal at one or two mana leaves no blocker behind."
+  },
+  "Ancient Den": {
+   "verdict": "out",
+   "reason": "Makes only white; the artifact type matters little here and the colour that must be there is black."
+  },
+  "Angel of the Ruins": {
+   "verdict": "out",
+   "reason": "Cycling for a Plains is its only early use, and seven mana for double Disenchant is outside this curve."
+  },
+  "Angelic Intervention": {
+   "verdict": "close",
+   "reason": "Two mana protects Ezio from any spot removal, exile included, and can make him unblockable against a one-colour defence. Enter the Avatar State does both jobs for one mana, with flying that does not depend on the blockers' colours."
+  },
+  "Annie Joins Up": {
+   "verdict": "close",
+   "reason": "Doubling legendary triggers is powerful with Ezio, Blade of Vengeance, Etrata, Queen Marchesa and Desmond, and it kills a creature on entry. The RGW cost shares no colour with the black core and Ezio's own kill gains nothing from doubling."
+  },
+  "Appa, Aang's Companion": {
+   "verdict": "out",
+   "reason": "Grants one attacker flying per turn but only after a four-mana non-Assassin survives and attacks itself; equipment gives that flying at once for two."
+  },
+  "Appa, Loyal Sky Bison": {
+   "verdict": "out",
+   "reason": "Six mana for flying on one creature; the evasion here costs one to two mana."
+  },
+  "Appa, Steadfast Guardian": {
+   "verdict": "out",
+   "reason": "A flash rescue from a wipe, but I then pay two for every permanent saved and it is a four-mana WW card in a black deck."
+  },
+  "Apple of Eden, Isu Relic": {
+   "verdict": "out",
+   "reason": "Four mana plus four life to borrow a hand only pays if much more mana remains that turn; it gives no lasting card and does not help Assassins connect."
+  },
+  "Arbaaz Mir": {
+   "verdict": "close",
+   "reason": "Most of the list is historic, so he pings every opponent several times and lowers the whole table toward Ezio's 10-life threshold without combat. The RW cost is hard on turn two in this black mana base and the 2/2 body does not connect by itself, but he is a serious candidate for testing."
+  },
+  "Arcane Signet": {
+   "verdict": "in",
+   "reason": "Two-mana rock that makes every colour, serving the BB of freerunning, the splash cards and the green of Ezio's kill. Against it: turn two is also Ezio's turn, so it often waits until turn three or later."
+  },
+  "Archmage Emeritus": {
+   "verdict": "out",
+   "reason": "The deck casts too few instants and sorceries to turn it on, and it is not an Assassin."
+  },
+  "Arixmethes, Slumbering Isle": {
+   "verdict": "out",
+   "reason": "Its mana is green-blue and its cost likewise; a tapped four-mana source that cannot make black does not fit."
+  },
+  "Arno Dorian": {
+   "verdict": "in",
+   "reason": "Gives every other Assassin +2/+0, so four evasive bodies add eight damage a turn and reach the 10-life line about a turn sooner, and he costs BB after a hit. Against it: a win-more draw on an empty board, and his boost gives power but no toughness."
+  },
+  "Arrows of Justice": {
+   "verdict": "out",
+   "reason": "Four damage only to an attacker or blocker, conditional and in secondary colours; unconditional two-mana kill is plentiful."
+  },
+  "Artful Takedown": {
+   "verdict": "out",
+   "reason": "Four mana for a small shrink or a tap; the same job is done for two mana by outright removal."
+  },
+  "Ashaya, Soul of the Wild": {
+   "verdict": "out",
+   "reason": "A green landfall and mana engine card with no function among black Assassins."
+  },
+  "Assassin Den": {
+   "verdict": "out",
+   "reason": "A Defender Wall that spends four mana a turn to push one creature through; Secret Tunnel does that for two creatures from a land slot."
+  },
+  "Assassin Gauntlet": {
+   "verdict": "close",
+   "reason": "Taps every creature of one opponent when it enters, so a whole attack connects there and freerunning turns on, and then it loots on hits. It works fully once, since later equips do not tap, and three mana before the attack leaves less for the payoff."
+  },
+  "Assassin Initiate": {
+   "verdict": "in",
+   "reason": "A one-mana Assassin that flies for one more, so it can connect on turn two and give freerunning from turn three without needing Ezio to get through. Against it: a 1/1 that needs mana every turn is a poor late draw."
+  },
+  "Assassin's Trophy": {
+   "verdict": "in",
+   "reason": "Two mana at instant speed for any permanent, the only cheap answer here that hits artifacts, enchantments, planeswalkers and lands alike. Against it: it needs green, which only about eight lands and the any-colour rocks supply."
+  },
+  "Astral Cornucopia": {
+   "verdict": "out",
+   "reason": "Three mana for one mana of ramp; the two-mana rocks are strictly faster in a deck that peaks at two to four mana."
+  },
+  "Astral Wingspan": {
+   "verdict": "out",
+   "reason": "Five mana (or tapping attackers) for flying on one creature, an aura that dies with the target."
+  },
+  "Auditore Ambush": {
+   "verdict": "close",
+   "reason": "Bounces a blocker and tutors Ezio, Blade of Vengeance, the best draw engine of the tribe, both in the central colours. Four mana for a setup turn is slow and it fetches only one card, whereas Diabolic Tutor finds Ramses or Unstoppable Slasher for the same price."
+  },
+  "Avatar Destiny": {
+   "verdict": "out",
+   "reason": "Green double-pip aura that depends on a filled graveyard; it gives no evasion."
+  },
+  "Avatar Enthusiasts": {
+   "verdict": "out",
+   "reason": "Grows from Allies, which the deck does not run."
+  },
+  "Aveline de Grandpré": {
+   "verdict": "close",
+   "reason": "A deathtouch Assassin whose counters reward deathtouch hitters, castable for BB after a hit despite the green cost. Before that hit she needs GG or a five-mana disguise path, and she has no evasion to use her own ability."
+  },
+  "Aven Heartstabber": {
+   "verdict": "in",
+   "reason": "A two-mana flying Assassin in the two main colours that connects from turn three, grows to 3/3 deathtouch as the graveyard fills and replaces itself on death. Against it: only one power early, so it is an enabler more than a clock."
+  },
+  "Awakening of Vitu-Ghazi": {
+   "verdict": "out",
+   "reason": "A 9/9 land for five green mana, unrelated to the tribe and exposed to removal."
+  },
+  "Aya of Alexandria": {
+   "verdict": "close",
+   "reason": "Menace and lifelink with a new Assassin token for each historic creature that connects, and about half of the creatures here are legendary. At four mana she competes with Arno, Ramses and Marchesa, who affect the game immediately, and the menace tokens do not beat a wide board."
+  },
+  "Azula Always Lies": {
+   "verdict": "out",
+   "reason": "Kills only a one-toughness creature; far weaker than real removal at the same cost."
+  },
+  "Azula, On the Hunt": {
+   "verdict": "out",
+   "reason": "A four-mana non-Assassin without evasion whose red combat mana has nothing to pay for except part of Ezio's kill."
+  },
+  "Ba Sing Se": {
+   "verdict": "out",
+   "reason": "A green land whose earthbend mode does nothing for an Assassin attack."
+  },
+  "Badgermole": {
+   "verdict": "out",
+   "reason": "Green earthbend creature with a counters theme absent here."
+  },
+  "Banefire": {
+   "verdict": "close",
+   "reason": "An uncounterable X spell can finish the player that Ezio left low, and killing an attacked player wins with Ramses. Without spare mana it is dead for most of the game and hits only one player, while Ezio's own trigger already costs only five for ten life."
+  },
+  "Barrels of Blasting Jelly": {
+   "verdict": "out",
+   "reason": "Filters one mana a turn without producing any; the signets both ramp and fix."
+  },
+  "Barrier of Bones": {
+   "verdict": "out",
+   "reason": "A Defender wall; it neither attacks nor belongs to the tribe."
+  },
+  "Basim Ibn Ishaq": {
+   "verdict": "in",
+   "reason": "A two-mana Assassin that becomes unblockable and draws whenever I cast an artifact, legend or Saga, roughly half of the spells here. One of the best turn-two plays after Ezio. Against it: on a turn without a historic spell he is a plain 2/2."
+  },
+  "Battlefield Forge": {
+   "verdict": "in",
+   "reason": "Untapped red and white cover the two support colours least present in the black duals, for Swords, Path, Godo and Ezio's payment. Against it: it does not make black and hurts slightly."
+  },
+  "Battlefield Improvisation": {
+   "verdict": "out",
+   "reason": "A +2/+2 trick with an equipment clause for a deck of two or three Equipment."
+  },
+  "Bayek of Siwa": {
+   "verdict": "in",
+   "reason": "Double strike for all my legends on my turn: Ezio triggers twice, Ezio, Blade draws twice, Etrata cloaks twice, and the first-strike hit can bring a player under 10 before the second. Costs BB after a hit. Against it: hard-cast at five he needs red and white and does nothing for nonlegendary Assassins."
+  },
+  "Beast Within": {
+   "verdict": "close",
+   "reason": "Answers any permanent at instant speed. It costs green on a splash and leaves a 3/3 blocker, which hurts an attacking deck of small bodies more than Assassin's Trophy's land."
+  },
+  "Become Anonymous": {
+   "verdict": "out",
+   "reason": "Four mana to hide one creature and gain two face-down bodies; it saves Ezio but loses him into a pile."
+  },
+  "Beetle-Headed Merchants": {
+   "verdict": "out",
+   "reason": "A five-mana body with a sacrifice theme and no evasion or Assassin type."
+  },
+  "Beifong's Bounty Hunters": {
+   "verdict": "out",
+   "reason": "A death and earthbend engine in black-green that does not help attackers connect."
+  },
+  "Bender's Waterskin": {
+   "verdict": "close",
+   "reason": "Makes any colour on every turn, so it can pay for Swan Song or Swords during opponents' turns and for one of Ezio's five colours. At three mana it lands when the deck wants a three-drop Assassin, and Chromatic Lantern fixes the whole payment for the same price."
+  },
+  "Benevolent River Spirit": {
+   "verdict": "out",
+   "reason": "Effectively a seven-mana 4/5 flyer or a tap of my whole team; not an Assassin."
+  },
+  "Big Score": {
+   "verdict": "close",
+   "reason": "Gives two cards and two any-colour Treasures, which can pay part of Ezio's kill on the following turn. Four mana with a discard is a do-nothing turn on the board, in a deck that refills by connecting."
+  },
+  "Bitter Triumph": {
+   "verdict": "close",
+   "reason": "Unconditional two-mana instant removal in the main colour, and the discard can feed Restart Sequence. It is the first removal spell out: the deck already runs five cheap creature answers plus Nekrataal, and three life or a card is a real cost for an aggressive deck."
+  },
+  "Bitter Work": {
+   "verdict": "out",
+   "reason": "Draws only with power-four attackers and costs red-green, which this black curve cannot support."
+  },
+  "Black Market Connections": {
+   "verdict": "in",
+   "reason": "Every turn it offers a card, an any-colour Treasure for Ezio's payment and a 3/2 changeling that is an Assassin, so its tokens enable freerunning and Ramses. The strongest engine in the pool here and it needs no combat. Against it: up to six life a turn in a deck that taps to attack."
+  },
+  "Blasphemous Act": {
+   "verdict": "close",
+   "reason": "Usually one or two mana to reset a board that has gone too wide. It kills all my creatures and Ezio too, so in a deck with some thirty creatures it is only the emergency plan; evasion was preferred."
+  },
+  "Blazing Crescendo": {
+   "verdict": "out",
+   "reason": "A small pump with one impulse card; no evasion, no protection."
+  },
+  "Bleeding Effect": {
+   "verdict": "close",
+   "reason": "With a flyer such as Aven Heartstabber or Raven Eagle dead, my whole team flies every turn. It needs the right creatures in the graveyard first, so on turn four it often does nothing, while Cover of Darkness works at once for two."
+  },
+  "Blossoming Sands": {
+   "verdict": "out",
+   "reason": "A tapped green-white land with neither black nor the early colours."
+  },
+  "Blossoming Tortoise": {
+   "verdict": "out",
+   "reason": "A land-recursion and land-creature engine with no use here."
+  },
+  "Boar-q-pine": {
+   "verdict": "out",
+   "reason": "Grows from noncreature spells and has no evasion; the deck is mostly creatures."
+  },
+  "Boiling Rock Rioter": {
+   "verdict": "out",
+   "reason": "An Ally and graveyard engine that needs other Allies."
+  },
+  "Bola Slinger": {
+   "verdict": "out",
+   "reason": "Taps one blocker per attack at four mana, too slow and outside the tribe."
+  },
+  "Boneyard Desecrator": {
+   "verdict": "out",
+   "reason": "A sacrifice outlet wants fodder, and here every Assassin is an attacker I want to keep."
+  },
+  "Boompile": {
+   "verdict": "out",
+   "reason": "A coin-flip wipe that destroys my own board."
+  },
+  "Boros Guildmage": {
+   "verdict": "out",
+   "reason": "Gives haste for two mana every turn, but it is red-white, a non-Assassin and slower than Swiftfoot Boots."
+  },
+  "Boros Locket": {
+   "verdict": "out",
+   "reason": "A three-mana rock without black."
+  },
+  "Brainstone": {
+   "verdict": "out",
+   "reason": "Three mana in total for a Brainstorm; far too much for selection."
+  },
+  "Brainstorm": {
+   "verdict": "close",
+   "reason": "One mana of deep selection to find the evasive two-drop or Ramses, and the fetch lands allow a shuffle. It is card-neutral, and in a creature deck each slot should be an Assassin, an answer or a true refill."
+  },
+  "Brightglass Gearhulk": {
+   "verdict": "out",
+   "reason": "GGWW is not castable here and the one-drops it finds are not worth it."
+  },
+  "Broodspinner": {
+   "verdict": "out",
+   "reason": "A defensive green-black spider that builds a graveyard this deck does not use."
+  },
+  "Brotherhood Ambushers": {
+   "verdict": "close",
+   "reason": "A 6/3 Assassin for BB from the third turn is the largest body the discount gives. It has no evasion or trigger, so chump blockers stop it, and hard-cast at five it is poor when Ezio is off the board."
+  },
+  "Brotherhood Headquarters": {
+   "verdict": "in",
+   "reason": "Any colour without entering tapped for every Assassin and freerunning card, which is more than half of the spells. Against it: Ezio's WUBRG is the cost of a trigger, not an activated ability, so it cannot pay for that in colour."
+  },
+  "Brotherhood Patriarch": {
+   "verdict": "close",
+   "reason": "Drains each opponent two when it dies, which moves the whole table toward the threshold and discourages blocks. The 4/1 body lacks evasion and at four mana the slot goes to Assassins with an effect on arrival."
+  },
+  "Brotherhood Spy": {
+   "verdict": "in",
+   "reason": "Two mana and unblockable every turn Ezio or any legendary Assassin is out, the steadiest way to give freerunning. Against it: just 2 power, and without a legend it is a 1/3 that does nothing."
+  },
+  "Brute Suit": {
+   "verdict": "out",
+   "reason": "A vehicle that needs crew from creatures that would rather attack; not an Assassin."
+  },
+  "Bucolic Ranch": {
+   "verdict": "out",
+   "reason": "Its colours work only for Mounts, so here it is a colourless land."
+  },
+  "Bumi Bash": {
+   "verdict": "out",
+   "reason": "Four-mana sorcery removal in red scaled by lands; cheap black instants do it better at half the mana."
+  },
+  "Bumi, Eclectic Earthbender": {
+   "verdict": "out",
+   "reason": "Land-creature support in green, unrelated to the plan."
+  },
+  "Bumi, King of Three Trials": {
+   "verdict": "out",
+   "reason": "Six mana and counts Lessons, of which the deck has one."
+  },
+  "Bumi, Unleashed": {
+   "verdict": "out",
+   "reason": "His extra combat is only for land creatures; Assassins cannot use it."
+  },
+  "Buried Ruin": {
+   "verdict": "out",
+   "reason": "A colourless land to recover an artifact, with few artifacts worth recovering in a five-colour base."
+  },
+  "Burnished Hart": {
+   "verdict": "out",
+   "reason": "Six mana in total for two lands, on turns that must be spent on Assassins."
+  },
+  "Buzzard-Wasp Colony": {
+   "verdict": "out",
+   "reason": "A four-mana 2/2 flyer for a counters and sacrifice deck."
+  },
+  "Cabaretti Courtyard": {
+   "verdict": "close",
+   "reason": "A free fetch for a basic Forest, Mountain or Plains, which fixes the hardest colours of Ezio's kill. It cannot find Swamp or Island, so three general fetches are played before it."
+  },
+  "Caduceus, Staff of Hermes": {
+   "verdict": "out",
+   "reason": "A strong bonus above 30 life, but this deck loses life to Black Market Connections and gets attacked back, and equip WW is hard."
+  },
+  "Callous Inspector": {
+   "verdict": "out",
+   "reason": "A one-mana 1/1 with menace that leaves a Clue; not an Assassin, so its damage does not turn on freerunning."
+  },
+  "Canyon Crawler": {
+   "verdict": "out",
+   "reason": "Swampcycling helps early lands, but six mana for a ground body is outside the plan."
+  },
+  "Canyon Slough": {
+   "verdict": "close",
+   "reason": "A Swamp Mountain with cycling makes both check lands untapped. It always enters tapped, and the deck already holds several slow lands, so the untapped black-red duals win the place."
+  },
+  "Capital Guard": {
+   "verdict": "out",
+   "reason": "A vanilla 2/2 without any text for this deck."
+  },
+  "Cascade Bluffs": {
+   "verdict": "out",
+   "reason": "A blue-red filter land that cannot make black."
+  },
+  "Cat-Gator": {
+   "verdict": "out",
+   "reason": "Seven mana for damage equal to Swamps in a deck with seven of them."
+  },
+  "Cat-Owl": {
+   "verdict": "out",
+   "reason": "A four-mana flyer that untaps something; not an Assassin and there is nothing special to untap."
+  },
+  "Cathartic Reunion": {
+   "verdict": "out",
+   "reason": "Discarding two cards for three gains nothing unless the graveyard is the plan."
+  },
+  "Chain Reaction": {
+   "verdict": "out",
+   "reason": "A symmetrical wipe that kills my small Assassins first."
+  },
+  "Champion's Helm": {
+   "verdict": "close",
+   "reason": "Hexproof and +2/+2 for Ezio and nearly half my creatures, with a cheap equip, and Godo can fetch it. At three mana without haste it loses to Swiftfoot Boots, which lets a recast Ezio attack at once."
+  },
+  "Chaos Warp": {
+   "verdict": "close",
+   "reason": "Handles any permanent, including an indestructible or a problem enchantment. Three red-tinged mana with a random replacement is dearer than Assassin's Trophy, which already covers this role; it is the next universal answer to test."
+  },
+  "Choked Estuary": {
+   "verdict": "in",
+   "reason": "Untapped blue-black when I hold a Swamp or Island type, right for Ezio on two and Basim or Brotherhood Spy after. Against it: with few basics in hand late it can come in tapped."
+  },
+  "Chord of Calling": {
+   "verdict": "out",
+   "reason": "GGG is impossible to support here, and convoke would tap the attackers."
+  },
+  "Chromatic Lantern": {
+   "verdict": "in",
+   "reason": "Every land then pays any part of WUBRG, which makes Ezio's kill reliable even with seven Swamps in the deck, and it ramps to that five-mana turn. Against it: three mana on turn three competes with the best three-drop Assassins."
+  },
+  "Chromatic Star": {
+   "verdict": "out",
+   "reason": "Fixes one mana once and cantrips; Basim likes it, but a single trigger is not worth a card slot."
+  },
+  "Chrome Host Seedshark": {
+   "verdict": "out",
+   "reason": "Rewards noncreature spells, the smaller half of this deck, and is not an Assassin."
+  },
+  "Citanul Hierophants": {
+   "verdict": "out",
+   "reason": "Turns attackers into green mana sources, a use opposed to attacking."
+  },
+  "Cleaving Reaper": {
+   "verdict": "out",
+   "reason": "A five-mana flyer whose recursion needs Angels or Berserkers."
+  },
+  "Cleopatra, Exiled Pharaoh": {
+   "verdict": "out",
+   "reason": "Slow counters for legends in black-green, with a draw tied to them dying."
+  },
+  "Clifftop Retreat": {
+   "verdict": "out",
+   "reason": "Red-white with no black; Battlefield Forge does the same without needing a basic."
+  },
+  "Close Encounter": {
+   "verdict": "out",
+   "reason": "Damage by creature power from two- and three-power bodies kills too little."
+  },
+  "Cloud Key": {
+   "verdict": "out",
+   "reason": "Discounts creature spells by one generic, but freerunning already costs BB with no generic to reduce."
+  },
+  "Coastal Piracy": {
+   "verdict": "in",
+   "reason": "One card for each Assassin that connects, so two or three evasive bodies refill the hand each turn and it still works without Ezio. Against it: four mana with UU does nothing the turn it lands if played after combat."
+  },
+  "Cobbled Wings": {
+   "verdict": "close",
+   "reason": "Permanent flying for Ezio with a one-mana equip is a cheap answer to his only weakness, blockers. Hookblade attaches itself on arrival and adds a point of power, so it saves the equip on the first attack."
+  },
+  "Collective Resistance": {
+   "verdict": "out",
+   "reason": "Good in a green deck; here protection and naturalize on a G splash would often sit uncastable."
+  },
+  "Combustion Man": {
+   "verdict": "close",
+   "reason": "Each attack destroys any permanent or deals four or more damage, and he costs BB after a hit, so he is a repeatable answer that also attacks. Hard-cast he is five mana with RR and has to survive a turn; he is the first top-end card I would test."
+  },
+  "Comet Storm": {
+   "verdict": "out",
+   "reason": "Needs a big-mana turn to matter and gives nothing on the board before that."
+  },
+  "Coming In Hot": {
+   "verdict": "out",
+   "reason": "First strike and scry for one mana solve no blocker or removal problem."
+  },
+  "Command Bridge": {
+   "verdict": "close",
+   "reason": "Any colour for WUBRG and splashes, but it enters tapped and also taps something else, which costs a turn-two Ezio. Path of Ancestry and Thriving Moor fill the few tapped slots I accept."
+  },
+  "Command Tower": {
+   "verdict": "in",
+   "reason": "The best land of the deck: every colour, untapped, always, and it counts for the BB, the splashes and Ezio's kill. The only argument against is that it can be only one land."
+  },
+  "Command the Storm": {
+   "verdict": "out",
+   "reason": "Five mana for five damage to a creature is double the price of the removal here."
+  },
+  "Commander's Sphere": {
+   "verdict": "close",
+   "reason": "A three-mana any-colour rock that cashes in for a card. It is similar to Relic of Legends, which gives two mana when a fresh legend is on the table, so it stays as the next rock."
+  },
+  "Compassionate Healer": {
+   "verdict": "out",
+   "reason": "A lifegain Ally with a tiny scry; no evasion."
+  },
+  "Concealed Courtyard": {
+   "verdict": "in",
+   "reason": "White-black without damage or delay in the opening turns, for turn-one Swords and turn-two Ezio. Against it: enters tapped from the fourth land on."
+  },
+  "Consider": {
+   "verdict": "close",
+   "reason": "One mana to dig and fill the graveyard for Aven Heartstabber and Restart Sequence. A cantrip does not add a body or a card, and the creature density that keeps freerunning active matters more."
+  },
+  "Consuming Aetherborn": {
+   "verdict": "out",
+   "reason": "Grants lifelink once on a four-mana non-Assassin."
+  },
+  "Contentious Plan": {
+   "verdict": "out",
+   "reason": "Proliferate has nearly no counters to grow here."
+  },
+  "Convert to Slime": {
+   "verdict": "out",
+   "reason": "Six mana across black-green for a triple removal; too slow beside the two-mana answers."
+  },
+  "Coretapper": {
+   "verdict": "out",
+   "reason": "Supports charge counters, which the deck does not use."
+  },
+  "Corrupt": {
+   "verdict": "out",
+   "reason": "Six mana scaled by Swamps, and I run seven."
+  },
+  "Corrupt Court Official": {
+   "verdict": "out",
+   "reason": "One discard on a 1/1 that never attacks well."
+  },
+  "Cover of Darkness": {
+   "verdict": "in",
+   "reason": "For two mana every Assassin, Ezio and the changeling tokens included, ignores all but black and artifact blockers; one card that turns the whole attack on. Against it: another black or artifact deck at the table blanks part of it, and a second evasion card is then needed."
+  },
+  "Cramped Vents // Access Maze": {
+   "verdict": "out",
+   "reason": "Four mana for damage-based removal and seven more for the good half, which costs life the deck needs."
+  },
+  "Crescent Island Temple": {
+   "verdict": "out",
+   "reason": "Shrine tokens without evasion in a deck with no other Shrines."
+  },
+  "Crop Rotation": {
+   "verdict": "close",
+   "reason": "Finds Secret Tunnel at instant speed to make two Assassins unblockable, the only strong target among these lands. It costs green on a splash and a land in a deck that must reach WUBRG, so the Game Changer label brings little here."
+  },
+  "Cruel Administrator": {
+   "verdict": "out",
+   "reason": "A big ground attacker that makes red tokens; no Assassin type and stopped by blockers."
+  },
+  "Cryogen Relic": {
+   "verdict": "close",
+   "reason": "A historic artifact that triggers Basim and draws twice over time, with a tap effect on a blocker. It costs four mana over two turns for two cards, while Eagle Vision draws three for two after a hit."
+  },
+  "Crystal Skull, Isu Spyglass": {
+   "verdict": "close",
+   "reason": "Lets me play legends, artifacts and Sagas from the top, about half of the spells, and makes blue mana. At four mana with UU it does not attack and leaves cards I cannot play stuck on top, so Coastal Piracy, which works with all Assassins, took the slot."
+  },
+  "Crystalline Crawler": {
+   "verdict": "close",
+   "reason": "Entering with up to five counters it banks the colours for Ezio's WUBRG payment, and it ramps after that. Four mana on a non-Assassin body on the turn when Ramses or Arno should land is its problem."
+  },
+  "Cunning Maneuver": {
+   "verdict": "out",
+   "reason": "A minor pump that pays back a Clue; no evasion or protection."
+  },
+  "Curator Beastie": {
+   "verdict": "out",
+   "reason": "A six-mana green creature for colourless decks."
+  },
+  "Curious Farm Animals": {
+   "verdict": "out",
+   "reason": "A one-drop artifact and enchantment answer that never connects; Trophy and Feed the Swarm do that work."
+  },
+  "Cursed Recording": {
+   "verdict": "out",
+   "reason": "Copying few instants and sorceries is not worth a four-mana artifact that can deal me 20."
+  },
+  "Cyberdrive Awakener": {
+   "verdict": "out",
+   "reason": "An artifact army finisher; there are about a dozen rocks and Equipment and six mana is too much."
+  },
+  "Cycle of Renewal": {
+   "verdict": "out",
+   "reason": "Three green mana for one extra land; signets cost less and are castable."
+  },
+  "Dai Li Agents": {
+   "verdict": "out",
+   "reason": "A five-mana earthbend creature that counts creatures with counters."
+  },
+  "Dai Li Indoctrination": {
+   "verdict": "out",
+   "reason": "A single-target discard at sorcery speed is weak against three opponents."
+  },
+  "Darkblade Agent": {
+   "verdict": "close",
+   "reason": "An Assassin with deathtouch and draw on hits, but only after surveilling that turn. The deck has too few surveil sources (Desmond's comes after damage), so it is usually a plain 2/3 without evasion."
+  },
+  "Darksteel Citadel": {
+   "verdict": "out",
+   "reason": "A colourless land in a deck that needs five colours."
+  },
+  "Darksteel Reactor": {
+   "verdict": "out",
+   "reason": "A twenty-turn alternative win outside any plan here."
+  },
+  "Darkwater Catacombs": {
+   "verdict": "close",
+   "reason": "Turns one generic mana into blue-black, but it cannot produce anything by itself, so it fails on turn one and as an only land. Untapped duals are better for BB on time."
+  },
+  "Day of Black Sun": {
+   "verdict": "close",
+   "reason": "A scalable wipe that can spare my top end while clearing tokens and utility creatures, castable in the main colour. My curve is two and three mana, so it usually kills my own team as well; it is a candidate if the pod goes wide."
+  },
+  "Dazzling Lights": {
+   "verdict": "out",
+   "reason": "Shrinks power and surveils two; no real answer to anything here."
+  },
+  "Deadbridge Chant": {
+   "verdict": "out",
+   "reason": "Six mana for random recursion, too slow for a deck that wins through combat."
+  },
+  "Deadeye Navigator": {
+   "verdict": "out",
+   "reason": "Six-mana blink with UU; Nekrataal loops are fine but the deck cannot afford the set-up."
+  },
+  "Deadly Derision": {
+   "verdict": "close",
+   "reason": "Clean instant removal that returns a Treasure for the kill payment. At four mana it cannot be held up beside a freerunning turn, and the two-mana kill spells can."
+  },
+  "Deadly Precision": {
+   "verdict": "out",
+   "reason": "One mana but it takes a creature or four more mana, and I need both bodies and mana."
+  },
+  "Deadly Visit": {
+   "verdict": "out",
+   "reason": "Five-mana sorcery removal; the price rules it out."
+  },
+  "Deathcap Cultivator": {
+   "verdict": "out",
+   "reason": "A green mana creature on turn two, when Ezio has to come down and green is the weakest colour."
+  },
+  "Decree of Pain": {
+   "verdict": "out",
+   "reason": "Eight mana to destroy my own team."
+  },
+  "Deepglow Skate": {
+   "verdict": "out",
+   "reason": "Doubles counters that this deck does not collect."
+  },
+  "Deflecting Swat": {
+   "verdict": "in",
+   "reason": "Free while Ezio is on the battlefield, which is most turns at his two-mana cost, and it turns removal aimed at him against a blocker. Against it: useless against wipes, and three mana with red when Ezio is gone."
+  },
+  "Deny Entry": {
+   "verdict": "out",
+   "reason": "Three mana for a creature-only counter; the cheap counters here protect the key turn better."
+  },
+  "Depthshaker Titan": {
+   "verdict": "out",
+   "reason": "Seven-mana artifact payoff with no artifact board."
+  },
+  "Desert's Due": {
+   "verdict": "out",
+   "reason": "A -2/-2 effect with no Deserts worth counting."
+  },
+  "Deserter's Disciple": {
+   "verdict": "close",
+   "reason": "Repeatedly makes a small Assassin unblockable for two mana, which would enable freerunning every turn. It cannot target Ezio with his three power nor anyone boosted by Arno, and it is not an Assassin; Brotherhood Spy and Basim do it alone."
+  },
+  "Desmond Miles": {
+   "verdict": "in",
+   "reason": "A two-mana menace Assassin that grows with each Assassin on board and in the graveyard, often 4 to 6 power by the midgame, and his surveil feeds Restart Sequence. Against it: only menace, so a wide board of chump blockers holds him back without Cover of Darkness."
+  },
+  "Desperate Plea": {
+   "verdict": "out",
+   "reason": "Asks for a creature sacrifice to reanimate one no bigger; there are few profitable exchanges with small Assassins."
+  },
+  "Detained by Legionnaires": {
+   "verdict": "out",
+   "reason": "An aura that stops one creature from blocking but leaves its abilities; real removal costs the same."
+  },
+  "Diabolic Tutor": {
+   "verdict": "in",
+   "reason": "Finds the missing piece: Ramses when one player is near 10, Godo for the combo, Cover of Darkness against walls or Black Market Connections early. The only unrestricted tutor I own. Against it: four mana at sorcery speed usually costs a full turn."
+  },
+  "Diligent Zookeeper": {
+   "verdict": "out",
+   "reason": "Boosts non-Humans, and nearly every Assassin here is Human."
+  },
+  "Dimir Informant": {
+   "verdict": "out",
+   "reason": "A surveil body that does not attack."
+  },
+  "Dimir Locket": {
+   "verdict": "out",
+   "reason": "A three-mana two-colour rock; signets cost one less and Lantern fixes all colours."
+  },
+  "Dimir Signet": {
+   "verdict": "in",
+   "reason": "Turns any land mana into the blue-black pair that the deck needs most, enabling BB plus another spell from turn four. Against it: needs a mana to work, and on turn two Ezio takes precedence."
+  },
+  "Dimir Spybug": {
+   "verdict": "out",
+   "reason": "An evasive two-drop but an Insect, so its damage does not give freerunning and surveil is rare."
+  },
+  "Disinformation Campaign": {
+   "verdict": "close",
+   "reason": "A card and three opposing discards for three mana, and historically good attrition. It affects no board and needs surveil to return, which only Desmond and a few others give."
+  },
+  "Dismal Backwater": {
+   "verdict": "out",
+   "reason": "A tapped blue-black land; six untapped or conditional duals already cover those colours."
+  },
+  "Dispatch": {
+   "verdict": "out",
+   "reason": "Without three artifacts it only taps a creature, and the deck rarely has metalcraft."
+  },
+  "Distract the Guards": {
+   "verdict": "out",
+   "reason": "Three 1/1 Rogues are neither Assassins nor evasive, so the discount buys bodies that enable nothing."
+  },
+  "Divination": {
+   "verdict": "out",
+   "reason": "Three mana for two cards; Eagle Vision gives three for two after a hit."
+  },
+  "Dragon Moose": {
+   "verdict": "out",
+   "reason": "A hasty 3/3 without evasion or tribe."
+  },
+  "Dragonfly Swarm": {
+   "verdict": "out",
+   "reason": "Its power counts noncreature cards in a graveyard that here is mostly creatures."
+  },
+  "Dragonskull Summit": {
+   "verdict": "in",
+   "reason": "Black-red that enters untapped with any Swamp or Mountain in play, and about ten lands here carry one of those types besides what the fetches find. Against it: tapped on an opening of only painlands and any-colour lands."
+  },
+  "Drannith Magistrate": {
+   "verdict": "in",
+   "reason": "For two mana it stops opponents casting their commanders and plays from graveyard or exile, which slows the table while a cheap clock finishes it; Ezio's own casting is unaffected. It is the only Game Changer that fits the plan. Against it: a fragile 1/3 non-Assassin that draws removal, though removal spent there is not spent on Ezio."
+  },
+  "Dreg Recycler": {
+   "verdict": "out",
+   "reason": "A sacrifice outlet for a different deck."
+  },
+  "Drill Too Deep": {
+   "verdict": "out",
+   "reason": "Artifact removal only, with a mode for cards I do not run."
+  },
+  "Drowned Catacomb": {
+   "verdict": "in",
+   "reason": "Blue-black, untapped with any Swamp or Island in play, for the turn-two choice of Ezio, Basim or Brotherhood Spy. Against it: slow as a first land."
+  },
+  "Druid Class": {
+   "verdict": "out",
+   "reason": "Extra land drops for landfall; no use here."
+  },
+  "Dualcaster Mage": {
+   "verdict": "out",
+   "reason": "Copies a spell for RR, but the deck has no infinite partner and few spells worth copying."
+  },
+  "Eagle Vision": {
+   "verdict": "in",
+   "reason": "Three cards for two mana after any Assassin or commander connects, the most efficient refill for this deck, and Jacob Frye can recast it. Against it: five mana when nothing gets through."
+  },
+  "Earth Kingdom General": {
+   "verdict": "out",
+   "reason": "Green counters and earthbend."
+  },
+  "Earth Kingdom Jailer": {
+   "verdict": "close",
+   "reason": "A 3/3 that exiles an artifact, creature or enchantment of three or more, a real two-for-one. It is not an Assassin, so it always costs full price, and Nekrataal gives the same swing for BB."
+  },
+  "Earth Kingdom Protectors": {
+   "verdict": "out",
+   "reason": "Its protection works only on Allies."
+  },
+  "Earth Kingdom Soldier": {
+   "verdict": "out",
+   "reason": "Five mana for two counters and a ground body."
+  },
+  "Earth Rumble": {
+   "verdict": "out",
+   "reason": "Green fight sorcery that puts counters on a land."
+  },
+  "Earth Rumble Wrestlers": {
+   "verdict": "out",
+   "reason": "A ground Reach body for a land deck."
+  },
+  "Earth Village Ruffians": {
+   "verdict": "out",
+   "reason": "A 3/1 that leaves an animated land; no evasion."
+  },
+  "Earthbender Ascension": {
+   "verdict": "out",
+   "reason": "A landfall ramp enchantment in green."
+  },
+  "Earthbending Lesson": {
+   "verdict": "out",
+   "reason": "A four-mana 4/4 land that chump blockers stop."
+  },
+  "Eel-Hounds": {
+   "verdict": "out",
+   "reason": "Gives one attacker trample at four green mana; small attackers gain little from trample."
+  },
+  "Eivor, Wolf-Kissed": {
+   "verdict": "close",
+   "reason": "A 7/6 Assassin with trample and haste for BB after a hit is enormous, especially before Overpowering Attack. Without freerunning she is six mana in three colours that are not black, so she sits in hand whenever Ezio is answered."
+  },
+  "Electro, Assaulting Battery": {
+   "verdict": "out",
+   "reason": "A spellslinger mana engine, and the deck casts few instants."
+  },
+  "Electrodominance": {
+   "verdict": "out",
+   "reason": "A red X spell that wants big mana."
+  },
+  "Elemental Teachings": {
+   "verdict": "out",
+   "reason": "Five-mana land search for landfall decks."
+  },
+  "Elephant-Rat": {
+   "verdict": "out",
+   "reason": "A 1/3 with menace and no Assassin type."
+  },
+  "Elsewhere Flask": {
+   "verdict": "out",
+   "reason": "Replaces itself and fixes lands for one turn, enough to pay WUBRG once, but it uses a full slot for a single payment."
+  },
+  "Ember Island Production": {
+   "verdict": "out",
+   "reason": "Five mana to copy one creature; the nonlegendary copy of Ramses or Ezio, Blade is cute but slower than drawing another Assassin."
+  },
+  "Embodiment of Fury": {
+   "verdict": "out",
+   "reason": "Landfall and land creatures."
+  },
+  "Embodiment of Insight": {
+   "verdict": "out",
+   "reason": "Land-creature support that has no link to Assassins."
+  },
+  "Empowered Autogenerator": {
+   "verdict": "out",
+   "reason": "Starts slowly at four mana, a turn when this deck adds a threat."
+  },
+  "Emry, Lurker of the Loch": {
+   "verdict": "out",
+   "reason": "Recasts artifacts from the graveyard, of which there are no worthwhile ones."
+  },
+  "Enduring Tenacity": {
+   "verdict": "out",
+   "reason": "Works only with lifegain, and the deck gains almost none."
+  },
+  "Energybending": {
+   "verdict": "close",
+   "reason": "For two mana all my lands make every colour for a turn and I draw a card, which solves Ezio's payment. It costs two more mana on the very turn that already needs five; Chromatic Lantern does it permanently."
+  },
+  "Enter the Avatar State": {
+   "verdict": "in",
+   "reason": "One mana gives Ezio flying and hexproof at instant speed, so it pushes the killing hit through blockers and answers removal in the same card, with lifelink as extra. Against it: a one-shot without card replacement and no help against wipes."
+  },
+  "Enter the Enigma": {
+   "verdict": "close",
+   "reason": "One mana makes Ezio unblockable and draws a card, exactly what the first freerunning turn needs. It is sorcery speed and a one-shot, so the repeatable evasion took these slots; a very close call."
+  },
+  "Enthusiastic Mechanaut": {
+   "verdict": "out",
+   "reason": "A flying 2/2 with an artifact discount in a deck with few artifacts; not an Assassin."
+  },
+  "Entomb": {
+   "verdict": "close",
+   "reason": "One black mana sets up Unstoppable Slasher, Magister Sphinx or a legend for Restart Sequence, Layla Hassan or Jacob Frye. Without one of those few cards in hand it does nothing, so its real count of partners is too low for a Game Changer that the plan does not require."
+  },
+  "Epic Downfall": {
+   "verdict": "close",
+   "reason": "A cheap exile spell for commanders and large blockers. It is a sorcery and misses two-mana creatures, so it comes behind the instants."
+  },
+  "Escape Detection": {
+   "verdict": "close",
+   "reason": "After a hit it can be free if I return a blue creature, and it clears a blocker and draws. Returning my own attacker costs the tempo it gained unless the creature is Adéwalé or Evie."
+  },
+  "Escarpment Fortress": {
+   "verdict": "out",
+   "reason": "A five-mana Defender that boosts attackers; too slow."
+  },
+  "Etched Oracle": {
+   "verdict": "out",
+   "reason": "Four mana, then more mana for three cards; it plays like a delayed draw spell on a turn made for threats."
+  },
+  "Etherium Sculptor": {
+   "verdict": "out",
+   "reason": "An artifact discount for an artifact deck."
+  },
+  "Etrata, Deadly Fugitive": {
+   "verdict": "in",
+   "reason": "Each Assassin that connects cloaks an opponent's top card, a new 2/2 with ward that can later flip into the real card, so she snowballs from turn three. Works with every evasive body. Against it: her own 1/4 body does not connect and the tokens are not Assassins without Roshan."
+  },
+  "Etrata, the Silencer": {
+   "verdict": "close",
+   "reason": "Always connects once, exiles the best creature and thereby gives freerunning for that turn. She then shuffles into the library, so she is a slow single-use answer; the third hit counter on one player will rarely come."
+  },
+  "Everflowing Chalice": {
+   "verdict": "close",
+   "reason": "Colourless ramp that is good on turn two and later. Colourless mana pays neither BB nor any part of WUBRG, so the coloured signets are ahead."
+  },
+  "Evie Frye": {
+   "verdict": "in",
+   "reason": "Brings Jacob Frye with her, so one card is two Assassins, and her loot makes Ezio or Slasher unblockable when a creature is discarded, a frequent case with about thirty creatures. Against it: she taps to loot, so she attacks little herself."
+  },
+  "Evolving Wilds": {
+   "verdict": "in",
+   "reason": "Finds whichever of the five basic types is missing, including the single Forest and Mountain for Ezio's kill. Against it: the land comes tapped and delays Ezio if drawn on turn two."
+  },
+  "Exorcise": {
+   "verdict": "close",
+   "reason": "Covers artifacts, enchantments and big creatures with exile for two. White sorcery speed and the power clause leave it behind Assassin's Trophy and Feed the Swarm, but the flexibility is real."
+  },
+  "Exotic Orchard": {
+   "verdict": "in",
+   "reason": "In a pod of three or four it commonly makes three or more of my colours untapped. Against it: depends on opponents and can lack black in a bad table."
+  },
+  "Expedite": {
+   "verdict": "close",
+   "reason": "Haste for a recast Ezio with a replacement card for one red mana. Haste alone does not get past blockers and Swiftfoot Boots gives it every turn with hexproof."
+  },
+  "Experimental Augury": {
+   "verdict": "out",
+   "reason": "Picks one of three cards; proliferate does nothing."
+  },
+  "Explore": {
+   "verdict": "out",
+   "reason": "Green ramp that needs a land in hand; the wrong colour on turn two."
+  },
+  "Explosive Shot": {
+   "verdict": "out",
+   "reason": "Four damage at sorcery speed in red, weaker than black removal."
+  },
+  "Ezio, Blade of Vengeance": {
+   "verdict": "in",
+   "reason": "Draws a card for every Assassin that connects, himself included, and at BB after a hit he comes down as a 5/5 deathtouch on turn three or four. The best tribal draw engine. Against it: hard-cast at five he is slow and he attracts the first removal spell."
+  },
+  "Ezio, Brash Novice": {
+   "verdict": "close",
+   "reason": "A two-mana legend that grows to an Assassin with first strike after two attacks. He is not an Assassin when cast, attacks as a 2/2 without evasion and seldom reaches the second attack."
+  },
+  "Ezuri, Claw of Progress": {
+   "verdict": "out",
+   "reason": "A green-blue counters commander; small Assassins give it experience but GU at four mana does not fit."
+  },
+  "Faceless Haven": {
+   "verdict": "out",
+   "reason": "Being all creature types makes it an Assassin attacker, but it needs three snow mana, which a base of ordinary basics cannot give."
+  },
+  "Fact or Fiction": {
+   "verdict": "close",
+   "reason": "Strong instant card advantage and it feeds the graveyard. Four mana held on opponents' turns goes against a deck that taps out for Assassins on its own turn."
+  },
+  "Failed Fording": {
+   "verdict": "out",
+   "reason": "Bounces a permanent for two, less than killing it."
+  },
+  "Faithless Looting": {
+   "verdict": "close",
+   "reason": "Selection in two halves that can put a target into the graveyard for Restart Sequence. It loses a card each time and red is scarce on turn one."
+  },
+  "Fall of the First Civilization": {
+   "verdict": "out",
+   "reason": "Its third chapter would destroy most of my own board."
+  },
+  "Fancy Footwork": {
+   "verdict": "out",
+   "reason": "A blocking trick for Allies-style combat; no evasion."
+  },
+  "Fatal Fissure": {
+   "verdict": "out",
+   "reason": "Needs a creature to die by other means and yields an earthbent land."
+  },
+  "Fatal Push": {
+   "verdict": "close",
+   "reason": "One mana kills most early blockers, and the fetch lands and Treasures turn on revolt. It fails against the commanders and large creatures that stop this deck in the midgame, so two-mana unconditional removal was chosen."
+  },
+  "Fateful Absence": {
+   "verdict": "close",
+   "reason": "Unconditional instant that also hits planeswalkers. White is secondary and the Clue returns a card to the opponent; Infernal Grasp and Go for the Throat are easier to cast here."
+  },
+  "Fear of Failed Tests": {
+   "verdict": "out",
+   "reason": "A five-mana 2/7 with no evasion that must connect to draw."
+  },
+  "Fear of Immobility": {
+   "verdict": "out",
+   "reason": "Freezes one blocker for a while at five mana."
+  },
+  "Feed the Swarm": {
+   "verdict": "in",
+   "reason": "Two mana in the main colour for a creature or an enchantment, and black's cheap way to remove a Ghostly Prison type of card, which would stop this attack plan. Against it: sorcery speed and the life loss add up against big targets."
+  },
+  "Fellwar Stone": {
+   "verdict": "in",
+   "reason": "Often makes several of my colours in a multiplayer pod, green included, for two mana. Against it: depends on the opponents' lands and competes with Ezio on turn two."
+  },
+  "Fertilid's Favor": {
+   "verdict": "out",
+   "reason": "Four-mana green ramp with counters."
+  },
+  "Fire Lord Azula": {
+   "verdict": "close",
+   "reason": "A 4/4 that doubles every spell cast while she attacks, but freerunning Assassins are cast after damage and mostly without flash, so her window is almost empty here. Strong by herself in the main colours, weak with these cards."
+  },
+  "Fire Lord Zuko": {
+   "verdict": "out",
+   "reason": "Rewards casting from exile, and this deck does so with only a few cloaked or impulse cards."
+  },
+  "Fire Nation Ambushers": {
+   "verdict": "out",
+   "reason": "A flash 3/2 without evasion or type."
+  },
+  "Fire Nation Archers": {
+   "verdict": "out",
+   "reason": "A blocker with an expensive ping."
+  },
+  "Fire Nation Attacks": {
+   "verdict": "out",
+   "reason": "Five mana for two soldiers without the tribe."
+  },
+  "Fire Nation Cadets": {
+   "verdict": "out",
+   "reason": "Needs Lessons in the graveyard; the deck has one."
+  },
+  "Fire Nation Engineer": {
+   "verdict": "out",
+   "reason": "A slow counter each end step, no evasion."
+  },
+  "Fire Nation Palace": {
+   "verdict": "out",
+   "reason": "A red land whose firebending gives only red mana, a single symbol of Ezio's five."
+  },
+  "Fire Nation Raider": {
+   "verdict": "out",
+   "reason": "A four-mana 4/2 and a Clue; not evasive."
+  },
+  "Fire Nation Sentinels": {
+   "verdict": "out",
+   "reason": "Five mana to grow slowly from opposing deaths."
+  },
+  "Fire Nation Soldier": {
+   "verdict": "out",
+   "reason": "A plain hasty 3/2 that is not an Assassin, so its hit does not turn on freerunning."
+  },
+  "Fire Nation Warship": {
+   "verdict": "out",
+   "reason": "A vehicle that ties up two power of attackers for crew."
+  },
+  "Fire Nation's Conquest": {
+   "verdict": "out",
+   "reason": "+1/+0 for the team at three mana, while Arno Dorian gives +2/+0, is an Assassin and may cost two."
+  },
+  "Fire Navy Trebuchet": {
+   "verdict": "out",
+   "reason": "Sends one flying 2/1 each attack, but the token is no Assassin and it is a Defender."
+  },
+  "Fire Sages": {
+   "verdict": "out",
+   "reason": "A small red creature that asks for more mana to grow."
+  },
+  "Firebender Ascension": {
+   "verdict": "close",
+   "reason": "Copies attack triggers after four, which helps Combustion Man or Raven Eagle. Most payoffs here trigger on combat damage, not on attacking, so the enchantment stays idle."
+  },
+  "Firebending Lesson": {
+   "verdict": "out",
+   "reason": "Two damage for one mana misses most relevant blockers."
+  },
+  "First-Time Flyer": {
+   "verdict": "out",
+   "reason": "A small flyer whose damage does not count as an Assassin's."
+  },
+  "Fists of Flame": {
+   "verdict": "out",
+   "reason": "Trample and a cantrip for one creature; too small a gain on two-power attackers."
+  },
+  "Flexible Waterbender": {
+   "verdict": "out",
+   "reason": "A defensive 2/5 for another strategy."
+  },
+  "Flopsie, Bumi's Buddy": {
+   "verdict": "out",
+   "reason": "Six green mana for creatures of power four, which are few here."
+  },
+  "Flying Dolphin-Fish": {
+   "verdict": "out",
+   "reason": "A 1/3 flyer with no text for the deck."
+  },
+  "Flywheel Racer": {
+   "verdict": "out",
+   "reason": "A vehicle mana source that needs crew every turn; signets are simpler."
+  },
+  "Focus Fire": {
+   "verdict": "out",
+   "reason": "Only against attackers or blockers and in white; plain removal is available."
+  },
+  "Foggy Bottom Swamp": {
+   "verdict": "out",
+   "reason": "A tapped black-green land; Woodland Cemetery covers those colours untapped."
+  },
+  "Foggy Swamp Hunters": {
+   "verdict": "out",
+   "reason": "Conditional menace and lifelink on a four-mana Ally."
+  },
+  "Foggy Swamp Spirit Keeper": {
+   "verdict": "close",
+   "reason": "Makes nearly unblockable tokens when I draw a second card, which this deck often does. The tokens are Spirits, not Assassins, so they do not enable freerunning, and the card starts only after another engine works."
+  },
+  "Foggy Swamp Vinebender": {
+   "verdict": "out",
+   "reason": "A green attacker with costly growth."
+  },
+  "Foreboding Ruins": {
+   "verdict": "in",
+   "reason": "Black-red untapped with a Swamp or Mountain card in hand, supporting Ezio on two and Shao Jun or Queen Marchesa later. Against it: can enter tapped late in the game."
+  },
+  "Forecasting Fortune Teller": {
+   "verdict": "out",
+   "reason": "A blocker and a Clue; low impact and not in the tribe."
+  },
+  "Fortified Village": {
+   "verdict": "out",
+   "reason": "Green-white with no black."
+  },
+  "Foundry Inspector": {
+   "verdict": "out",
+   "reason": "Artifact cost reduction for too few artifacts."
+  },
+  "Frantic Search": {
+   "verdict": "close",
+   "reason": "Free filtering once three lands are untapped, but it nets no card. With no combo or graveyard payoff to accelerate, it is only smoothing."
+  },
+  "Fresh-Faced Recruit": {
+   "verdict": "out",
+   "reason": "A first-striking 2/1 without type or evasion."
+  },
+  "Frog-Squirrels": {
+   "verdict": "out",
+   "reason": "A green Reach blocker."
+  },
+  "Frostboil Snarl": {
+   "verdict": "out",
+   "reason": "Blue-red without black."
+  },
+  "Frostcliff Siege": {
+   "verdict": "in",
+   "reason": "In Jeskai mode it draws a card for each combat in which creatures of mine hit a player, per player hit, for one mana less than Coastal Piracy; in Temur mode it gives trample, haste and +1/+0 to finish. Against it: blue and red together on turn three are hard in a black base and it needs a creature connecting."
+  },
+  "Fumigate": {
+   "verdict": "out",
+   "reason": "A wipe that kills my own board, at five mana."
+  },
+  "Furnace Host Charger": {
+   "verdict": "out",
+   "reason": "Mountaincycling or a six-mana ground body, neither useful here."
+  },
+  "Furnace Reins": {
+   "verdict": "out",
+   "reason": "Steals one blocker for a turn at three mana; removal is permanent and cheaper."
+  },
+  "Furycalm Snarl": {
+   "verdict": "out",
+   "reason": "Red-white without black; one such land is enough."
+  },
+  "Galadhrim Bow": {
+   "verdict": "out",
+   "reason": "Reach and toughness are of no use to attackers."
+  },
+  "Game Trail": {
+   "verdict": "out",
+   "reason": "Red-green, the two least needed colours together."
+  },
+  "Garruk's Uprising": {
+   "verdict": "out",
+   "reason": "Needs creatures of power four, and Assassins are mostly two or three power."
+  },
+  "Gather the White Lotus": {
+   "verdict": "out",
+   "reason": "Counts Plains, of which there are two."
+  },
+  "Gavel of the Righteous": {
+   "verdict": "out",
+   "reason": "Grows slowly and gives no evasion; the double strike comes after four turns."
+  },
+  "Get Out": {
+   "verdict": "close",
+   "reason": "A UU counter for creatures and enchantments that can also save Ezio and an enchantment from a wipe. UU on two lands is unrealistic next to BB, and Swan Song costs one."
+  },
+  "Geyser Leaper": {
+   "verdict": "out",
+   "reason": "A five-mana flyer that loots, no Assassin."
+  },
+  "Ghalta and Mavren": {
+   "verdict": "out",
+   "reason": "Seven mana in green-white, uncastable in practice and not an Assassin."
+  },
+  "Ghostly Prison": {
+   "verdict": "close",
+   "reason": "Protects me while my Assassins are tapped, a genuine weakness of this deck. Three mana in a secondary colour for a purely defensive card costs a turn of the clock, and Winter Soldier's vigilance, deathtouch bodies and cheap removal cover part of that work."
+  },
+  "Giant Adephage": {
+   "verdict": "out",
+   "reason": "A seven-mana green trampler that copies itself on hits; far above the curve, and an Insect cannot use freerunning."
+  },
+  "Giant Beaver": {
+   "verdict": "out",
+   "reason": "A green Mount that needs other creatures to saddle."
+  },
+  "Giant Koi": {
+   "verdict": "out",
+   "reason": "Islandcycling at best; six mana for a non-Assassin."
+  },
+  "Gift of Compleation": {
+   "verdict": "out",
+   "reason": "Four mana in total for a 3/3 Phyrexian."
+  },
+  "Gilacorn": {
+   "verdict": "out",
+   "reason": "A deathtouch 1/1 to stay home; Hullcarver is the same body with the Assassin type."
+  },
+  "Gisa's Bidding": {
+   "verdict": "out",
+   "reason": "Two plain Zombies, no evasion or type."
+  },
+  "Glacial Fortress": {
+   "verdict": "out",
+   "reason": "White-blue check land without black, while Adarkar Wastes is untapped on turn one."
+  },
+  "Glamdring, Foe-hammer // Gleam of Death": {
+   "verdict": "out",
+   "reason": "Reduces instants and sorceries, too few in this deck to matter."
+  },
+  "Glassworks // Shattered Yard": {
+   "verdict": "out",
+   "reason": "Three mana for four damage and a slow ping; low effect for the mana."
+  },
+  "Glider Kids": {
+   "verdict": "out",
+   "reason": "A 2/3 flyer outside the tribe."
+  },
+  "Glider Staff": {
+   "verdict": "close",
+   "reason": "Removes a blocker for a moment, then gives flying and +1/+1 for the rest of the game. It costs three and two to equip each time, with the blocker recast for two; Hookblade is cheaper and ready at once."
+  },
+  "Glimpse the Cosmos": {
+   "verdict": "out",
+   "reason": "A one-card selection spell with a Giant clause."
+  },
+  "Glittering Massif": {
+   "verdict": "out",
+   "reason": "Tapped red-white land that lacks black."
+  },
+  "Glorious Sunrise": {
+   "verdict": "out",
+   "reason": "Five green mana for small team bonuses."
+  },
+  "Go for the Throat": {
+   "verdict": "in",
+   "reason": "Two mana, instant, kills nearly any blocker or opposing commander at no life cost. Against it: does nothing against artifact creatures, precisely those that can block through Cover of Darkness."
+  },
+  "Goblin Bombardment": {
+   "verdict": "close",
+   "reason": "Turns doomed attackers into the last points toward 10 life or the death that wins with Ramses, and denies theft. The deck has no token engine to feed it beyond Black Market Connections, so most turns it sits idle."
+  },
+  "Goblin Electromancer": {
+   "verdict": "out",
+   "reason": "An instant and sorcery discount for a creature deck."
+  },
+  "Godo, Bandit Warlord": {
+   "verdict": "in",
+   "reason": "A second way to win in one card: he fetches Helm of the Host, and once equipped (five mana, usually next turn) each hasty copy of him gives another combat without end. He can also fetch Swiftfoot Boots or Hookblade. Against it: six mana, no Assassin type and eleven mana in all, so he is only good in the late game."
+  },
+  "Gold-Forged Thopteryx": {
+   "verdict": "close",
+   "reason": "Ward 2 for Ezio and all the other legends on a cheap lifelinking flyer; most of my important creatures are legendary. The white-blue cost is awkward on turn two and the flyer does not count as an Assassin, so it protects without enabling."
+  },
+  "Golem Foundry": {
+   "verdict": "out",
+   "reason": "Needs many artifact casts to make a body."
+  },
+  "Golgari Signet": {
+   "verdict": "in",
+   "reason": "Black for the main plan plus one of the few reliable green sources, which Assassin's Trophy and Ezio's WUBRG both need. Against it: green is idle in most turns, so it is the least useful of the four signets before the kill."
+  },
+  "Gran-Gran": {
+   "verdict": "out",
+   "reason": "A one-drop looter whose discount counts Lessons; not an Assassin."
+  },
+  "Grasping Longneck": {
+   "verdict": "out",
+   "reason": "A green 4/2 with reach that defends; it neither connects nor belongs to the tribe."
+  },
+  "Gravblade Heavy": {
+   "verdict": "out",
+   "reason": "A four-mana ground body with deathtouch if I hold an artifact; no Assassin type and no evasion."
+  },
+  "Great Divide Guide": {
+   "verdict": "out",
+   "reason": "A turn-two green creature that would make lands produce any colour; the green cost and fragile body make Chromatic Lantern the steady version."
+  },
+  "Great Furnace": {
+   "verdict": "out",
+   "reason": "Only red mana, the artifact type being of little use."
+  },
+  "Grim Flayer": {
+   "verdict": "out",
+   "reason": "Black-green attacker with trample that needs delirium; not an Assassin."
+  },
+  "Gruul Turf": {
+   "verdict": "out",
+   "reason": "A slow red-green bounce land that sets back turn two."
+  },
+  "Hakoda, Selfless Commander": {
+   "verdict": "out",
+   "reason": "Protects a team once but costs four and offers nothing to non-Allies otherwise."
+  },
+  "Halo-Charged Skaab": {
+   "verdict": "out",
+   "reason": "A five-mana ground body that puts a spell on top."
+  },
+  "Hama, the Bloodbender": {
+   "verdict": "out",
+   "reason": "Steals one noncreature card but needs large payments and is no Assassin."
+  },
+  "Hangarback Walker": {
+   "verdict": "out",
+   "reason": "A slow mana sink whose Thopters fly but do not give freerunning."
+  },
+  "Hardened Scales": {
+   "verdict": "out",
+   "reason": "Counters support in green with almost no counter sources."
+  },
+  "Hardlight Containment": {
+   "verdict": "close",
+   "reason": "Exiles a creature for one white mana when I have an artifact, and it stays with a mana rock. About a dozen artifacts makes it often uncastable on turn three, while Swords and Path never fail."
+  },
+  "Harrow": {
+   "verdict": "out",
+   "reason": "Green land ramp; signets are the workable ramp here."
+  },
+  "Haru, Hidden Talent": {
+   "verdict": "out",
+   "reason": "An Ally and earthbend trigger."
+  },
+  "Haunted Cloak": {
+   "verdict": "close",
+   "reason": "Haste, vigilance and trample at equip one let a recast Ezio attack at once and still block. It gives neither evasion against small blockers nor protection, for three mana, so Swiftfoot Boots is first."
+  },
+  "Havi, the All-Father": {
+   "verdict": "out",
+   "reason": "Six mana in red-green-white, with legendary recursion that is attractive but uncastable on time."
+  },
+  "Haystack": {
+   "verdict": "close",
+   "reason": "Phases Ezio or another key body out of any removal or wipe, exile included, turn after turn. It needs two mana open on every opponents' turn and removes the creature from my attack if used at the wrong moment; it is the next protection card to test."
+  },
+  "Haytham Kenway": {
+   "verdict": "out",
+   "reason": "Exiles up to three blockers on arrival, which would open the table, but the creatures return when he leaves, he costs four with white and blue at full price, and he is a Knight who gives no freerunning."
+  },
+  "Haywire Mite": {
+   "verdict": "out",
+   "reason": "Exiles artifacts or enchantments but needs green and does not attack."
+  },
+  "Headsplitter": {
+   "verdict": "close",
+   "reason": "A two-mana Equipment that brings an Assassin token with menace, a historic spell for Basim and a Godo target. The 2/1 with menace seldom connects past turn three, which is what the slot needs to do."
+  },
+  "Healer's Hawk": {
+   "verdict": "out",
+   "reason": "A one-mana flyer, but a Bird without the Assassin type, so it cannot turn on freerunning as Hookblade Veteran does."
+  },
+  "Heaped Harvest": {
+   "verdict": "out",
+   "reason": "Three-mana green ramp in two stages, too slow."
+  },
+  "Heartbeat of Spring": {
+   "verdict": "out",
+   "reason": "Gives mana to all three opponents too."
+  },
+  "Heartless Act": {
+   "verdict": "close",
+   "reason": "Two-mana instant kill that almost always works. The deck already has enough of these to clear a path, and the last spot answers were given to cards that also reach enchantments, artifacts or the stack."
+  },
+  "Hei Bai, Spirit of Balance": {
+   "verdict": "out",
+   "reason": "A sacrifice-based grower without evasion."
+  },
+  "Helm of the Host": {
+   "verdict": "in",
+   "reason": "Completes Godo's endless combats, and alone it makes a hasty extra Unstoppable Slasher, Ezio, Blade or Queen Marchesa every turn. Against it: nine mana to cast and equip, so drawn without Godo it is the slowest card in the list."
+  },
+  "Hemlock Vial": {
+   "verdict": "close",
+   "reason": "A cheap artifact that replaces itself and triggers Basim. The deathtouch clause needs equipped creatures and the deck has only a few Equipment, so it is just a two-mana cantrip."
+  },
+  "Hero's Downfall": {
+   "verdict": "close",
+   "reason": "Clean and also hits planeswalkers, but costs three with BB. With the same mana the deck can cast a two-mana answer earlier and keep up with its threats."
+  },
+  "Hidden Blade": {
+   "verdict": "close",
+   "reason": "Flash first strike and deathtouch let an Assassin survive a block or kill any blocker, and Godo can fetch it. It does not help the attacker connect, and Hookblade does by flying."
+  },
+  "Hidden Footblade": {
+   "verdict": "close",
+   "reason": "One red mana at instant speed gives Ezio haste after a recast. The boost is small and haste alone does not get him past blockers; Swiftfoot Boots protects him as well."
+  },
+  "Hinterland Harbor": {
+   "verdict": "out",
+   "reason": "Green-blue check land without black."
+  },
+  "Hippo-Cows": {
+   "verdict": "out",
+   "reason": "A plain green trampler."
+  },
+  "Hired Blade": {
+   "verdict": "close",
+   "reason": "A flash 3/2 Assassin that appears at the end of an opponent's turn and attacks without having given a sorcery-speed target. Without evasion it stops being useful as soon as blockers appear."
+  },
+  "Hog-Monkey": {
+   "verdict": "out",
+   "reason": "Menace for creatures with counters, which are rare here."
+  },
+  "Hog-Monkey Rampage": {
+   "verdict": "out",
+   "reason": "A fight with two- and three-power bodies would lose the Assassin."
+  },
+  "Honest Work": {
+   "verdict": "close",
+   "reason": "For one blue mana it blanks a commander without letting the owner recast it, a role that black removal does not cover. It leaves a 1/1 blocker and gives the opponent mana; it is a good meta answer rather than part of the core."
+  },
+  "Hookblade": {
+   "verdict": "in",
+   "reason": "Comes down attached, so for two mana Ezio attacks in the air that very turn and every following one with +1/+0; it is also historic for Basim and a Godo target. Against it: sorcery speed and two mana to move it if the carrier dies."
+  },
+  "Hookblade Veteran": {
+   "verdict": "in",
+   "reason": "A one-mana Assassin that flies on my turn, connects from turn two and therefore gives BB freerunning on turn three even if Ezio is blocked. Against it: one power and useless on defence."
+  },
+  "Horizon Stone": {
+   "verdict": "out",
+   "reason": "Keeps unspent mana, a problem this deck does not have."
+  },
+  "Horrid Vigor": {
+   "verdict": "out",
+   "reason": "A green protection trick that does not stop exile."
+  },
+  "Hour of Revelation": {
+   "verdict": "out",
+   "reason": "Destroys everything I have, including mana rocks."
+  },
+  "House Guildmage": {
+   "verdict": "close",
+   "reason": "Repeated surveil or a frozen blocker in the main colours. It taps for either effect, so it never attacks, and nothing in the list pays for constant surveil."
+  },
+  "How to Start a Riot": {
+   "verdict": "out",
+   "reason": "One turn of menace, and it does not beat several blockers."
+  },
+  "Hullcarver": {
+   "verdict": "close",
+   "reason": "A one-mana Assassin with deathtouch that blocks well and triggers Basim as an artifact. It does not connect against chump blockers, and the one-drops needed here are the flyers that turn on freerunning."
+  },
+  "Hunted Witness": {
+   "verdict": "out",
+   "reason": "A sacrifice body without use here."
+  },
+  "Hunter's Bow": {
+   "verdict": "out",
+   "reason": "A bite and Reach in green."
+  },
+  "Huskburster Swarm": {
+   "verdict": "close",
+   "reason": "With several Assassins dead it costs little for a 6/6 menace deathtouch. That is a recovery card for a deck that is losing its board and it competes with cards that prevent the loss."
+  },
+  "Ice Tunnel": {
+   "verdict": "out",
+   "reason": "A tapped blue-black dual; its types would help check lands, but Sunken Hollow does the same and can enter untapped."
+  },
+  "Ichor Wellspring": {
+   "verdict": "out",
+   "reason": "A card for two mana with a second one only when sacrificed, which I cannot do."
+  },
+  "Iguana Parrot": {
+   "verdict": "out",
+   "reason": "A prowess flyer, no Assassin."
+  },
+  "Imp's Mischief": {
+   "verdict": "in",
+   "reason": "Two mana turn removal or a counterspell onto an opponent's creature or spell, so it protects Ezio and kills at once, in the main colour. Against it: does not work on wipes and the life loss grows with the spell's cost."
+  },
+  "Imprisoned in the Moon": {
+   "verdict": "close",
+   "reason": "Neutralizes a commander permanently since it stays in play as a land. Three mana at sorcery speed is the price, and Assassin's Trophy or Swords handles the blocker faster."
+  },
+  "Infernal Grasp": {
+   "verdict": "in",
+   "reason": "Two mana, instant, destroys any creature without a condition, the best black answer owned. Against it: two life each time, which matters with Black Market Connections."
+  },
+  "Inga Rune-Eyes": {
+   "verdict": "out",
+   "reason": "A four-mana scry body with an unreliable draw."
+  },
+  "Inscription of Abundance": {
+   "verdict": "out",
+   "reason": "A green modal spell for bigger creatures."
+  },
+  "Insidious Fungus": {
+   "verdict": "out",
+   "reason": "Green artifact and enchantment answer that never attacks."
+  },
+  "Insight Engine": {
+   "verdict": "out",
+   "reason": "Repeated draw that costs two each turn after three to cast, too slow against combat draw."
+  },
+  "Inspiring Overseer": {
+   "verdict": "close",
+   "reason": "A 2/1 flyer that draws a card for three. It is not an Assassin, so the evasive damage gives neither freerunning nor draw from Ezio, Blade; Merciless Harlequin gives the same card with the right type."
+  },
+  "Inspirit, Flagship Vessel": {
+   "verdict": "out",
+   "reason": "Asks for eight charge counters by tapping attackers."
+  },
+  "Intrepid Tenderfoot": {
+   "verdict": "out",
+   "reason": "A green mana sink for counters."
+  },
+  "Intruder Alarm": {
+   "verdict": "out",
+   "reason": "Would leave my own attackers tapped after they swing and has no untap combo here that is worth it."
+  },
+  "Intrusive Packbeast": {
+   "verdict": "out",
+   "reason": "Five mana to tap two blockers for one turn."
+  },
+  "Inundate": {
+   "verdict": "out",
+   "reason": "Six mana with UUU, and it bounces nearly all of my own black Assassins."
+  },
+  "Invasion Reinforcements": {
+   "verdict": "out",
+   "reason": "Two 1/1 bodies for the Ally deck."
+  },
+  "Invasion Submersible": {
+   "verdict": "close",
+   "reason": "Bounces any nonland permanent for three and leaves an artifact that can become a body. A non-Assassin with a temporary effect does not win the place of a real answer."
+  },
+  "Invasion Tactics": {
+   "verdict": "out",
+   "reason": "Pays off Allies connecting, not Assassins."
+  },
+  "Iroh, Firebending Instructor": {
+   "verdict": "out",
+   "reason": "A small team bonus when he attacks without evasion."
+  },
+  "Iroh, Grand Lotus": {
+   "verdict": "out",
+   "reason": "A spell flashback engine at six mana in green-blue-red."
+  },
+  "Iroh, Tea Master": {
+   "verdict": "out",
+   "reason": "A donate engine that has nothing to do with attacking."
+  },
+  "Irrigated Farmland": {
+   "verdict": "out",
+   "reason": "A tapped white-blue land, too slow and without black."
+  },
+  "Isolated Chapel": {
+   "verdict": "in",
+   "reason": "White-black, untapped with a Plains or Swamp, giving Swords, Path, Winter Soldier and Layla their colour. Against it: tapped if the first land was a painland."
+  },
+  "It of the Horrid Swarm": {
+   "verdict": "out",
+   "reason": "An emerge Eldrazi without place in any function."
+  },
+  "It'll Quench Ya!": {
+   "verdict": "close",
+   "reason": "A soft counter for two that saves Ezio early on. Opponents can pay two in the middle of the game, when wipes arrive."
+  },
+  "Izzet Signet": {
+   "verdict": "out",
+   "reason": "Blue-red mana when BB is what the deck lacks; four signets with black come before it."
+  },
+  "Jacob Frye": {
+   "verdict": "in",
+   "reason": "Brings Evie, and each combat with a hit lets me recast an Assassin or freerunning card from the graveyard, such as Eagle Vision, Nekrataal or Overpowering Attack, for its freerunning cost. Against it: he does nothing with an empty graveyard and has no evasion."
+  },
+  "Jasmine Dragon Tea Shop": {
+   "verdict": "out",
+   "reason": "Its coloured mana only works for Allies."
+  },
+  "Jeong Jeong's Deserters": {
+   "verdict": "out",
+   "reason": "One counter on a small body."
+  },
+  "Jet's Brainwashing": {
+   "verdict": "out",
+   "reason": "Removes a blocker for a turn and gives a Clue, but it is sorcery speed and minor; permanent removal costs only one more."
+  },
+  "Jet, Freedom Fighter": {
+   "verdict": "out",
+   "reason": "Five hybrid mana to shoot a creature; not an Assassin."
+  },
+  "Jhoira, Weatherlight Captain": {
+   "verdict": "close",
+   "reason": "Draws for each historic spell, about half the deck, with no limit per turn. She costs blue-red at four mana, does not attack well and Basim supplies a version of this on an unblockable two-mana Assassin."
+  },
+  "Joo Dee, One of Many": {
+   "verdict": "out",
+   "reason": "Tapping for copies and surveil needs sacrifices each time, no evasion."
+  },
+  "Joyful Stormsculptor": {
+   "verdict": "out",
+   "reason": "Pays off convoke spells, of which the deck has none, and its tokens are not Assassins."
+  },
+  "June, Bounty Hunter": {
+   "verdict": "close",
+   "reason": "Unblockable when I draw two cards in a turn, which is common once Coastal Piracy works, and a sacrifice outlet against theft. She is a Mercenary, so she neither starts freerunning nor draws from the tribal engines."
+  },
+  "Jungle Shrine": {
+   "verdict": "out",
+   "reason": "A tapped three-colour land without black or blue."
+  },
+  "Justice Strike": {
+   "verdict": "close",
+   "reason": "Cheap instant, but it depends on the target's power against toughness and on two support colours. It fails on defensive walls, the very bodies that stop my attackers."
+  },
+  "Kappa Cannoneer": {
+   "verdict": "close",
+   "reason": "Practically unanswerable and unblockable each turn an artifact enters. Not an Assassin, and with a dozen artifacts it costs five or six mana; good in itself but it does not work with freerunning."
+  },
+  "Karn's Bastion": {
+   "verdict": "out",
+   "reason": "A colourless proliferate land with no counters to use."
+  },
+  "Karn's Sylex": {
+   "verdict": "out",
+   "reason": "A symmetrical wipe in which my two- and three-mana curve dies first, and its ban on paying life for spells brings me nothing."
+  },
+  "Karsus Depthguard": {
+   "verdict": "out",
+   "reason": "A Defender that cannot attack normally."
+  },
+  "Katara, Bending Prodigy": {
+   "verdict": "out",
+   "reason": "A slow waterbend draw engine outside the tribe."
+  },
+  "Katara, Heroic Healer": {
+   "verdict": "out",
+   "reason": "Counters for a wide board at five mana."
+  },
+  "Kavaron Harrier": {
+   "verdict": "out",
+   "reason": "Pays two each attack for a temporary token."
+  },
+  "Kaya, Ghost Assassin": {
+   "verdict": "close",
+   "reason": "A repeated drain, a card, or a flicker that hides a creature, and drain helps reach 10 life. She is a planeswalker called Assassin and not an Assassin creature, and at four mana she must be protected by creatures I want attacking."
+  },
+  "Keen-Eyed Raven": {
+   "verdict": "out",
+   "reason": "A small flyer with one counter."
+  },
+  "Kilo, Apogee Mind": {
+   "verdict": "out",
+   "reason": "A proliferate commander for a counters deck."
+  },
+  "Kindly Customer": {
+   "verdict": "out",
+   "reason": "A 1/1 that draws a card but does not fight or give freerunning."
+  },
+  "Kitesail": {
+   "verdict": "close",
+   "reason": "Permanent flying and +1/+0 for two mana, a Godo target. It needs another two to equip before the first attack, which is the turn that Hookblade saves."
+  },
+  "Knowledge Seeker": {
+   "verdict": "out",
+   "reason": "A Fox that grows with second draws; no evasion."
+  },
+  "Koala-Sheep": {
+   "verdict": "out",
+   "reason": "Three life on a ground 3/2 helps no function of this attack plan."
+  },
+  "Koh, the Face Stealer": {
+   "verdict": "out",
+   "reason": "A six-mana exile effect on a big body, interesting but far from this curve and no Assassin."
+  },
+  "Kolaghan's Command": {
+   "verdict": "in",
+   "reason": "At instant speed it returns a dead Assassin and destroys a rock or shoots a small blocker, a real two-for-one against decks that trade with me. Against it: three mana and only two damage, so it does not remove large blockers."
+  },
+  "Koma's Faithful": {
+   "verdict": "out",
+   "reason": "A lifelink ground body."
+  },
+  "Komodo Rhino": {
+   "verdict": "out",
+   "reason": "A fragile trampler outside the tribe."
+  },
+  "Kyoshi Battle Fan": {
+   "verdict": "out",
+   "reason": "The Ally token does not connect as an Assassin; Headsplitter is the same card for this tribe and even that is left out."
+  },
+  "Kyoshi Island Plaza": {
+   "verdict": "out",
+   "reason": "Green ramp at four mana."
+  },
+  "Kyoshi Village": {
+   "verdict": "out",
+   "reason": "Tapped green-white land."
+  },
+  "Kyoshi Warrior Guard": {
+   "verdict": "out",
+   "reason": "A 2/3 without rules text."
+  },
+  "Kyoshi Warriors": {
+   "verdict": "out",
+   "reason": "Two ground bodies for four mana."
+  },
+  "Labyrinth Adversary": {
+   "verdict": "close",
+   "reason": "Can stop a blocker each time I attack for two mana. A 4/3 non-Assassin at four mana with an extra fee per turn is too slow compared with Hookblade or Secret Tunnel."
+  },
+  "Lava Coil": {
+   "verdict": "close",
+   "reason": "Two-mana sorcery that exiles most creatures. Four damage misses the biggest blockers and red is not always there on turn two."
+  },
+  "Layla Hassan": {
+   "verdict": "in",
+   "reason": "Returns a historic card on arrival and again each combat, so dead legends, Sagas and artifacts come back turn after turn; the main recovery plan after a wipe. Against it: the first body has no evasion, and she gives nothing if no legend has died yet."
+  },
+  "Leaves from the Vine": {
+   "verdict": "out",
+   "reason": "A slow green Saga of small bonuses."
+  },
+  "Legion Guildmage": {
+   "verdict": "out",
+   "reason": "Seven or more mana for three damage to each opponent; expensive."
+  },
+  "Leonardo da Vinci": {
+   "verdict": "out",
+   "reason": "A looter that builds Thopters from artifacts, few here."
+  },
+  "Lightning Axe": {
+   "verdict": "close",
+   "reason": "One red mana kills almost any early creature and discards an Assassin for Restart Sequence. The extra card is a high price for a deck that empties its hand."
+  },
+  "Lightning Strike": {
+   "verdict": "out",
+   "reason": "Three damage for two mana, neither certain removal nor a relevant finisher."
+  },
+  "Lilah, Undefeated Slickshot": {
+   "verdict": "out",
+   "reason": "Needs multicoloured instants and sorceries."
+  },
+  "Lion Vulture": {
+   "verdict": "close",
+   "reason": "Draws and grows at my end step whenever an opponent lost life in my turn, nearly every turn here. A flyer that is not an Assassin and at four mana it draws one card, while Coastal Piracy draws one per attacker."
+  },
+  "Liquimetal Coating": {
+   "verdict": "out",
+   "reason": "No artifact hate or synergy to combine it with."
+  },
+  "Lithoform Engine": {
+   "verdict": "close",
+   "reason": "Copies Assassin hits or Ezio's elimination trigger, though the copy hits the same player. Four mana plus two per use is too slow for a low curve."
+  },
+  "Lo and Li, Twin Tutors": {
+   "verdict": "out",
+   "reason": "Finds Lessons or Nobles; I run one Lesson."
+  },
+  "Lonely Sandbar": {
+   "verdict": "out",
+   "reason": "A tapped blue land; cycling does not make up for the missing black."
+  },
+  "Long Feng, Grand Secretariat": {
+   "verdict": "out",
+   "reason": "A death-triggered counters engine."
+  },
+  "Long-Range Sensor": {
+   "verdict": "close",
+   "reason": "Attacking several players loads it fast and discovering four gives a free Assassin or removal spell. Three mana and a turn of delay without affecting the board, plus red, keep it behind the direct engines."
+  },
+  "Lost Days": {
+   "verdict": "out",
+   "reason": "Five mana to move a creature into the library."
+  },
+  "Lost in the Spirit World": {
+   "verdict": "out",
+   "reason": "A sorcery bounce and an evasive Spirit token that is no Assassin."
+  },
+  "Lotus Cobra": {
+   "verdict": "out",
+   "reason": "Landfall mana in green on Ezio's turn two."
+  },
+  "Loyal Fire Sage": {
+   "verdict": "out",
+   "reason": "A ground body for Allies."
+  },
+  "Loyal Inventor": {
+   "verdict": "close",
+   "reason": "With an Assassin in play it finds Sol Ring, Helm of the Host, Boots or Chromatic Lantern and leaves a body. There are few artifacts that win a game by themselves, and the body is not an Assassin; it moves up if the Godo route grows."
+  },
+  "Lux Artillery": {
+   "verdict": "out",
+   "reason": "Counts counters over artifacts and creatures."
+  },
+  "Lux Cannon": {
+   "verdict": "out",
+   "reason": "A removal machine that takes four turns to fire."
+  },
+  "Lydia Frye": {
+   "verdict": "in",
+   "reason": "A 3/2 Assassin that big blockers cannot stop, and her end-step surveil counts all the Assassins that attacked, filling the graveyard and improving draws. Against it: chump blockers of small power do stop her."
+  },
+  "Magister Sphinx": {
+   "verdict": "close",
+   "reason": "Sets any player to 10 life, just at Ezio's threshold, so the next hit eliminates them and Ramses wins the game. Seven mana on three colours is the only honest way to cast it, and with only Entomb and Restart Sequence to cheat it in it would often be stuck in hand. A real contender."
+  },
+  "Mai, Jaded Edge": {
+   "verdict": "out",
+   "reason": "A double-striker outside the tribe with no evasion."
+  },
+  "Make a Stand": {
+   "verdict": "close",
+   "reason": "Protects the whole team from a destroy wipe and adds damage. Three mana on hold and white; Layla, Restart Sequence and the Saga rebuild afterwards without keeping mana open."
+  },
+  "Malcolm, the Eyes": {
+   "verdict": "out",
+   "reason": "A fast flying Pirate, but the damage does not give freerunning."
+  },
+  "Mana Leak": {
+   "verdict": "close",
+   "reason": "Two mana stop a wipe or a combo in the early turns. Holding UU-like mana conflicts with tapping out for Assassins and in the late game it is paid; Swan Song needs only one."
+  },
+  "Mask of Griselbrand": {
+   "verdict": "close",
+   "reason": "Flying and lifelink for Ezio and cards when he dies, a Godo target. Three plus three mana before the first attack is too slow next to Hookblade at two in total."
+  },
+  "Masked Vandal": {
+   "verdict": "close",
+   "reason": "A changeling, so it is an Assassin castable for BB, and it can exile an artifact or enchantment. It needs a creature in my graveyard, green otherwise, and its 1/3 body does not connect."
+  },
+  "Master Pakku": {
+   "verdict": "out",
+   "reason": "Mills by the number of Lessons in my graveyard, and the deck has a single Lesson."
+  },
+  "Master Piandao": {
+   "verdict": "out",
+   "reason": "Five mana and searches for Allies, Equipment and Lessons."
+  },
+  "Master's Rebuke": {
+   "verdict": "out",
+   "reason": "Damage by my creature's power, too small, and in green."
+  },
+  "Match the Odds": {
+   "verdict": "out",
+   "reason": "A single big Ally token without evasion."
+  },
+  "Mechan Assembler": {
+   "verdict": "out",
+   "reason": "An artifact deck engine at five mana."
+  },
+  "Mechanical Glider": {
+   "verdict": "close",
+   "reason": "One mana for flying on Ezio at once is very efficient and it is historic for Basim. Moving it costs two and it adds no power, so I chose Hookblade as the single piece of this type; a second copy of the effect is the first thing to test."
+  },
+  "Mephitic Vapors": {
+   "verdict": "out",
+   "reason": "-1/-1 to everything would kill my own one-toughness Assassins."
+  },
+  "Merchant of Many Hats": {
+   "verdict": "out",
+   "reason": "Recursive body for sacrifice decks."
+  },
+  "Merciless Harlequin": {
+   "verdict": "in",
+   "reason": "An Assassin that replaces itself for BB or two mana after a hit, so the chain of freerunning spells goes on. Against it: the 2/1 body is nearly irrelevant in combat without Cover of Darkness."
+  },
+  "Messenger Hawk": {
+   "verdict": "out",
+   "reason": "A flyer and a Clue, but its hits do not count as an Assassin's."
+  },
+  "Meteor Sword": {
+   "verdict": "out",
+   "reason": "Seven mana, though Godo could fetch it to destroy a permanent."
+  },
+  "Meticulous Excavation": {
+   "verdict": "out",
+   "reason": "A slow repeatable bounce of my own permanents."
+  },
+  "Mind Stone": {
+   "verdict": "close",
+   "reason": "Two-mana ramp that later becomes a card. Its colourless mana does not help BB or WUBRG, and that is the whole purpose of the rocks in this list."
+  },
+  "Mindless Automaton": {
+   "verdict": "out",
+   "reason": "A four-mana body that draws two; no tribe or evasion."
+  },
+  "Mindslaver": {
+   "verdict": "out",
+   "reason": "Ten mana to control one player's turn."
+  },
+  "Mirrodin Avenged": {
+   "verdict": "out",
+   "reason": "Kills only a creature already dealt damage, a condition that attackers trying not to be blocked rarely meet."
+  },
+  "Mishra's Bauble": {
+   "verdict": "close",
+   "reason": "Free, historic for Basim and a replacement for itself. It adds nothing else to the deck and only one card asks for it."
+  },
+  "Misthios's Fury": {
+   "verdict": "out",
+   "reason": "Three damage to a creature in red; insufficient against important blockers."
+  },
+  "Misty Palms Oasis": {
+   "verdict": "out",
+   "reason": "Tapped white-black land; two better ones exist."
+  },
+  "Moldgraf Monstrosity": {
+   "verdict": "out",
+   "reason": "Seven green mana for a body outside the tribe."
+  },
+  "Momo, Friendly Flier": {
+   "verdict": "out",
+   "reason": "Helps flyers that are not Lemurs, few of mine at one mana less."
+  },
+  "Momo, Playful Pet": {
+   "verdict": "out",
+   "reason": "A one-mana flyer that is not an Assassin."
+  },
+  "Momo, Rambunctious Rascal": {
+   "verdict": "out",
+   "reason": "Four damage only to a tapped creature on a small flyer."
+  },
+  "Mongoose Lizard": {
+   "verdict": "out",
+   "reason": "Six mana with menace, or a slow Mountain."
+  },
+  "Moraug, Fury of Akoum": {
+   "verdict": "close",
+   "reason": "A land in the main phase gives a second combat, with more power and all creatures untapped, and a fetch land gives a third. Six mana for RR in a black deck is demanding; Overpowering Attack gives the same extra combat for three after a hit."
+  },
+  "Mortify": {
+   "verdict": "close",
+   "reason": "Instant that kills a creature or an enchantment in two of my colours. At three mana it is slightly slower than Feed the Swarm, which has the same reach at two; the instant speed makes it close."
+  },
+  "Mossfire Valley": {
+   "verdict": "out",
+   "reason": "A filter for red-green."
+  },
+  "Most Valuable Slayer": {
+   "verdict": "out",
+   "reason": "First strike for one attacker, no evasion."
+  },
+  "Moxite Refinery": {
+   "verdict": "out",
+   "reason": "Moves counters I do not have."
+  },
+  "Murder": {
+   "verdict": "close",
+   "reason": "Reliable instant at three mana. One mana more than Infernal Grasp and with BB, it is paid at the cost of a freerunning spell."
+  },
+  "Murderous Cut": {
+   "verdict": "close",
+   "reason": "Often one or two mana in the middle of the game. Delve eats the dead Assassins that Desmond, Layla, Jacob and Restart Sequence want to keep."
+  },
+  "Murky Sewer": {
+   "verdict": "close",
+   "reason": "A blue-black dual that comes tapped at first and untapped once someone is at 13 life, a situation this deck does produce. In the turns when speed matters it is a tapped land."
+  },
+  "Mutinous Massacre": {
+   "verdict": "close",
+   "reason": "Destroys half of the creatures and takes the rest for one attack, a possible finish. Seven mana with BBRR is too much for this base and it can kill my own team."
+  },
+  "Mycosynth Wellspring": {
+   "verdict": "out",
+   "reason": "Two mana for a basic into hand; no real ramp."
+  },
+  "Mystic Monastery": {
+   "verdict": "out",
+   "reason": "Always tapped and without black."
+  },
+  "Mystical Teachings": {
+   "verdict": "close",
+   "reason": "Finds Swords, Trophy, Deflecting Swat or Rooftop Assassin at instant speed, twice in long games. Four mana for an answer that costs one or two is very slow in an aggressive deck."
+  },
+  "Narset's Reversal": {
+   "verdict": "close",
+   "reason": "Copies and returns an opponent's removal or wipe, which can be a huge swing. UU open on the opponents' turn conflicts with a deck based on black; Imp's Mischief protects at the same cost in the main colour."
+  },
+  "Narset, Parter of Veils": {
+   "verdict": "close",
+   "reason": "Stops the table's extra draw and finds two answers or Equipment for three mana. 1UU on turn three collides with BB, half the hits she looks for are creatures she cannot take, and she adds nothing to combat; the Game Changer slot is free, so this is about mana and fit, not the limit."
+  },
+  "Nebelgast Herald": {
+   "verdict": "close",
+   "reason": "A flash flyer that taps a blocker. Its Spirit type means no freerunning from its hits and it repeats the effect only with other Spirits."
+  },
+  "Negate": {
+   "verdict": "close",
+   "reason": "Stops wipes and combos for two mana. Swan Song gives most of it for one, and a second reactive blue spell would sit in hand on turns I tap out."
+  },
+  "Neglected Manor": {
+   "verdict": "close",
+   "reason": "White-black that enters tapped until a player is at 13 life. Isolated Chapel and Concealed Courtyard are available in the important early turns."
+  },
+  "Nekrataal": {
+   "verdict": "in",
+   "reason": "An Assassin that kills a creature on arrival, for BB after a hit, and returns well with Restart Sequence, Undying Malice and Jacob Frye. The best two-for-one of the tribe. Against it: does not touch black or artifact creatures, which are also the ones that pass Cover of Darkness."
+  },
+  "Neonate's Rush": {
+   "verdict": "out",
+   "reason": "One damage and a card for three mana."
+  },
+  "Nightmares and Daydreams": {
+   "verdict": "out",
+   "reason": "A mill Saga for a spells deck."
+  },
+  "Nightscape Familiar": {
+   "verdict": "out",
+   "reason": "Reduces only blue and red generic costs, and freerunning costs have none."
+  },
+  "Nightshade Assassin": {
+   "verdict": "close",
+   "reason": "An Assassin that gives -X/-X from the black cards in hand, usually two or three, for BB after a hit. The hand is often short in this deck and Nekrataal kills anything regardless of the hand."
+  },
+  "Nocturnal Hunger": {
+   "verdict": "close",
+   "reason": "Three-mana instant kill without restrictions. The two-mana versions are used first, since the turn is shared with an Assassin."
+  },
+  "North Pole Patrol": {
+   "verdict": "out",
+   "reason": "A utility Ally that taps instead of attacking."
+  },
+  "Northern Air Temple": {
+   "verdict": "out",
+   "reason": "One drain for one mana; no other Shrines follow."
+  },
+  "Notion Rain": {
+   "verdict": "close",
+   "reason": "Two cards and surveil two in blue-black without needing a hit, which is useful when stuck. Three mana with no body, while Black Market Connections draws every turn at the same price."
+  },
+  "Nutrient Block": {
+   "verdict": "out",
+   "reason": "Costs three in all to replace itself."
+  },
+  "Octopus Form": {
+   "verdict": "close",
+   "reason": "One blue mana protects Ezio with hexproof and untaps him as a surprise blocker. Enter the Avatar State gives hexproof and also flying, so it serves in both attack and defence."
+  },
+  "Omashu City": {
+   "verdict": "out",
+   "reason": "Tapped red-green land."
+  },
+  "Omnath, Locus of Rage": {
+   "verdict": "out",
+   "reason": "A seven-mana landfall commander."
+  },
+  "Opt": {
+   "verdict": "close",
+   "reason": "Cheap selection at instant speed. It adds no cards and every slot given to cantrips lowers the number of Assassins; it would enter only with a lower land count."
+  },
+  "Orchard Strider": {
+   "verdict": "out",
+   "reason": "Six-mana green body with basic landcycling, green all the same."
+  },
+  "Oreplate Pangolin": {
+   "verdict": "out",
+   "reason": "An artifact deck body."
+  },
+  "Organic Extinction": {
+   "verdict": "out",
+   "reason": "Kills my whole team, since almost none of my creatures are artifacts, and there are few artifacts to improvise a ten-mana cost."
+  },
+  "Origin of Metalbending": {
+   "verdict": "out",
+   "reason": "A modal green spell; green sources are kept for Trophy and the kill."
+  },
+  "Origin of the Hidden Ones": {
+   "verdict": "close",
+   "reason": "Four damage, then two Assassin tokens with menace, then each attacking Assassin brings one more, which feeds Ezio, Blade and Coastal Piracy. Four mana and three turns for the full result, visible to the whole table; the immediate four-drops are better on tempo."
+  },
+  "Orvar, the All-Form": {
+   "verdict": "out",
+   "reason": "Is an Assassin by changeling but needs spells that target my own permanents; I run only two or three."
+  },
+  "Orzhov Signet": {
+   "verdict": "in",
+   "reason": "White and black, the pair for Swords, Path, Layla, Drannith Magistrate and Winter Soldier, with the BB of freerunning. Against it: the same turn-two conflict with Ezio as all rocks."
+  },
+  "Ostrich-Horse": {
+   "verdict": "out",
+   "reason": "A green ground body for a graveyard deck."
+  },
+  "Otter-Penguin": {
+   "verdict": "out",
+   "reason": "Unblockable on my second draw, but it is not an Assassin and is only a 2/1."
+  },
+  "Ovalchase Dragster": {
+   "verdict": "out",
+   "reason": "A hasty 6/1 trampler that needs crew and does not enable freerunning."
+  },
+  "Overpowering Attack": {
+   "verdict": "in",
+   "reason": "For three mana after a hit all my Assassins untap and attack again, repeating every combat-damage trigger: draws, cloaks, Slasher's half and Ezio's elimination. The strongest closer of the tribal kind. Against it: dead on an empty board and costs five with RR if nobody connected."
+  },
+  "Overwhelming Remorse": {
+   "verdict": "out",
+   "reason": "Expensive unless the graveyard is full of creatures; cheaper answers exist."
+  },
+  "Ozai's Cruelty": {
+   "verdict": "out",
+   "reason": "Two damage and two discards for one player at sorcery speed."
+  },
+  "Ozai, the Phoenix King": {
+   "verdict": "close",
+   "reason": "A 7/7 with trample and haste is strong and keeps unspent mana. BBRR in five mana and no Assassin type: it does not enable or use freerunning."
+  },
+  "Palazzo Archers": {
+   "verdict": "out",
+   "reason": "A defensive green Reach body."
+  },
+  "Parhelion Patrol": {
+   "verdict": "out",
+   "reason": "A four-mana flyer with mentor, not an Assassin."
+  },
+  "Path of Ancestry": {
+   "verdict": "in",
+   "reason": "All five colours, and nearly every creature here shares Human or Assassin with Ezio, so its mana scries often. Against it: always enters tapped, which can delay Ezio by a turn."
+  },
+  "Path to Exile": {
+   "verdict": "in",
+   "reason": "One mana, instant exile that clears the best blocker before damage and leaves BB open the same turn. Against it: gives a land to the opponent and needs white."
+  },
+  "Path to Redemption": {
+   "verdict": "out",
+   "reason": "A pacifism aura that leaves abilities working; the exile costs five more."
+  },
+  "Patrolling Peacemaker": {
+   "verdict": "out",
+   "reason": "A proliferate body in a deck without counters."
+  },
+  "Pentad Prism": {
+   "verdict": "close",
+   "reason": "For two mana of different colours it stores two mana of any colour for the turn of WUBRG. It is spent once, while the signets work each turn for BB and the kill."
+  },
+  "Petty Larceny": {
+   "verdict": "close",
+   "reason": "After a hit, two mana give two cards from an opponent, castable with any mana, and a Treasure for the kill. Excellent rate; the cards may be unplayable lands or situational spells, and Eagle Vision already uses the after-combat window with three cards of my own."
+  },
+  "Phantom Blade": {
+   "verdict": "close",
+   "reason": "Kills a creature and then gives menace as a lasting Equipment, and Godo can bring it into play. Five mana is the problem, and menace repeats what Ezio has."
+  },
+  "Phyrexian Metamorph": {
+   "verdict": "close",
+   "reason": "Copies the best creature or rock at the table for three mana and two life. My own best targets are legends, which the copy cannot keep beside the original, so it depends on what opponents have."
+  },
+  "Pillar Launch": {
+   "verdict": "out",
+   "reason": "A green defensive trick."
+  },
+  "Pirate Peddlers": {
+   "verdict": "out",
+   "reason": "A sacrifice payoff with deathtouch."
+  },
+  "Planar Cleansing": {
+   "verdict": "out",
+   "reason": "Destroys all my board and rocks."
+  },
+  "Planar Outburst": {
+   "verdict": "out",
+   "reason": "A five-mana wipe against my own thirty creatures."
+  },
+  "Planetarium of Wan Shi Tong": {
+   "verdict": "out",
+   "reason": "Six mana to begin, though surveil and scry exist in the deck."
+  },
+  "Platypus-Bear": {
+   "verdict": "out",
+   "reason": "A Defender that needs Lessons."
+  },
+  "Poison-Blade Mentor": {
+   "verdict": "close",
+   "reason": "A two-mana deathtouch Assassin that opponents dislike blocking and that shares deathtouch with another attacker. It trades well but does not connect against chump blockers, and the evasive two-drops do what the deck needs on turn three."
+  },
+  "Ponder": {
+   "verdict": "close",
+   "reason": "The best one-mana selection owned and it supports land-light keeps. It does not increase the number of cards or bodies, and turn one already wants Hookblade Veteran, Assassin Initiate or a tapped land."
+  },
+  "Prairie Stream": {
+   "verdict": "out",
+   "reason": "White-blue with types but without black."
+  },
+  "Pretending Poxbearers": {
+   "verdict": "out",
+   "reason": "A sacrifice body for Allies."
+  },
+  "Pristine Talisman": {
+   "verdict": "out",
+   "reason": "Three mana for a single colourless."
+  },
+  "Professor Zei, Anthropologist": {
+   "verdict": "out",
+   "reason": "A looter for instants and sorceries."
+  },
+  "Propaganda": {
+   "verdict": "close",
+   "reason": "Covers my open defence after an attack, for three mana in the second colour. It delays the attack a turn and does not advance the kill; Ghostly Prison has the same case and one of them would be the test."
+  },
+  "Psychic Drain": {
+   "verdict": "out",
+   "reason": "Mill and life have no role here."
+  },
+  "Pull from Tomorrow": {
+   "verdict": "out",
+   "reason": "A late X draw spell, while the deck spends its mana every turn."
+  },
+  "Purple Pentapus": {
+   "verdict": "out",
+   "reason": "A recursive blocker without the tribe."
+  },
+  "Queen Marchesa": {
+   "verdict": "in",
+   "reason": "A hasty deathtouch Assassin that makes me the monarch; the evasive team takes the crown back easily, and if I lose it she makes Assassin tokens with haste that enable freerunning. Against it: three colours besides generic and the crown is hard to defend when everything is tapped."
+  },
+  "Quick-Draw Katana": {
+   "verdict": "out",
+   "reason": "Power and first strike but no evasion."
+  },
+  "Rabaroo Troop": {
+   "verdict": "out",
+   "reason": "Plainscycling or a five-mana landfall body."
+  },
+  "Radiant Summit": {
+   "verdict": "out",
+   "reason": "Red-white with types; without black it does not fix the main cost."
+  },
+  "Ragost, Deft Gastronaut": {
+   "verdict": "out",
+   "reason": "A Food engine for artifact decks."
+  },
+  "Rags // Riches": {
+   "verdict": "out",
+   "reason": "A -2/-2 wipe that kills more of my creatures than theirs."
+  },
+  "Rakdos Signet": {
+   "verdict": "in",
+   "reason": "Black and red for BB and for Overpowering Attack, Godo, Deflecting Swat and Ezio's red symbol. Against it: worth little when drawn after turn six."
+  },
+  "Rakdos, the Muscle": {
+   "verdict": "close",
+   "reason": "A 6/5 flying trampler that outclasses blockers, with a sacrifice engine. Five mana without the Assassin type means full price, and sacrificing my own team is against the plan."
+  },
+  "Rally the Peasants": {
+   "verdict": "close",
+   "reason": "+2/+0 twice for the entire team can finish several weakened players. White and red in the two halves, no evasion, and Arno Dorian gives it every turn on a body."
+  },
+  "Rampaging Baloths": {
+   "verdict": "out",
+   "reason": "A six-mana green landfall creature."
+  },
+  "Rampant Growth": {
+   "verdict": "out",
+   "reason": "Green ramp on turn two; the deck cannot count on green then."
+  },
+  "Ramses, Assassin Lord": {
+   "verdict": "in",
+   "reason": "The heart of the win: once any attacked player dies on that turn, I win against the entire table, so Ezio's elimination of one opponent is enough. He also gives +1/+1 to the team. Against it: he is known and will be answered, and he must survive until that single kill."
+  },
+  "Ran and Shaw": {
+   "verdict": "out",
+   "reason": "A Dragon and Lesson payoff at five mana."
+  },
+  "Ratonhnhaké꞉ton": {
+   "verdict": "in",
+   "reason": "Hexproof and unblockable until he deals damage, so his first hit is practically certain, turns on freerunning and leaves an Assassin token with an Equipment back from the graveyard. Against it: WUB on turn three is demanding, and later he is a plain 3/3."
+  },
+  "Raucous Audience": {
+   "verdict": "out",
+   "reason": "A green mana creature without power-four support."
+  },
+  "Raucous Carnival": {
+   "verdict": "out",
+   "reason": "A red-white slow land."
+  },
+  "Raucous Entertainer": {
+   "verdict": "out",
+   "reason": "Counters on creatures entering, in green."
+  },
+  "Raven Clan War-Axe": {
+   "verdict": "out",
+   "reason": "Power and trample without evasion; its searched card is not owned here."
+  },
+  "Raven Eagle": {
+   "verdict": "in",
+   "reason": "A flying Assassin that exiles a graveyard card each attack, giving a Clue for creatures and the graveyard hate the deck needs, plus small drains. Against it: two power for three mana is a modest clock."
+  },
+  "Ravenloft Adventurer": {
+   "verdict": "in",
+   "reason": "For BB after a hit it takes the initiative, which gives a land, then a dungeon room every turn, and evasive Assassins win it back if it is lost. It also exiles opposing creatures that would die. Against it: opponents can steal the initiative if I am tapped out."
+  },
+  "Razor Rings": {
+   "verdict": "out",
+   "reason": "Attacker or blocker only, four damage; cheap certain removal exists."
+  },
+  "Razortide Bridge": {
+   "verdict": "out",
+   "reason": "A tapped white-blue artifact land."
+  },
+  "Rebellious Captives": {
+   "verdict": "out",
+   "reason": "Eight mana of total work for counters."
+  },
+  "Reckless Fireweaver": {
+   "verdict": "out",
+   "reason": "Pings on artifacts, of which there are few; Arbaaz Mir is the better version for legends."
+  },
+  "Reckless Handling": {
+   "verdict": "close",
+   "reason": "A two-mana tutor for Helm of the Host, Sol Ring or Lantern. The random discard can take the card found and red on turn two is not certain; the artifacts here do not decide enough games."
+  },
+  "Reconstruct History": {
+   "verdict": "out",
+   "reason": "Four mana for artifacts, spells and enchantments, while most losses are creatures."
+  },
+  "Redirect": {
+   "verdict": "close",
+   "reason": "Changes any targets for UU, protecting Ezio. Double blue held up is unrealistic; Imp's Mischief and Deflecting Swat do it on cheaper terms."
+  },
+  "Redirect Lightning": {
+   "verdict": "close",
+   "reason": "One red and two mana, or five life, redirects removal, including abilities. Three effects of this kind exist and the other two do not require so much life from a deck that takes damage; first in line as a third one."
+  },
+  "Relic of Legends": {
+   "verdict": "in",
+   "reason": "Any colour itself and one more from each untapped legend, even one cast this turn, so with Ramses or Layla freshly landed it pays two of Ezio's five colours. Against it: attacking legends are tapped, so the bonus is smaller in combat than it looks."
+  },
+  "Resourceful Defense": {
+   "verdict": "out",
+   "reason": "Preserves counters, a theme absent here."
+  },
+  "Restart Sequence": {
+   "verdict": "in",
+   "reason": "Two mana after a hit return any creature to play: Unstoppable Slasher, Ezio, Blade, Nekrataal or a fallen Ramses, and Jacob Frye can repeat it. Against it: dead before something has died and four mana without a hit."
+  },
+  "Return the Favor": {
+   "verdict": "close",
+   "reason": "RR plus one redirects a spell or copies an ability. Double red is hard in this mana base, more so on opponents' turns."
+  },
+  "Return to Nature": {
+   "verdict": "out",
+   "reason": "Green artifact and enchantment answer without the reach of Trophy."
+  },
+  "Righteous Blow": {
+   "verdict": "out",
+   "reason": "Two damage to an attacker or blocker, too little."
+  },
+  "Ripples of Potential": {
+   "verdict": "out",
+   "reason": "Protects only permanents that have counters."
+  },
+  "Rise from the Tides": {
+   "verdict": "out",
+   "reason": "Counts instants and sorceries in a creature deck."
+  },
+  "Rise of the Dread Marn": {
+   "verdict": "close",
+   "reason": "After a wipe it can rebuild a board for one black mana. The Zombies are not Assassins and it requires foretelling ahead; Layla and Restart Sequence return the real pieces."
+  },
+  "Ritual of Soot": {
+   "verdict": "out",
+   "reason": "Destroys creatures of three or less, which is nearly my entire team."
+  },
+  "Rockalanche": {
+   "verdict": "out",
+   "reason": "Counts Forests, of which there is one."
+  },
+  "Rocky Rebuke": {
+   "verdict": "out",
+   "reason": "Green bite damage from small bodies."
+  },
+  "Rogue's Passage": {
+   "verdict": "close",
+   "reason": "Makes Ezio unblockable from a land slot, ideal for the lethal hit. Four mana the same turn as WUBRG is nine in all, and Secret Tunnel does it for two Assassins; a second colourless land strains BB in five colours."
+  },
+  "Roiling Regrowth": {
+   "verdict": "out",
+   "reason": "Instant green ramp of one land for three mana."
+  },
+  "Roku's Mastery": {
+   "verdict": "out",
+   "reason": "An X removal spell with RR."
+  },
+  "Rooftop Assassin": {
+   "verdict": "in",
+   "reason": "A flash flying lifelinker that is an Assassin: it comes at the end of a turn, or for BB after combat to kill a creature that was damaged. Against it: the kill clause is conditional and at four mana the 2/2 body is small."
+  },
+  "Rooftop Bypass": {
+   "verdict": "in",
+   "reason": "Each player hit by a nontoken creature adds an Assassin token with menace, giving more bodies for Ramses, Desmond and the draw engines from turn three on. Against it: tokens do not evade wide boards and it does nothing until something connects."
+  },
+  "Rootbound Crag": {
+   "verdict": "out",
+   "reason": "Red-green check land."
+  },
+  "Roshan, Hidden Magister": {
+   "verdict": "close",
+   "reason": "All my creature spells become Assassins, so Godo or Drannith Magistrate would cost BB after a hit, and cloaked cards draw when they turn up. Nearly all of the creatures here are already Assassins, which leaves a four-mana 4/4 without evasion in most games."
+  },
+  "Rough Rhino Cavalry": {
+   "verdict": "out",
+   "reason": "A five-mana ground body."
+  },
+  "Rowdy Snowballers": {
+   "verdict": "out",
+   "reason": "Stuns a blocker for a while on a 2/2; no Assassin."
+  },
+  "Royal Assassin": {
+   "verdict": "close",
+   "reason": "Kills a tapped creature each turn, discourages attacks against me and covers the weakness of tapped attackers. It needs a turn cycle to begin, dies to everything and does not attack; a strong defensive choice that lost to threats that win by themselves."
+  },
+  "Rugged Prairie": {
+   "verdict": "out",
+   "reason": "A red-white filter land."
+  },
+  "Rumble Arena": {
+   "verdict": "close",
+   "reason": "Any colour for one extra mana with a scry on entering, and always untapped. The filter tax matters on turn three with BB and in the WUBRG turn."
+  },
+  "Run Amok": {
+   "verdict": "out",
+   "reason": "A one-turn pump with trample."
+  },
+  "Rustvale Bridge": {
+   "verdict": "out",
+   "reason": "Tapped red-white artifact land."
+  },
+  "Saber-Tooth Moose-Lion": {
+   "verdict": "out",
+   "reason": "A green body with Forestcycling, no function here."
+  },
+  "Sabotender": {
+   "verdict": "out",
+   "reason": "A landfall pinger without the tribe."
+  },
+  "Sakura-Tribe Elder": {
+   "verdict": "out",
+   "reason": "Good green ramp, but turn two is Ezio's and there are only some eight green lands."
+  },
+  "Sami, Ship's Engineer": {
+   "verdict": "out",
+   "reason": "Makes a Robot each turn I attack with two, though the bodies have no evasion or Assassin type."
+  },
+  "Sandbender Scavengers": {
+   "verdict": "out",
+   "reason": "Needs sacrifices to grow."
+  },
+  "Sandbenders' Storm": {
+   "verdict": "out",
+   "reason": "Four-mana conditional removal in white."
+  },
+  "Say Its Name": {
+   "verdict": "out",
+   "reason": "A green graveyard spell for another deck."
+  },
+  "Scoured Barrens": {
+   "verdict": "out",
+   "reason": "White-black but always tapped; three better duals come first."
+  },
+  "Seat of the Synod": {
+   "verdict": "out",
+   "reason": "A blue-only land; an Island does that with a basic type for the check lands."
+  },
+  "Secluded Steppe": {
+   "verdict": "out",
+   "reason": "A tapped white land."
+  },
+  "Secret Tunnel": {
+   "verdict": "in",
+   "reason": "Makes two Assassins unblockable for four mana without spending a card; Ezio and nearly every partner share Assassin or Human, so it delivers the killing hit against any board. Against it: colourless, which can hurt BB on turn three."
+  },
+  "Seed of Hope": {
+   "verdict": "out",
+   "reason": "A small green selection spell."
+  },
+  "Seismic Sense": {
+   "verdict": "out",
+   "reason": "Green selection by land count."
+  },
+  "Seismic Tutelage": {
+   "verdict": "out",
+   "reason": "A four-mana green aura that doubles counters."
+  },
+  "Selesnya Signet": {
+   "verdict": "out",
+   "reason": "Green-white mana; those are the least required symbols before the kill."
+  },
+  "Senate Guildmage": {
+   "verdict": "out",
+   "reason": "A looter that never attacks."
+  },
+  "Senu, Keen-Eyed Protector": {
+   "verdict": "close",
+   "reason": "Leaves with a tap and returns attacking when a legend is not blocked, a flyer for two mana that is hard to remove. It is a Bird, so its own hits do not enable freerunning or tribal draw."
+  },
+  "Serpent of the Pass": {
+   "verdict": "out",
+   "reason": "A large body that counts noncreature cards."
+  },
+  "Serpent's Pass": {
+   "verdict": "out",
+   "reason": "Tapped blue-black land; others enter untapped."
+  },
+  "Settlement Blacksmith": {
+   "verdict": "out",
+   "reason": "Draws only when I have one of my few Equipment."
+  },
+  "Shadowblood Ridge": {
+   "verdict": "close",
+   "reason": "Makes black-red for one mana, but nothing alone. In the opening turns it cannot cast anything from a hand with one or two lands."
+  },
+  "Shao Jun": {
+   "verdict": "in",
+   "reason": "A 3/3 Assassin with flying and first strike on my turn, one of the safest ways to connect from turn three or four, and rocks can ping each opponent. Against it: blue and red at the same time are difficult in a black mana base."
+  },
+  "Shared Roots": {
+   "verdict": "out",
+   "reason": "Green ramp on the turn reserved for Ezio."
+  },
+  "Shay Cormac": {
+   "verdict": "out",
+   "reason": "A Knight without evasion, with a removal of hexproof that I seldom need."
+  },
+  "Shivan Reef": {
+   "verdict": "close",
+   "reason": "Untapped blue-red for Shao Jun, Frostcliff Siege and the kill. No black, and two such lands already sit in the list; it is the next painland."
+  },
+  "Shred Memory": {
+   "verdict": "close",
+   "reason": "Exiles up to four graveyard cards at instant speed or finds a two-mana card such as Cover of Darkness, Brotherhood Spy or Infernal Grasp. Three mana at sorcery speed for that search is clumsy, and Raven Eagle covers graveyard hate; a flexible card worth testing."
+  },
+  "Siege Zombie": {
+   "verdict": "out",
+   "reason": "Taps three creatures for one life; attacking does far more."
+  },
+  "Sigiled Sentinel": {
+   "verdict": "out",
+   "reason": "A vigilance body with one counter."
+  },
+  "Sigurd, Jarl of Ravensthorpe": {
+   "verdict": "out",
+   "reason": "Saga counters support in red-green-white with one Saga in the deck."
+  },
+  "Silumgar Assassin": {
+   "verdict": "in",
+   "reason": "Creatures with more power cannot block it, so with two power it slips past the large blockers from turn three, and its megamorph kills a small creature in long games. Against it: 1/1 and 2/2 tokens still block it."
+  },
+  "Silverbluff Bridge": {
+   "verdict": "out",
+   "reason": "Tapped blue-red artifact land."
+  },
+  "Skyblinder Staff": {
+   "verdict": "out",
+   "reason": "Evasion only against flyers with equip three."
+  },
+  "Skycloud Expanse": {
+   "verdict": "out",
+   "reason": "White-blue filter with no black."
+  },
+  "Skyknight Legionnaire": {
+   "verdict": "out",
+   "reason": "A hasty flyer in red-white whose damage does not give freerunning."
+  },
+  "Slag Strider": {
+   "verdict": "out",
+   "reason": "An affinity creature for artifact decks."
+  },
+  "Slagwoods Bridge": {
+   "verdict": "out",
+   "reason": "Tapped red-green artifact land."
+  },
+  "Sledding Otter-Penguin": {
+   "verdict": "out",
+   "reason": "A slow mana sink on a small body."
+  },
+  "Smoldering Marsh": {
+   "verdict": "in",
+   "reason": "A Swamp and Mountain that turns on Drowned Catacomb, Dragonskull Summit, Isolated Chapel and the reveal lands, with both colours for Rakdos cards. Against it: tapped until I have two basics."
+  },
+  "Snap": {
+   "verdict": "close",
+   "reason": "Free bounce of a blocker in the attack turn, since it untaps two lands, or a rescue of Ezio. It does not remove the blocker for good and needs blue; very good in a tempo version of this deck."
+  },
+  "Sokka, Bold Boomeranger": {
+   "verdict": "out",
+   "reason": "A looter that grows from artifacts and Lessons."
+  },
+  "Sokka, Lateral Strategist": {
+   "verdict": "close",
+   "reason": "Draws a card each time he attacks with another creature, without needing to connect. He has no evasion, must enter combat each turn and is not an Assassin; the draw enchantments do not risk a body."
+  },
+  "Sokka, Wolf Cove's Protector": {
+   "verdict": "out",
+   "reason": "A 3/3 with vigilance only."
+  },
+  "Sokrates, Athenian Teacher": {
+   "verdict": "out",
+   "reason": "Prevents the damage in exchange for cards, which also stops the triggers and freerunning."
+  },
+  "Sol Ring": {
+   "verdict": "in",
+   "reason": "The most powerful first turn: it speeds up signets, Hookblade, Chromatic Lantern, Godo and the generic part of hard-cast Assassins. Against it: its mana cannot pay BB or the five colours."
+  },
+  "Solar Array": {
+   "verdict": "out",
+   "reason": "A three-mana any-colour rock whose sunburst text does nothing here; Lantern fixes everything for the same cost."
+  },
+  "Sold Out": {
+   "verdict": "close",
+   "reason": "Four-mana instant exile. The effect is good, the price is twice that of the main answers."
+  },
+  "Solemn Simulacrum": {
+   "verdict": "close",
+   "reason": "A basic of any type and a card on death. Four mana for a body that does not count as an Assassin is slow when Ramses, Arno or Marchesa could land."
+  },
+  "Solstice Revelations": {
+   "verdict": "out",
+   "reason": "Counts Mountains, and I have two sources of that type."
+  },
+  "Solve the Equation": {
+   "verdict": "close",
+   "reason": "Finds Overpowering Attack, Eagle Vision or a removal spell for three mana. The most important targets are creatures and enchantments, which it cannot fetch."
+  },
+  "Soul-Guide Lantern": {
+   "verdict": "close",
+   "reason": "One mana of graveyard hate that replaces itself and is historic for Basim. Raven Eagle provides repeated hate on an evasive body, so this is for pods with real graveyard decks."
+  },
+  "Southern Air Temple": {
+   "verdict": "out",
+   "reason": "One counter per creature for four mana without other Shrines."
+  },
+  "Sparring Dummy": {
+   "verdict": "out",
+   "reason": "A Defender that mills for lands."
+  },
+  "Spartan Veteran": {
+   "verdict": "out",
+   "reason": "A small body with first strike."
+  },
+  "Spectral Snatcher": {
+   "verdict": "out",
+   "reason": "Swampcycling early or six mana for ground power."
+  },
+  "Spell Pierce": {
+   "verdict": "close",
+   "reason": "One blue mana to stop a wipe on the turn I commit. It loses strength when opponents have two mana left, and Swan Song remains good at any moment."
+  },
+  "Spire of Industry": {
+   "verdict": "close",
+   "reason": "Any colour at one life when I have an artifact, and about a dozen exist here. On the first turns it is usually colourless, when BB is required."
+  },
+  "Springheart Nantuko": {
+   "verdict": "out",
+   "reason": "Copies a creature with landfall, but it needs green mana at every step and copies of legends die."
+  },
+  "Spy Network": {
+   "verdict": "out",
+   "reason": "Information and arranging four cards, no card gained."
+  },
+  "Stalwart Valkyrie": {
+   "verdict": "out",
+   "reason": "A flyer that exiles a dead creature I may need; not an Assassin."
+  },
+  "Starfall Invocation": {
+   "verdict": "out",
+   "reason": "Destroys my team at five mana, even if one returns."
+  },
+  "Steel Overseer": {
+   "verdict": "out",
+   "reason": "For artifact creatures."
+  },
+  "Sterling Hound": {
+   "verdict": "out",
+   "reason": "A three-mana surveil body without evasion."
+  },
+  "Stocking the Pantry": {
+   "verdict": "out",
+   "reason": "Draws from counters, which are not here."
+  },
+  "Stone Quarry": {
+   "verdict": "out",
+   "reason": "Tapped red-white land."
+  },
+  "Storm-Kiln Artist": {
+   "verdict": "out",
+   "reason": "Produces Treasures only from instants and sorceries."
+  },
+  "Stormcatch Mentor": {
+   "verdict": "out",
+   "reason": "A spells deck reducer."
+  },
+  "Strionic Resonator": {
+   "verdict": "close",
+   "reason": "Copies the triggers that matter, such as Slasher's halving, Coastal Piracy's draw or Nekrataal's kill, for two mana each turn. It needs a second card and mana on the same turn as freerunning, and Ezio's own kill gains nothing by copying; Bayek doubles hits without paying."
+  },
+  "Stroke of Midnight": {
+   "verdict": "close",
+   "reason": "Destroys any nonland permanent at instant speed. It leaves a 1/1 blocker and costs three in white; Assassin's Trophy fills that role at two mana."
+  },
+  "Submerged Boneyard": {
+   "verdict": "out",
+   "reason": "A tapped blue-black land with nothing extra."
+  },
+  "Suki, Kyoshi Warrior": {
+   "verdict": "out",
+   "reason": "A four-mana Ally that grows by board size, without evasion."
+  },
+  "Sulfur Falls": {
+   "verdict": "out",
+   "reason": "Blue-red check land without black."
+  },
+  "Sulfurous Springs": {
+   "verdict": "in",
+   "reason": "Black or red untapped on any turn, exactly right for turn-two Ezio and a later Overpowering Attack. Against it: a point of damage each use in a deck that already pays life."
+  },
+  "Sun Warriors": {
+   "verdict": "out",
+   "reason": "A red-white Ally without evasion whose red combat mana pays only one symbol of Ezio's kill."
+  },
+  "Sun-Blessed Peak": {
+   "verdict": "out",
+   "reason": "Tapped red-white land."
+  },
+  "Sunken Hollow": {
+   "verdict": "in",
+   "reason": "An Island and Swamp at once, so it enables every black check land and shows for the reveal lands. Against it: tapped before the second basic."
+  },
+  "Sunken Ruins": {
+   "verdict": "close",
+   "reason": "Filters blue or black into BB, the exact cost of freerunning, but it is colourless as a first land and does not combine well with the red and white lands. With one more blue source it would be in."
+  },
+  "Sunpetal Grove": {
+   "verdict": "out",
+   "reason": "Green-white check land."
+  },
+  "Surge Conductor": {
+   "verdict": "out",
+   "reason": "A proliferate body for artifact decks."
+  },
+  "Survivors' Encampment": {
+   "verdict": "in",
+   "reason": "Taps a creature that is not attacking, such as one just cast or Evie at home, to make any colour; it enters untapped and covers green and red for the kill. Against it: when all creatures attack it is only colourless, so it can fail precisely in the payment window."
+  },
+  "Swampsnare Trap": {
+   "verdict": "out",
+   "reason": "An aura that shrinks a creature by three toughness for three mana."
+  },
+  "Swan Song": {
+   "verdict": "in",
+   "reason": "One blue mana stops the wipe, the combo or the removal that would break the winning turn, and it can be held while casting a BB Assassin. Against it: it gives a 2/2 flyer that can block, and does not stop creatures."
+  },
+  "Swarm Culler": {
+   "verdict": "close",
+   "reason": "A flyer that turns spare bodies into cards when it attacks. An Insect, so its hits do not turn on the Assassin engines, and it eats my own creatures."
+  },
+  "Swiftfoot Boots": {
+   "verdict": "in",
+   "reason": "Haste for a recast Ezio, Slasher or Ramses and hexproof against spot removal, with equip one, and a fine Godo target. Against it: does nothing against wipes or blockers."
+  },
+  "Swords to Plowshares": {
+   "verdict": "in",
+   "reason": "One mana to exile the best blocker or a commander at instant speed, the most efficient answer owned. Against it: the life gained moves that player away from the 10-life threshold, so it should be aimed at someone else."
+  },
+  "Talisman of Conviction": {
+   "verdict": "close",
+   "reason": "Two-mana ramp without needing input, with the red and white of the kill. No black, so it does not help BB; four signets with black come first."
+  },
+  "Talisman of Impulse": {
+   "verdict": "out",
+   "reason": "Red-green mana, which pays only for the last symbols of the kill."
+  },
+  "Talisman of Progress": {
+   "verdict": "close",
+   "reason": "White or blue at two mana, useful for splashes. The central need is black, which it cannot produce."
+  },
+  "Tannuk, Memorial Ensign": {
+   "verdict": "out",
+   "reason": "A landfall pinger in red-green."
+  },
+  "Tax Collector": {
+   "verdict": "out",
+   "reason": "A small tempo bear without the tribe."
+  },
+  "Tekuthal, Inquiry Dominus": {
+   "verdict": "out",
+   "reason": "Doubles proliferate, not used here."
+  },
+  "Templar Knight": {
+   "verdict": "out",
+   "reason": "Asks for five copies and one copy is allowed."
+  },
+  "Temple of Deceit": {
+   "verdict": "close",
+   "reason": "Scry one and blue-black. Always tapped, and this deck already accepts five slow lands, so it would delay another early turn."
+  },
+  "Temple of Enlightenment": {
+   "verdict": "out",
+   "reason": "Tapped white-blue land."
+  },
+  "Temple of Epiphany": {
+   "verdict": "out",
+   "reason": "Tapped blue-red land."
+  },
+  "Temple of Malady": {
+   "verdict": "close",
+   "reason": "Gives the scarce green together with black and a scry. Being always tapped, it loses to Woodland Cemetery; it is the option if the green for the kill proves too thin."
+  },
+  "Temple of Malice": {
+   "verdict": "close",
+   "reason": "Black-red with a scry, but always tapped; the untapped black-red lands already fill that pair."
+  },
+  "Temple of Mystery": {
+   "verdict": "out",
+   "reason": "Tapped green-blue land."
+  },
+  "Temple of Silence": {
+   "verdict": "close",
+   "reason": "White-black with a scry. It competes with Chapel and Courtyard, which do not cost the turn-two play."
+  },
+  "Temple of Triumph": {
+   "verdict": "out",
+   "reason": "Tapped red-white land without black."
+  },
+  "Teo, Spirited Glider": {
+   "verdict": "out",
+   "reason": "A looting flyer for a flying team, not an Assassin."
+  },
+  "Terminate": {
+   "verdict": "close",
+   "reason": "Two mana, instant and without condition except colours. Red as well as black makes it a little harder to cast than Infernal Grasp and Go for the Throat; it is one of the best answers left out."
+  },
+  "Terramorphic Expanse": {
+   "verdict": "in",
+   "reason": "Another general fetch for the single Forest, Mountain or the second blue source, important in a deck with a WUBRG payment. Against it: a slow land on turn two."
+  },
+  "Terrasymbiosis": {
+   "verdict": "out",
+   "reason": "Card draw from counters."
+  },
+  "Tezzeret's Gambit": {
+   "verdict": "close",
+   "reason": "Two cards for three mana and two life without needing blue. It draws without a hit, but Black Market Connections gives more for the same mana and Eagle Vision more for less."
+  },
+  "The Aesir Escape Valhalla": {
+   "verdict": "out",
+   "reason": "A green Saga that exiles my own graveyard piece."
+  },
+  "The Animus": {
+   "verdict": "close",
+   "reason": "Exiles a dead legend from any graveyard and turns one of my legends into it for a turn cycle. It acts only once a turn and Ezio would lose his own text while copied."
+  },
+  "The Boulder, Ready to Rumble": {
+   "verdict": "out",
+   "reason": "Earthbend with creatures of power four."
+  },
+  "The Capitoline Triad": {
+   "verdict": "out",
+   "reason": "A ten-mana card that needs a huge historic graveyard."
+  },
+  "The Cave of Two Lovers": {
+   "verdict": "out",
+   "reason": "Allies and an animated land; it would find Secret Tunnel, too slow at four mana."
+  },
+  "The Earth King": {
+   "verdict": "out",
+   "reason": "Attacks with power four to find lands, in green."
+  },
+  "The Last Agni Kai": {
+   "verdict": "out",
+   "reason": "A fight that my small Assassins lose."
+  },
+  "The Mycosynth Gardens": {
+   "verdict": "close",
+   "reason": "Filters for one mana and can become a copy of Sol Ring or Chromatic Lantern later. Colourless on the turns for Ezio and BB, so it is a luxury in a five-colour base."
+  },
+  "The Revelations of Ezio": {
+   "verdict": "in",
+   "reason": "Kills a tapped creature, boosts attackers and then returns an Assassin to the battlefield bigger, three useful chapters for three mana in one colour, and historic for Basim and Layla. Against it: slow, and the last chapter can be read and answered by graveyard hate."
+  },
+  "The Stasis Coffin": {
+   "verdict": "close",
+   "reason": "Five mana in two parts give me a turn cycle of safety after attacking with everything. It does not save the creatures and is used once."
+  },
+  "The Terror of Serpent's Pass": {
+   "verdict": "out",
+   "reason": "A seven-mana body without evasion."
+  },
+  "Theater of Horrors": {
+   "verdict": "close",
+   "reason": "After any damage I can play the cards it exiles, one extra each turn, and four mana sends the last point of damage. Red with black at three mana, needs a hit each turn and leaves cards stranded if I am stopped; a strong candidate for another draw slot."
+  },
+  "Thermo-Alchemist": {
+   "verdict": "out",
+   "reason": "Pings each opponent once a turn, though it is a spells card and a Defender."
+  },
+  "Thirst for Knowledge": {
+   "verdict": "close",
+   "reason": "Instant look at three cards, but with a dozen artifacts I usually discard two and gain no card. The draw tied to connecting nets real cards for the same mana."
+  },
+  "Thorn of the Black Rose": {
+   "verdict": "close",
+   "reason": "Monarch on an Assassin for BB after a hit, which means a card each turn. The 1/3 body barely guards the crown and Queen Marchesa brings the same thing with haste; a second monarch is less useful, but it is among the closest cuts."
+  },
+  "Thornglint Bridge": {
+   "verdict": "out",
+   "reason": "Tapped green-white artifact land."
+  },
+  "Thought Monitor": {
+   "verdict": "out",
+   "reason": "Affinity with about a dozen artifacts leaves it at five mana or more."
+  },
+  "Threefold Thunderhulk": {
+   "verdict": "out",
+   "reason": "Seven mana for artifact tokens."
+  },
+  "Thrill of Possibility": {
+   "verdict": "out",
+   "reason": "Two cards for two with one mana lost, no gain in number."
+  },
+  "Thriving Bluff": {
+   "verdict": "out",
+   "reason": "Red plus one; if it is black it is a tapped dual, inferior to the untapped ones."
+  },
+  "Thriving Grove": {
+   "verdict": "close",
+   "reason": "Green with black in a single land helps Trophy and the kill, but it always comes tapped and green matters only late."
+  },
+  "Thriving Heath": {
+   "verdict": "close",
+   "reason": "White with black, tapped. Useful as the next fixer if white proves short for Swords, Path and Layla."
+  },
+  "Thriving Isle": {
+   "verdict": "close",
+   "reason": "Blue with black, tapped. There are enough blue-black lands that enter untapped."
+  },
+  "Thriving Moor": {
+   "verdict": "in",
+   "reason": "Black with whichever colour the hand lacks, so it repairs an opening with splashes. Against it: always tapped, one of the few that I accept."
+  },
+  "Thrummingbird": {
+   "verdict": "out",
+   "reason": "Proliferate on a flyer, neither useful here."
+  },
+  "Ticket Booth // Tunnel of Hate": {
+   "verdict": "close",
+   "reason": "Three mana for a 2/2 and later double strike for an attacker each combat, great on Ezio or Slasher. The second half costs six with RR, and Bayek gives double strike to all legends sooner."
+  },
+  "Tiger-Dillo": {
+   "verdict": "out",
+   "reason": "Cannot attack without a power-four partner."
+  },
+  "Tireless Provisioner": {
+   "verdict": "out",
+   "reason": "Landfall Treasures in green."
+  },
+  "Tireless Tracker": {
+   "verdict": "out",
+   "reason": "Landfall Clues in green; the deck does not have extra land drops."
+  },
+  "Titan Forge": {
+   "verdict": "out",
+   "reason": "Twelve mana before the first Golem."
+  },
+  "Titania, Nature's Force": {
+   "verdict": "out",
+   "reason": "Needs Forests entering, and there is one Forest in the deck."
+  },
+  "Titania, Protector of Argoth": {
+   "verdict": "out",
+   "reason": "A green land-sacrifice engine."
+  },
+  "Tome of Legends": {
+   "verdict": "close",
+   "reason": "Ezio enters and attacks often, so it draws nearly every turn for two mana, a historic artifact on top. It costs one mana per card and nothing happens without Ezio; it is a good test in place of one of the combat draw enchantments."
+  },
+  "Toph, Hardheaded Teacher": {
+   "verdict": "out",
+   "reason": "Earthbend for each spell, in red-green."
+  },
+  "Toph, the Blind Bandit": {
+   "verdict": "out",
+   "reason": "An earthbend body scaled by land counters."
+  },
+  "Toph, the First Metalbender": {
+   "verdict": "out",
+   "reason": "An artifact-land commander for another deck."
+  },
+  "Torrential Gearhulk": {
+   "verdict": "out",
+   "reason": "Six mana with UU to recast an instant; those here cost one or two."
+  },
+  "Toucan-Puffin": {
+   "verdict": "out",
+   "reason": "A small flyer without the tribe."
+  },
+  "Towering Viewpoint": {
+   "verdict": "out",
+   "reason": "Gives flying for three mana each time from a Defender; Secret Tunnel costs no card."
+  },
+  "Tranquil Cove": {
+   "verdict": "out",
+   "reason": "Tapped white-blue land."
+  },
+  "Tranquilize": {
+   "verdict": "out",
+   "reason": "Two mana to keep a creature tapped for a few turns; removal at the same price lasts."
+  },
+  "Trapped in the Screen": {
+   "verdict": "close",
+   "reason": "Takes an artifact, creature or enchantment off the table for three with ward 2. Good reach in white; sorcery speed and a price of three keep it behind Trophy and Feed the Swarm."
+  },
+  "Travel Preparations": {
+   "verdict": "out",
+   "reason": "Counters for two creatures in green-white."
+  },
+  "Treetop Freedom Fighters": {
+   "verdict": "out",
+   "reason": "Hasty small bodies for Allies."
+  },
+  "Trophy Mage": {
+   "verdict": "out",
+   "reason": "Finds three-mana artifacts, basically Lantern or Relic, for three more mana."
+  },
+  "True Ancestry": {
+   "verdict": "out",
+   "reason": "Green recursion with a Clue."
+  },
+  "Truefire Captain": {
+   "verdict": "out",
+   "reason": "RRWW cannot be paid in this base."
+  },
+  "Trusty Boomerang": {
+   "verdict": "out",
+   "reason": "Taps a blocker by tapping my own creature and must be recast each time."
+  },
+  "Tundra Wall": {
+   "verdict": "out",
+   "reason": "A Defender that only blocks."
+  },
+  "Turn Inside Out": {
+   "verdict": "out",
+   "reason": "A pump of three power with no evasion."
+  },
+  "Turnabout": {
+   "verdict": "close",
+   "reason": "Taps all the blockers of one opponent at instant speed to make sure of Ezio's hit, or works as defence. Four mana that turn leaves little for WUBRG; Secret Tunnel costs no card."
+  },
+  "Turtle-Duck": {
+   "verdict": "out",
+   "reason": "A green defensive body."
+  },
+  "Turtle-Seals": {
+   "verdict": "out",
+   "reason": "A vigilance blocker without other text."
+  },
+  "Ty Lee, Artful Acrobat": {
+   "verdict": "out",
+   "reason": "Stops one blocker each attack for one mana, but she must attack, and she is not an Assassin."
+  },
+  "Ty Lee, Chi Blocker": {
+   "verdict": "close",
+   "reason": "Flash and a lasting tap on the best blocker or a commander for as long as she lives. Small and not an Assassin; Nekrataal kills outright with the tribe's discount."
+  },
+  "Ultimate Price": {
+   "verdict": "close",
+   "reason": "Two-mana instant that kills monocoloured creatures. Many commanders and blockers in these pods are multicoloured or artifacts, so it fails more often than the others."
+  },
+  "Ulvenwald Mysteries": {
+   "verdict": "out",
+   "reason": "Clues from deaths in green."
+  },
+  "Unable to Scream": {
+   "verdict": "close",
+   "reason": "For one mana it removes all abilities from a creature for good and the owner cannot recast it. It leaves a 0/2 blocker that is an artifact and therefore passes through Cover of Darkness's fear."
+  },
+  "Uncle Iroh": {
+   "verdict": "out",
+   "reason": "Lesson discount in red-green."
+  },
+  "Underground River": {
+   "verdict": "in",
+   "reason": "Blue or black without waiting from turn one, the most needed pair for Ezio, Basim and Spy. Against it: a little damage with each use."
+  },
+  "Undying Malice": {
+   "verdict": "in",
+   "reason": "One black mana saves Ezio, Ramses or Slasher from destruction and wipes, and repeats the entry of Nekrataal, Ravenloft Adventurer or Queen Marchesa. Against it: does not stop exile or bounce, and the creature returns tapped."
+  },
+  "Unexplained Disappearance": {
+   "verdict": "out",
+   "reason": "A temporary bounce where killing costs the same."
+  },
+  "United Front": {
+   "verdict": "out",
+   "reason": "An X token spell in WW without Assassins."
+  },
+  "Universal Surveillance": {
+   "verdict": "out",
+   "reason": "UUU with improvise, not payable."
+  },
+  "Unleash Fury": {
+   "verdict": "close",
+   "reason": "Doubles the power of Ezio or Desmond for two mana, a surprise that can cross the 10-life threshold in the first hit of a combat. It is a one-shot on one attacker, dead when nobody connects."
+  },
+  "Unstoppable Slasher": {
+   "verdict": "in",
+   "reason": "A deathtouch Assassin that takes half of a player's life with each hit: 40 becomes about 20, then 10, exactly Ezio's threshold, and it returns once from death. The best partner of the commander. Against it: no evasion of its own, so it needs Cover, Hookblade or Tunnel to connect."
+  },
+  "Urza's Cave": {
+   "verdict": "out",
+   "reason": "A colourless land that later finds Secret Tunnel, at a high cost for a five-colour deck."
+  },
+  "Uthros Research Craft": {
+   "verdict": "out",
+   "reason": "An artifact engine that needs station."
+  },
+  "Utter End": {
+   "verdict": "close",
+   "reason": "Exiles any nonland permanent at instant speed. Four mana is difficult to keep free, and Trophy does nearly the same for two; it would be the next general answer if green fails."
+  },
+  "Valakut Exploration": {
+   "verdict": "close",
+   "reason": "One extra card for each land and some damage to the table. Without extra land drops it gives a card a turn at most, and the cards are lost if I do not have the mana."
+  },
+  "Vega, the Watcher": {
+   "verdict": "out",
+   "reason": "Draws from spells cast outside the hand, only a few with Etrata or Jacob; it is a flyer without the tribe."
+  },
+  "Vengeful Villagers": {
+   "verdict": "out",
+   "reason": "A ground attacker that asks for sacrifices."
+  },
+  "Venser, Shaper Savant": {
+   "verdict": "close",
+   "reason": "Returns a wipe or a blocker with flash. Four mana with UU held on opponents' turns is against the deck's rhythm, and as a Wizard he costs full price."
+  },
+  "Verge Rangers": {
+   "verdict": "close",
+   "reason": "Extra lands from the top when behind opponents, helping five colours. No Assassin type and it has no effect if I am ahead in lands."
+  },
+  "Vibrant Cityscape": {
+   "verdict": "in",
+   "reason": "The third general fetch, which keeps the one Forest and one Mountain accessible for Ezio's kill and thins nothing else that matters. Against it: a third land of this slow type is the first one I would cut for speed."
+  },
+  "Vicious Rumors": {
+   "verdict": "close",
+   "reason": "For one mana a damage, a discard and a mill to each opponent. Good rate but a small effect at sorcery speed, and one damage each does not change the clock."
+  },
+  "Viewpoint Synchronization": {
+   "verdict": "close",
+   "reason": "Three mana after a hit for two lands on the battlefield and a third in hand, which would complete WUBRG. It asks for green and at that moment a threat or Eagle Vision does more."
+  },
+  "Vindictive Warden": {
+   "verdict": "out",
+   "reason": "A menace body with an expensive ping; not an Assassin."
+  },
+  "Voidforged Titan": {
+   "verdict": "out",
+   "reason": "A five-mana ground creature."
+  },
+  "Volt Charge": {
+   "verdict": "out",
+   "reason": "Three damage for three mana."
+  },
+  "Wake the Past": {
+   "verdict": "out",
+   "reason": "A seven-mana artifact return."
+  },
+  "Wandering Musicians": {
+   "verdict": "out",
+   "reason": "+1/+0 when it attacks, on a four-mana Ally."
+  },
+  "War-Trained Slasher": {
+   "verdict": "out",
+   "reason": "A menace body with a battle clause."
+  },
+  "Warship Scout": {
+   "verdict": "out",
+   "reason": "A one-mana 2/1 without text; the one-drops here must fly to turn on freerunning."
+  },
+  "Wary Thespian": {
+   "verdict": "out",
+   "reason": "A green surveil body."
+  },
+  "Water Tribe Captain": {
+   "verdict": "out",
+   "reason": "A five-mana team pump on an Ally."
+  },
+  "Water Tribe Rallier": {
+   "verdict": "out",
+   "reason": "Waterbend five to look for small creatures; slow."
+  },
+  "Water Whip": {
+   "verdict": "close",
+   "reason": "Bounces two blockers and draws two, a good swing. Its real cost is UU plus tapping five creatures or lands, so it uses up the attack it should open."
+  },
+  "Waterbender Ascension": {
+   "verdict": "close",
+   "reason": "After four hits it draws for every creature that connects, and it can make any creature unblockable for four. Cheap at two mana but the first hits give nothing; Coastal Piracy pays from the first one. One of the closest draw engines."
+  },
+  "Waterbending Lesson": {
+   "verdict": "out",
+   "reason": "Four mana for three cards minus one, half the rate of Eagle Vision."
+  },
+  "Waterbending Scroll": {
+   "verdict": "out",
+   "reason": "Needs Islands to be affordable, and I run two."
+  },
+  "Watery Grasp": {
+   "verdict": "close",
+   "reason": "One blue mana keeps a commander tapped and can shuffle it away later. It leaves the abilities working and does not remove utility creatures; a narrow yet useful answer."
+  },
+  "Wayfarer's Bauble": {
+   "verdict": "close",
+   "reason": "Three mana in two steps for a basic of any type, the best way to get green on the battlefield without green mana. It clashes with the turn-one and turn-two Assassins, and signets give two colours."
+  },
+  "What Must Be Done": {
+   "verdict": "out",
+   "reason": "Destroys my own team or returns one legend for five mana; Restart Sequence costs two after a hit."
+  },
+  "Whisper Agent": {
+   "verdict": "out",
+   "reason": "A flash 3/2 that is a Rogue, not an Assassin."
+  },
+  "White Lotus Hideout": {
+   "verdict": "out",
+   "reason": "Works as a filter with a tax; Rumble Arena is the same with a scry."
+  },
+  "White Lotus Tile": {
+   "verdict": "close",
+   "reason": "Gives as many mana of one colour as Assassins or Humans on the board, often three or four. It enters tapped at four mana and its single colour does not pay WUBRG, though it does pay for several BB costs."
+  },
+  "Wicked Slumber": {
+   "verdict": "out",
+   "reason": "Taps two blockers at four mana or by tapping my attackers."
+  },
+  "Wind-Scarred Crag": {
+   "verdict": "out",
+   "reason": "Tapped red-white land."
+  },
+  "Winter Soldier, Icy Assassin": {
+   "verdict": "in",
+   "reason": "A two-mana Assassin with menace and vigilance, so he attacks and still defends, grows with Hookblade or Boots and returns by himself after a wipe. Against it: only menace as evasion, and five mana with one return."
+  },
+  "Wolf Cove Villager": {
+   "verdict": "out",
+   "reason": "A tapped 2/2 for one mana."
+  },
+  "Wolfbat": {
+   "verdict": "out",
+   "reason": "A recursive flyer, but not an Assassin."
+  },
+  "Wood Elves": {
+   "verdict": "out",
+   "reason": "Green ramp for a deck with one Forest."
+  },
+  "Woodland Cemetery": {
+   "verdict": "in",
+   "reason": "The best source of green in the deck, together with black, untapped with a Swamp. Against it: the green half is idle until Trophy or the kill."
+  },
+  "Woodland Chasm": {
+   "verdict": "close",
+   "reason": "A Swamp Forest that enables all black check lands and gives green, but always tapped. Woodland Cemetery comes first and the fetches find the Forest."
+  },
+  "Wrenn and Realmbreaker": {
+   "verdict": "close",
+   "reason": "All lands make every colour and it finds a permanent every other turn, a Lantern with card advantage. It costs GG on turn three, impossible with the colours it should be fixing."
+  },
+  "Wrenn's Resolve": {
+   "verdict": "close",
+   "reason": "Two cards for two mana if played before the end of the next turn, good with a low curve. Red early and lands or reactive spells that expire make it less secure than the hits that draw."
+  },
+  "Wurmwall Sweeper": {
+   "verdict": "out",
+   "reason": "Surveil two and a vehicle-like body that needs tapped attackers."
+  },
+  "Xerex Strobe-Knight": {
+   "verdict": "out",
+   "reason": "A flyer that makes Knights when I cast two spells, by tapping; neither type counts."
+  },
+  "Yip Yip!": {
+   "verdict": "out",
+   "reason": "Flying only for Allies."
+  },
+  "Yue, the Moon Spirit": {
+   "verdict": "out",
+   "reason": "Frees a noncreature spell by tapping five creatures or mana; the good ones here are cheap."
+  },
+  "Yuyan Archers": {
+   "verdict": "out",
+   "reason": "A red body that filters one card."
+  },
+  "Zephyr Charge": {
+   "verdict": "close",
+   "reason": "Two mana each time for flying on any attacker, reusable and hard to remove. The first use costs four in total, the time of a new Assassin, and Hookblade needs no payment after the first turn."
+  },
+  "Zhao, Ruthless Admiral": {
+   "verdict": "out",
+   "reason": "A sacrifice-based pump with red combat mana."
+  },
+  "Zhao, the Seething Flame": {
+   "verdict": "out",
+   "reason": "A five-mana 5/5 with menace and no tribe."
+  },
+  "Zuko's Exile": {
+   "verdict": "out",
+   "reason": "Exile at five mana; it is colourless but too costly."
+  },
+  "Zuko's Offense": {
+   "verdict": "out",
+   "reason": "Two damage at sorcery speed."
+  },
+  "Zuko, Avatar Hunter": {
+   "verdict": "out",
+   "reason": "Pays for red spells, few in the deck."
+  },
+  "Zuko, Conflicted": {
+   "verdict": "close",
+   "reason": "Two mana and each turn a card, a counter or red mana, before he changes sides. In a few turns he gives value and then an opponent keeps him; not an Assassin."
+  },
+  "Zuko, Exiled Prince": {
+   "verdict": "out",
+   "reason": "Impulse cards for three mana each turn; no Assassin and no evasion."
+  },
+  "Zuran Orb": {
+   "verdict": "out",
+   "reason": "Sacrificing lands goes against a deck that must reach five colours."
+  }
+ }
+}

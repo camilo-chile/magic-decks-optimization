@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """The verdict rule of the deck optimizer (owner, 2026-12-25): no card stays out of a deck without a written reason.
 
-Every owned card in a deck's colors gets a verdict: IN (the job it does and the best left-out rival it beats) or OUT (the job it
-would do, the card of the list that does it better, and why). This script refuses a build whose verdicts are missing, vague or
+Every owned card in a deck's colors gets a verdict: IN (the job it does and what the deck loses without it) or OUT (the job
+it would do, the cards of the list that already do it, and why the deck gains nothing with one more). This script refuses a build whose verdicts are missing, vague or
 false. No network. With the "Run Python File" button (no arguments) it checks every deck that has a verdict file.
 
   python scripts/check_verdicts.py blind <slug>      write the blind pool (no holders, no trace of today's deck)
@@ -10,6 +10,7 @@ false. No network. With the "Run Python File" button (no arguments) it checks ev
   python scripts/check_verdicts.py fill <slug>       add the OUT verdicts of the "no" cards from the triage and the floors
   python scripts/check_verdicts.py check <slug>      the gate: every card, every reason, every claim
   python scripts/check_verdicts.py evidence <slug>   only the proof: every serious card measured inside the whole deck
+  python scripts/check_verdicts.py reasons <slug>    only the four-point reason of every serious card left out
   python scripts/check_verdicts.py conflicts         copies wanted by more decks than there are, and idle serious cards
 
 Files (formats in docs/proposals/iteration-3.5-brief-20261225.md): data/model/phase2/iter35/blind-<slug>.json and
@@ -17,6 +18,9 @@ triage-<slug>.json; decks/phase2/iter35/<slug>.txt and <slug>.verdicts.json. `ch
 decks/phase2/iter35/<slug>.verdicts.md, the table the owner reads. The proof (owner, 2026-12-26: a written reason is not enough,
 it has to be true) is decks/phase2/optimal/<slug>.measure.json, with the rule fixed beforehand in
 docs/proposals/optimality-round-brief-20261226.md; `check` includes it, so no list is final without it.
+"X is out because Y is better" is not a reason, both could play (owner, 2026-12-27): decks/phase2/optimal/<slug>.reasons.json
+gives, per serious card left out, {"job", "doers": [cards of the list that do it], "needed": how many the plan needs, "fit": why
+those work better with the rest of this deck}; the card that would leave for it and the cost come from the measurement row.
 """
 import json
 import re
@@ -40,7 +44,7 @@ BASE_FUNCTIONS = {"ramp", "draw", "removal", "wipe", "counterspell", "protection
                   "tax_defense", "other"}
 SERIOUS_INCLUSION = 0.25  # an EDHREC inclusion this high always deserves a full comparison (judgment)
 MIN_WHY = {"in": 40, "serious": 70, "no": 25, "for_it": 25, "change": 40, "floor": 30}
-MIN_GAIN, MAX_POD_LOSS, MAX_UNSEEN, MIN_PILOTS = 0.20, 0.30, 0.40, 9  # points of W; the brief, section 3 and 6
+MIN_GAIN, MAX_POD_LOSS, MAX_UNSEEN, MIN_PILOTS = 0.50, 0.30, 0.50, 9  # points of W; the brief, sections 3, 6 and 10
 MAX_SAME_REASON = 4  # the same sentence for more cards than this is boilerplate, not a verdict
 VAGUE = re.compile(r"\bno (more )?(room|slots?|space)\b|not enough (room|slots?|space)|no hay (cupo|espacio)|"
                    r"(low|lower|less) (edhrec )?(synergy|inclusion|popularity)|not popular|better options|"
@@ -112,7 +116,7 @@ def text_problems(label, text, kind):
     if len(text) < MIN_WHY[kind]:
         return [f"{label}: the reason is too short ({len(text)} characters, at least {MIN_WHY[kind]})"]
     hit = VAGUE.search(text)
-    return [f'{label}: "{hit.group(0)}" is not a reason; name what the other card does better'] if hit else []
+    return [f'{label}: "{hit.group(0)}" is not a reason; say what the deck gains or loses with it'] if hit else []
 
 
 def repeated(rows):
@@ -203,15 +207,8 @@ def check_verdicts(pool, verdicts, deck, current, mandatory, other_lists=None):
     for k, (name, v) in ins.items():
         problems += function_problems(name, v.get("functions"), allowed)
         problems += text_problems(name, v.get("why"), "in")
-        rivals = sorted(shown[o] for o, f in serious.items() if f & in_functions.get(k, set()))
-        beats = v.get("beats")
-        if not beats:
-            if rivals:
-                problems.append(f"{name}: names no rival it beats, but serious cards share its job: {', '.join(rivals[:4])}")
-        elif key(beats) not in serious:
-            problems.append(f"{name}: the rival {beats} is not a serious card left out")
-        elif not serious[key(beats)] & in_functions.get(k, set()):
-            problems.append(f"{name}: the rival {beats} shares no function with it")
+        if card_against_card(v.get("why") or "", [shown[o] for o in serious]):
+            problems.append(f"{name}: the reason is card against card; say what the DECK loses without it")
     current_cards = {k for k in current[1] if not is_basic(k)}
     for k, (name, v) in outs.items():
         if k not in pool_out:
@@ -225,7 +222,7 @@ def check_verdicts(pool, verdicts, deck, current, mandatory, other_lists=None):
         better = v.get("better") or []
         floor = verdicts.get("floors", {}).get(v.get("compared_as"), {})
         if not better and (full or floor.get("card") or not floor):
-            problems.append(f"{name}: names no card of the list that does the job better")
+            problems.append(f"{name}: names no card of the list that does this job")
         for b in better:
             if key(b) not in in_functions:
                 problems.append(f"{name}: {b} is not in the list")
@@ -234,9 +231,8 @@ def check_verdicts(pool, verdicts, deck, current, mandatory, other_lists=None):
         if full:
             problems += [f"{name}: strongest case for it: {p.split(': ', 1)[1]}" for p in
                          text_problems(name, v.get("for_it"), "for_it")]
-            text = la.normalize(v.get("why") or "")
-            if better and not any(re.split(r"[ ,]", key(b))[0] in text for b in better):
-                problems.append(f"{name}: the reason never mentions {' or '.join(better)}")
+            if card_against_card(v.get("why") or "", list(main)):
+                problems.append(f"{name}: the reason is card against card; say why the DECK gains nothing with one more of this job")
         if COPY_CLAIM.search(v.get("why") or ""):
             problems += copy_problems(name, k, v, by_key[k], other_lists)
     for function, floor in verdicts.get("floors", {}).items():
@@ -363,19 +359,64 @@ def markdown(slug, verdicts):
     outs = sorted(verdicts["out"].items())
     lines += [f"| {n} | {', '.join(v['functions'])} | {', '.join(v['better'])} | {v['why']} | {v['for_it']} |"
               for n, v in outs if v["class"] == "serious"]
-    lines += ["", "## Cards in", "", "| Card | Job | Beats | Why |", "|---|---|---|---|"]
-    lines += [f"| {n} | {', '.join(v['functions'])} | {v.get('beats') or 'no rival'} | {v['why']} |" for n, v in sorted(verdicts["in"].items())]
+    lines += ["", "## Cards in", "", "| Card | Job | Why |", "|---|---|---|"]
+    lines += [f"| {n} | {', '.join(v['functions'])} | {v['why']} |" for n, v in sorted(verdicts["in"].items())]
     lines += ["", "## The rest of the pool", "", "| Card | Compared as | Better in the list | Why |", "|---|---|---|---|"]
     lines += [f"| {n} | {v['compared_as']} | {', '.join(v['better']) or 'the deck skips this job'} | {v['why']} |"
               for n, v in outs if v["class"] != "serious"]
     return "\n".join(lines) + "\n"
 
 
+VERSUS = re.compile(r"\b(better|cheaper|stronger|faster|instead|same (job|effect|mana)|for (less|half)|outclass\w*|does (it|this|that) for)\b", re.I)
+
+
+def card_against_card(text, names):
+    """True when a comparison rests on ONE other card and nothing is said about the deck, the plan or the number of pieces."""
+    low = la.normalize(text)
+    short = {n: re.split(r"[,/]", key(n))[0].strip() for n in names}
+    named = {k for k in short.values() if len(k) > 3 and re.search(r"\b" + re.escape(k) + r"\b", low)}
+    return bool(VERSUS.search(text)) and len(named) == 1 and not re.search(r"\b(deck|plan|list|pieces|copies|enough|already has|sweep)\b", text, re.I)
+
+
+def reason_problems(deck, verdicts, reasons, measure):
+    """The four points behind every serious card left out: its job, who does it, why the deck needs no more, and the price of the swap.
+
+    Until 2026-12-27 the fit had to NAME a card that does the job, which pushed every writer to card against card ("Electro keeps the
+    mana for less, so Horizon Stone leaves"). Two cards of one job may both belong, so the number needed must come from a density sweep
+    of the whole deck (`needed_from`), and a fit that rests on one better card is refused."""
+    if not reasons:
+        return ["no reasons file: the cards left out have no four-point reason"]
+    problems, rows = [], {key(n): r for n, r in reasons.get("cards", {}).items()}
+    measured = {key(n): r for n, r in (measure or {}).get("cards", {}).items()}
+    for name in sorted(n for n, v in verdicts.get("out", {}).items() if v.get("class") == "serious" and key(n) not in deck[1]):
+        r = rows.get(key(name))
+        if not r:
+            problems.append(f"{name}: no four-point reason")
+            continue
+        doers, needed, fit = r.get("doers") or [], r.get("needed"), r.get("fit") or ""
+        problems += text_problems(f"{name}: job", r.get("job"), "no") + text_problems(f"{name}: fit", fit, "serious")
+        absent = [d for d in doers if key(d) not in deck[1] and key(d) not in deck[0]]
+        if absent:
+            problems.append(f"{name}: {', '.join(absent)} not in the list")
+        if type(needed) is not int or needed < 0:
+            problems.append(f"{name}: say how many cards of this job the plan needs")
+        elif len({key(d) for d in doers}) < needed:
+            problems.append(f"{name}: the plan needs {needed} cards of this job and has {len(doers)}; that argues for the card")
+        if not re.search(r"sweep", str(r.get("needed_from") or ""), re.I):
+            problems.append(f"{name}: needed_from must cite the density sweep that shows how many cards of this job help the deck")
+        if card_against_card(fit, [d for d in list(deck[0]) + list(deck[1])]):
+            problems.append(f"{name}: the fit is card against card; say what the DECK gains or loses with one more card of this job")
+        row = measured.get(key(name)) or {}
+        if row.get("evidence") == "measured" and key(row.get("slot") or "") not in deck[1]:
+            problems.append(f"{name}: the measured swap takes out {row.get('slot')}, which is not in the list")
+    return problems + repeated([(n, r.get("fit")) for n, r in reasons.get("cards", {}).items()])
+
+
 def paths(slug):
     return {"pool": MODEL / f"pool-{slug}.json", "blind": MODEL / "iter35" / f"blind-{slug}.json",
             "triage": MODEL / "iter35" / f"triage-{slug}.json", "list": DECKS / "iter35" / f"{slug}.txt",
             "verdicts": DECKS / "iter35" / f"{slug}.verdicts.json", "table": DECKS / "iter35" / f"{slug}.verdicts.md",
-            "measure": DECKS / "optimal" / f"{slug}.measure.json",
+            "measure": DECKS / "optimal" / f"{slug}.measure.json", "reasons": DECKS / "optimal" / f"{slug}.reasons.json",
             "current": ROOT / "decks" / "history" / f"{HISTORY_NAME[slug]}-iter3.txt"}  # the deck the drafts replaced
 
 
@@ -409,7 +450,10 @@ def run(command, slug, mandatory):
     proof = evidence_problems(deck, verdicts, measure, (measure or {}).get("blind_cards", ()))
     if command == "evidence":
         return show(slug, "evidence", proof)
-    problems = check_verdicts(pool, verdicts, deck, read_list(p["current"]), mandatory, others) + proof
+    reasons = reason_problems(deck, verdicts, read_json(p["reasons"]) if p["reasons"].exists() else None, measure)
+    if command == "reasons":
+        return show(slug, "reasons", reasons)
+    problems = check_verdicts(pool, verdicts, deck, read_list(p["current"]), mandatory, others) + proof + reasons
     if not problems:
         p["table"].write_text(markdown(slug, verdicts), encoding="utf-8")
     return show(slug, "verdicts", problems)
@@ -428,7 +472,7 @@ def main(argv=None):
             print(f"IDLE {k}: in no list, serious for {', '.join(slugs)}")
         print(f"{len(ready)} decks, {len(short)} short, {len(idle)} idle")
         return 0
-    if len(args) == 2 and args[0] in ("blind", "triage", "fill", "check", "evidence"):
+    if len(args) == 2 and args[0] in ("blind", "triage", "fill", "check", "evidence", "reasons"):
         return run(args[0], args[1], mandatory)
     if args:
         print(__doc__)

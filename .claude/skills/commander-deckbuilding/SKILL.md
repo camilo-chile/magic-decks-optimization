@@ -409,10 +409,11 @@ Read `references/evaluation-and-cuts.md`.
 
 ## 11. Cut discipline
 
-**The verdict rule (owner, 2026-12-25).** No card of the pool stays out without a written reason that names the card of the list that
-does its job better and says why, judged from the Oracle text with this commander on the battlefield. "No room", "enough already" and
-"lower synergy" are not reasons: compare the card with the weakest card doing that job, and if it wins, it goes in. Every card in the list
-names the best left-out rival it beats. `scripts/check_verdicts.py` checks it.
+**The verdict rule (owner, 2026-12-25, corrected 2026-12-27).** No card of the pool stays out without a written reason about the DECK,
+judged from the Oracle text with this commander on the battlefield. Never card against card: "Y does it better" is not a reason, both may
+belong. Start from the plan and its weak points; for each function find how many pieces help (a density sweep of the whole deck: 0, 1, 2,
+3... pieces); only then choose which cards fill that number. "No room", "enough already" without the number and "lower synergy" are not
+reasons. Every card in the list says what the deck loses without it. `scripts/check_verdicts.py` checks it.
 
 **Never cut** (without a written reason the owner reviews):
 - a piece that takes a function below its min;
@@ -425,7 +426,7 @@ most of the game; surplus in a function already above target; generic staples wh
 a second plan's cards.
 
 **Justify every cut** in the cut log: the function it served, that function's count after the cut against its min, and
-the card that replaces it. "Lower score" or "lower inclusion" alone is never a reason.
+what the whole deck gains with the change. "Lower score" or "lower inclusion" alone is never a reason.
 
 ## 12. The target bracket: Bracket 4
 

@@ -1,0 +1,1182 @@
+{
+ "engine": "9c (frozen9c.md5): engine 9, audited in full, plus the main ability of ten late candidates",
+ "method": "150 traced games per card (25 wide, 25 mid, 25 control, 75 friends), the card in the opening hand, counts by audit/usage.py, odd counts read by hand",
+ "cards": {
+  "Sol Ring": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 150, median turn 1.0, idle 1 turns with the mana for it; tapped for 1591 mana; 2 attacks; etb 150 (no other change)."
+  },
+  "Arcane Signet": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 149, median turn 2, idle 10 turns with the mana for it; tapped for 650 mana; etb 154 (no other change); sacrificed 2 (life +4, perm +2, face -12)."
+  },
+  "Talisman of Impulse": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 149, median turn 3, idle 10 turns with the mana for it; tapped for 676 mana; 9 attacks; etb 157 (no other change); sacrificed 2 (life +4, perm +2, face -12)."
+  },
+  "Talisman of Conviction": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 149, median turn 3, idle 10 turns with the mana for it; tapped for 659 mana; 5 attacks; etb 155 (no other change); sacrificed 3 (life +4, perm +2, face -12)."
+  },
+  "Lotus Cobra": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 150, median turn 2.0, idle 15 turns with the mana for it; its ability worked 1691 times (1307 in all); tapped for 29 mana; 217 attacks; etb 149 (no other change); sacrificed 7 (no other change)."
+  },
+  "Great Divide Guide": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 150, median turn 2.0, idle 12 turns with the mana for it; tapped for 351 mana; 217 attacks; etb 146 (no other change); sacrificed 5 (no other change)."
+  },
+  "Sakura-Tribe Elder": {
+   "ok": true,
+   "note": "Sacrificed for a land every time it left. 150 games with it in the opening hand: played in 149, median turn 2, idle 12 turns with the mana for it; etb 149 (no other change); sacrificed 149 (no other change)."
+  },
+  "Rampant Growth": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 149, median turn 2, idle 19 turns with the mana for it; resolve 158 (land +158, perm +163, hand +5, face -38, tok +9, ctr +1)."
+  },
+  "Shared Roots": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 147, median turn 2, idle 19 turns with the mana for it; resolve 159 (land +159, perm +162, hand +7, tok +5, face -26, ctr +3)."
+  },
+  "Wayfarer's Bauble": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 150, median turn 1.0, idle 1 turns with the mana for it; tapped for 20 mana; 86 attacks; etb 274 (no other change); sacrificed 175 (hand +9, perm +116, face -42, tok +5, ctr +4, life +4); use 99 (land +99, tok -2, face -20, hand +1, perm +1); ability 132 (land +127, ctr -60, perm +44, tok +4, face -68, hand +9, life +4); use eb 61 (land +56, ctr -114, perm +103, face -68, hand +10, tok +7, life +4)."
+  },
+  "Harrow": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 147, median turn 4, idle 13 turns with the mana for it; resolve 157 (land +223, ctr -100, perm +260, hand +35, face -166, tok +29, opp -12)."
+  },
+  "Cycle of Renewal": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 145, median turn 4, idle 16 turns with the mana for it; resolve 152 (land +222, ctr -128, perm +247, hand +36, face -180, opp -10, life +3, tok +37, win +1)."
+  },
+  "Heaped Harvest": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 147, median turn 4, idle 11 turns with the mana for it; tapped for 32 mana; 92 attacks; etb 454 (land +517, perm +622, ctr +35, hand +41, face -287, tok +153, win +1); sacrificed 319 (land +693, perm +1207, life +31, face -579, ctr +118, hand +61, tok +234, opp -11, win +1); use 101 (land +105, life +285, hand +7, ctr +10, face -60, perm +43, tok +9, opp -5); ability 243 (land +532, life +705, ctr -260, perm +639, face -414, hand +37, tok +182, opp -11, win +1); use eb 159 (land +453, ctr -296, life +462, perm +628, face -381, hand +30, tok +178, opp -6, win +1)."
+  },
+  "Tireless Provisioner": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 142, median turn 4.0, idle 10 turns with the mana for it; its ability worked 1464 times; tapped for 37 mana; 220 attacks; etb 133 (no other change); sacrificed 5 (no other change)."
+  },
+  "Wood Elves": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 145, median turn 4, idle 18 turns with the mana for it; tapped for 36 mana; 186 attacks; etb 152 (land +164, perm +198, face -153, hand +11, ctr +5, tok +7, win +4, opp -51); sacrificed 6 (no other change)."
+  },
+  "Wrenn and Realmbreaker": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 137, median turn 5, idle 25 turns with the mana for it; its ability worked 548 times; etb 133 (no other change)."
+  },
+  "Earthbender Ascension": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 147, median turn 4, idle 9 turns with the mana for it; its ability worked 2188 times; etb 143 (land +143, ctr +286, perm +150, face -57, hand +36, tok +5)."
+  },
+  "The Earth King": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 146, median turn 4.0, idle 6 turns with the mana for it; its ability worked 462 times (1041 in all); tapped for 31 mana; 229 attacks; etb 138 (perm +139); sacrificed 1 (no other change)."
+  },
+  "Crop Rotation": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 149, median turn 3, idle 54 turns with the mana for it; resolve 160 (hand +41, ctr -68, land +10, perm +24, face -95, tok +18, opp -2)."
+  },
+  "Blossoming Tortoise": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 140, median turn 4.0, idle 9 turns with the mana for it; its ability worked 264 times; tapped for 18 mana; 264 attacks; etb 139 (land +103, perm +111, opp -3, face -40, tok +14, hand +10, ctr +2); sacrificed 7 (land +5, opp -3, perm +18, face -19, tok +6, hand +4)."
+  },
+  "Terrasymbiosis": {
+   "ok": true,
+   "note": "Engine 8 took small draws before the big one of the turn. Fixed, and worth its value before Toph arrives. 150 games with it in the opening hand: played in 150, median turn 3.0, idle 12 turns with the mana for it; its ability worked 586 times (1962 in all); etb 145 (no other change)."
+  },
+  "Tireless Tracker": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 149, median turn 4, idle 9 turns with the mana for it; its ability worked 1526 times; tapped for 38 mana; 327 attacks; etb 142 (no other change); sacrificed 3 (no other change)."
+  },
+  "Valakut Exploration": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 145, median turn 5, idle 22 turns with the mana for it; its ability worked 2052 times; etb 143 (no other change)."
+  },
+  "Tannuk, Memorial Ensign": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 150, median turn 4.0, idle 18 turns with the mana for it; its ability worked 1576 times; tapped for 31 mana; 335 attacks; etb 144 (no other change); sacrificed 5 (no other change)."
+  },
+  "Ichor Wellspring": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 147, median turn 4, idle 15 turns with the mana for it; tapped for 58 mana; 152 attacks; etb 349 (hand +333, win +1); sacrificed 120 (hand +197, ctr +11, life +24, perm +114, face -82, tok +24, opp -18, win +2)."
+  },
+  "Mishra's Bauble": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 150, median turn 1.0, idle 0 turns with the mana for it; tapped for 45 mana; 94 attacks; etb 478 (no other change); sacrificed 305 (life +22, perm +339, face -216, ctr +16, hand +24, tok +30); use eb 273 (ctr -548, life +20, face -197, hand +22, perm +49, tok +26); use 23 (perm -23)."
+  },
+  "Stocking the Pantry": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 149, median turn 2, idle 35 turns with the mana for it; its ability worked 1338 times; etb 153 (no other change)."
+  },
+  "Soul-Guide Lantern": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 150, median turn 2.0, idle 0 turns with the mana for it; tapped for 47 mana; 177 attacks; etb 384 (no other change); sacrificed 146 (life +9, perm +170, face -83, hand +13, tok +20, win +1, ctr +8); use eb 132 (hand +131, ctr -253, life +6, face -51, perm +22, tok +11, win +1)."
+  },
+  "Sabotender": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 150, median turn 3.5, idle 33 turns with the mana for it; its ability worked 1109 times; tapped for 15 mana; 184 attacks; etb 150 (no other change); sacrificed 2 (no other change)."
+  },
+  "Arbaaz Mir": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 149, median turn 4, idle 64 turns with the mana for it; its ability worked 840 times (914 in all); tapped for 10 mana; 244 attacks; etb 146 (no other change); sacrificed 4 (no other change)."
+  },
+  "Moraug, Fury of Akoum": {
+   "ok": true,
+   "note": "Read by hand in engine 8 games (this code did not change): attacks first, plays lands after combat, extra combats right by the rules. 150 games with it in the opening hand: played in 125, median turn 7, idle 4 turns with the mana for it; its ability worked 822 times (543 in all); Moraug attack again 962 times (20329 in all); tapped for 7 mana; 481 attacks; etb 115 (no other change); sacrificed 2 (no other change)."
+  },
+  "Goblin Bombardment": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 143, median turn 4, idle 58 turns with the mana for it; etb 146 (no other change); use eb 395 (ctr -838, tok +143, face -954, hand +315, perm +189, land +38, life +51, opp -33, win +2)."
+  },
+  "Springheart Nantuko": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 142, median turn 4.0, idle 31 turns with the mana for it; its ability worked 1353 times; tapped for 23 mana; 140 attacks; sacrificed 5 (no other change); etb 77 (no other change)."
+  },
+  "Elsewhere Flask": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 146, median turn 4.0, idle 4 turns with the mana for it; tapped for 51 mana; 52 attacks; etb 471 (hand +470); sacrificed 366 (hand +353, life +44, perm +389, face -277, tok +63, ctr +33, land +12); ability 65 (perm -62, hand +5, ctr -8, tok +1); use eb 276 (hand +306, ctr -546, life +38, face -259, perm +58, tok +41)."
+  },
+  "Justice Strike": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 106, median turn 6.0, idle 177 turns with the mana for it; removal 63 (opp -63)."
+  },
+  "Rampaging Baloths": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 136, median turn 6.0, idle 1 turns with the mana for it; its ability worked 1325 times; tapped for 20 mana; 314 attacks; etb 133 (no other change); sacrificed 3 (no other change)."
+  },
+  "Bumi, Unleashed": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 136, median turn 5.0, idle 7 turns with the mana for it; tapped for 16 mana; 482 attacks; etb 130 (ctr +532, hand +48); sacrificed 7 (no other change)."
+  },
+  "Glorious Sunrise": {
+   "ok": true,
+   "note": "Read by hand in engine 8 games (this code did not change): the mana mode is never used, so nothing is overstated. 150 games with it in the opening hand: played in 90, median turn 6.0, idle 19 turns with the mana for it; Sunrise draw 238 times; Sunrise attack 116 times; Sunrise life 18 times; etb 90 (no other change)."
+  },
+  "Ashaya, Soul of the Wild": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 132, median turn 6.0, idle 9 turns with the mana for it; tapped for 56 mana; 313 attacks; etb 130 (no other change); sacrificed 3 (no other change)."
+  },
+  "Toph, Hardheaded Teacher": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 127, median turn 6, idle 16 turns with the mana for it; its ability worked 826 times (966 in all); tapped for 21 mana; 212 attacks; etb 121 (no other change); sacrificed 1 (no other change)."
+  },
+  "Annie Joins Up": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 134, median turn 6.0, idle 12 turns with the mana for it; its ability worked 421 times; etb 127 (opp -127)."
+  },
+  "Seismic Tutelage": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 122, median turn 6.0, idle 36 turns with the mana for it; its ability worked 337 times (51511 in all); etb 117 (no other change)."
+  },
+  "Omnath, Locus of Rage": {
+   "ok": true,
+   "note": "Read by hand in engine 8 games (this code did not change): tokens and bolts right. 150 games with it in the opening hand: played in 121, median turn 7, idle 3 turns with the mana for it; its ability worked 1030 times; Omnath bolt 206 times; tapped for 13 mana; 200 attacks; etb 115 (no other change); sacrificed 3 (opp -7, face -5, win +2)."
+  },
+  "Zuran Orb": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 147, median turn 4, idle 171 turns with the mana for it; tapped for 84 mana; 185 attacks; etb 253 (no other change); use eb 335 (ctr -647, life +686, tok +83, face -378, hand +220, land +36, perm +192); sacrificed 29 (perm +12, hand +7, face -10, ctr +1)."
+  },
+  "Brightglass Gearhulk": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 117, median turn 6, idle 27 turns with the mana for it; tapped for 31 mana; 281 attacks; etb 169 (hand +274); sacrificed 58 (hand +65, life +8, perm +86, face -35, tok +21, ctr +16)."
+  },
+  "Chord of Calling": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 122, median turn 6.0, idle 43 turns with the mana for it; its ability worked 117 times."
+  },
+  "Seismic Sense": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 150, median turn 2.0, idle 41 turns with the mana for it; resolve 166 (hand +138)."
+  },
+  "Swords to Plowshares": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 131, median turn 5, idle 233 turns with the mana for it; removal 83 (opp -83, face +292)."
+  },
+  "Stroke of Midnight": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 116, median turn 6.0, idle 46 turns with the mana for it; removal 59 (opp -1)."
+  },
+  "Fateful Absence": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 116, median turn 6.0, idle 118 turns with the mana for it; removal 66 (opp -66)."
+  },
+  "Beast Within": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 105, median turn 7, idle 71 turns with the mana for it; removal 29 (opp -1)."
+  },
+  "Haywire Mite": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 150, median turn 1.5, idle 1 turns with the mana for it; tapped for 18 mana; 178 attacks; etb 157 (no other change); sacrificed 66 (life +132, perm +3, face -10, hand +1, ctr +1, tok +1); use 63 (opp -63, life +126, perm -63, tok -6); ability 65 (opp -65, life +130, perm -63, ctr -1, face -7, tok -5, hand +1); use eb 2 (opp -2, ctr -1, life +4, face -7, hand +1, tok +1)."
+  },
+  "Origin of Metalbending": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 69, median turn 7, idle 302 turns with the mana for it; removal 20 (opp -20)."
+  },
+  "Collective Resistance": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 75, median turn 7, idle 306 turns with the mana for it; removal 13 (opp -15)."
+  },
+  "Chaos Warp": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 111, median turn 7, idle 61 turns with the mana for it; removal 42 (opp -26)."
+  },
+  "Planar Outburst": {
+   "ok": true,
+   "note": "30 of 150 games were lost with it castable in hand. Casting it earlier when their board kills us soon was tried on whole lists and lowered W by 0.12 to 0.87, so the pilot keeps its rule. 150 games with it in the opening hand: played in 28, median turn 8.0, idle 117 turns with the mana for it; resolve 27 (opp -275, perm -9, ctr +32)."
+  },
+  "Drannith Magistrate": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 147, median turn 2, idle 37 turns with the mana for it; its ability worked 1447 times; tapped for 27 mana; 469 attacks; etb 146 (no other change); sacrificed 6 (no other change)."
+  },
+  "Make a Stand": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 25, median turn 7, idle 277 turns with the mana for it; ."
+  },
+  "Redirect Lightning": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 84, median turn 7.0, idle 492 turns with the mana for it; ."
+  },
+  "The Stasis Coffin": {
+   "ok": true,
+   "note": "Returns through earthbend after its exile cost. 150 games with it in the opening hand: played in 124, median turn 5.0, idle 41 turns with the mana for it; tapped for 51 mana; 129 attacks; etb 253 (win +1); use eb 78 (ctr -174, face -69, life +17, opp -15, tok +4, perm +21, hand +4); sacrificed 10 (hand +4, life +3, perm +13, face -26, tok +2)."
+  },
+  "Command Tower": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 150, median turn 1.0, idle 1 turns with the mana for it; tapped for 857 mana; 174 attacks; etb 253 (no other change); sacrificed 46 (land +22, perm +33, ctr +4, face -7, hand +4, tok +2)."
+  },
+  "Exotic Orchard": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 150, median turn 1.0, idle 14 turns with the mana for it; tapped for 892 mana; 140 attacks; etb 221 (no other change); sacrificed 42 (land +22, perm +31, ctr +4, face -13, hand +4, tok +2)."
+  },
+  "Rootbound Crag": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 150, median turn 1.0, idle 40 turns with the mana for it; tapped for 942 mana; 135 attacks; etb 206 (no other change); sacrificed 28 (hand +9, land +19, perm +26, face -25, ctr +1)."
+  },
+  "Sunpetal Grove": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 150, median turn 1.0, idle 45 turns with the mana for it; tapped for 899 mana; 113 attacks; etb 205 (no other change); sacrificed 25 (hand +9, land +15, perm +20, face -25, ctr +1)."
+  },
+  "Clifftop Retreat": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 150, median turn 3.0, idle 68 turns with the mana for it; tapped for 794 mana; 100 attacks; etb 180 (no other change); sacrificed 22 (hand +4, land +10, perm +16, face -8)."
+  },
+  "Game Trail": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 150, median turn 1.0, idle 20 turns with the mana for it; tapped for 922 mana; 158 attacks; etb 215 (no other change); sacrificed 38 (land +23, perm +34, ctr +3, face -26, hand +6)."
+  },
+  "Fortified Village": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 150, median turn 1.0, idle 14 turns with the mana for it; tapped for 902 mana; 158 attacks; etb 214 (no other change); sacrificed 39 (land +18, perm +31, hand +5, face -16, ctr +1)."
+  },
+  "Furycalm Snarl": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 150, median turn 2.0, idle 37 turns with the mana for it; tapped for 907 mana; 107 attacks; etb 190 (no other change); sacrificed 29 (hand +6, land +13, perm +19, face -8, ctr +1)."
+  },
+  "Rugged Prairie": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 150, median turn 1.0, idle 26 turns with the mana for it; tapped for 864 mana; 84 attacks; etb 202 (no other change); sacrificed 32 (hand +5, land +11, perm +17, face -3)."
+  },
+  "Battlefield Forge": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 150, median turn 1.0, idle 16 turns with the mana for it; tapped for 957 mana; 111 attacks; etb 198 (no other change); sacrificed 33 (hand +5, land +14, perm +22, face -12)."
+  },
+  "Evolving Wilds": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 150, median turn 1.0, idle 18 turns with the mana for it; tapped for 8 mana; 9 attacks; etb 267 (no other change); sacrificed 225 (land +75, perm +100, face -34, hand +11, tok +7, ctr +9, opp -8); use 150 (land +11, perm +15, tok +1); use eb 72 (land +72, ctr -132, perm +115, face -66, hand +17, tok +14, opp -10)."
+  },
+  "Terramorphic Expanse": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 150, median turn 1.0, idle 19 turns with the mana for it; tapped for 4 mana; 9 attacks; etb 275 (no other change); sacrificed 233 (land +85, perm +113, face -35, tok +8, hand +15, ctr +9, opp -9); use 150 (perm +5, tok +3, face -1, land -1, hand +1); use eb 81 (land +109, ctr -142, perm +160, face -68, tok +73, hand +26, opp -19)."
+  },
+  "Vibrant Cityscape": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 150, median turn 1.0, idle 18 turns with the mana for it; tapped for 7 mana; 6 attacks; etb 267 (no other change); sacrificed 227 (land +77, perm +102, face -33, hand +10, tok +8, ctr +9, opp -8); use 150 (land +11, perm +16, tok +2); use eb 75 (land +75, ctr -138, perm +120, face -64, hand +17, tok +16, opp -10)."
+  },
+  "Ba Sing Se": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 149, median turn 3, idle 62 turns with the mana for it; tapped for 635 mana; 64 attacks; etb 195 (no other change); ability 256 (land +51, opp -40, life +40, perm +114, tok +33, face -157, win +2, ctr +260, hand +118); sacrificed 34 (hand +9, land +20, perm +28, face -33, tok +2, ctr +1)."
+  },
+  "Secret Tunnel": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 150, median turn 4.5, idle 216 turns with the mana for it; its ability worked 31 times; tapped for 433 mana; 406 attacks; etb 354 (no other change); sacrificed 30 (hand +8, land +28, perm +39, tok +5, face -31)."
+  },
+  "Urza's Cave": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 149, median turn 4, idle 178 turns with the mana for it; tapped for 409 mana; 235 attacks; etb 448 (no other change); sacrificed 205 (land +191, perm +305, tok +43, face -237, hand +45, ctr +12); use eb 146 (land +126, ctr -289, perm +253, tok +68, face -298, hand +61, opp -3); ability 88 (land +72, ctr -172, perm +152, tok +59, face -194, hand +54, opp -12, win +1); use 13 (ctr +3, perm +13, face -19, hand +6, opp -10, tok +5, win +1)."
+  },
+  "Gruul Turf": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 150, median turn 2.0, idle 85 turns with the mana for it; tapped for 1237 mana; 105 attacks; etb 193 (hand +193, land -176, perm -193, ctr -18); sacrificed 16 (hand +17, face -8, land +11, perm +7, ctr -2)."
+  },
+  "Reckless Fireweaver": {
+   "ok": true,
+   "note": "Read by hand in engine 8 games (this code did not change): Treasures, Clues and returned earthbent artifacts count; the Nantuko loop wins only with artifact tokens. 150 games with it in the opening hand: played in 148, median turn 4.0, idle 35 turns with the mana for it; its ability worked 862 times; tapped for 22 mana; 218 attacks; etb 148 (no other change); sacrificed 3 (no other change)."
+  },
+  "Ragost, Deft Gastronaut": {
+   "ok": true,
+   "note": "185 activations in 150 games, 161 artifacts eaten, 52 of them came back; the life of the Foods to untap him on the opponents' turns is not modelled (small). 150 games with it in the opening hand: played in 142, median turn 5.0, idle 79 turns with the mana for it; tapped for 13 mana; 104 attacks; etb 142 (no other change); ability 189 (perm -97, face -1388, ctr -38, life +21, land +9, tok -44, hand +25, opp -75, win +4); use eb 22 (ctr -44, life +3, face -180, hand +24, perm +8, land +2); sacrificed 9 (no other change)."
+  },
+  "Liquimetal Coating": {
+   "ok": true,
+   "note": "204 uses in 150 games, 35 of them Bumi as a land. Engine 8 used it 34 times and never on Toph or before a wipe. Fixed: Bumi as a land, saving a creature from nonland wipes, wider removal, Toph as a land. 150 games with it in the opening hand: played in 129, median turn 5, idle 22 turns with the mana for it; its ability worked 204 times; tapped for 69 mana; 3 attacks; etb 141 (no other change); sacrificed 35 (perm +20, face -36, life +5, tok +1)."
+  },
+  "Hardened Scales": {
+   "ok": true,
+   "note": "Engine 8 gave it no value until Toph was in play: cast on turn 5, 229 turns idle with mana, never cast in 27 of 150 games. Fixed. 150 games with it in the opening hand: played in 147, median turn 2, idle 38 turns with the mana for it; its ability worked 1328 times; etb 148 (no other change)."
+  },
+  "Fire Nation Archers": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 133, median turn 6, idle 12 turns with the mana for it; tapped for 27 mana; 230 attacks; etb 132 (no other change); ability 220 (perm +220, tok -62, face -1021, opp -87, win +4); sacrificed 4 (no other change)."
+  },
+  "Legion Guildmage": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 137, median turn 5, idle 101 turns with the mana for it; tapped for 13 mana; 152 attacks; etb 136 (no other change); ability 104 (life -2, face -731, opp -41, tok -26, win +2); sacrificed 5 (no other change)."
+  },
+  "Toph, the Blind Bandit": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 139, median turn 5, idle 15 turns with the mana for it; tapped for 29 mana; 210 attacks; etb 283 (ctr +570, hand +22); sacrificed 150 (ctr +288, perm +168)."
+  },
+  "Druid Class": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 128, median turn 4.0, idle 42 turns with the mana for it; its ability worked 1873 times; etb 130 (no other change); ability 192 (ctr +835, life -4, tok -40)."
+  },
+  "Titania, Nature's Force": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 128, median turn 6.0, idle 1 turns with the mana for it; its ability worked 351 times; tapped for 14 mana; 308 attacks; etb 122 (no other change); sacrificed 3 (no other change)."
+  },
+  "Embodiment of Fury": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 133, median turn 5, idle 9 turns with the mana for it; its ability worked 694 times; tapped for 11 mana; 214 attacks; etb 128 (no other change); sacrificed 3 (no other change)."
+  },
+  "Embodiment of Insight": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 122, median turn 6.0, idle 15 turns with the mana for it; its ability worked 710 times; tapped for 10 mana; 224 attacks; etb 115 (no other change); sacrificed 6 (face -3)."
+  },
+  "Alibou, Ancient Witness": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 112, median turn 7.0, idle 20 turns with the mana for it; tapped for 8 mana; 209 attacks; etb 114 (no other change); sacrificed 9 (life +4, perm +2, face -12)."
+  },
+  "Thermo-Alchemist": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 150, median turn 2.0, idle 34 turns with the mana for it; its ability worked 615 times; tapped for 23 mana; etb 150 (no other change); sacrificed 3 (no other change)."
+  },
+  "Bumi, Eclectic Earthbender": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 107, median turn 6, idle 16 turns with the mana for it; its ability worked 218 times; tapped for 6 mana; 218 attacks; etb 393 (ctr +401); sacrificed 292 (ctr +283, perm +298)."
+  },
+  "Badgermole": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 110, median turn 6.0, idle 14 turns with the mana for it; tapped for 7 mana; 194 attacks; etb 393 (ctr +786, hand +16); sacrificed 286 (ctr +564, perm +296)."
+  },
+  "The Boulder, Ready to Rumble": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 120, median turn 6.0, idle 12 turns with the mana for it; its ability worked 241 times; tapped for 19 mana; 241 attacks; etb 117 (no other change); sacrificed 3 (no other change)."
+  },
+  "Earth Kingdom General": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 104, median turn 6.0, idle 23 turns with the mana for it; its ability worked 295 times (17531 in all); tapped for 11 mana; 121 attacks; etb 388 (ctr +776, life +204, hand +4); sacrificed 288 (ctr +566, perm +297)."
+  },
+  "Haru, Hidden Talent": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 134, median turn 4.0, idle 36 turns with the mana for it; its ability worked 111 times; tapped for 29 mana; 125 attacks; etb 134 (win +1); sacrificed 5 (no other change)."
+  },
+  "Earthbending Lesson": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 93, median turn 7, idle 43 turns with the mana for it; resolve 93 (ctr +372, hand +4)."
+  },
+  "Rockalanche": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 105, median turn 6, idle 65 turns with the mana for it; resolve 171 (ctr +590, hand +23)."
+  },
+  "The Cave of Two Lovers": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 105, median turn 7, idle 26 turns with the mana for it; etb 105 (perm +210); sacrificed 78 (no other change)."
+  },
+  "Awakening of Vitu-Ghazi": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 87, median turn 7, idle 27 turns with the mana for it; resolve 86 (ctr +639, hand +36)."
+  },
+  "Banefire": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 75, median turn 9, idle 543 turns with the mana for it; resolve 72 (opp -208, face -601, win +2)."
+  },
+  "Comet Storm": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 68, median turn 8.0, idle 280 turns with the mana for it; resolve 68 (opp -70, face -1239, win +8)."
+  },
+  "Mindslaver": {
+   "ok": true,
+   "note": "Engine 8 kept no mana for it. Fixed: reused through earthbend. 150 games with it in the opening hand: played in 98, median turn 7.0, idle 11 turns with the mana for it; tapped for 21 mana; 20 attacks; etb 345 (no other change); sacrificed 221 (perm +275, tok +35, face -109, ctr +12, hand +29, life +29); use eb 203 (ctr -434, tok +11, face -95, perm +51, hand +23, life +24); ability 134 (ctr -293, perm +23, face -59, tok +23, hand +14, life +17); use 6 (perm -6)."
+  },
+  "Overpowering Attack": {
+   "ok": true,
+   "note": "Used only in combat, after 8 or more damage. 150 games with it in the opening hand: played in 0, median turn None, idle 58 turns with the mana for it; its ability worked 62 times."
+  },
+  "Unleash Fury": {
+   "ok": true,
+   "note": "Used only in combat. 150 games with it in the opening hand: played in 0, median turn None, idle 273 turns with the mana for it; its ability worked 62 times."
+  },
+  "Wake the Past": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 46, median turn 9.0, idle 56 turns with the mana for it; resolve 45 (perm +127, tok +37, face -64, hand +52, ctr +14, life +16, land +7, opp -5, win +1)."
+  },
+  "Bitter Work": {
+   "ok": true,
+   "note": "Engine 8 drew one card a combat instead of one for each player attacked. Fixed. 150 games with it in the opening hand: played in 137, median turn 5, idle 22 turns with the mana for it; its ability worked 541 times (425 in all); etb 136 (no other change); ability 67 (ctr +268, tok -9, hand +8)."
+  },
+  "Garruk's Uprising": {
+   "ok": true,
+   "note": "Undervalued in engine 8 (43 idle turns). Fixed. 150 games with it in the opening hand: played in 132, median turn 5.0, idle 22 turns with the mana for it; its ability worked 522 times; etb 128 (hand +37)."
+  },
+  "Aang's Iceberg": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 112, median turn 6.0, idle 45 turns with the mana for it; etb 60 (no other change)."
+  },
+  "Abrade": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 119, median turn 5, idle 118 turns with the mana for it; removal 78 (opp -78)."
+  },
+  "Allies at Last": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 114, median turn 6.0, idle 65 turns with the mana for it; removal 80 (opp -80)."
+  },
+  "Bumi Bash": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 84, median turn 7.0, idle 31 turns with the mana for it; removal 83 (opp -83)."
+  },
+  "Close Encounter": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 108, median turn 6.0, idle 153 turns with the mana for it; removal 70 (opp -70)."
+  },
+  "Dispatch": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 55, median turn 7, idle 518 turns with the mana for it; removal 24 (opp -24); resolve 7 (no other change)."
+  },
+  "Earth Kingdom Jailer": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 140, median turn 5.0, idle 25 turns with the mana for it; tapped for 30 mana; 258 attacks; etb 135 (opp -129); sacrificed 7 (no other change)."
+  },
+  "Exorcise": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 121, median turn 6, idle 116 turns with the mana for it; removal 123 (opp -123)."
+  },
+  "Hardlight Containment": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 108, median turn 6.0, idle 355 turns with the mana for it; its ability worked 108 times; etb 108 (no other change)."
+  },
+  "Hunter's Bow": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 122, median turn 6.0, idle 125 turns with the mana for it; tapped for 103 mana; 5 attacks; etb 124 (opp -119, win +1); sacrificed 17 (opp -28, life +1, perm +1, face -1, win +1)."
+  },
+  "Insidious Fungus": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 147, median turn 2, idle 52 turns with the mana for it; tapped for 13 mana; 144 attacks; etb 148 (no other change); sacrificed 107 (perm +1); use 106 (land +60, opp -41, perm -44, face -33, tok -3, hand +10, ctr -1); ability 106 (land +60, opp -41, perm -44, face -33, tok -3, hand +10, ctr -1); use eb 1 (opp -1, ctr -2)."
+  },
+  "Master's Rebuke": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 108, median turn 6.0, idle 153 turns with the mana for it; removal 70 (opp -70)."
+  },
+  "Rocky Rebuke": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 108, median turn 6.0, idle 153 turns with the mana for it; removal 70 (opp -70)."
+  },
+  "Return to Nature": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 77, median turn 6, idle 253 turns with the mana for it; removal 65 (opp -64)."
+  },
+  "Sandbenders' Storm": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 80, median turn 7.0, idle 56 turns with the mana for it; removal 31 (opp -31); resolve 16 (ctr +48, hand +3)."
+  },
+  "Trapped in the Screen": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 108, median turn 6.0, idle 51 turns with the mana for it; etb 104 (opp -104)."
+  },
+  "Barrels of Blasting Jelly": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 149, median turn 2, idle 2 turns with the mana for it; tapped for 62 mana; 148 attacks; etb 279 (no other change); sacrificed 115 (hand +17, perm +64, face -65, opp -8, tok +10, win +1, ctr +5, life +9); ability 88 (opp -85, perm -53, tok -8, ctr -145, hand +4, face -21, life +3)."
+  },
+  "Blasphemous Act": {
+   "ok": true,
+   "note": "Casting it earlier when their board kills us soon was tried on whole lists and lowered W by 0.12 to 0.87, so the pilot keeps its rule. 150 games with it in the opening hand: played in 46, median turn 5.0, idle 50 turns with the mana for it; resolve 44 (opp -433, ctr -53, life +8, perm -16, hand +2, land -1)."
+  },
+  "Boompile": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 110, median turn 7.0, idle 35 turns with the mana for it; tapped for 34 mana; 70 attacks; etb 149 (no other change); sacrificed 8 (perm +7, ctr +1, tok +2, life +3, face -11, hand +1); ability 49 (opp -340, perm -34, tok -13, life +2, ctr -18, hand +1)."
+  },
+  "Chain Reaction": {
+   "ok": true,
+   "note": "Casting it earlier when their board kills us soon was tried on whole lists and lowered W by 0.12 to 0.87, so the pilot keeps its rule. 150 games with it in the opening hand: played in 24, median turn 7.5, idle 170 turns with the mana for it; resolve 24 (opp -230, ctr -28, perm -2, hand +1, land -1)."
+  },
+  "Hour of Revelation": {
+   "ok": true,
+   "note": "Casting it earlier when their board kills us soon was tried on whole lists and lowered W by 0.12 to 0.87, so the pilot keeps its rule. 150 games with it in the opening hand: played in 27, median turn 8, idle 105 turns with the mana for it; resolve 27 (opp -317, perm -31, tok -6, hand +1, life +2)."
+  },
+  "Karn's Sylex": {
+   "ok": true,
+   "note": "Returns through earthbend after its exile cost; sorcery speed. 150 games with it in the opening hand: played in 131, median turn 6, idle 44 turns with the mana for it; tapped for 45 mana; 133 attacks; etb 189 (no other change); sacrificed 9 (perm +9, face -16, life +3, tok +1, hand +1); ability 16 (opp -228, perm -31, tok -1, ctr -16)."
+  },
+  "Organic Extinction": {
+   "ok": true,
+   "note": "Casting it earlier when their board kills us soon was tried on whole lists and lowered W by 0.12 to 0.87, so the pilot keeps its rule. 150 games with it in the opening hand: played in 9, median turn 9, idle 57 turns with the mana for it; resolve 8 (opp -107, perm -4, ctr -16, hand +1, land -1)."
+  },
+  "Planar Cleansing": {
+   "ok": true,
+   "note": "Casting it earlier when their board kills us soon was tried on whole lists and lowered W by 0.12 to 0.87, so the pilot keeps its rule. 150 games with it in the opening hand: played in 15, median turn 8, idle 113 turns with the mana for it; resolve 15 (opp -199, perm -13, tok -11)."
+  },
+  "Fall of the First Civilization": {
+   "ok": true,
+   "note": "Engine 8 gave it value 0 and cast it in 9 games. Fixed. 150 games with it in the opening hand: played in 137, median turn 5, idle 30 turns with the mana for it; etb 131 (hand +262); sacrificed 122 (no other change)."
+  },
+  "Starfall Invocation": {
+   "ok": true,
+   "note": "35 of 150 games were lost with it castable in hand. Casting it earlier when their board kills us soon was tried on whole lists and lowered W by 0.12 to 0.87, so the pilot keeps its rule. 150 games with it in the opening hand: played in 14, median turn 9.0, idle 138 turns with the mana for it; resolve 14 (opp -152, perm -6, ctr -16, hand +1, land -1)."
+  },
+  "Dualcaster Mage": {
+   "ok": true,
+   "note": "A plain body in engine 8. Fixed: held to copy our own instant or sorcery; it does not copy opponents' spells. 150 games with it in the opening hand: played in 67, median turn 6, idle 85 turns with the mana for it; its ability worked 42 times; tapped for 5 mana; 117 attacks; etb 108 (no other change); sacrificed 8 (no other change)."
+  },
+  "Appa, Steadfast Guardian": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 96, median turn 7.0, idle 46 turns with the mana for it; tapped for 2 mana; 190 attacks; etb 94 (no other change); sacrificed 7 (no other change)."
+  },
+  "Champion's Helm": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 123, median turn 5, idle 40 turns with the mana for it; tapped for 98 mana; 3 attacks; etb 123 (no other change); ability 154 (tok -8); sacrificed 1 (life +2, perm +1, face -2)."
+  },
+  "Swiftfoot Boots": {
+   "ok": true,
+   "note": "Equipped in 127 of the 143 games it was cast. 150 games with it in the opening hand: played in 143, median turn 4, idle 20 turns with the mana for it; tapped for 113 mana; 10 attacks; etb 151 (no other change); ability 208 (tok -10); sacrificed 6 (hand +1, life +2, perm +2, face -6, tok +1)."
+  },
+  "Enter the Avatar State": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 55, median turn 7, idle 560 turns with the mana for it; ."
+  },
+  "Haystack": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 131, median turn 5, idle 71 turns with the mana for it; tapped for 56 mana; 194 attacks; etb 202 (no other change); sacrificed 10 (hand +5, perm +15, face -24, life +4, tok +2)."
+  },
+  "Horrid Vigor": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 37, median turn 7, idle 370 turns with the mana for it; ."
+  },
+  "Resourceful Defense": {
+   "ok": true,
+   "note": "Idle 86 turns in engine 8. Fixed. 150 games with it in the opening hand: played in 106, median turn 6.0, idle 57 turns with the mana for it; its ability worked 346 times (1003 in all); etb 103 (no other change)."
+  },
+  "Return the Favor": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 51, median turn 8, idle 379 turns with the mana for it; ."
+  },
+  "Ghostly Prison": {
+   "ok": true,
+   "note": "Passive: attacks on us weighted 0.4 while it is in play. 150 games with it in the opening hand: played in 128, median turn 5.0, idle 30 turns with the mana for it; etb 126 (no other change)."
+  },
+  "Roiling Regrowth": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 145, median turn 4, idle 15 turns with the mana for it; resolve 149 (land +212, ctr -108, perm +229, hand +36, face -160, tok +35, life +1)."
+  },
+  "Burnished Hart": {
+   "ok": true,
+   "note": "Engine 8 never earthbent it, so it was never reused. Fixed. 150 games with it in the opening hand: played in 143, median turn 4, idle 15 turns with the mana for it; tapped for 28 mana; 207 attacks; etb 400 (no other change); sacrificed 178 (perm +241, tok +60, face -198, life +25, hand +34, ctr +19, win +1, opp -34, land +24); use eb 154 (land +366, ctr -231, perm +523, face -429, tok +107, opp -63, win +4, life +23, hand +77); ability 90 (land +244, ctr -105, perm +313, hand +59, life +13, face -197, tok +56, win +2, opp -21); use 13 (land +26, perm +15, hand +2)."
+  },
+  "Explore": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 146, median turn 2.0, idle 20 turns with the mana for it; resolve 151 (hand +151)."
+  },
+  "Elemental Teachings": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 121, median turn 7, idle 16 turns with the mana for it; resolve 124 (hand +51, land +237, perm +277, tok +52, face -142, ctr +4, opp -7)."
+  },
+  "Mycosynth Wellspring": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 133, median turn 4, idle 27 turns with the mana for it; tapped for 68 mana; 146 attacks; etb 307 (hand +295); sacrificed 96 (hand +154, life +9, perm +85, face -27, ctr +9, tok +5)."
+  },
+  "Chromatic Star": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 150, median turn 2.0, idle 0 turns with the mana for it; tapped for 40 mana; 123 attacks; etb 409 (win +1); sacrificed 185 (hand +197, life +8, perm +198, face -84, tok +18, ctr +12, opp -15, win +1); use eb 75 (hand +72, ctr -134, perm +12, tok +3, face -32, opp -5, life +2)."
+  },
+  "Nutrient Block": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 150, median turn 2.0, idle 1 turns with the mana for it; tapped for 53 mana; 291 attacks; etb 335 (no other change); sacrificed 184 (hand +205, life +9, perm +211, face -93, ctr +16, tok +20, opp -4); use eb 29 (hand +31, ctr -62, life +85, perm +5, face -13)."
+  },
+  "Brainstone": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 148, median turn 2.0, idle 7 turns with the mana for it; tapped for 61 mana; 215 attacks; etb 280 (no other change); sacrificed 45 (hand +13, perm +56, face -65, life +10, tok +4); use eb 14 (hand +16, ctr -32, perm +13, tok +1, face -20, life +4)."
+  },
+  "Commander's Sphere": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 136, median turn 4.0, idle 14 turns with the mana for it; tapped for 452 mana; 71 attacks; etb 523 (no other change); sacrificed 374 (perm +445, life +51, face -414, ctr +28, hand +59, tok +66, opp -10); use eb 361 (hand +412, ctr -719, life +49, face -400, tok +62, perm +65, opp -10)."
+  },
+  "Boros Locket": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 137, median turn 4, idle 14 turns with the mana for it; tapped for 374 mana; 240 attacks; etb 316 (no other change); sacrificed 80 (life +14, perm +101, face -68, hand +11, ctr +3, tok +6); use eb 45 (hand +81, ctr -94, perm +11, face -11, life +2, tok -2)."
+  },
+  "Mind Stone": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 150, median turn 3.0, idle 4 turns with the mana for it; tapped for 621 mana; 226 attacks; etb 285 (no other change); sacrificed 54 (hand +13, perm +86, tok +17, life +10, face -51, ctr +2, opp -4); use eb 49 (hand +35, ctr -126, tok +11, perm +20, face -9)."
+  },
+  "Fellwar Stone": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 149, median turn 3, idle 9 turns with the mana for it; tapped for 605 mana; 233 attacks; etb 224 (no other change); sacrificed 28 (hand +13, perm +39, face -55, life +15, tok +5, ctr +4)."
+  },
+  "Selesnya Signet": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 148, median turn 3.0, idle 10 turns with the mana for it; tapped for 551 mana; 179 attacks; etb 217 (no other change); sacrificed 25 (perm +31, hand +10, life +10, tok +3, face -42, ctr +2)."
+  },
+  "Everflowing Chalice": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 139, median turn 3, idle 85 turns with the mana for it; tapped for 440 mana; 226 attacks; etb 206 (no other change); sacrificed 31 (perm +26, hand +7, face -21, ctr +3, tok +3, life +2)."
+  },
+  "Bender's Waterskin": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 138, median turn 4.0, idle 20 turns with the mana for it; tapped for 489 mana; 167 attacks; etb 198 (no other change); sacrificed 12 (perm +15, hand +9, face -36, life +7, ctr +1)."
+  },
+  "Relic of Legends": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 137, median turn 4, idle 20 turns with the mana for it; tapped for 454 mana; 151 attacks; etb 183 (no other change); sacrificed 14 (perm +22, hand +5, life +5, face -11, tok +1, ctr +1)."
+  },
+  "Abundant Growth": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 148, median turn 1.0, idle 62 turns with the mana for it; etb 148 (hand +148)."
+  },
+  "Foundry Inspector": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 139, median turn 4, idle 15 turns with the mana for it; tapped for 35 mana; 198 attacks; etb 135 (no other change); sacrificed 9 (no other change)."
+  },
+  "Horizon Stone": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 96, median turn 7.0, idle 26 turns with the mana for it; its ability worked 273 times (2602 in all); tapped for 50 mana; 50 attacks; etb 134 (no other change); sacrificed 7 (perm +13, life +9, tok +1, face -28, hand +2)."
+  },
+  "Heartbeat of Spring": {
+   "ok": false,
+   "note": "NOT WELL MODELLED: our double mana is modelled, what the opponents gain from it is a guessed rate, so a comparison proves nothing. 150 games with it in the opening hand: played in 127, median turn 4, idle 21 turns with the mana for it; etb 123 (no other change)."
+  },
+  "Energybending": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 144, median turn 4.0, idle 15 turns with the mana for it; resolve 148 (hand +148)."
+  },
+  "Crystalline Crawler": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 137, median turn 5, idle 7 turns with the mana for it; tapped for 223 mana; 124 attacks; etb 131 (no other change); sacrificed 10 (no other change)."
+  },
+  "Storm-Kiln Artist": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 109, median turn 6, idle 22 turns with the mana for it; its ability worked 80 times; tapped for 11 mana; 123 attacks; etb 108 (no other change); sacrificed 7 (no other change)."
+  },
+  "Altanak, the Thrice-Called": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 71, median turn 7, idle 3 turns with the mana for it; tapped for 3 mana; 174 attacks; etb 69 (no other change); ability 52 (land +51, perm +58, hand -44, tok +6, face -20, life -1, ctr +2); sacrificed 2 (no other change)."
+  },
+  "Kyoshi Island Plaza": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 106, median turn 7.0, idle 37 turns with the mana for it; etb 103 (land +103, perm +127, tok +26, face -52, hand +7, ctr +6)."
+  },
+  "Cathartic Reunion": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 102, median turn 4.0, idle 133 turns with the mana for it; resolve 104 (hand +104)."
+  },
+  "Tome of Legends": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 148, median turn 3.0, idle 10 turns with the mana for it; tapped for 43 mana; 151 attacks; etb 225 (no other change); ability 431 (hand +425, tok -23); sacrificed 24 (ctr +3, life +6, perm +33, face -38, hand +10, tok +3)."
+  },
+  "Reckless Handling": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 130, median turn 5.0, idle 68 turns with the mana for it; resolve 131 (face -248, opp -6)."
+  },
+  "True Ancestry": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 139, median turn 4, idle 31 turns with the mana for it; resolve 146 (tok +146, hand +92)."
+  },
+  "Reconstruct History": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 99, median turn 7, idle 32 turns with the mana for it; resolve 96 (hand +189)."
+  },
+  "Ulvenwald Mysteries": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 111, median turn 6, idle 48 turns with the mana for it; its ability worked 508 times; etb 109 (no other change)."
+  },
+  "Patrolling Peacemaker": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 129, median turn 5, idle 36 turns with the mana for it; tapped for 25 mana; 275 attacks; etb 126 (no other change); sacrificed 5 (no other change)."
+  },
+  "Surge Conductor": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 140, median turn 4.0, idle 13 turns with the mana for it; its ability worked 362 times; tapped for 27 mana; 197 attacks; etb 137 (no other change); sacrificed 8 (hand +1, life +1, perm +2, face -2)."
+  },
+  "Karn's Bastion": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 129, median turn 5, idle 338 turns with the mana for it; tapped for 613 mana; 9 attacks; etb 143 (no other change); ability 41 (ctr +53); sacrificed 6 (land +1, ctr +1, perm +2)."
+  },
+  "Strionic Resonator": {
+   "ok": true,
+   "note": "Idle 148 turns in engine 8. Fixed. Copies Toph's end step trigger and Bumi, Unleashed; other triggers are not copied. 150 games with it in the opening hand: played in 141, median turn 4, idle 20 turns with the mana for it; its ability worked 200 times; tapped for 52 mana; 170 attacks; etb 208 (no other change); sacrificed 10 (ctr +2, life +4, perm +14, face -31, hand +6, tok +1)."
+  },
+  "Lithoform Engine": {
+   "ok": true,
+   "note": "Copies Toph's end step trigger and Bumi, Unleashed; other triggers and spells are not copied. 150 games with it in the opening hand: played in 117, median turn 6, idle 31 turns with the mana for it; its ability worked 158 times; tapped for 44 mana; 88 attacks; etb 144 (no other change); sacrificed 8 (perm +11, hand +2, face -20, ctr +1, life +4, tok +1)."
+  },
+  "Hangarback Walker": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 148, median turn 3.5, idle 97 turns with the mana for it; tapped for 22 mana; 130 attacks; etb 150 (no other change); ability 213 (ctr +209, tok -15, hand +2); sacrificed 3 (hand +1, life +1, perm +9, face -2)."
+  },
+  "Steel Overseer": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 145, median turn 4, idle 20 turns with the mana for it; tapped for 32 mana; 74 attacks; etb 147 (no other change); ability 409 (ctr +481, hand +8); sacrificed 9 (hand +1, life +1, perm +1, face -2)."
+  },
+  "Meticulous Excavation": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 127, median turn 3, idle 185 turns with the mana for it; etb 128 (no other change); ability 383 (hand +383, land -55, perm -385, tok -205, ctr -10642, life -12)."
+  },
+  "Meteor Sword": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 89, median turn 8, idle 9 turns with the mana for it; tapped for 60 mana; 1 attacks; etb 106 (opp -103); ability 80 (tok -17); sacrificed 19 (opp -16, perm +31, face -9, life +1, tok +2, hand +5, ctr +1)."
+  },
+  "Astral Cornucopia": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 131, median turn 4, idle 190 turns with the mana for it; tapped for 271 mana; 164 attacks; etb 218 (no other change); sacrificed 29 (hand +9, perm +23, face -48, life +6, ctr +1)."
+  },
+  "The Mycosynth Gardens": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 129, median turn 5, idle 340 turns with the mana for it; tapped for 571 mana; 9 attacks; etb 144 (no other change); ability 30 (land -30); sacrificed 6 (land +1, ctr +1, perm +2)."
+  },
+  "Haunted Cloak": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 113, median turn 6, idle 51 turns with the mana for it; tapped for 101 mana; etb 109 (no other change); ability 164 (tok -7); sacrificed 3 (no other change)."
+  },
+  "Hookblade": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 131, median turn 5, idle 72 turns with the mana for it; tapped for 112 mana; 3 attacks; etb 135 (no other change); ability 96 (tok -1); sacrificed 1 (hand +1, life +1, perm +1, tok +1, face -2)."
+  },
+  "Senu, Keen-Eyed Protector": {
+   "ok": false,
+   "note": "NOT WELL MODELLED: the return from exile with an attacking legend is not modelled, so the model is a little too low. 150 games with it in the opening hand: played in 141, median turn 4, idle 69 turns with the mana for it; tapped for 13 mana; 354 attacks; etb 141 (no other change); sacrificed 5 (no other change)."
+  },
+  "Lightning Axe": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 139, median turn 5, idle 217 turns with the mana for it; removal 99 (opp -99)."
+  },
+  "Zuko, Exiled Prince": {
+   "ok": false,
+   "note": "NOT WELL MODELLED: its firebending mana is only spent on its own {3} ability, never on instants, so the model is too low. 150 games with it in the opening hand: played in 131, median turn 6, idle 14 turns with the mana for it; tapped for 23 mana; 199 attacks; etb 129 (no other change); ability 306 (hand +306, tok -34); sacrificed 5 (no other change)."
+  },
+  "United Front": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 89, median turn 6, idle 166 turns with the mana for it; resolve 89 (ctr +823, perm +507, hand +1)."
+  },
+  "Ancient Den": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 147, median turn 3, idle 154 turns with the mana for it; tapped for 752 mana; 215 attacks; etb 367 (no other change); sacrificed 19 (land +18, life +5, perm +24, face -27, hand +4, tok +3, opp -4, ctr +1)."
+  },
+  "Great Furnace": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 150, median turn 3.0, idle 143 turns with the mana for it; tapped for 796 mana; 199 attacks; etb 368 (no other change); sacrificed 20 (land +18, perm +25, hand +6, life +2, face -20, tok +1, ctr +1)."
+  },
+  "Darksteel Citadel": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 129, median turn 5, idle 336 turns with the mana for it; tapped for 537 mana; 135 attacks; etb 162 (no other change); sacrificed 15 (land +11, life +8, perm +17, face -31, hand +4, tok +2, ctr +1)."
+  },
+  "Rustvale Bridge": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 139, median turn 2, idle 145 turns with the mana for it; tapped for 565 mana; 174 attacks; etb 219 (no other change); sacrificed 36 (hand +9, land +31, perm +47, face -41, life +5, tok +3)."
+  },
+  "Slagwoods Bridge": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 150, median turn 1.0, idle 131 turns with the mana for it; tapped for 597 mana; 215 attacks; etb 233 (no other change); sacrificed 32 (land +27, perm +40, hand +12, face -37, life +3, ctr +1)."
+  },
+  "Thornglint Bridge": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 144, median turn 1.0, idle 143 turns with the mana for it; tapped for 626 mana; 260 attacks; etb 236 (no other change); sacrificed 52 (land +42, ctr +2, life +15, perm +56, face -94, hand +19, tok +1)."
+  },
+  "Jungle Shrine": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 147, median turn 1, idle 39 turns with the mana for it; tapped for 816 mana; 125 attacks; etb 205 (no other change); sacrificed 32 (land +19, perm +30, hand +4, tok +2, face -8, ctr +2)."
+  },
+  "Radiant Summit": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 149, median turn 3, idle 71 turns with the mana for it; tapped for 794 mana; 97 attacks; etb 182 (no other change); sacrificed 21 (hand +4, land +10, perm +16, face -8, tok +1)."
+  },
+  "Rumble Arena": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 129, median turn 5, idle 337 turns with the mana for it; tapped for 632 mana; 2 attacks; etb 143 (no other change); sacrificed 9 (land +3, perm +5, ctr +1)."
+  },
+  "Spire of Industry": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 129, median turn 5, idle 337 turns with the mana for it; tapped for 509 mana; 18 attacks; etb 145 (no other change); sacrificed 5 (land +1, ctr +1, perm +1, face -3)."
+  },
+  "Cabaretti Courtyard": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 147, median turn 1, idle 36 turns with the mana for it; sacrificed 163 (no other change); etb 163 (life +163, perm +43, face -6, hand +3, ctr +1, tok +1, land +26)."
+  },
+  "Kyoshi Village": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 150, median turn 1.0, idle 40 turns with the mana for it; tapped for 749 mana; 265 attacks; etb 304 (no other change); sacrificed 56 (land +43, perm +64, hand +14, face -47, tok +3, ctr +1); use eb 13 (hand +16, ctr -30, perm +8, land -1, face -6, tok +1)."
+  },
+  "Omashu City": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 150, median turn 1.0, idle 42 turns with the mana for it; tapped for 759 mana; 262 attacks; etb 306 (no other change); sacrificed 62 (hand +14, land +51, perm +67, face -40, tok +11, ctr +1); use eb 20 (hand +20, ctr -63, perm +5, tok +3, face -7, land -1)."
+  },
+  "Sun-Blessed Peak": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 148, median turn 2.0, idle 75 turns with the mana for it; tapped for 643 mana; 231 attacks; etb 289 (no other change); sacrificed 56 (hand +14, land +51, perm +68, face -47, tok +7, ctr +5); use eb 19 (hand +19, ctr -38, perm +7, tok +3, face -2)."
+  },
+  "Buried Ruin": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 127, median turn 5, idle 329 turns with the mana for it; tapped for 585 mana; 54 attacks; etb 173 (no other change); sacrificed 10 (land +8, perm +13, tok +4, face -18, hand +3, ctr +1); use eb 4 (ctr -14, perm +4, tok +2, hand +2)."
+  },
+  "Rogue's Passage": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 129, median turn 5, idle 337 turns with the mana for it; its ability worked 64 times; tapped for 590 mana; 10 attacks; etb 144 (no other change); sacrificed 6 (land +1, ctr +1, perm +2)."
+  },
+  "Godo, Bandit Warlord": {
+   "ok": true,
+   "note": "The line with Helm of the Host is modelled and works by the rules; in the audited list there is no Equipment, so he fetched nothing in these games. Measure him only together with the Helm. 150 games with it in the opening hand: played in 91, median turn 7, idle 12 turns with the mana for it; tapped for 5 mana; 84 attacks; etb 90 (no other change); sacrificed 4 (no other change)."
+  },
+  "Helm of the Host": {
+   "ok": true,
+   "note": "Engine 8 used it only with Godo. Fixed: copies our best creature each combat. 150 games with it in the opening hand: played in 116, median turn 7.0, idle 26 turns with the mana for it; its ability worked 340 times; tapped for 86 mana; 1 attacks; etb 117 (win +1); ability 122 (tok -17)."
+  },
+  "Path to Exile": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 132, median turn 5.0, idle 231 turns with the mana for it; removal 84 (opp -84)."
+  },
+  "Deflecting Swat": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 120, median turn 6.0, idle 132 turns with the mana for it; ."
+  },
+  "Inscription of Abundance": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 108, median turn 6.0, idle 153 turns with the mana for it; removal 70 (opp -70, ctr +118, hand +8)."
+  },
+  "Chromatic Lantern": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 142, median turn 4.0, idle 19 turns with the mana for it; tapped for 675 mana; etb 143 (no other change); sacrificed 3 (hand +2, life +3, perm +5, face -8, tok +1)."
+  },
+  "Titania, Protector of Argoth": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 136, median turn 5.0, idle 8 turns with the mana for it; its ability worked 448 times; tapped for 11 mana; 223 attacks; etb 134 (land +36, perm +40, hand +5, tok +5, face -17, ctr +1); sacrificed 4 (face -3)."
+  },
+  "Solemn Simulacrum": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 133, median turn 5, idle 9 turns with the mana for it; tapped for 24 mana; 173 attacks; etb 197 (land +203, perm +287, hand +18, tok +27, face -64, ctr +13); sacrificed 59 (hand +82, land +51, ctr +17, life +15, perm +168, face -65, tok +26)."
+  },
+  "Raucous Audience": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 148, median turn 2.0, idle 12 turns with the mana for it; tapped for 359 mana; 125 attacks; etb 145 (no other change); sacrificed 5 (no other change)."
+  },
+  "Sparring Dummy": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 145, median turn 3, idle 24 turns with the mana for it; tapped for 33 mana; etb 146 (no other change); ability 420 (life +50, hand +129); sacrificed 4 (no other change)."
+  },
+  "Viewpoint Synchronization": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 128, median turn 6.0, idle 12 turns with the mana for it; resolve 128 (hand +156, land +256, perm +304, ctr +12, face -132, tok +52, opp -7)."
+  },
+  "Faithless Looting": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 136, median turn 3.0, idle 123 turns with the mana for it; resolve 185 (no other change)."
+  },
+  "Wrenn's Resolve": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 148, median turn 4.0, idle 40 turns with the mana for it; resolve 163 (hand +326)."
+  },
+  "Seed of Hope": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 148, median turn 1.0, idle 57 turns with the mana for it; resolve 155 (hand +152, life +310)."
+  },
+  "Say Its Name": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 141, median turn 3, idle 23 turns with the mana for it; resolve 144 (hand +138)."
+  },
+  "Citanul Hierophants": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 106, median turn 6.0, idle 23 turns with the mana for it; tapped for 52 mana; 103 attacks; etb 104 (no other change); sacrificed 5 (no other change)."
+  },
+  "Trusty Boomerang": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 148, median turn 2.0, idle 11 turns with the mana for it; tapped for 141 mana; 11 attacks; etb 456 (no other change); ability 304 (hand +298, perm -298, tok -57); sacrificed 14 (life +4, perm +4, face -8)."
+  },
+  "Angel of the Ruins": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 49, median turn 7, idle 5 turns with the mana for it; tapped for 2 mana; 145 attacks; etb 49 (opp -39); sacrificed 3 (no other change)."
+  },
+  "Orchard Strider": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 45, median turn 6, idle 3 turns with the mana for it; tapped for 3 mana; 94 attacks; etb 44 (tok +88); sacrificed 4 (no other change)."
+  },
+  "Curious Farm Animals": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 143, median turn 3, idle 109 turns with the mana for it; tapped for 11 mana; 141 attacks; etb 143 (no other change); sacrificed 64 (no other change); ability 61 (opp -61, life +183, perm -61, tok -9)."
+  },
+  "Eivor, Wolf-Kissed": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 110, median turn 7.0, idle 2 turns with the mana for it; tapped for 8 mana; 359 attacks; etb 105 (no other change); sacrificed 1 (no other change)."
+  },
+  "Kindly Customer": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 142, median turn 4.0, idle 71 turns with the mana for it; tapped for 18 mana; 192 attacks; etb 142 (hand +142); sacrificed 5 (no other change)."
+  },
+  "Pentad Prism": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 135, median turn 4, idle 23 turns with the mana for it; tapped for 279 mana; 223 attacks; etb 207 (win +1); sacrificed 22 (hand +6, life +4, perm +21, face -15, ctr +1, tok +2)."
+  },
+  "Water Tribe Rallier": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 134, median turn 5.0, idle 82 turns with the mana for it; tapped for 49 mana; 134 attacks; etb 134 (no other change); ability 335 (hand +154, tok -145); sacrificed 3 (no other change)."
+  },
+  "Drill Too Deep": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 48, median turn 6.0, idle 343 turns with the mana for it; removal 41 (opp -40)."
+  },
+  "Lava Coil": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 121, median turn 5, idle 85 turns with the mana for it; removal 122 (opp -122)."
+  },
+  "Lightning Strike": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 115, median turn 5, idle 146 turns with the mana for it; removal 68 (opp -68)."
+  },
+  "Path of Ancestry": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 147, median turn 1, idle 39 turns with the mana for it; tapped for 816 mana; 125 attacks; etb 205 (no other change); sacrificed 32 (land +19, perm +30, hand +4, tok +2, face -8, ctr +2)."
+  },
+  "Thriving Grove": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 146, median turn 1.0, idle 110 turns with the mana for it; tapped for 779 mana; 110 attacks; etb 193 (no other change); sacrificed 26 (hand +7, land +17, perm +25, face -27, ctr +2)."
+  },
+  "Thriving Heath": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 143, median turn 1, idle 114 turns with the mana for it; tapped for 757 mana; 89 attacks; etb 192 (no other change); sacrificed 28 (hand +8, land +17, perm +21, face -25, ctr +3, tok +1)."
+  },
+  "Thriving Bluff": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 146, median turn 1.0, idle 110 turns with the mana for it; tapped for 779 mana; 110 attacks; etb 193 (no other change); sacrificed 26 (hand +7, land +17, perm +25, face -27, ctr +2)."
+  },
+  "Temple of Triumph": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 134, median turn 2.0, idle 141 turns with the mana for it; tapped for 655 mana; 43 attacks; etb 166 (no other change); sacrificed 17 (hand +3, land +13, perm +16, face -18, tok +1, ctr +1)."
+  },
+  "Mossfire Valley": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 128, median turn 5.0, idle 328 turns with the mana for it; tapped for 477 mana; 20 attacks; etb 139 (no other change); sacrificed 6 (hand +1, land +1, perm +1, tok +1)."
+  },
+  "Blossoming Sands": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 144, median turn 1.0, idle 120 turns with the mana for it; tapped for 777 mana; 79 attacks; etb 192 (life +192); sacrificed 26 (hand +8, land +14, life +14, perm +17, face -24, ctr +2)."
+  },
+  "Aang, Air Nomad": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 109, median turn 7, idle 18 turns with the mana for it; tapped for 22 mana; 243 attacks; etb 105 (no other change); sacrificed 3 (no other change)."
+  },
+  "Abstergo Entertainment": {
+   "ok": false,
+   "note": "NOT WELL MODELLED: counts only as a land that taps for C or, for {1}, any color; the return of a historic card ({3}, exile it) is not modelled, so the model is too low. 150 games with it in the opening hand: played in 125, median turn 5, idle 351 turns with the mana for it; tapped for 601 mana; 9 attacks; etb 141 (no other change); sacrificed 8 (land +3, life +2, perm +5, face -4, hand +1, ctr +1)."
+  },
+  "Airbender's Reversal": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 44, median turn 8.0, idle 395 turns with the mana for it; ."
+  },
+  "Angelic Intervention": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 37, median turn 7, idle 393 turns with the mana for it; ."
+  },
+  "Apple of Eden, Isu Relic": {
+   "ok": false,
+   "note": "NOT WELL MODELLED: not modelled beyond a cheap artifact, declared blind before measuring. 150 games with it in the opening hand: played in 73, median turn 8, idle 81 turns with the mana for it; tapped for 37 mana; 21 attacks; etb 89 (no other change); sacrificed 8 (perm +4, hand +1, face -1)."
+  },
+  "Avatar Destiny": {
+   "ok": false,
+   "note": "NOT WELL MODELLED: not modelled beyond its cost, declared blind before measuring. 150 games with it in the opening hand: played in 79, median turn 7, idle 65 turns with the mana for it; etb 78 (no other change)."
+  },
+  "Big Score": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 106, median turn 6.0, idle 23 turns with the mana for it; resolve 109 (hand +109, tok +218)."
+  },
+  "Cloud Key": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 113, median turn 6, idle 53 turns with the mana for it; tapped for 74 mana; 114 attacks; etb 160 (no other change); sacrificed 13 (perm +10, hand +3, ctr +1, life +5, face -19, tok +2)."
+  },
+  "Cursed Recording": {
+   "ok": false,
+   "note": "NOT WELL MODELLED: not modelled beyond an artifact, declared blind before measuring. 150 games with it in the opening hand: played in 72, median turn 8.0, idle 82 turns with the mana for it; tapped for 38 mana; 16 attacks; etb 86 (no other change); sacrificed 6 (perm +2)."
+  },
+  "Earth Kingdom Protectors": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 145, median turn 3, idle 143 turns with the mana for it; tapped for 35 mana; 184 attacks; etb 145 (no other change); sacrificed 53 (no other change)."
+  },
+  "Earth Rumble": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 92, median turn 7.0, idle 39 turns with the mana for it; removal 90 (opp -88, ctr +180, hand +2)."
+  },
+  "Electrodominance": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 99, median turn 6, idle 172 turns with the mana for it; resolve 97 (hand -37, opp -85, perm +74, face -58, land +10, tok +9, ctr +14, life +2)."
+  },
+  "Empowered Autogenerator": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 112, median turn 6.0, idle 23 turns with the mana for it; tapped for 541 mana; 76 attacks; etb 142 (no other change); sacrificed 8 (perm +10, hand +1, face -8, life +2)."
+  },
+  "Escarpment Fortress": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 119, median turn 6, idle 13 turns with the mana for it; its ability worked 292 times; tapped for 23 mana; etb 115 (no other change); sacrificed 7 (no other change)."
+  },
+  "Etched Oracle": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 119, median turn 6, idle 18 turns with the mana for it; tapped for 27 mana; 151 attacks; etb 117 (ctr +348, hand +27, perm -1); ability 7 (ctr -27, life +1, perm -4, face -4, hand +18, tok -1); sacrificed 7 (no other change)."
+  },
+  "Ezio, Brash Novice": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 125, median turn 4, idle 68 turns with the mana for it; tapped for 17 mana; 135 attacks; etb 125 (no other change); sacrificed 9 (no other change)."
+  },
+  "Fertilid's Favor": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 116, median turn 6.0, idle 26 turns with the mana for it; resolve 118 (land +118, ctr +220, perm +139, hand +21, face -58, tok +30, opp -7)."
+  },
+  "Fire Nation Cadets": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 140, median turn 3.5, idle 121 turns with the mana for it; tapped for 15 mana; 272 attacks; etb 140 (no other change); sacrificed 7 (no other change)."
+  },
+  "Fire Nation Palace": {
+   "ok": false,
+   "note": "NOT WELL MODELLED: counts only as a red land; firebending 4 is not modelled, so the model is too low. 150 games with it in the opening hand: played in 150, median turn 4.0, idle 152 turns with the mana for it; tapped for 885 mana; 28 attacks; etb 171 (no other change); sacrificed 18 (land +10, perm +17, hand +4, face -3, tok +1, ctr +1)."
+  },
+  "Firebender Ascension": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 144, median turn 4.0, idle 50 turns with the mana for it; etb 146 (perm +146)."
+  },
+  "Frog-Squirrels": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 134, median turn 4.0, idle 41 turns with the mana for it; tapped for 22 mana; 243 attacks; etb 134 (no other change); sacrificed 10 (no other change)."
+  },
+  "Fumigate": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 14, median turn 9.0, idle 138 turns with the mana for it; resolve 14 (opp -152, perm -6, ctr -16, hand +1, land -1)."
+  },
+  "Ghalta and Mavren": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 117, median turn 7, idle 3 turns with the mana for it; its ability worked 328 times (33557 in all); tapped for 13 mana; 262 attacks; etb 115 (win +1); sacrificed 3 (no other change)."
+  },
+  "Glittering Massif": {
+   "ok": false,
+   "note": "NOT WELL MODELLED: counts only as a tapped two-color land; cycling {2} is not modelled, so the model is too low. 150 games with it in the opening hand: played in 136, median turn 2.0, idle 155 turns with the mana for it; tapped for 636 mana; 81 attacks; etb 163 (no other change); sacrificed 19 (hand +4, land +11, perm +17, face -6, tok +1)."
+  },
+  "Grasping Longneck": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 132, median turn 5.0, idle 21 turns with the mana for it; tapped for 19 mana; 187 attacks; etb 128 (no other change); sacrificed 8 (no other change)."
+  },
+  "Healer's Hawk": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 142, median turn 3.0, idle 115 turns with the mana for it; tapped for 17 mana; 439 attacks; etb 142 (no other change); sacrificed 4 (no other change)."
+  },
+  "Hidden Footblade": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 142, median turn 3.0, idle 119 turns with the mana for it; tapped for 122 mana; 4 attacks; etb 156 (no other change); ability 116 (tok -1); sacrificed 8 (no other change)."
+  },
+  "Hippo-Cows": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 108, median turn 6.0, idle 15 turns with the mana for it; tapped for 11 mana; 216 attacks; etb 107 (no other change); sacrificed 7 (no other change)."
+  },
+  "Hunted Witness": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 142, median turn 3.0, idle 118 turns with the mana for it; tapped for 13 mana; 216 attacks; etb 142 (no other change); sacrificed 6 (no other change)."
+  },
+  "Inspiring Overseer": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 136, median turn 5.0, idle 27 turns with the mana for it; tapped for 10 mana; 327 attacks; etb 132 (hand +132, life +132); sacrificed 6 (no other change)."
+  },
+  "It of the Horrid Swarm": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 81, median turn 8, idle 6 turns with the mana for it; tapped for 3 mana; 103 attacks; etb 80 (perm +160); sacrificed 4 (no other change)."
+  },
+  "Jasmine Dragon Tea Shop": {
+   "ok": false,
+   "note": "NOT WELL MODELLED: counts only as a colorless land; the Ally token ({5}) and the mana for Allies are not modelled, so the model is too low. 150 games with it in the opening hand: played in 125, median turn 5, idle 349 turns with the mana for it; tapped for 592 mana; 9 attacks; etb 138 (no other change); sacrificed 6 (land +1, ctr +1, perm +2)."
+  },
+  "Kavaron Harrier": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 145, median turn 3, idle 142 turns with the mana for it; tapped for 27 mana; 201 attacks; etb 148 (no other change); sacrificed 5 (ctr +2, life +2, perm +2, face -6)."
+  },
+  "Layla Hassan": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 112, median turn 7.0, idle 20 turns with the mana for it; tapped for 15 mana; 187 attacks; etb 111 (hand +64); sacrificed 11 (no other change)."
+  },
+  "Lux Cannon": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 109, median turn 7, idle 26 turns with the mana for it; tapped for 41 mana; 33 attacks; etb 127 (no other change); ability 418 (opp -57); sacrificed 9 (perm +12, ctr +2, life +6, face -18, tok +2, hand +1)."
+  },
+  "Mechanical Glider": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 149, median turn 2, idle 1 turns with the mana for it; tapped for 103 mana; 6 attacks; etb 166 (no other change); ability 109 (no other change); sacrificed 11 (hand +1, life +1, perm +1, tok +1, face -2)."
+  },
+  "Mindless Automaton": {
+   "ok": true,
+   "note": "The pilot spent its counters at once; fixed by valuing the wait for earthbend. 150 games with it in the opening hand: played in 119, median turn 6, idle 16 turns with the mana for it; tapped for 23 mana; 97 attacks; etb 246 (ctr +492, hand +24); sacrificed 16 (ctr +19, perm +12, tok +1, hand +2, face -2); ability 217 (hand +232, ctr -225, tok +19, perm +38, life +15, face -69, opp -9)."
+  },
+  "Sigiled Sentinel": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 111, median turn 5, idle 53 turns with the mana for it; tapped for 10 mana; 141 attacks; etb 108 (no other change); sacrificed 5 (no other change)."
+  },
+  "Slag Strider": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 100, median turn 7.5, idle 9 turns with the mana for it; tapped for 5 mana; 98 attacks; etb 99 (no other change); ability 14 (ctr -47, life +1, face -17, land +2, perm +3, opp -3, tok -1, hand +5); sacrificed 5 (no other change)."
+  },
+  "Sledding Otter-Penguin": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 114, median turn 5.0, idle 43 turns with the mana for it; tapped for 12 mana; 169 attacks; etb 111 (no other change); sacrificed 5 (no other change)."
+  },
+  "Sokka, Wolf Cove's Protector": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 128, median turn 5.0, idle 29 turns with the mana for it; tapped for 38 mana; 217 attacks; etb 125 (no other change); sacrificed 7 (no other change)."
+  },
+  "Stone Quarry": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 135, median turn 2, idle 153 turns with the mana for it; tapped for 633 mana; 81 attacks; etb 163 (no other change); sacrificed 20 (hand +5, land +12, perm +18, face -6, tok +1, ctr +1)."
+  },
+  "Tax Collector": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 134, median turn 5.0, idle 82 turns with the mana for it; tapped for 13 mana; 218 attacks; etb 134 (no other change); sacrificed 9 (no other change)."
+  },
+  "Towering Viewpoint": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 133, median turn 4, idle 29 turns with the mana for it; tapped for 45 mana; etb 137 (no other change); sacrificed 10 (hand +2, life +2, perm +2, tok +2, face -6, ctr +1); ability 78 (tok -8)."
+  },
+  "Travel Preparations": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 114, median turn 6.0, idle 137 turns with the mana for it; resolve 118 (ctr +325, life -6, hand +1, tok -4)."
+  },
+  "Tundra Wall": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 119, median turn 5, idle 99 turns with the mana for it; tapped for 13 mana; etb 119 (no other change); sacrificed 8 (no other change)."
+  },
+  "Turtle-Duck": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 146, median turn 2.0, idle 54 turns with the mana for it; tapped for 39 mana; 14 attacks; etb 147 (no other change); sacrificed 10 (no other change)."
+  },
+  "White Lotus Hideout": {
+   "ok": true,
+   "note": "The free colored mana for Lessons is not modelled (small). 150 games with it in the opening hand: played in 125, median turn 5, idle 351 turns with the mana for it; tapped for 601 mana; 9 attacks; etb 139 (no other change); sacrificed 6 (land +1, ctr +1, perm +2)."
+  },
+  "Zuko's Exile": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 79, median turn 8, idle 41 turns with the mana for it; removal 18 (opp -18)."
+  },
+  "Toph, the First Metalbender": {
+   "ok": true,
+   "note": "150 games with it in the opening hand: played in 149, median turn 4, idle 0 turns with the mana for it; its ability worked 847 times; tapped for 48 mana; 404 attacks; etb 300 (no other change); sacrificed 6 (no other change)."
+  },
+  "Forest": {
+   "ok": true,
+   "note": "150 games of the final list: played as the land of the turn 282 times, fetched 453 times."
+  },
+  "Mountain": {
+   "ok": true,
+   "note": "150 games of the final list: played as the land of the turn 138 times, fetched 126 times."
+  },
+  "Plains": {
+   "ok": true,
+   "note": "150 games of the final list: played as the land of the turn 167 times, fetched 126 times."
+  }
+ }
+}

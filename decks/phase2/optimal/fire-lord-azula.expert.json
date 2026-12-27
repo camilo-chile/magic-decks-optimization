@@ -1,0 +1,2210 @@
+{
+ "plan": "Land Fire Lord Azula on turn 3 or 4 with two-mana rocks and reducers, attack with haste and cheap protection, and cast instants while she attacks so every draw, ritual and removal resolves twice; the kill is Narset's Reversal with Turnabout or Frantic Search (each cast returns both cards to hand and nets mana), or Return the Favor copying itself with Storm-Kiln Artist or Archmage Emeritus, finished on all three opponents at once by Comet Storm, Electrodominance, Thermo-Alchemist or Kolaghan's Command. Backup with the same cards: fair chains of doubled draw with Storm-Kiln Artist, Electro and Glamdring into X burn. Known weakness: every unlimited line needs Azula attacking, so protection, haste and recasts carry more slots than usual; Godo with Helm of the Host is the commander-free package left as 'close'. Rules points to verify: a copy of Narset's Reversal may target the original Reversal; Return the Favor may target the firebending trigger; firebending red lasts until end of combat, but floated land and Treasure mana empties at the end of each step, so a loop is played inside one step.",
+ "functions": {
+  "window_spells": {
+   "needed": 35,
+   "why": "Azula copies only what is cast while she attacks, so instants and flash cards are the fuel; about 35 gives two to three live spells on the first attack turn. The list has 33 instants, Amphibian Downpour and three flash creatures."
+  },
+  "combo_access": {
+   "needed": 8,
+   "why": "Cards that are or find the unlimited lines: Narset's Reversal, Turnabout, Frantic Search, Return the Favor, Storm-Kiln Artist, plus the four tutors. One key card (Reversal) needs at least four ways to find it."
+  },
+  "tutors": {
+   "needed": 4,
+   "why": "Mystical Teachings (two cards when copied), Solve the Equation, Shred Memory (transmute for Reversal or Return the Favor) and Diabolic Tutor; more would be too slow because three of them are sorcery speed."
+  },
+  "card_draw": {
+   "needed": 14,
+   "why": "She spends the hand twice as fast as the draw step refills it. Copied draw spells net two to four cards; Archmage Emeritus, Black Market Connections and Narset keep drawing outside or beside the window."
+  },
+  "mana_and_reducers": {
+   "needed": 12,
+   "why": "A four-mana, three-colour commander should arrive on turn 3, so ramp must cost two or less: eight rocks, three two-mana reducers and Glamdring. Storm-Kiln Artist, Electro and Big Score add mana inside the window."
+  },
+  "cast_and_copy_payoffs": {
+   "needed": 5,
+   "why": "Storm-Kiln Artist, Archmage Emeritus, Electro, Thermo-Alchemist and Glamdring turn each cast into mana, cards or damage; Azula is the first payoff, so these are support and backup."
+  },
+  "haste": {
+   "needed": 4,
+   "why": "She only works by attacking and will be removed; each recast without haste loses a turn. Swiftfoot Boots, Haunted Cloak, Frostcliff Siege, Expedite."
+  },
+  "protection_of_the_attack_turn": {
+   "needed": 9,
+   "why": "All unlimited lines need Azula alive in combat, so cheap shields come first: Boots, Deflecting Swat, Redirect Lightning, Imp's Mischief, Octopus Form, Swan Song, Negate, Mana Leak, Spell Pierce. All but the Boots are instants and therefore copied too."
+  },
+  "spot_answers": {
+   "needed": 8,
+   "why": "Two-mana instants that remove two targets in combat clear blockers and hate pieces: Infernal Grasp, Terminate, Bitter Triumph, Abrade, Kolaghan's Command, Chaos Warp, Amphibian Downpour, Snap, Venser."
+  },
+  "sweepers": {
+   "needed": 2,
+   "why": "Few own creatures, so a reset is cheap for this deck; Blasphemous Act for crowded boards and Day of Black Sun for sizes that spare Azula. More would be sorceries that are never copied."
+  },
+  "finishers_through_any_board": {
+   "needed": 4,
+   "why": "Comet Storm, Electrodominance, Thermo-Alchemist and Kolaghan's Command in a loop beat both many chump blockers and big creatures because none uses combat damage; loops draw the deck, so four outlets are enough."
+  },
+  "lands": {
+   "needed": 36,
+   "why": "Average mana value about 2.5 with eleven cheap mana pieces would allow 34 or 35, but untapped lands are also what Turnabout, Snap and Frantic Search multiply; blue has priority (23 sources) for the UU of Reversal and Turnabout, with 17 each for black and red."
+  }
+ },
+ "list": {
+  "Abrade": 1,
+  "Amphibian Downpour": 1,
+  "Arcane Signet": 1,
+  "Archmage Emeritus": 1,
+  "Big Score": 1,
+  "Bitter Triumph": 1,
+  "Black Market Connections": 1,
+  "Blasphemous Act": 1,
+  "Brainstorm": 1,
+  "Cascade Bluffs": 1,
+  "Chaos Warp": 1,
+  "Choked Estuary": 1,
+  "Comet Storm": 1,
+  "Command Tower": 1,
+  "Consider": 1,
+  "Darkwater Catacombs": 1,
+  "Day of Black Sun": 1,
+  "Deflecting Swat": 1,
+  "Diabolic Tutor": 1,
+  "Dimir Signet": 1,
+  "Dragonskull Summit": 1,
+  "Drowned Catacomb": 1,
+  "Dualcaster Mage": 1,
+  "Electro, Assaulting Battery": 1,
+  "Electrodominance": 1,
+  "Everflowing Chalice": 1,
+  "Exotic Orchard": 1,
+  "Expedite": 1,
+  "Experimental Augury": 1,
+  "Fact or Fiction": 1,
+  "Fellwar Stone": 1,
+  "Fire Nation Palace": 1,
+  "Foreboding Ruins": 1,
+  "Frantic Search": 1,
+  "Frostboil Snarl": 1,
+  "Frostcliff Siege": 1,
+  "Glamdring, Foe-hammer // Gleam of Death": 1,
+  "Goblin Electromancer": 1,
+  "Haunted Cloak": 1,
+  "Imp's Mischief": 1,
+  "Infernal Grasp": 1,
+  "Izzet Signet": 1,
+  "Kolaghan's Command": 1,
+  "Mana Leak": 1,
+  "Mind Stone": 1,
+  "Mystical Teachings": 1,
+  "Narset's Reversal": 1,
+  "Narset, Parter of Veils": 1,
+  "Negate": 1,
+  "Nightscape Familiar": 1,
+  "Octopus Form": 1,
+  "Opt": 1,
+  "Path of Ancestry": 1,
+  "Ponder": 1,
+  "Pull from Tomorrow": 1,
+  "Rakdos Signet": 1,
+  "Redirect Lightning": 1,
+  "Return the Favor": 1,
+  "Shadowblood Ridge": 1,
+  "Shivan Reef": 1,
+  "Shred Memory": 1,
+  "Smoldering Marsh": 1,
+  "Snap": 1,
+  "Sol Ring": 1,
+  "Solve the Equation": 1,
+  "Spell Pierce": 1,
+  "Storm-Kiln Artist": 1,
+  "Stormcatch Mentor": 1,
+  "Sulfur Falls": 1,
+  "Sulfurous Springs": 1,
+  "Sunken Hollow": 1,
+  "Sunken Ruins": 1,
+  "Swan Song": 1,
+  "Swiftfoot Boots": 1,
+  "Terminate": 1,
+  "Thermo-Alchemist": 1,
+  "Thirst for Knowledge": 1,
+  "Thrill of Possibility": 1,
+  "Torrential Gearhulk": 1,
+  "Turnabout": 1,
+  "Underground River": 1,
+  "Venser, Shaper Savant": 1,
+  "Island": 10,
+  "Mountain": 4,
+  "Swamp": 3
+ },
+ "cards": {
+  "Aang's Journey": {
+   "verdict": "out",
+   "reason": "A main-phase sorcery that turns two mana into one basic in hand: no acceleration toward Azula and never castable in her attack window; there is no Shrine worth the kicker."
+  },
+  "Abandon Attachments": {
+   "verdict": "close",
+   "reason": "A cheap Lesson loot that red firebending mana can pay; copied it draws four and discards two. Filtering at two mana is already done by Thrill of Possibility, whose copy does not ask for a second discard, so this is the next piece if more two-mana fuel is wanted."
+  },
+  "Abrade": {
+   "verdict": "in",
+   "reason": "Cheap instant payable with firebending red: copied, it kills a blocker and a rock or hate artifact at once, so it is live against almost every board. Biggest argument against: three damage misses the large creatures that actually hold Azula back."
+  },
+  "Abstergo Entertainment": {
+   "verdict": "out",
+   "reason": "Its coloured mana costs an extra mana, which hurts a three-colour deck needing UU and RR in one combat, and the recursion exiles my own graveyard that Torrential Gearhulk and Mystical Teachings use."
+  },
+  "Adrestia": {
+   "verdict": "out",
+   "reason": "Needs a crew member and an Assassin; the deck has a handful of small wizards and no Assassins, so it is three mana for a vehicle that does not cast, copy or protect anything."
+  },
+  "Adéwalé, Breaker of Chains": {
+   "verdict": "out",
+   "reason": "Its enter trigger looks for Assassins, Pirates and Vehicles, none of which the deck plays, leaving a 4/1 body with no link to casting in combat."
+  },
+  "Aether Gale": {
+   "verdict": "close",
+   "reason": "Bounces six blockers or key permanents and leaves Azula in play, a one-sided tempo wipe. It costs five at sorcery speed on the turn Azula wants mana for combat; Blasphemous Act resets crowded boards for less and Day of Black Sun can also spare Azula, so it would be a third sweeper to test."
+  },
+  "Agate-Blade Assassin": {
+   "verdict": "out",
+   "reason": "A one-point drain on attack; attacking bodies are not this deck's fuel, spells during Azula's attack are, and this gives none."
+  },
+  "Airship Engine Room": {
+   "verdict": "out",
+   "reason": "Always tapped U/R land whose upside is a five-mana cantrip; the untapped U/R lands already cover the pair and turns 1 to 3 want signets on time."
+  },
+  "Alexios, Deimos of Kosmos": {
+   "verdict": "out",
+   "reason": "A politics creature that wanders the table; it does not add spells, mana in combat or safety for Azula, and it can be turned at me when Azula is tapped."
+  },
+  "Amphibian Downpour": {
+   "verdict": "in",
+   "reason": "Flash lets me cast it while Azula attacks: storm counts my earlier spells and Azula adds a copy, so three mana shuts off two to five creatures or commanders for good. Biggest argument against: outside combat with no prior spell it is only a single three-mana Frog aura."
+  },
+  "Apple of Eden, Isu Relic": {
+   "verdict": "out",
+   "reason": "Four mana, four life and the opponents draw for what I play; sorcery-speed activation means the borrowed cards are cast mostly outside the window unless I hold everything for combat."
+  },
+  "Arcane Signet": {
+   "verdict": "in",
+   "reason": "Untapped fixing for all three colours on turn 2 that puts Azula on the table on turn 3. Biggest argument against: a weak draw once the engine turns have started."
+  },
+  "Archmage Emeritus": {
+   "verdict": "in",
+   "reason": "With Azula every instant draws two cards (cast plus copy), which solves the empty-hand problem of a deck that spends cards; with Return the Favor copying itself it draws as much of the library as I want. Biggest argument against: a four-mana 2/2 cast on a turn when Azula wants mana, and it dies to everything."
+  },
+  "Arno Dorian": {
+   "verdict": "out",
+   "reason": "A deathtouch body and an Assassin anthem without Assassins; removal here must be a spell so Azula can copy it."
+  },
+  "Artful Takedown": {
+   "verdict": "out",
+   "reason": "Instant and copyable, but four mana for -2/-4 leaves the big blockers standing; the two-mana kill spells do this job with mana left for a second spell in the same combat."
+  },
+  "Assassin Den": {
+   "verdict": "out",
+   "reason": "Four mana for a wall plus four more at sorcery speed to make one attacker unblockable; Azula only has to attack, not connect, for her trigger."
+  },
+  "Assassin Gauntlet": {
+   "verdict": "out",
+   "reason": "Taps one opponent's blockers once and then loots on damage; it neither hastes nor protects Azula, which is what an equipment slot must do here."
+  },
+  "Assassin Initiate": {
+   "verdict": "out",
+   "reason": "A 1/1 with mana sinks; the deck's spare mana belongs to instants during combat, and this body adds no spell or mana."
+  },
+  "Astral Cornucopia": {
+   "verdict": "out",
+   "reason": "Three mana for one mana per turn: it misses the turn-2 ramp window that gets Azula out on turn 3, and the deck has no proliferate plan to grow it."
+  },
+  "Astral Wingspan": {
+   "verdict": "out",
+   "reason": "Five mana sorcery-speed aura that is lost with Azula to one removal spell; evasion is not the bottleneck because she copies while merely attacking."
+  },
+  "Auditore Ambush": {
+   "verdict": "out",
+   "reason": "A four-mana sorcery bounce whose tutor half names a card that is not here; dead second clause and not castable in the window."
+  },
+  "Aven Heartstabber": {
+   "verdict": "out",
+   "reason": "An evasive small attacker that wants a filled graveyard; damage by small creatures is not a route in this deck."
+  },
+  "Azula Always Lies": {
+   "verdict": "out",
+   "reason": "Its -1/-1 rarely kills anything that matters, even doubled; as a cheap spell it replaces itself with nothing, unlike the cantrips that fill the same slot."
+  },
+  "Azula, On the Hunt": {
+   "verdict": "out",
+   "reason": "Four mana, the same turn as the commander, for a second firebender that pings me for Clues. It adds RR in combat but no copies, and paying for Clues costs the mana I need for spells."
+  },
+  "Banefire": {
+   "verdict": "out",
+   "reason": "Sorcery, so Azula never copies it and combat mana cannot pay it; the X finishers Comet Storm and Electrodominance work inside the loop where the mana actually is."
+  },
+  "Barrels of Blasting Jelly": {
+   "verdict": "out",
+   "reason": "Filters one mana a turn without adding any, so it neither accelerates Azula nor feeds the window."
+  },
+  "Barrier of Bones": {
+   "verdict": "out",
+   "reason": "A one-mana 0/3 blocker with surveil 1; some defence while Azula is tapped, but Thermo-Alchemist blocks as well and also damages the table."
+  },
+  "Basim Ibn Ishaq": {
+   "verdict": "out",
+   "reason": "Draws once a turn from historic spells, and here only the rocks, equipment and commander count, roughly a dozen; instants, the real fuel, do not trigger it."
+  },
+  "Become Anonymous": {
+   "verdict": "out",
+   "reason": "Four mana to turn my own creature into face-down 2/2s; on Azula it removes the engine from her own attack."
+  },
+  "Beetle-Headed Merchants": {
+   "verdict": "out",
+   "reason": "A five-mana attacker that eats creatures and artifacts, i.e. my reducers and rocks, for one card per turn."
+  },
+  "Bender's Waterskin": {
+   "verdict": "close",
+   "reason": "Untaps on every opponent's turn, so it holds up Swan Song or Spell Pierce all round while Azula's turn uses the lands. At three mana it competes with casting Azula on turn 3, where the two-mana rocks do the ramp job a turn earlier."
+  },
+  "Benevolent River Spirit": {
+   "verdict": "out",
+   "reason": "The waterbend 5 surcharge makes it a very late blocker; it has no part in casting or copying."
+  },
+  "Big Score": {
+   "verdict": "in",
+   "reason": "During the attack the discard is paid once and the effect happens twice: four cards and four Treasures for four mana, half of it firebending red, so it refuels hand and mana together. Biggest argument against: without Azula it is a four-mana draw two with a slow refund."
+  },
+  "Bitter Triumph": {
+   "verdict": "in",
+   "reason": "Two-mana instant with no target restriction; the additional cost is not paid again by the copy, so one discard or three life kills two creatures or planeswalkers. Biggest argument against: the life or card adds up next to pain lands and Black Market Connections."
+  },
+  "Black Market Connections": {
+   "verdict": "in",
+   "reason": "Gives a card and a Treasure every turn before combat without needing Azula alive, exactly the resources the attack turn spends. Biggest argument against: 3 to 6 life a turn is real pressure on a deck with few blockers, and it is slow when drawn late."
+  },
+  "Blasphemous Act": {
+   "verdict": "in",
+   "reason": "Two to four mana on a crowded board, a full reset when opponents go wide while Azula is dead or stuck. Biggest argument against: it kills Azula, Storm-Kiln Artist and Archmage Emeritus too, and as a sorcery it is not copied."
+  },
+  "Blazing Crescendo": {
+   "verdict": "close",
+   "reason": "Copied it is two extra cards playable through my next turn and +6/+2 on Azula for two mostly-red mana. The impulse cards are spent less freely than real draw when they are counterspells or situational instants, so Thrill of Possibility and Expedite fill the cheap red slots first."
+  },
+  "Boar-q-pine": {
+   "verdict": "out",
+   "reason": "Grows with noncreature casts but only as a ground body; no evasion, no cards, no mana, so the many spells turn into a creature that is chump-blocked."
+  },
+  "Boiling Rock Rioter": {
+   "verdict": "out",
+   "reason": "Firebending 1 and graveyard hate by tapping Allies, but it has almost no Allies to tap or to cast from exile here."
+  },
+  "Boneyard Desecrator": {
+   "verdict": "out",
+   "reason": "A sacrifice payoff in a deck that keeps its few creatures as engines; no fodder."
+  },
+  "Boompile": {
+   "verdict": "out",
+   "reason": "Four mana for a coin flip that also destroys my rocks and Azula; I cannot plan a turn around it."
+  },
+  "Brainstone": {
+   "verdict": "out",
+   "reason": "A colourless Brainstorm that costs three mana in total and is an activated ability, so Azula copies the artifact and not the draw in most lines."
+  },
+  "Brainstorm": {
+   "verdict": "in",
+   "reason": "One mana to assemble Reversal plus its partner; the copy lets me dig six cards deep and the put-back protects combo pieces from a discard. Biggest argument against: with only a few shuffle effects it can lock two dead cards on top."
+  },
+  "Brotherhood Ambushers": {
+   "verdict": "out",
+   "reason": "A five-mana body whose freerunning needs combat damage first, after the copy window has closed."
+  },
+  "Brotherhood Headquarters": {
+   "verdict": "out",
+   "reason": "Coloured mana only for Assassin spells, which the deck does not have, so it is a colourless land in a UU/RR deck."
+  },
+  "Brotherhood Patriarch": {
+   "verdict": "out",
+   "reason": "A death-drain creature without sacrifice outlets or recursion; it does nothing in the attack window."
+  },
+  "Brotherhood Spy": {
+   "verdict": "out",
+   "reason": "Unblockable only with a legendary Assassin; Azula is a Noble, so it is a vanilla 1/3."
+  },
+  "Brute Suit": {
+   "verdict": "out",
+   "reason": "A vehicle that needs Azula or a wizard to crew it; attack bodies are not what the deck lacks."
+  },
+  "Bucolic Ranch": {
+   "verdict": "out",
+   "reason": "Its coloured ability works only for Mounts, and there are none: a colourless land in a colour-hungry deck."
+  },
+  "Bumi Bash": {
+   "verdict": "out",
+   "reason": "Four-mana sorcery removal for a single creature; it cannot be copied and the instants already answer creatures at half the mana."
+  },
+  "Buried Ruin": {
+   "verdict": "out",
+   "reason": "Gives up a coloured source to rebuy one artifact, and the artifacts here are mostly signets that are not worth three mana to rebuy."
+  },
+  "Burnished Hart": {
+   "verdict": "out",
+   "reason": "Six mana in total to fetch two basics; by then Azula should already have attacked twice."
+  },
+  "Buzzard-Wasp Colony": {
+   "verdict": "out",
+   "reason": "Cares about sacrifice and counters on creatures, both absent; one card for my own rock is a bad trade."
+  },
+  "Cabaretti Courtyard": {
+   "verdict": "out",
+   "reason": "Can fetch only a Mountain here and enters effectively tapped, so it is a slow red source where untapped duals exist."
+  },
+  "Callous Inspector": {
+   "verdict": "out",
+   "reason": "A one-mana chump blocker that leaves a Clue; the Clue costs two and the body neither casts nor protects."
+  },
+  "Canyon Crawler": {
+   "verdict": "out",
+   "reason": "Swampcycling is a slow land and the six-mana body is outside the plan; coloured lands and rocks already make the third drop reliable."
+  },
+  "Canyon Slough": {
+   "verdict": "out",
+   "reason": "Black-red is the pair the deck needs least at once, and it is always tapped; Smoldering Marsh and Dragonskull Summit give the same colours untapped most games."
+  },
+  "Capital Guard": {
+   "verdict": "out",
+   "reason": "A 2/2 for two mana with no text, on the turn that should be a rock or a reducer."
+  },
+  "Cascade Bluffs": {
+   "verdict": "in",
+   "reason": "Turns one blue or red source into UU for Narset's Reversal and Turnabout or RR for Return the Favor, exactly the double pips the attack turn asks for. Biggest argument against: only colourless in an opening hand without another U or R source, and never black."
+  },
+  "Cat-Gator": {
+   "verdict": "out",
+   "reason": "Seven mana for damage counted in Swamps when the deck runs three."
+  },
+  "Cathartic Reunion": {
+   "verdict": "out",
+   "reason": "Sorcery that needs two discards for three cards; it is never copied, while Thrill of Possibility draws four from one discard during the attack."
+  },
+  "Chain Reaction": {
+   "verdict": "close",
+   "reason": "A four-mana sweep that scales with the board, but it also kills Azula and the engine creatures. Blasphemous Act does the same for less mana on the same crowded boards, and Day of Black Sun can spare Azula, so this only matters if a third sweeper is wanted."
+  },
+  "Champion's Helm": {
+   "verdict": "close",
+   "reason": "Hexproof with equip 1 plus the bigger body that survives blocks, which protects the engine well. It gives no haste, and a four-mana commander that only works by attacking needs the turn back after each recast; Swiftfoot Boots gives both for one mana less."
+  },
+  "Chaos Warp": {
+   "verdict": "in",
+   "reason": "Answers any permanent type at instant speed, the main out to enchantments and planeswalkers in these colours, and the red helps firebending pay it; the copy removes two. Biggest argument against: the owner may flip something as good, and it costs three."
+  },
+  "Choked Estuary": {
+   "verdict": "in",
+   "reason": "Untapped U/B on turn 1 or 2 with thirteen basics plus Sunken Hollow and Smoldering Marsh to reveal. Biggest argument against: it enters tapped late when the hand is only spells."
+  },
+  "Chromatic Lantern": {
+   "verdict": "close",
+   "reason": "Perfect mana for UU plus RR plus B in one combat. It costs three on the turn that a turn-2 rock should be giving Azula, and with 23 blue lands the fixing problem is smaller than the tempo loss; worth testing if colour failures show up."
+  },
+  "Chromatic Star": {
+   "verdict": "out",
+   "reason": "A colour filter that replaces itself without adding mana; as a permanent copied token it draws a card, but cantrips at the same price also dig and trigger Storm-Kiln Artist."
+  },
+  "Chrome Host Seedshark": {
+   "verdict": "close",
+   "reason": "Each noncreature cast leaves an Incubator, so the deck builds blockers and a commander-free win from what it already does. It triggers only on casts, not on Azula's copies, and each token asks two more mana, so its payoff arrives slower than Archmage Emeritus or Storm-Kiln Artist from the same slot."
+  },
+  "Cleaving Reaper": {
+   "verdict": "out",
+   "reason": "A six-mana flyer whose recursion needs Angels or Berserkers; no such creatures here."
+  },
+  "Cloud Key": {
+   "verdict": "close",
+   "reason": "Naming instant makes every combat spell one cheaper and survives creature wipes. It arrives for three mana and does one point of reduction, a job Goblin Electromancer and Nightscape Familiar do on turn 2 and Glamdring multiplies by Azula's power."
+  },
+  "Coastal Piracy": {
+   "verdict": "out",
+   "reason": "Draws per creature that connects, but usually only Azula attacks; four mana for one conditional card per turn."
+  },
+  "Cobbled Wings": {
+   "verdict": "out",
+   "reason": "Flying lets Azula connect, but her trigger only needs an attack; the equipment slots must give haste or hexproof."
+  },
+  "Combustion Man": {
+   "verdict": "out",
+   "reason": "Five mana for an attacker whose trigger lets the opponent choose damage; it competes with Azula's attack and gives no spell to copy."
+  },
+  "Comet Storm": {
+   "verdict": "in",
+   "reason": "The main outlet: X red instant, castable inside the attack with firebending and Treasure mana, copied, and with loop mana it kills all three opponents through any board. Biggest argument against: with only fair mana it is an expensive, modest burn spell."
+  },
+  "Coming In Hot": {
+   "verdict": "out",
+   "reason": "One red mana for scry 1 and first strike; it does not draw, so each cast loses a card even when copied, unlike Expedite at the same cost."
+  },
+  "Command Bridge": {
+   "verdict": "out",
+   "reason": "Always tapped and taps another permanent on arrival, which costs a whole turn of tempo before Azula."
+  },
+  "Command Tower": {
+   "verdict": "in",
+   "reason": "Untapped, painless source of all three colours. Biggest argument against: none that matters, only that it has no basic type for the check lands."
+  },
+  "Command the Storm": {
+   "verdict": "out",
+   "reason": "Five mana for five damage to one creature; even copied it uses the entire attack turn."
+  },
+  "Commander's Sphere": {
+   "verdict": "out",
+   "reason": "A three-mana rock lands on Azula's turn instead of before her; cashing it in for a card late does not repair the lost early tempo."
+  },
+  "Consider": {
+   "verdict": "in",
+   "reason": "One-mana instant that during the attack draws two with two surveils and gives two Treasures with Storm-Kiln Artist; it also stocks Torrential Gearhulk. Biggest argument against: low impact when Azula is not attacking."
+  },
+  "Consuming Aetherborn": {
+   "verdict": "out",
+   "reason": "Gives lifelink for a turn at sorcery speed; life gain is not a function the deck needs four mana for."
+  },
+  "Contentious Plan": {
+   "verdict": "out",
+   "reason": "A sorcery cantrip whose proliferate has almost no counters to grow; it is never copied."
+  },
+  "Coretapper": {
+   "verdict": "out",
+   "reason": "Charge counters matter on no card of importance here; Everflowing Chalice alone does not justify it."
+  },
+  "Corrupt": {
+   "verdict": "out",
+   "reason": "Six-mana sorcery that counts Swamps in a mainly blue deck."
+  },
+  "Corrupt Court Official": {
+   "verdict": "out",
+   "reason": "One opponent discards one card; a sorcery-speed 1/1 has no effect on my attack turn."
+  },
+  "Cover of Darkness": {
+   "verdict": "out",
+   "reason": "Fear for Nobles or Wizards helps connect, but Azula does not need damage; two mana and a card for evasion nobody else uses."
+  },
+  "Cramped Vents // Access Maze": {
+   "verdict": "out",
+   "reason": "Four mana sorcery-speed removal, and the free-cast door costs seven more; far too slow, and it works only once a turn."
+  },
+  "Crescent Island Temple": {
+   "verdict": "out",
+   "reason": "The only good Shrine text needs more Shrines; one prowess Monk for four mana does not feed the plan."
+  },
+  "Cruel Administrator": {
+   "verdict": "out",
+   "reason": "A five-mana attacker making more attackers; the deck wins in the stack during one attack, not with a ground army."
+  },
+  "Cryogen Relic": {
+   "verdict": "out",
+   "reason": "A two-mana artifact cantrip at sorcery speed with a costly stun ability; the instants cantrip for one and are copied."
+  },
+  "Crystal Skull, Isu Spyglass": {
+   "verdict": "out",
+   "reason": "A four-mana blue rock that plays only historic cards from the top; most of the library is instants it cannot cast."
+  },
+  "Crystalline Crawler": {
+   "verdict": "out",
+   "reason": "Four mana for a fragile mana creature on Azula's own turn; Storm-Kiln Artist at four mana gives two Treasures per instant instead."
+  },
+  "Cunning Maneuver": {
+   "verdict": "out",
+   "reason": "Leaves Clues that need two mana each; the copied version costs six mana for two cards, against Thrill's two mana for four."
+  },
+  "Cursed Recording": {
+   "verdict": "close",
+   "reason": "One extra copy every turn with or without Azula, and with her a spell resolves three times. The seventh counter deals 20 to me, and a combo or storm turn passes seven casts at once, so it punishes precisely the turns the deck is built for; best tested as a commander-free copy source."
+  },
+  "Cyberdrive Awakener": {
+   "verdict": "out",
+   "reason": "Six mana to animate artifacts for one swing; about a dozen rocks and Boots are mana, not an army."
+  },
+  "Dai Li Indoctrination": {
+   "verdict": "out",
+   "reason": "One opponent loses one permanent card at sorcery speed; it cannot protect the attack turn against three hands and is never copied."
+  },
+  "Darkblade Agent": {
+   "verdict": "out",
+   "reason": "Needs a surveil on the turn and combat damage to draw one card; the deck surveils with only two or three cards."
+  },
+  "Darksteel Citadel": {
+   "verdict": "out",
+   "reason": "A colourless land with an artifact type that nothing important counts; the deck cannot spare coloured sources."
+  },
+  "Darksteel Reactor": {
+   "verdict": "out",
+   "reason": "Wins after twenty turns or a large counter package that is a separate plan."
+  },
+  "Darkwater Catacombs": {
+   "verdict": "in",
+   "reason": "Fixes U and B together from any other land, helping Azula on turn 3 or 4. Biggest argument against: it makes nothing on turn 1 and needs a partner land, awkward in two-land hands."
+  },
+  "Day of Black Sun": {
+   "verdict": "in",
+   "reason": "A sweeper sized to my needs: X=0 kills tokens for two mana, X=3 clears cheap blockers and hatebears while Azula, Storm-Kiln Artist and Archmage Emeritus survive. Biggest argument against: BB at sorcery speed in a deck with only 17 black lands, and it kills my own two-drops."
+  },
+  "Dazzling Lights": {
+   "verdict": "out",
+   "reason": "One mana for surveil 2 without a card; each cast shrinks the hand, so the drawing one-drops hold this place."
+  },
+  "Deadeye Navigator": {
+   "verdict": "out",
+   "reason": "Six mana plus two per blink. With Venser it can lock spells, but this is an eight-mana two-creature line outside combat casting, and both creatures die to the same removal."
+  },
+  "Deadly Derision": {
+   "verdict": "close",
+   "reason": "Copied it kills two and gives two Treasures, paying half of itself back. BB and four mana make it clumsy as defence on turns 2 to 5, when Infernal Grasp and Terminate leave mana for a second spell; it is the natural next removal if the list wants more mana in the window."
+  },
+  "Deadly Precision": {
+   "verdict": "out",
+   "reason": "A sorcery that asks for a creature, an artifact or four extra mana; it costs me a rock or a reducer and is never copied."
+  },
+  "Deadly Visit": {
+   "verdict": "out",
+   "reason": "Five-mana sorcery removal, impossible to use during the attack and too slow as early defence."
+  },
+  "Decree of Pain": {
+   "verdict": "out",
+   "reason": "Eight mana, and it kills Azula; the cycled mode is a five-mana ability that Azula does not copy because it is not a spell."
+  },
+  "Deepglow Skate": {
+   "verdict": "out",
+   "reason": "There are no planeswalker or counter engines to double, apart from a single Narset."
+  },
+  "Deflecting Swat": {
+   "verdict": "in",
+   "reason": "Free with Azula in play: turns the removal spell that would end the attack onto someone else's creature, leaving all mana for the combo. Biggest argument against: useless against sweepers and costs three when Azula is gone."
+  },
+  "Deny Entry": {
+   "verdict": "close",
+   "reason": "Hard creature counter that also loots, and the copy still loots. The deck's danger is interaction from opponents (instants, enchantments, artifacts), which Negate and Swan Song stop for less, so three mana for creatures only is a narrower shield."
+  },
+  "Depthshaker Titan": {
+   "verdict": "out",
+   "reason": "A seven-mana artifact alpha strike with no mass of artifacts."
+  },
+  "Desert's Due": {
+   "verdict": "out",
+   "reason": "A two-mana -2/-2 with no Deserts; unconditional kill at the same cost exists in several copies."
+  },
+  "Deserter's Disciple": {
+   "verdict": "out",
+   "reason": "Only helps creatures of power 2 or less, so it cannot target Azula."
+  },
+  "Desmond Miles": {
+   "verdict": "out",
+   "reason": "Counts Assassins; without them he is a 1/3 menace body."
+  },
+  "Desperate Plea": {
+   "verdict": "out",
+   "reason": "Sorcery that eats one of my few engine creatures for a small reanimation or kill."
+  },
+  "Diabolic Tutor": {
+   "verdict": "in",
+   "reason": "The only card that finds anything: Storm-Kiln Artist, Archmage Emeritus, Narset's Reversal, Glamdring, a sweeper. It lets Return the Favor or Reversal hands be completed. Biggest argument against: four mana at sorcery speed costs a full turn before the winning attack."
+  },
+  "Dimir Informant": {
+   "verdict": "out",
+   "reason": "A three-mana 1/4 with surveil 2; it blocks, but gives neither a card nor mana."
+  },
+  "Dimir Locket": {
+   "verdict": "out",
+   "reason": "A three-mana rock that competes with casting Azula, with a four-pip activation for cards the deck does not have mana for during attack turns."
+  },
+  "Dimir Signet": {
+   "verdict": "in",
+   "reason": "Turn-2 ramp into turn-3 Azula and fixes U and B out of a red land. Biggest argument against: needs a mana to work, so it is poor alongside a colourless-only hand and weak late."
+  },
+  "Dimir Spybug": {
+   "verdict": "out",
+   "reason": "Grows only on surveil, and Consider is the single surveil card in the list."
+  },
+  "Disinformation Campaign": {
+   "verdict": "out",
+   "reason": "Its return needs steady surveil; as a one-time three-mana draw plus discard at sorcery speed it is below the copied instants for the same mana."
+  },
+  "Dismal Backwater": {
+   "verdict": "out",
+   "reason": "Always tapped U/B land for one life; the untapped U/B lands already exceed what the colour pair needs."
+  },
+  "Divination": {
+   "verdict": "out",
+   "reason": "Three mana for two cards, only in the main phase; Azula never doubles it."
+  },
+  "Dragon Moose": {
+   "verdict": "out",
+   "reason": "A hasty 3/3 that keeps the haste for itself; the haste this deck pays for must go to Azula."
+  },
+  "Dragonfly Swarm": {
+   "verdict": "out",
+   "reason": "A warded flyer that grows with spells, but it is only one attacker against 120 life and gives no card until it dies with a Lesson in the graveyard."
+  },
+  "Dragonskull Summit": {
+   "verdict": "in",
+   "reason": "Untapped B/R once a basic Swamp, Mountain or typed dual is in play, giving the two off colours of Azula. Biggest argument against: no blue, and blue is the colour the loops lack first."
+  },
+  "Dreg Recycler": {
+   "verdict": "out",
+   "reason": "A sacrifice outlet with nothing I want to sacrifice."
+  },
+  "Drill Too Deep": {
+   "verdict": "out",
+   "reason": "Destroys an artifact only; Abrade does that and also kills creatures from the same slot and cost, so its second mode here is dead without Spacecraft."
+  },
+  "Drowned Catacomb": {
+   "verdict": "in",
+   "reason": "Untapped U/B with ten Islands and three Swamps, a clean blue source. Biggest argument against: tapped as a first land."
+  },
+  "Dualcaster Mage": {
+   "verdict": "in",
+   "reason": "Flash: cast during the attack Azula makes a token copy, so one card copies a Frantic Search, Big Score or opposing bomb twice and leaves bodies; from hand it answers a big spell anytime. Biggest argument against: 1RR with nothing on the stack makes it a 2/2, so it needs another good spell."
+  },
+  "Eagle Vision": {
+   "verdict": "close",
+   "reason": "After Azula connects, two mana for three cards is an excellent refill in the second main phase. It needs actual combat damage and is never copied, so it is weak on turns when she is chump-blocked; the drawing instants work as soon as she attacks."
+  },
+  "Electro, Assaulting Battery": {
+   "verdict": "in",
+   "reason": "Keeps unspent firebending red for the second main phase and refunds R on every instant, so a combat with three spells is three to five mana richer; flying body and burn when it leaves. Biggest argument against: a three-toughness creature that does nothing the turn it lands before a spell is cast."
+  },
+  "Electrodominance": {
+   "verdict": "in",
+   "reason": "During the attack both the spell and its copy deal X and both let me cast a card from hand free, and those free casts are copied as well; with loop mana it is a second kill. Biggest argument against: at X=2 or less it is weak, and it needs a hand full of good free targets."
+  },
+  "Elephant-Rat": {
+   "verdict": "out",
+   "reason": "A vanilla menace creature with no connection to spells."
+  },
+  "Elsewhere Flask": {
+   "verdict": "out",
+   "reason": "A sorcery-speed cantrip; the all-basics effect fixes mana for one turn only and costs the artifact."
+  },
+  "Ember Island Production": {
+   "verdict": "close",
+   "reason": "Copies Storm-Kiln Artist or a non-legendary second Azula, and with Dualcaster Mage makes unlimited 4/4 tokens without Azula. Five mana at sorcery speed and no haste on the tokens gives the table a turn to answer, and both halves together ask eight mana, so it is a real but slower backup than the Reversal lines."
+  },
+  "Embodiment of Fury": {
+   "verdict": "out",
+   "reason": "A landfall attacker; no extra land drops and the lands are needed for mana."
+  },
+  "Empowered Autogenerator": {
+   "verdict": "out",
+   "reason": "Enters tapped and makes one mana first on turn 5; the deck wants its mana before Azula, not after."
+  },
+  "Emry, Lurker of the Loch": {
+   "verdict": "out",
+   "reason": "Recasts artifacts from the graveyard, but the deck has only rocks and equipment; milling also throws away single combo pieces without a way to use them."
+  },
+  "Enduring Tenacity": {
+   "verdict": "out",
+   "reason": "There is no steady life gain to convert."
+  },
+  "Energybending": {
+   "verdict": "out",
+   "reason": "Fixes colours for one turn and draws, but at two generic mana it costs twice the cantrips that dig; the fixing is seldom the reason a loop fails."
+  },
+  "Enter the Enigma": {
+   "verdict": "close",
+   "reason": "One mana to make Azula unblockable and replace itself, so she survives combat and connects. It must be cast before attacks, so it is never copied, and removal instants cast in the attack clear blockers twice; useful if tests show her dying to blocks."
+  },
+  "Enthusiastic Mechanaut": {
+   "verdict": "out",
+   "reason": "Reduces artifacts, which are the cheapest part of the deck; instants stay at full price."
+  },
+  "Entomb": {
+   "verdict": "out",
+   "reason": "Puts cards where only Torrential Gearhulk and the flashback of Mystical Teachings can use them; without reanimation or a giant target, the free Game Changer slot does not make it a tutor for this plan."
+  },
+  "Epic Downfall": {
+   "verdict": "out",
+   "reason": "A sorcery that exiles only MV 3 or more; not castable in the window and blind to cheap hate creatures."
+  },
+  "Escape Detection": {
+   "verdict": "out",
+   "reason": "Its cheap cost returns a blue creature after combat damage; that would be Azula herself or an engine creature."
+  },
+  "Etched Oracle": {
+   "verdict": "out",
+   "reason": "Four mana now and one later for three cards; a slow draw engine on the turn Azula is due."
+  },
+  "Etherium Sculptor": {
+   "verdict": "out",
+   "reason": "Only artifact spells get cheaper, and those already cost two or less."
+  },
+  "Etrata, Deadly Fugitive": {
+   "verdict": "out",
+   "reason": "Cloak rewards need Assassins that connect; Azula is not one."
+  },
+  "Etrata, the Silencer": {
+   "verdict": "out",
+   "reason": "A three-hit kill on one player that shuffles itself away each time; far too slow against three opponents."
+  },
+  "Everflowing Chalice": {
+   "verdict": "in",
+   "reason": "A two-mana rock that puts Azula on turn 3 and can be kicked further with late mana; the colourless mana pays the generic in Turnabout, Big Score and X spells. Biggest argument against: it makes no colour in a deck whose loops need UU."
+  },
+  "Evie Frye": {
+   "verdict": "out",
+   "reason": "A one-mana loot each turn on a fragile body; card quality without cards while Azula's hand is what runs out."
+  },
+  "Evolving Wilds": {
+   "verdict": "out",
+   "reason": "Enters as a tapped basic, so it slows the turn-2 rock or turn-3 Azula; with only seventeen basics and enough duals its fixing is not required."
+  },
+  "Exotic Orchard": {
+   "verdict": "in",
+   "reason": "With three opponents it nearly always gives at least two of my colours untapped. Biggest argument against: on an unlucky table it lacks blue in the first turns."
+  },
+  "Expedite": {
+   "verdict": "in",
+   "reason": "One red mana that gives Azula haste the turn she returns, or in combat draws two cards from firebending red; both uses are the plan. Biggest argument against: the haste is for one turn only and must be spent before attacks, when the draw is not copied."
+  },
+  "Experimental Augury": {
+   "verdict": "in",
+   "reason": "For two mana during the attack it takes the best card of two sets of three, the cheapest way to dig six cards into Reversal, Turnabout or a counterspell. Biggest argument against: outside combat it is card-neutral, and proliferate only touches the Chalice and Narset."
+  },
+  "Explosive Shot": {
+   "verdict": "out",
+   "reason": "Four damage at sorcery speed; the kill spells here are instants so that one card removes two creatures."
+  },
+  "Ezio, Blade of Vengeance": {
+   "verdict": "out",
+   "reason": "Draws only when Assassins connect; one five-mana body with no support."
+  },
+  "Faceless Haven": {
+   "verdict": "out",
+   "reason": "Needs three snow mana, and the pool's snow lands give almost none; otherwise colourless."
+  },
+  "Fact or Fiction": {
+   "verdict": "in",
+   "reason": "Four mana during the attack: two piles of five, normally five to six cards, with the rest feeding Torrential Gearhulk; it is found by Mystical Teachings. Biggest argument against: the opponent splits, and it uses the mana of an entire middle turn when Azula is absent."
+  },
+  "Failed Fording": {
+   "verdict": "close",
+   "reason": "A two-mana instant that bounces any nonland permanent, twice in combat, clearing a hate piece for the combo turn. The answer is temporary; Snap does the blocker part and gives back the lands, and Chaos Warp solves the permanent for good."
+  },
+  "Faithless Looting": {
+   "verdict": "close",
+   "reason": "The best one-mana hand repair in the main phase, usable again from the graveyard. As a sorcery Azula never copies it, and it leaves me a card down in a deck that spends its hand; Brainstorm, Opt and Consider do the smoothing and double in combat."
+  },
+  "Fatal Fissure": {
+   "verdict": "out",
+   "reason": "Leaves the kill to something else and rewards with a land creature; two conditions for a result unrelated to spells."
+  },
+  "Fatal Push": {
+   "verdict": "close",
+   "reason": "One mana early, and Treasures turn on revolt during the big turn. Many commanders and the blockers that stop a 4/4 cost five or more, so the two-mana unconditional kills cover more; a real alternative if tables are full of cheap hatebears."
+  },
+  "Fear of Failed Tests": {
+   "verdict": "out",
+   "reason": "A five-mana defender-like body that must connect to draw."
+  },
+  "Feed the Swarm": {
+   "verdict": "close",
+   "reason": "One of the very few answers to an enchantment in these colours, for two mana. It is a sorcery, so not copied and not usable during the attack; Chaos Warp and Venser answer enchantments at instant speed, leaving this as a meta call against heavy enchantment tables."
+  },
+  "Fellwar Stone": {
+   "verdict": "in",
+   "reason": "A two-mana rock without activation cost that normally gives a needed colour; Azula on turn 3. Biggest argument against: depends on opponents' lands and is dull after turn 5."
+  },
+  "Fire Nation Ambushers": {
+   "verdict": "out",
+   "reason": "A flash body copied as a second 3/2; two small soldiers do not change a combat or a loop."
+  },
+  "Fire Nation Archers": {
+   "verdict": "out",
+   "reason": "Five mana per ping and soldier; a slow sink next to instants that use the same mana twice."
+  },
+  "Fire Nation Attacks": {
+   "verdict": "out",
+   "reason": "Five mana for four soldiers when copied; they are not attacking, so their firebending comes a turn late, and it gives no cards."
+  },
+  "Fire Nation Cadets": {
+   "verdict": "out",
+   "reason": "Needs a Lesson in the graveyard, and there are only two here, so most games it is a 1/2 for R."
+  },
+  "Fire Nation Engineer": {
+   "verdict": "out",
+   "reason": "Puts a counter on a creature at end step; growth is irrelevant to copying."
+  },
+  "Fire Nation Palace": {
+   "verdict": "in",
+   "reason": "A red source that enters untapped with any of seventeen basics and later spends three mana's worth to give four red in Azula's attack, net mana for Comet Storm and Return the Favor. Biggest argument against: it gives only red while blue is the tighter colour."
+  },
+  "Fire Nation Raider": {
+   "verdict": "out",
+   "reason": "A Clue after attacking for four mana; no spell synergy."
+  },
+  "Fire Nation Sentinels": {
+   "verdict": "out",
+   "reason": "Rewards creatures dying with counters on a board the deck does not build."
+  },
+  "Fire Nation Soldier": {
+   "verdict": "out",
+   "reason": "A hasty 3/2 with no text for the plan."
+  },
+  "Fire Nation Warship": {
+   "verdict": "out",
+   "reason": "Another crewed body; Azula would have to crew it instead of attacking."
+  },
+  "Fire Nation's Conquest": {
+   "verdict": "out",
+   "reason": "+1/+0 for a team that is usually Azula alone."
+  },
+  "Fire Navy Trebuchet": {
+   "verdict": "out",
+   "reason": "A reach wall that adds a 2/1 flyer each attack; some defence, but the token neither casts nor makes mana."
+  },
+  "Fire Sages": {
+   "verdict": "out",
+   "reason": "Firebending 1 on a 2/2 that would have to attack into blockers for one red mana."
+  },
+  "Firebender Ascension": {
+   "verdict": "close",
+   "reason": "For two mana a soldier with firebending 1, and from about the second attack Azula's firebending can be copied for RR more. It copies only abilities caused by attacking, not Azula's spell copying, so the gain is slow red mana, while Electro starts paying on the first spell."
+  },
+  "Firebending Lesson": {
+   "verdict": "out",
+   "reason": "One mana for two damage; even copied it kills only small creatures, and the kicker is five mana."
+  },
+  "First-Time Flyer": {
+   "verdict": "out",
+   "reason": "A two-mana flyer that needs a Lesson in the graveyard to be a 2/3; no clause touches casting, cards or mana."
+  },
+  "Fists of Flame": {
+   "verdict": "close",
+   "reason": "Draws two when copied and, after a few draws, gives Azula trample and lethal commander damage on one player. It draws less per mana than Thrill and the pump kills only one opponent; interesting as a cheap secondary kill beside Archmage Emeritus."
+  },
+  "Flexible Waterbender": {
+   "verdict": "out",
+   "reason": "A vigilant blocker for four mana; the deck uses its fourth turn for Azula or an engine."
+  },
+  "Flying Dolphin-Fish": {
+   "verdict": "out",
+   "reason": "A 1/3 flyer without text: a small blocker that neither casts, draws nor reduces anything."
+  },
+  "Flywheel Racer": {
+   "verdict": "out",
+   "reason": "A rock only when crewed, so it taps a creature to make one mana."
+  },
+  "Foggy Swamp Hunters": {
+   "verdict": "out",
+   "reason": "A four-mana body with conditional lifelink; no influence on the stack."
+  },
+  "Foggy Swamp Spirit Keeper": {
+   "verdict": "out",
+   "reason": "Drawing a second card per turn is easy here, but one 1/1 per turn is a slow reward for three mana."
+  },
+  "Foreboding Ruins": {
+   "verdict": "in",
+   "reason": "Untapped B/R in the early turns, enabling the black and red of Azula. Biggest argument against: no blue, and it needs a Swamp or Mountain still in hand."
+  },
+  "Forecasting Fortune Teller": {
+   "verdict": "out",
+   "reason": "Four mana in total for a card and a 1/3; slower than any cantrip."
+  },
+  "Foundry Inspector": {
+   "verdict": "out",
+   "reason": "Reduces artifact spells only, and it costs more than most of them."
+  },
+  "Frantic Search": {
+   "verdict": "in",
+   "reason": "Free in the main phase; copied it draws four and untaps six lands for three mana. With Narset's Reversal it repeats every loop with one mana of profit, which digs through the library to the kill. Biggest argument against: alone it is card disadvantage, and the forced draw ends the loop with the library."
+  },
+  "Frostboil Snarl": {
+   "verdict": "in",
+   "reason": "U/R untapped with ten Islands and four Mountains to reveal, the pair the attack turn uses most. Biggest argument against: tapped late from a hand of spells."
+  },
+  "Frostcliff Siege": {
+   "verdict": "in",
+   "reason": "Temur gives haste and trample to Azula on every recast without equip mana and survives creature wipes; Jeskai is there when damage draws matter. Biggest argument against: three mana before Azula arrives does nothing, and it does not protect her."
+  },
+  "Furnace Host Charger": {
+   "verdict": "out",
+   "reason": "Mountaincycling for a slow land or a six-mana 5/5; neither half helps the turn-3 commander or the attack."
+  },
+  "Furnace Reins": {
+   "verdict": "out",
+   "reason": "Sorcery theft for a turn; one Treasure and one attacker for three mana, never copied."
+  },
+  "Gavel of the Righteous": {
+   "verdict": "out",
+   "reason": "Builds a single big attacker over turns; Azula's damage is not the kill."
+  },
+  "Get Out": {
+   "verdict": "close",
+   "reason": "Counters a creature or enchantment, or saves two of my creatures from a sweeper, all for UU. It misses the instants that usually stop the attack turn, which Swan Song and Negate cover, and UU competes with holding Reversal."
+  },
+  "Geyser Leaper": {
+   "verdict": "out",
+   "reason": "Five-mana flyer with an expensive loot."
+  },
+  "Giant Koi": {
+   "verdict": "out",
+   "reason": "Islandcycling for two or a six-mana body: a slow land with no other use here."
+  },
+  "Gift of Compleation": {
+   "verdict": "out",
+   "reason": "Four mana in total for a 3/3; no Phyrexian deaths to reward."
+  },
+  "Gilacorn": {
+   "verdict": "out",
+   "reason": "A one-mana deathtouch blocker; decent defence, but it is never a spell worth copying and adds no cards."
+  },
+  "Gisa's Bidding": {
+   "verdict": "out",
+   "reason": "Two Zombies at sorcery speed; madness needs a discard outlet at the right moment and tokens are not a route."
+  },
+  "Glamdring, Foe-hammer // Gleam of Death": {
+   "verdict": "in",
+   "reason": "On Azula every instant and sorcery costs four generic less, so Frantic Search costs U, Fact or Fiction U and Turnabout UU, turning a fair hand into a lethal turn; the adventure first collects about three spells from six cards. Biggest argument against: four mana to set up and gone when Azula is removed, with no protection of its own."
+  },
+  "Glassworks // Shattered Yard": {
+   "verdict": "out",
+   "reason": "Sorcery-speed four damage and a slow five-mana ping; neither side works in the attack."
+  },
+  "Glimpse the Cosmos": {
+   "verdict": "out",
+   "reason": "A sorcery version of Experimental Augury that Azula cannot copy; the Giant clause is dead."
+  },
+  "Go for the Throat": {
+   "verdict": "close",
+   "reason": "Two mana, instant, kills nearly everything, twice in combat. The spot-kill job is already done by Infernal Grasp, Terminate and Bitter Triumph at the same price, and a fourth pure kill spell would push out fuel or a tutor; it is the first removal to add for creature-heavy pods."
+  },
+  "Goblin Bombardment": {
+   "verdict": "out",
+   "reason": "Needs a stream of creatures; the deck has about ten and wants to keep them. Only the Dualcaster plus Ember Island line would feed it."
+  },
+  "Goblin Electromancer": {
+   "verdict": "in",
+   "reason": "A two-mana reducer that also works in combat: it adds a second mana of profit to each Frantic Search and Reversal loop and lets three-spell turns arrive about a turn earlier. Biggest argument against: it does not reduce Azula or the UU and RR pips, and a 2/2 dies to any sweep."
+  },
+  "Godo, Bandit Warlord": {
+   "verdict": "close",
+   "reason": "Fetches Helm of the Host and then wins alone with unlimited combats, without needing Azula at all, which is the failure all my main lines share. It costs six and then five at sorcery speed and gives nothing to the attack window, so it belongs only together with Helm as a tested pair."
+  },
+  "Golem Foundry": {
+   "verdict": "out",
+   "reason": "Counts artifact spells, of which there are about twelve, mostly cast before it would arrive."
+  },
+  "Gran-Gran": {
+   "verdict": "out",
+   "reason": "One loot per tap and a reduction that needs three Lessons in the graveyard; the list has two."
+  },
+  "Gravblade Heavy": {
+   "verdict": "out",
+   "reason": "A deathtouch ground body for four mana; no function in the stack plan."
+  },
+  "Great Furnace": {
+   "verdict": "out",
+   "reason": "A Mountain without the basic type, so it fails Sulfur Falls and the Palace, and it dies to artifact removal; no artifact count here rewards it."
+  },
+  "Halo-Charged Skaab": {
+   "verdict": "out",
+   "reason": "Five mana to put one instant on top of the library, sorcery speed; Torrential Gearhulk casts it at once and gets copied."
+  },
+  "Hama, the Bloodbender": {
+   "verdict": "out",
+   "reason": "One card from an opponent's graveyard paid with waterbend; a random gain for five mana."
+  },
+  "Hangarback Walker": {
+   "verdict": "out",
+   "reason": "A good mana sink in artifact decks; here X mana goes to instants that resolve twice."
+  },
+  "Haunted Cloak": {
+   "verdict": "in",
+   "reason": "Haste with a one-mana equip makes every Azula recast an immediate attack, vigilance leaves her untapped as a blocker, and trample hurts chump boards. Biggest argument against: no hexproof, and three plus one mana the turn before she attacks."
+  },
+  "Headsplitter": {
+   "verdict": "out",
+   "reason": "A small menace token with a sword; the equipment neither hastes nor protects."
+  },
+  "Heartless Act": {
+   "verdict": "close",
+   "reason": "A two-mana instant that kills most creatures; the counter clause fails against exactly the grown attackers seen in combat pods. Its job is covered by three kills without that condition, so it is a reserve piece."
+  },
+  "Helm of the Host": {
+   "verdict": "close",
+   "reason": "On Azula it makes a hasty non-legendary Azula every combat, so each spell gains another copy per token, and with Godo it is unlimited combats. Nine mana before the first effect is slow, and it dies with the equipped creature; to be tested with Godo as a unit."
+  },
+  "Hemlock Vial": {
+   "verdict": "out",
+   "reason": "A two-mana cantrip artifact at sorcery speed with a deathtouch trick; the instants draw for one."
+  },
+  "Hero's Downfall": {
+   "verdict": "close",
+   "reason": "Kills creature or planeswalker without cost in life or cards. 1BB is hard in a deck with 17 black lands while blue comes first, and Bitter Triumph has the same reach for two mana with one black."
+  },
+  "Hidden Blade": {
+   "verdict": "out",
+   "reason": "Flash equipment with first strike and deathtouch only for Assassins; it does not haste or shield Azula."
+  },
+  "Hidden Footblade": {
+   "verdict": "close",
+   "reason": "One red mana for haste, at instant speed, the cheapest way to attack on the turn Azula is recast. The later equip costs two and it gives no hexproof, draw or vigilance; Boots, Cloak, Siege and Expedite cover haste while doing a second job, so this is the fifth one if haste runs short."
+  },
+  "Hired Blade": {
+   "verdict": "out",
+   "reason": "Flash means Azula could copy it, but the result is only a second 3/2; Dualcaster Mage and Venser bring an effect with the body."
+  },
+  "Hog-Monkey": {
+   "verdict": "out",
+   "reason": "Menace for creatures with counters; none here."
+  },
+  "Honest Work": {
+   "verdict": "out",
+   "reason": "One mana to neutralise a creature, but it is a sorcery-speed aura and gives the opponent mana; Amphibian Downpour does it to several creatures in the attack."
+  },
+  "Hookblade Veteran": {
+   "verdict": "out",
+   "reason": "A one-mana evasive 1/2; chip damage is not a route."
+  },
+  "Horizon Stone": {
+   "verdict": "out",
+   "reason": "Keeps combat mana as colourless for five mana. Electro keeps the same red mana for three, as red, and adds more, so this is a turn spent on a smaller effect."
+  },
+  "House Guildmage": {
+   "verdict": "out",
+   "reason": "Tap abilities at three mana each; not spells, not copied."
+  },
+  "How to Start a Riot": {
+   "verdict": "out",
+   "reason": "An instant team pump with menace for a deck that usually attacks with Azula alone; three mana here should draw or kill."
+  },
+  "Hullcarver": {
+   "verdict": "out",
+   "reason": "A deathtouch 1/1 for one mana; a fine blocker with no contribution to cards, mana or copying."
+  },
+  "Huskburster Swarm": {
+   "verdict": "out",
+   "reason": "Wants many creature cards in graveyard or exile; there are too few."
+  },
+  "Ice Tunnel": {
+   "verdict": "out",
+   "reason": "Always tapped; its Island Swamp types help check lands, but seventeen basics already do that without the lost tempo."
+  },
+  "Ichor Wellspring": {
+   "verdict": "out",
+   "reason": "Draws one at sorcery speed, and I have no way to sacrifice it for the second card."
+  },
+  "Iguana Parrot": {
+   "verdict": "out",
+   "reason": "A prowess flyer attacking one player at a time; no cards or mana."
+  },
+  "Imp's Mischief": {
+   "verdict": "in",
+   "reason": "For two mana it moves a removal spell or counterspell to a target that suits me, at instant speed in the attack turn, and in combat the copy can answer a second one. Biggest argument against: paying the spell's mana value in life can hurt, and it does nothing against sweepers."
+  },
+  "Imprisoned in the Moon": {
+   "verdict": "close",
+   "reason": "Takes a commander or a problem land out of the game while leaving it in play, which kill spells do not. Three mana at sorcery speed for one target is slow beside Amphibian Downpour, which neutralises commanders during the attack and several at once."
+  },
+  "Infernal Grasp": {
+   "verdict": "in",
+   "reason": "Two mana, no restriction, instant; copied it clears two blockers or two hate creatures for the attack. Biggest argument against: four life when copied."
+  },
+  "Inga Rune-Eyes": {
+   "verdict": "out",
+   "reason": "A four-mana scry 3 that draws only if three creatures die."
+  },
+  "Insight Engine": {
+   "verdict": "out",
+   "reason": "Three mana, then two per turn: one card the first time. It spends the mana of several attack turns before it is ahead."
+  },
+  "Intruder Alarm": {
+   "verdict": "out",
+   "reason": "It keeps everything tapped, including Azula after she attacks, unless creatures enter; the deck has no repeatable creature maker to break it."
+  },
+  "Inundate": {
+   "verdict": "close",
+   "reason": "Azula is blue, so this clears all other nonblue creatures and lets her attack an empty table. Six mana with UUU at sorcery speed leaves nothing for combat spells that turn; Day of Black Sun with X=3 does a similar job cheaper on most boards."
+  },
+  "Invasion Submersible": {
+   "verdict": "out",
+   "reason": "A sorcery-speed bounce with a vehicle attached; Snap does this for less and untaps lands."
+  },
+  "Iroh, Firebending Instructor": {
+   "verdict": "out",
+   "reason": "A small team pump with no team."
+  },
+  "It'll Quench Ya!": {
+   "verdict": "close",
+   "reason": "A soft counter usable early for two mana. Opponents play around two extra mana by the turn Azula wins, whereas Mana Leak asks three and Negate does not ask, so it is the weakest of the two-mana shields."
+  },
+  "Izzet Signet": {
+   "verdict": "in",
+   "reason": "Ramp plus the U and R pair that the attack turn spends most. Biggest argument against: needs another mana to filter and is dead weight late."
+  },
+  "Jacob Frye": {
+   "verdict": "out",
+   "reason": "Copies Assassin or freerunning cards from the graveyard; there are none."
+  },
+  "Jasmine Dragon Tea Shop": {
+   "verdict": "out",
+   "reason": "Coloured mana only for Allies; colourless for this deck."
+  },
+  "Jet's Brainwashing": {
+   "verdict": "out",
+   "reason": "Sorcery: one blocker cannot block and a Clue; it cannot be copied and Azula does not need that blocker gone."
+  },
+  "Jhoira, Weatherlight Captain": {
+   "verdict": "out",
+   "reason": "Draws on historic spells, about fifteen in the deck, while the thirty-eight instants and sorceries draw nothing; Archmage Emeritus at the same cost counts the right ones."
+  },
+  "Joo Dee, One of Many": {
+   "verdict": "out",
+   "reason": "Sacrifices my permanents to copy itself for surveil 1; no benefit for Azula."
+  },
+  "Joyful Stormsculptor": {
+   "verdict": "out",
+   "reason": "Two tokens for five mana; its trigger needs convoke spells."
+  },
+  "June, Bounty Hunter": {
+   "verdict": "out",
+   "reason": "An unblockable 2/2 that eats creatures for Clues."
+  },
+  "Kappa Cannoneer": {
+   "verdict": "out",
+   "reason": "A robust unblockable threat in artifact decks; here with about ten artifacts it costs too much and kills one player slowly."
+  },
+  "Karn's Bastion": {
+   "verdict": "out",
+   "reason": "Proliferate has nothing to grow and the land is colourless."
+  },
+  "Karn's Sylex": {
+   "verdict": "out",
+   "reason": "Its static text stops paying life, including my Redirect Lightning and Bitter Triumph, and the sweep takes my rocks first."
+  },
+  "Karsus Depthguard": {
+   "verdict": "out",
+   "reason": "A defender whose attack needs extra power; as a pure blocker Thermo-Alchemist does more by damaging the table."
+  },
+  "Katara, Bending Prodigy": {
+   "verdict": "out",
+   "reason": "Six mana per card is far above what the instants pay."
+  },
+  "Kavaron Harrier": {
+   "verdict": "out",
+   "reason": "A one-drop attacker that spends combat mana on temporary tokens."
+  },
+  "Kitesail": {
+   "verdict": "out",
+   "reason": "Evasion without haste or protection; Azula's trigger works even when she is blocked."
+  },
+  "Knowledge Seeker": {
+   "verdict": "out",
+   "reason": "A two-mana body that leaves a Clue; no role in the attack turn."
+  },
+  "Koh, the Face Stealer": {
+   "verdict": "out",
+   "reason": "A six-mana removal body with activated-ability tricks; interesting but independent of spells and slower than two kill spells."
+  },
+  "Kolaghan's Command": {
+   "verdict": "in",
+   "reason": "Copied it gives four modes for three mana: kill a rock and a creature, burn, or rebuy Storm-Kiln Artist or Archmage Emeritus; inside a Reversal loop its damage is also a kill. Biggest argument against: B and R together, and each mode is small when Azula is not attacking."
+  },
+  "Koma's Faithful": {
+   "verdict": "out",
+   "reason": "A 3/1 lifelinker that mills everyone on death; milling can hit my single Reversal and fuels opponents' graveyards too."
+  },
+  "Komodo Rhino": {
+   "verdict": "out",
+   "reason": "A 5/2 trampler with no other text: four mana on Azula's own turn for an attacker, when attackers are not what the deck lacks."
+  },
+  "Kyoshi Battle Fan": {
+   "verdict": "out",
+   "reason": "A token with a small sword; no haste, no protection."
+  },
+  "Labyrinth Adversary": {
+   "verdict": "out",
+   "reason": "Pays two each attack to stop one blocker; the mana belongs to instants."
+  },
+  "Lava Coil": {
+   "verdict": "out",
+   "reason": "Strong rate, but a sorcery: it is cast before the attack and never copied, while the two-mana instants kill two."
+  },
+  "Leonardo da Vinci": {
+   "verdict": "out",
+   "reason": "A slow loot engine around Thopters; no artifact theme."
+  },
+  "Lightning Axe": {
+   "verdict": "close",
+   "reason": "One red mana, paid by firebending, and one discard for ten damage split over two creatures when copied. It cannot hit players or answer indestructible or very large creatures, and discarding hurts unless the draw spells are flowing; an option if removal must get cheaper."
+  },
+  "Lightning Strike": {
+   "verdict": "close",
+   "reason": "Damage to any target: removes small blockers and, repeated with Narset's Reversal and loop mana, kills the table. Kolaghan's Command fills the same loop role and handles artifacts too, and three damage is modest outside a loop."
+  },
+  "Lilah, Undefeated Slickshot": {
+   "verdict": "out",
+   "reason": "Plots only multicoloured instants and sorceries; there are two or three in the list."
+  },
+  "Lion Vulture": {
+   "verdict": "out",
+   "reason": "A slow four-mana card per turn if an opponent lost life; Black Market Connections draws without a condition a turn sooner."
+  },
+  "Liquimetal Coating": {
+   "verdict": "out",
+   "reason": "Turns Abrade into general removal, a two-card trick; alone it does nothing."
+  },
+  "Lithoform Engine": {
+   "verdict": "close",
+   "reason": "Copies Azula's trigger or any instant again every turn and also works without her. Four mana plus two to three per use takes the mana of the spells it would copy; Glamdring at two plus two makes the same turns cheaper instead."
+  },
+  "Lo and Li, Twin Tutors": {
+   "verdict": "out",
+   "reason": "Tutors a Lesson or Noble; the Lessons here are two small protection spells, not worth five mana."
+  },
+  "Lonely Sandbar": {
+   "verdict": "out",
+   "reason": "A tapped blue land; cycling is fine late, but blue on turn 1 for cantrips and turn 2 for signets matters more."
+  },
+  "Long-Range Sensor": {
+   "verdict": "out",
+   "reason": "One discover every two attacks at sorcery speed, so the free spell is not copied."
+  },
+  "Lost Days": {
+   "verdict": "out",
+   "reason": "Five mana for a tuck with a Clue; as an instant it can be copied, but it uses a whole attack turn on two targets."
+  },
+  "Lost in the Spirit World": {
+   "verdict": "out",
+   "reason": "A sorcery that bounces one creature for a 1/1 token; the bounce slot belongs to Snap, which is copied and nets mana."
+  },
+  "Loyal Fire Sage": {
+   "verdict": "out",
+   "reason": "Firebending 1 on a 3/3 that must attack beside Azula into blockers for one red mana."
+  },
+  "Loyal Inventor": {
+   "verdict": "out",
+   "reason": "Finds an artifact but only to the top without an Assassin, so it costs three mana and the next draw."
+  },
+  "Lux Artillery": {
+   "verdict": "out",
+   "reason": "Asks for thirty counters on artifacts and creatures, and this deck places almost none."
+  },
+  "Lux Cannon": {
+   "verdict": "out",
+   "reason": "Four mana, then three turns of charging per removal; the instants answer two permanents in one attack."
+  },
+  "Lydia Frye": {
+   "verdict": "out",
+   "reason": "Surveil by tapped Assassins; she is the only one."
+  },
+  "Mai, Jaded Edge": {
+   "verdict": "out",
+   "reason": "A cheap prowess double striker, a one-player damage plan that neither copies nor draws."
+  },
+  "Malcolm, the Eyes": {
+   "verdict": "close",
+   "reason": "A two-mana flyer with haste that gives a Clue on nearly every attack turn, since two spells are normal. A Clue needs two mana and triggers once per turn, so its return is slow next to a two-mana reducer or a cantrip."
+  },
+  "Mana Leak": {
+   "verdict": "in",
+   "reason": "Two mana that is effectively a hard counter on the turns when the table taps out, protecting the first Azula attack on turns 4 to 6. Biggest argument against: loses strength late when opponents hold three spare mana."
+  },
+  "Mask of Griselbrand": {
+   "verdict": "out",
+   "reason": "Pays off when Azula dies with X life for cards; 1BB plus three to equip is slow and it wants the engine to die."
+  },
+  "Master Pakku": {
+   "verdict": "out",
+   "reason": "Mills a player by Lessons in my graveyard, and with two Lessons and no mill plan the text is empty."
+  },
+  "Mechan Assembler": {
+   "verdict": "out",
+   "reason": "A five-mana token maker for artifacts entering; no artifact density before the Treasure turns."
+  },
+  "Mechanical Glider": {
+   "verdict": "out",
+   "reason": "Flying for Azula cheaply, but evasion is not needed to trigger her and the slot gives no safety."
+  },
+  "Mephitic Vapors": {
+   "verdict": "out",
+   "reason": "A sweep of -1/-1 at sorcery speed; it kills my own 1-toughness creatures and few others. Day of Black Sun with X=0 or 1 clears tokens for similar mana."
+  },
+  "Merchant of Many Hats": {
+   "verdict": "out",
+   "reason": "A recurring chump blocker, defence only at five mana per cycle."
+  },
+  "Merciless Harlequin": {
+   "verdict": "out",
+   "reason": "A 2/1 that draws one; not an instant, so no copy."
+  },
+  "Messenger Hawk": {
+   "verdict": "out",
+   "reason": "A small flyer with a Clue; no spell role."
+  },
+  "Meteor Sword": {
+   "verdict": "out",
+   "reason": "Destroys any permanent, but at seven mana and sorcery speed; Chaos Warp answers the same things for three and is copied."
+  },
+  "Mind Stone": {
+   "verdict": "in",
+   "reason": "Ramp on turn 2 that turns into a card later, so it is one of the few rocks not dead late. Biggest argument against: colourless in a deck that wants UU and RR."
+  },
+  "Mindless Automaton": {
+   "verdict": "out",
+   "reason": "Four mana for conversion of discards to cards at a loss."
+  },
+  "Mindslaver": {
+   "verdict": "out",
+   "reason": "Ten mana in one turn to control one player, with two others still playing; no recursion to repeat it."
+  },
+  "Mirrodin Avenged": {
+   "verdict": "out",
+   "reason": "Kill plus card for B, but only after damage, and the damage must come first from burn or blocks; unreliable before blockers are declared."
+  },
+  "Mishra's Bauble": {
+   "verdict": "out",
+   "reason": "Free and replaces itself, but the draw comes next turn, after the attack; as an artifact it triggers neither Storm-Kiln Artist nor Archmage Emeritus."
+  },
+  "Misthios's Fury": {
+   "verdict": "out",
+   "reason": "Three damage to a creature only; the bonus is two damage with equipment."
+  },
+  "Mongoose Lizard": {
+   "verdict": "out",
+   "reason": "Mountaincycling or a six-mana ping body; both too slow."
+  },
+  "Moraug, Fury of Akoum": {
+   "verdict": "out",
+   "reason": "Extra combats would mean extra windows, but it costs six and needs land entries in the main phase; with one land per turn it gives one combat per turn starting late."
+  },
+  "Most Valuable Slayer": {
+   "verdict": "out",
+   "reason": "A small attack pump for four mana."
+  },
+  "Moxite Refinery": {
+   "verdict": "out",
+   "reason": "Moves counters; the deck has nearly none."
+  },
+  "Murder": {
+   "verdict": "close",
+   "reason": "Reliable instant kill whose copy also works. 1BB is harder than the single-black two-mana kills already in, so it costs a turn of tempo and colour for the same effect; only for a very creature-heavy table."
+  },
+  "Murderous Cut": {
+   "verdict": "out",
+   "reason": "Delve could make it cheap late, but it exiles the instants that Torrential Gearhulk and Teachings want back, and early it costs four or five."
+  },
+  "Murky Sewer": {
+   "verdict": "out",
+   "reason": "Tapped until someone falls to 13 life, that is during all the turns that matter for ramp."
+  },
+  "Mutinous Massacre": {
+   "verdict": "out",
+   "reason": "Seven mana sorcery; if I can spend seven I should be winning with instants in combat."
+  },
+  "Mycosynth Wellspring": {
+   "verdict": "out",
+   "reason": "Replaces itself with a basic for two mana; no acceleration."
+  },
+  "Mystical Teachings": {
+   "verdict": "in",
+   "reason": "Cast during the attack it finds two instants for one card, namely Narset's Reversal and Turnabout or Frantic Search, the whole main line; outside combat it still finds the best answer, flash creatures included. Biggest argument against: four mana delays the win a turn, and the flashback costs six."
+  },
+  "Narset's Reversal": {
+   "verdict": "in",
+   "reason": "The heart of the deck: with Azula attacking, the copy returns Reversal itself to hand while the next copy returns the other spell, so any instant repeats for its cost plus UU. With Turnabout and four lands it makes unlimited mana; from hand it also steals a bomb or saves my spell. Biggest argument against: needs another spell on the stack and UU held."
+  },
+  "Narset, Parter of Veils": {
+   "verdict": "in",
+   "reason": "A free Game Changer slot that stops the extra draws of three opponents and, over two turns, digs eight cards for two noncreature spells such as Reversal and Turnabout; it works without Azula, which few pieces here do. Biggest argument against: cast before combat for 1UU, she competes with Azula for the third or fourth turn and few creatures defend her."
+  },
+  "Nebelgast Herald": {
+   "verdict": "out",
+   "reason": "Flash and a tap effect; copied it taps two blockers, but Azula's trigger does not care about blockers."
+  },
+  "Negate": {
+   "verdict": "in",
+   "reason": "Unconditional answer to the removal, counterspell or sweeper aimed at the attack turn, for two mana with one blue. Biggest argument against: blind to creatures with flash or hate abilities, which removal must handle."
+  },
+  "Nekrataal": {
+   "verdict": "out",
+   "reason": "A sorcery-speed creature kill for four; cast before combat, so never copied."
+  },
+  "Neonate's Rush": {
+   "verdict": "out",
+   "reason": "Three mana for one damage and a card; Expedite draws the same for one red mana."
+  },
+  "Nightmares and Daydreams": {
+   "verdict": "out",
+   "reason": "Mills by spell value and draws one to three cards after four turns; no mill or reanimation route uses it."
+  },
+  "Nightscape Familiar": {
+   "verdict": "in",
+   "reason": "Costs two and makes Azula, every blue or red spell and even the creature engines one cheaper, so she comes down on turn 3 and each combat spell saves mana. Biggest argument against: a 1/1 that dies to any sweep and does not reduce double coloured pips."
+  },
+  "Nightshade Assassin": {
+   "verdict": "out",
+   "reason": "Needs black cards in hand to shrink a creature; black is the smallest colour here."
+  },
+  "Nocturnal Hunger": {
+   "verdict": "out",
+   "reason": "Three-mana unconditional kill with a Food or life drawback; the two-mana kills leave room for a second spell in the attack."
+  },
+  "North Pole Patrol": {
+   "verdict": "out",
+   "reason": "Untaps one permanent each turn, a slow extra mana on a three-mana body with summoning sickness."
+  },
+  "Northern Air Temple": {
+   "verdict": "out",
+   "reason": "A one-mana drain for one without further Shrines."
+  },
+  "Notion Rain": {
+   "verdict": "out",
+   "reason": "Good card quality for three, but a sorcery, so it draws two while Thirst for Knowledge in combat draws six for the same mana."
+  },
+  "Nutrient Block": {
+   "verdict": "out",
+   "reason": "Three mana in total for a card and 3 life; no artifact payoffs."
+  },
+  "Octopus Form": {
+   "verdict": "in",
+   "reason": "One blue mana gives hexproof in response to removal, and because she stays attacking while untapped, Azula can also block afterwards. Biggest argument against: does nothing against sweepers and draws no card."
+  },
+  "Opt": {
+   "verdict": "in",
+   "reason": "One-mana instant that becomes scry twice and two cards in combat, or two Treasures with Storm-Kiln Artist; it also turns the Reversal loop into drawing the deck. Biggest argument against: low impact without Azula or an engine."
+  },
+  "Oreplate Pangolin": {
+   "verdict": "out",
+   "reason": "Grows for one mana per artifact entering; Treasure mana should pay for instants, not for a ground body."
+  },
+  "Origin of the Hidden Ones": {
+   "verdict": "out",
+   "reason": "Four mana for four damage and a few Assassin tokens over three turns; it does not touch the window."
+  },
+  "Orvar, the All-Form": {
+   "verdict": "out",
+   "reason": "Copies my permanents when an instant targets them, but only Expedite, Octopus Form and a few others target my own things; too few enablers for a four-mana creature."
+  },
+  "Otter-Penguin": {
+   "verdict": "out",
+   "reason": "A small attacker that grows with draws; one player, small damage."
+  },
+  "Ovalchase Dragster": {
+   "verdict": "out",
+   "reason": "A vehicle hit for six; no crew to spare."
+  },
+  "Overpowering Attack": {
+   "verdict": "close",
+   "reason": "After Azula connects, three mana gives a second combat, thus RR and a second copy window. It is a sorcery that is not copied itself, asks for damage first, and by then the hand and lands are usually spent; with Electro or many Treasures it would be strong, so it deserves a test."
+  },
+  "Overwhelming Remorse": {
+   "verdict": "out",
+   "reason": "Usually four or five mana, since only about ten creatures could ever be in the graveyard to discount it; that is the whole attack turn for one exile and its copy."
+  },
+  "Ozai's Cruelty": {
+   "verdict": "out",
+   "reason": "One player loses two life and two cards at sorcery speed; it protects against only one of three opponents."
+  },
+  "Ozai, the Phoenix King": {
+   "verdict": "close",
+   "reason": "A hasty 7/7 that attacks beside Azula, adds four red and keeps unspent mana. Six mana with BBRR means two finished turns of development before it does something, and it neither draws nor copies; Electro keeps the red mana for half the cost."
+  },
+  "Path of Ancestry": {
+   "verdict": "in",
+   "reason": "All three colours from one land, and the scry works with Human or Noble creature spells such as Azula. Biggest argument against: always tapped, the only such land in the list."
+  },
+  "Pentad Prism": {
+   "verdict": "close",
+   "reason": "Two coloured mana stored on turn 2 for Azula on turn 3 with any colours, or for the UU of a loop turn. It is used up after that, whereas a signet pays every turn from then on, so it is the next burst piece if the curve proves too slow."
+  },
+  "Petty Larceny": {
+   "verdict": "out",
+   "reason": "Sorcery after damage; two random cards and a Treasure for two mana is fine value but needs a connection and no copy happens."
+  },
+  "Phantom Blade": {
+   "verdict": "out",
+   "reason": "Kills one creature on entering but costs five at sorcery speed, and the sword then adds neither haste nor hexproof."
+  },
+  "Phyrexian Metamorph": {
+   "verdict": "close",
+   "reason": "A second Storm-Kiln Artist or Archmage Emeritus, a copy of the best permanent on the table, or a second mana rock. It must be cast before combat for about four mana and needs a good target already in play, so it is worse than the original engines when behind."
+  },
+  "Pirate Peddlers": {
+   "verdict": "out",
+   "reason": "Deathtouch body with a sacrifice bonus; no outlets."
+  },
+  "Planetarium of Wan Shi Tong": {
+   "verdict": "out",
+   "reason": "One free spell a turn from scry or surveil for six mana; the turn it lands nothing else is cast."
+  },
+  "Poison-Blade Mentor": {
+   "verdict": "out",
+   "reason": "Gives deathtouch to other attacking Assassins, and there are none; Azula is a Noble."
+  },
+  "Ponder": {
+   "verdict": "in",
+   "reason": "The best one-mana look for a land, a rock or a combo half, three or four cards deep on turns 1 to 3. Biggest argument against: a sorcery, so Azula never copies it."
+  },
+  "Pristine Talisman": {
+   "verdict": "out",
+   "reason": "Three mana for one colourless; it misses the turn-2 ramp slot."
+  },
+  "Professor Zei, Anthropologist": {
+   "verdict": "close",
+   "reason": "A two-mana looter that later returns Narset's Reversal or any spent instant for one mana, a cheap second copy of the key piece. He must untap first, is easy to kill and his abilities are not copied; worth testing if the Reversal is often countered."
+  },
+  "Propaganda": {
+   "verdict": "close",
+   "reason": "Three mana that protects my life while Azula is tapped and the deck has few blockers. It does nothing for the attack turn and does not stop spells or combos; removal and counters buy the same time and can also be used in the winning turn."
+  },
+  "Psychic Drain": {
+   "verdict": "out",
+   "reason": "Mills a player and gains life; no mill route."
+  },
+  "Pull from Tomorrow": {
+   "verdict": "in",
+   "reason": "X counted twice: with six mana in combat it draws eight and discards two; with loop mana it draws the deck and finds the kill. Biggest argument against: UU and a low X makes it the poorest draw spell on turns 3 and 4."
+  },
+  "Purple Pentapus": {
+   "verdict": "out",
+   "reason": "A 1/1 with surveil 1 and slow recursion."
+  },
+  "Quick-Draw Katana": {
+   "verdict": "out",
+   "reason": "Helps Azula fight but gives no haste or hexproof."
+  },
+  "Rags // Riches": {
+   "verdict": "out",
+   "reason": "A -2/-2 sweep that does little against big creatures and a seven-mana aftermath; Day of Black Sun adapts better."
+  },
+  "Rakdos Signet": {
+   "verdict": "in",
+   "reason": "Gives the black and red of Azula from blue lands, an ideal turn-2 play. Biggest argument against: no blue for the loops, needs one mana to activate."
+  },
+  "Rakdos, the Muscle": {
+   "verdict": "out",
+   "reason": "A five-mana flyer needing sacrifices; no fodder and a hard BBR cost."
+  },
+  "Ramses, Assassin Lord": {
+   "verdict": "out",
+   "reason": "Assassin anthem and win condition; no Assassins."
+  },
+  "Ran and Shaw": {
+   "verdict": "out",
+   "reason": "Five-mana flyer with firebending 2 whose duplication needs Lessons or Dragons in the graveyard; without it, it is a body a turn later than Azula."
+  },
+  "Raven Eagle": {
+   "verdict": "out",
+   "reason": "A small flyer with one graveyard exile and pings on the second draw; too little for three mana, since Shred Memory gives stronger hate."
+  },
+  "Ravenloft Adventurer": {
+   "verdict": "out",
+   "reason": "Takes the initiative, which opponents can easily steal from a deck with few blockers."
+  },
+  "Reckless Fireweaver": {
+   "verdict": "close",
+   "reason": "Turns each Treasure from Storm-Kiln Artist into one damage to every opponent, so the unlimited Treasure line kills through any board. Alone it sees about ten artifacts, and Thermo-Alchemist gives damage every turn and per spell cast without Treasures."
+  },
+  "Reckless Handling": {
+   "verdict": "close",
+   "reason": "Two mana to find Glamdring, Swiftfoot Boots or Sol Ring. The random discard can take a combo piece, it is a sorcery and it does not find the instants that win; Solve the Equation and Mystical Teachings are aimed at those."
+  },
+  "Redirect": {
+   "verdict": "close",
+   "reason": "UU to steer any spell to other targets, even one with several targets, and in combat the copy handles a second. It costs double blue exactly when Reversal needs it, while Deflecting Swat and Redirect Lightning cover abilities too for less mana."
+  },
+  "Redirect Lightning": {
+   "verdict": "in",
+   "reason": "One red mana, with life or generic mana as cost, moves targeted removal or an ability off Azula; the red can come from firebending. Biggest argument against: single-target only, and five life is much if it happens twice."
+  },
+  "Relic of Legends": {
+   "verdict": "close",
+   "reason": "Any colour each turn, plus a second mana from Azula whenever she stays untapped (vigilance from Haunted Cloak, or a turn at home). It costs three, the mana of the turn before Azula, so it cannot bring her out on turn 3 as the two-mana rocks do; a candidate if the deck wants a ninth rock."
+  },
+  "Restart Sequence": {
+   "verdict": "out",
+   "reason": "Reanimates an engine creature after combat damage; few creatures die usefully and Kolaghan's Command does the rebuy at instant speed."
+  },
+  "Return the Favor": {
+   "verdict": "in",
+   "reason": "Cast with the firebending trigger as target: Azula's copy targets the original card and keeps copying it, so with Storm-Kiln Artist it is unlimited Treasures and with Archmage Emeritus the whole library; otherwise it doubles my spell or redirects removal. Biggest argument against: in fair use it needs a good target on the stack and three to four mana."
+  },
+  "Ripples of Potential": {
+   "verdict": "out",
+   "reason": "Phases out only permanents that have counters, so Azula is not protected."
+  },
+  "Rise from the Tides": {
+   "verdict": "out",
+   "reason": "Many Zombies late, but six mana at sorcery speed, tapped, and it asks the graveyard to be full while the plan wins in one attack."
+  },
+  "Rise of the Dread Marn": {
+   "verdict": "out",
+   "reason": "Needs many nontoken creatures to die in one turn."
+  },
+  "Ritual of Soot": {
+   "verdict": "close",
+   "reason": "Four mana that kills MV 3 or less and leaves Azula, Storm-Kiln Artist and Archmage Emeritus. It does that one setting for one mana less than Day of Black Sun, which can also be cast for BB against tokens or for more against larger creatures; the natural third sweeper."
+  },
+  "Rogue's Passage": {
+   "verdict": "close",
+   "reason": "A land that lets Azula connect or survive a bad board without using a card. It makes only colourless in a deck that needs UU, RR and B, and four mana plus the land is most of the attack turn."
+  },
+  "Roku's Mastery": {
+   "verdict": "close",
+   "reason": "Kills creatures of any size at instant speed, scaled with firebending red. It cannot hit players, so Comet Storm and Electrodominance do the same against creatures and also finish the game from the same mana."
+  },
+  "Rooftop Assassin": {
+   "verdict": "out",
+   "reason": "Four-mana flash body that kills only a creature already damaged."
+  },
+  "Rooftop Bypass": {
+   "verdict": "out",
+   "reason": "One token a turn if Azula connects; tokens are not a route."
+  },
+  "Roshan, Hidden Magister": {
+   "verdict": "out",
+   "reason": "Makes creatures Assassins without Assassin rewards in the list."
+  },
+  "Rough Rhino Cavalry": {
+   "verdict": "out",
+   "reason": "Five-mana firebender body; two red mana a turn later than Azula."
+  },
+  "Rowdy Snowballers": {
+   "verdict": "out",
+   "reason": "Stuns one creature before combat for three mana; Snap removes two during combat and returns the lands."
+  },
+  "Royal Assassin": {
+   "verdict": "out",
+   "reason": "Punishes attackers and tapped creatures, a deterrent, but slow, fragile and asks for BB in a deck short of black."
+  },
+  "Rumble Arena": {
+   "verdict": "out",
+   "reason": "Untapped but colourless, one extra mana for colours; too costly on double-spell turns."
+  },
+  "Run Amok": {
+   "verdict": "out",
+   "reason": "An instant that could be doubled on Azula, but the +6/+6 only presses one player and leaves the hand one card shorter; Expedite and Fists of Flame at least draw."
+  },
+  "Sabotender": {
+   "verdict": "out",
+   "reason": "One damage per land drop to each opponent; Thermo-Alchemist gives it every turn and more with spells."
+  },
+  "Seat of the Synod": {
+   "verdict": "out",
+   "reason": "An Island that artifact removal can destroy and that does not turn on Drowned Catacomb or Sulfur Falls; only Thirst for Knowledge cares about the artifact type."
+  },
+  "Secret Tunnel": {
+   "verdict": "out",
+   "reason": "Colourless land whose ability needs two creatures sharing a type."
+  },
+  "Serpent of the Pass": {
+   "verdict": "out",
+   "reason": "A cheap large body late, but a creature with no evasion does not close against three players."
+  },
+  "Serpent's Pass": {
+   "verdict": "out",
+   "reason": "Always tapped U/B with a late cantrip; untapped U/B duals cover the pair."
+  },
+  "Shadowblood Ridge": {
+   "verdict": "in",
+   "reason": "Black and red together out of any land, so two lands plus an Island cast Azula. Biggest argument against: no mana alone and no blue; the first land to change if blue is short."
+  },
+  "Shao Jun": {
+   "verdict": "out",
+   "reason": "A flying body whose damage taps two artifacts; my artifacts must make mana."
+  },
+  "Shivan Reef": {
+   "verdict": "in",
+   "reason": "Untapped U/R on turn 1, and the pain is small in short games. Biggest argument against: the damage adds up with Connections and Bitter Triumph."
+  },
+  "Shred Memory": {
+   "verdict": "in",
+   "reason": "Transmutes for exactly two mana value: Narset's Reversal first, but also Return the Favor, Snap or a missing signet, and it is instant graveyard hate if that matters more. Biggest argument against: the transmute is sorcery speed, costs 1BB and cannot be copied."
+  },
+  "Siege Zombie": {
+   "verdict": "out",
+   "reason": "Needs three untapped creatures for one point of drain; the deck rarely has more than two or three, and they are engines."
+  },
+  "Silumgar Assassin": {
+   "verdict": "out",
+   "reason": "A slow three plus three mana removal body."
+  },
+  "Silverbluff Bridge": {
+   "verdict": "out",
+   "reason": "Always tapped U/R; its indestructibility does not matter as nobody should destroy lands here."
+  },
+  "Skyblinder Staff": {
+   "verdict": "out",
+   "reason": "Partial evasion for equip 3; Azula copies spells even when blocked, so the equipment slots go to haste and hexproof."
+  },
+  "Slag Strider": {
+   "verdict": "out",
+   "reason": "Affinity saves two or three mana at best with eleven artifacts, and it shoots by eating my mana rocks."
+  },
+  "Smoldering Marsh": {
+   "verdict": "in",
+   "reason": "A Swamp Mountain that enables Dragonskull Summit, Drowned Catacomb, Sulfur Falls and all the reveal lands. Biggest argument against: tapped before two basics, and no blue."
+  },
+  "Snap": {
+   "verdict": "in",
+   "reason": "Blocker removal that gives mana back: copied it bounces two creatures and untaps four lands for two mana, and with Reversal it repeats as long as there are creatures to target. Biggest argument against: needs a creature that is not Azula, and the bounce is temporary."
+  },
+  "Sokka, Bold Boomeranger": {
+   "verdict": "out",
+   "reason": "A two-mana double rummage at sorcery speed; it digs but gives no card advantage and no combat copy."
+  },
+  "Sol Ring": {
+   "verdict": "in",
+   "reason": "Azula on turn 2 or 3 and generic mana for Turnabout, Big Score and X spells for the rest of the game. Biggest argument against: colourless only."
+  },
+  "Solar Array": {
+   "verdict": "out",
+   "reason": "A three-mana rock, too late to bring Azula early, and the sunburst text needs artifact spells that care about counters."
+  },
+  "Sold Out": {
+   "verdict": "out",
+   "reason": "Four-mana exile; two mana more than the kill spells for the exile clause."
+  },
+  "Solemn Simulacrum": {
+   "verdict": "close",
+   "reason": "Land, blocker and card over time, useful without Azula. Four mana is Azula's or Storm-Kiln Artist's turn and it does not help cast anything during combat; good only if the list becomes slower and more controlling."
+  },
+  "Solstice Revelations": {
+   "verdict": "close",
+   "reason": "Copied it takes two nonland cards for three mana payable with firebending red, sometimes casting them free. With four Mountains and Smoldering Marsh the free cast rarely works beyond two mana value, so it is mostly draw two, below Thirst for Knowledge and Frantic Search at the same cost."
+  },
+  "Solve the Equation": {
+   "verdict": "in",
+   "reason": "Three mana for the missing half: Narset's Reversal, Turnabout, Return the Favor, or a sweeper when behind. Biggest argument against: sorcery, so it announces the plan and costs most of a turn before the attack."
+  },
+  "Soul-Guide Lantern": {
+   "verdict": "out",
+   "reason": "A cheap graveyard answer that cycles, but no spell trigger; Shred Memory gives hate and a tutor in one slot."
+  },
+  "Spartan Veteran": {
+   "verdict": "out",
+   "reason": "A one-mana 1/1 with a pump that would take the combat mana meant for instants."
+  },
+  "Spectral Snatcher": {
+   "verdict": "out",
+   "reason": "Swampcycling or a six-mana body; Swamps are the least needed basic."
+  },
+  "Spell Pierce": {
+   "verdict": "in",
+   "reason": "One mana to protect the attack turn when opponents are tapped low, leaving UU for Reversal. Biggest argument against: weak in long games when two mana is easy to pay."
+  },
+  "Spire of Industry": {
+   "verdict": "close",
+   "reason": "Any colour untapped as soon as a rock, Boots or a Treasure is in play. Without an artifact, in roughly a third of the early hands, it is colourless on turn 2, and this deck cannot miss blue then; a close call against Shadowblood Ridge."
+  },
+  "Spy Network": {
+   "verdict": "out",
+   "reason": "Can be copied but only gives information and reorders four cards, so each cast costs a card that Opt or Consider would replace."
+  },
+  "Steel Overseer": {
+   "verdict": "out",
+   "reason": "Grows artifact creatures, and Torrential Gearhulk is the only one in the list."
+  },
+  "Sterling Hound": {
+   "verdict": "out",
+   "reason": "A three-mana body with surveil 2 on entering: selection without a card, on the turn meant for Azula or a haste source."
+  },
+  "Storm-Kiln Artist": {
+   "verdict": "in",
+   "reason": "With Azula every instant makes two Treasures, so one- and two-mana spells pay for themselves and combat becomes a chain; with Return the Favor or with Reversal plus a cheap instant it is unlimited mana. Biggest argument against: four mana before the payoff turn, and as a 2/2 it is killed on sight."
+  },
+  "Stormcatch Mentor": {
+   "verdict": "in",
+   "reason": "A third two-mana reducer for instants and sorceries, with haste for early damage, making chains start a turn sooner. Biggest argument against: a 1/1 that does not help cast Azula herself."
+  },
+  "Strionic Resonator": {
+   "verdict": "close",
+   "reason": "Two mana to copy Azula's trigger each turn, that is a third resolution of the best spell, and it can double firebending or Archmage Emeritus. It pays two mana for one extra copy a turn and does nothing before Azula, so it is on the edge with the reducers, which help several spells."
+  },
+  "Submerged Boneyard": {
+   "verdict": "out",
+   "reason": "U/B but always tapped and with no extra effect, so it delays a signet or Azula where five untapped U/B lands already exist."
+  },
+  "Sulfur Falls": {
+   "verdict": "in",
+   "reason": "Untapped U/R with ten Islands and four Mountains. Biggest argument against: tapped as the first land."
+  },
+  "Sulfurous Springs": {
+   "verdict": "in",
+   "reason": "Untapped B/R from turn 1, giving Azula's two smaller colours. Biggest argument against: no blue and one damage at a time."
+  },
+  "Sunken Hollow": {
+   "verdict": "in",
+   "reason": "An Island Swamp that unlocks check lands and reveal lands. Biggest argument against: tapped until two basics are in play."
+  },
+  "Sunken Ruins": {
+   "verdict": "in",
+   "reason": "Turns one blue or black source into UU for Reversal or BB for Day of Black Sun and Diabolic Tutor. Biggest argument against: colourless alone."
+  },
+  "Surge Conductor": {
+   "verdict": "out",
+   "reason": "Proliferate from artifacts; nothing to grow."
+  },
+  "Survivors' Encampment": {
+   "verdict": "out",
+   "reason": "Coloured mana only by tapping a creature, i.e. Azula or an engine."
+  },
+  "Swampsnare Trap": {
+   "verdict": "out",
+   "reason": "A sorcery-speed -5/-3 aura on one creature for two or three mana; Terminate kills outright and is copied."
+  },
+  "Swan Song": {
+   "verdict": "in",
+   "reason": "One blue mana stops the spells that end the attack turn: removal, sweepers, counterspells and enchantments. Biggest argument against: gives a 2/2 flyer and misses artifacts and creatures."
+  },
+  "Swarm Culler": {
+   "verdict": "out",
+   "reason": "A flyer that eats a permanent for a card each attack; nothing spare to feed it."
+  },
+  "Swiftfoot Boots": {
+   "verdict": "in",
+   "reason": "Haste and hexproof for equip 1, so Azula attacks on the turn she is cast and ignores spot removal; the best equipment for her. Biggest argument against: sweepers and edicts still work, and it costs three mana on the first turn."
+  },
+  "Tekuthal, Inquiry Dominus": {
+   "verdict": "out",
+   "reason": "A proliferate doubler; there is no proliferate plan, only one incidental spell."
+  },
+  "Temple of Deceit": {
+   "verdict": "close",
+   "reason": "U/B and a scry for a deck that digs for pieces. Always tapped, which costs a cantrip on turn 1 or a rock on turn 2; Path of Ancestry already uses the space for one slow land and gives three colours."
+  },
+  "Temple of Epiphany": {
+   "verdict": "close",
+   "reason": "U/R, the best pair for the attack turn, with a scry. Always tapped in a deck that wants a rock on turn 2 and Azula on turn 3, so only a contender if the B/R lands leave too little blue."
+  },
+  "Temple of Malice": {
+   "verdict": "out",
+   "reason": "Tapped B/R; the pair without blue needs no more sources."
+  },
+  "Teo, Spirited Glider": {
+   "verdict": "out",
+   "reason": "Loots when flyers attack; Azula has no flying."
+  },
+  "Terminate": {
+   "verdict": "in",
+   "reason": "Two-mana instant kill without a drawback, half payable by firebending red, two creatures when copied. Biggest argument against: B and R early in a deck that mostly wants blue first."
+  },
+  "Terramorphic Expanse": {
+   "verdict": "out",
+   "reason": "A tapped basic a turn late; colour needs are covered by lands that work at once."
+  },
+  "Tezzeret's Gambit": {
+   "verdict": "out",
+   "reason": "Sorcery-speed draw two for four; proliferate has no targets that matter."
+  },
+  "The Animus": {
+   "verdict": "out",
+   "reason": "Turns Azula into another legend from exile; the deck wants her to remain Azula."
+  },
+  "The Capitoline Triad": {
+   "verdict": "out",
+   "reason": "Needs many historic cards in the graveyard."
+  },
+  "The Cave of Two Lovers": {
+   "verdict": "out",
+   "reason": "Slow Saga value: two Allies, a Mountain, a land creature."
+  },
+  "The Last Agni Kai": {
+   "verdict": "close",
+   "reason": "Azula fights, the copy fights again, and excess damage turns into red mana that no longer empties, a cheap removal plus ritual. She takes the damage of both fights, so a large creature kills the engine; Terminate and Grasp are safer, but with Electro-like red turns it is interesting."
+  },
+  "The Mycosynth Gardens": {
+   "verdict": "close",
+   "reason": "Becomes a second Sol Ring for one mana, or filters any colour. Its normal mana is colourless and the filter costs one more, which hurts in the first three turns when blue plus Azula's colours are needed; good only with rocks in hand."
+  },
+  "The Revelations of Ezio": {
+   "verdict": "out",
+   "reason": "Assassin Saga; only the first chapter, a kill of a tapped creature at sorcery speed, works."
+  },
+  "The Stasis Coffin": {
+   "verdict": "out",
+   "reason": "Protects me for one round for five mana; Azula is the piece that needs protection."
+  },
+  "The Terror of Serpent's Pass": {
+   "verdict": "out",
+   "reason": "A hexproof 8/8 kills one player in five hits and is chump-blocked; seven mana in this deck should be a doubled Fact or Fiction with protection, or the loop."
+  },
+  "Theater of Horrors": {
+   "verdict": "close",
+   "reason": "A card per turn if an opponent lost life, which Thermo-Alchemist or pain effects help. The cards can be cast in my own combat, but it needs damage first and starts a turn later; Black Market Connections gives card and mana without the condition."
+  },
+  "Thermo-Alchemist": {
+   "verdict": "in",
+   "reason": "Taps for one to each opponent every turn and untaps with every instant, so fair turns do six or more and any cast loop kills the table without combat or a target; the 0/3 body blocks. Biggest argument against: copies do not untap it, and it does little from behind."
+  },
+  "Thirst for Knowledge": {
+   "verdict": "in",
+   "reason": "Three mana in the attack for six cards seen, with rocks as the single discard, so three to four cards net. Biggest argument against: outside combat with no artifact it is card-neutral."
+  },
+  "Thorn of the Black Rose": {
+   "verdict": "out",
+   "reason": "Monarch is taken from a deck with few blockers."
+  },
+  "Thought Monitor": {
+   "verdict": "out",
+   "reason": "Needs artifacts in play; with three or four rocks it still costs three to four mana at sorcery speed."
+  },
+  "Threefold Thunderhulk": {
+   "verdict": "out",
+   "reason": "Seven mana for Gnome tokens that grow by attacking, a separate artifact-token plan that is castable only after the turns when this deck should have won."
+  },
+  "Thrill of Possibility": {
+   "verdict": "in",
+   "reason": "One discard, and with Azula four cards for two mana, half red: the best rate of the cheap draw spells and a clean partner for Reversal. Biggest argument against: with an empty hand it cannot be cast, and without her it is card-neutral."
+  },
+  "Thriving Bluff": {
+   "verdict": "out",
+   "reason": "Two colours but always tapped; untapped duals do the same work."
+  },
+  "Thriving Isle": {
+   "verdict": "close",
+   "reason": "Blue plus a chosen colour, a decent fix. Always tapped, which delays a signet or a held counterspell; close to Shadowblood Ridge if tests show blue is short."
+  },
+  "Thriving Moor": {
+   "verdict": "out",
+   "reason": "Always tapped and centred on black, the smallest colour."
+  },
+  "Thrummingbird": {
+   "verdict": "out",
+   "reason": "Proliferates on damage; no counters."
+  },
+  "Ticket Booth // Tunnel of Hate": {
+   "verdict": "out",
+   "reason": "A face-down 2/2 for three and a six-mana double strike door."
+  },
+  "Tiger-Dillo": {
+   "verdict": "out",
+   "reason": "Can only fight with a second big creature beside it."
+  },
+  "Titan Forge": {
+   "verdict": "out",
+   "reason": "A 9/9 every few turns for three mana each; separate from spells and slow."
+  },
+  "Tome of Legends": {
+   "verdict": "close",
+   "reason": "Loads with every cast and attack of Azula and draws for one mana, cheap card flow that survives sweeps. It gives one card a turn and costs mana in each; Archmage Emeritus and the copied draw spells give two to four per turn, so it is the reserve for grindier tables."
+  },
+  "Torrential Gearhulk": {
+   "verdict": "in",
+   "reason": "Flash in the attack: the copied body also has the trigger, so two instants return free and each of those casts is copied too, with firebending paying part of the generic six. It also gives a 5/6 blocker without Azula. Biggest argument against: six mana with UU, dead in opening hands."
+  },
+  "Towering Viewpoint": {
+   "verdict": "out",
+   "reason": "A reach wall that gives flying for three; small defence, no card."
+  },
+  "Tranquilize": {
+   "verdict": "out",
+   "reason": "Holds one creature down for three turns, at sorcery speed; for the same mana Infernal Grasp kills it, at instant speed and twice."
+  },
+  "Treetop Freedom Fighters": {
+   "verdict": "out",
+   "reason": "Two small bodies for three mana."
+  },
+  "Trophy Mage": {
+   "verdict": "close",
+   "reason": "Finds Haunted Cloak and, as an engine, nothing else decisive here. Three mana for a sorcery-speed body plus another three for the target takes the turn before Azula; haste has four other sources."
+  },
+  "Trusty Boomerang": {
+   "verdict": "out",
+   "reason": "A repeated tap effect with a re-equip cost each time."
+  },
+  "Turn Inside Out": {
+   "verdict": "out",
+   "reason": "A one-mana instant for the attack, but doubled it is only +6/+0 on one attacker with no card back unless a creature dies."
+  },
+  "Turnabout": {
+   "verdict": "in",
+   "reason": "Copied it untaps all lands twice, so with four or more lands it is a large ritual, and with Narset's Reversal unlimited mana; otherwise it taps a player's blockers or lands at their upkeep. Biggest argument against: four mana with UU does little on its own when Azula is not attacking."
+  },
+  "Turtle-Seals": {
+   "verdict": "out",
+   "reason": "A four-mana 2/4 whose only text is vigilance; as a blocker it costs the turn that should bring Azula or Archmage Emeritus."
+  },
+  "Ty Lee, Artful Acrobat": {
+   "verdict": "out",
+   "reason": "Stops one blocker per attack; small body."
+  },
+  "Ty Lee, Chi Blocker": {
+   "verdict": "out",
+   "reason": "Flash and locks one creature, but the copied token dies to the legend rule and the lock ends with her."
+  },
+  "Ultimate Price": {
+   "verdict": "close",
+   "reason": "Two-mana instant that fails against multicoloured creatures, which most commanders are. The same cost and speed in Terminate or Grasp has no such hole; only for its copy value would it be the fifth kill."
+  },
+  "Unable to Scream": {
+   "verdict": "out",
+   "reason": "One blue to shut off a creature, at sorcery speed and for one target; Amphibian Downpour does the same for several during combat."
+  },
+  "Underground River": {
+   "verdict": "in",
+   "reason": "Untapped U/B from turn 1. Biggest argument against: the damage adds up over a long game."
+  },
+  "Undying Malice": {
+   "verdict": "close",
+   "reason": "One black mana returns Azula after destroy or damage removal without tax. She comes back tapped and out of combat, so the attack turn is over anyway, whereas Deflecting Swat, Redirect Lightning or a counterspell keep her attacking; good against tables of sweepers."
+  },
+  "Unexplained Disappearance": {
+   "verdict": "close",
+   "reason": "A two-mana bounce with surveil that resolves twice. Snap has the same effect and also untaps two lands each time, so this only adds a second, mana-negative version."
+  },
+  "Universal Surveillance": {
+   "verdict": "out",
+   "reason": "A UUU sorcery X draw; Pull from Tomorrow is an instant with UU, so it is doubled in the window."
+  },
+  "Unleash Fury": {
+   "verdict": "out",
+   "reason": "Doubled twice, Azula hits for 16, still not 21 commander damage, and only one player; two mana with no card back."
+  },
+  "Unstoppable Slasher": {
+   "verdict": "out",
+   "reason": "A strong single-player attacker, but the halves need three connections and no spell synergy."
+  },
+  "Urza's Cave": {
+   "verdict": "out",
+   "reason": "Colourless and three mana to find a land; there is no special land to look for."
+  },
+  "Uthros Research Craft": {
+   "verdict": "out",
+   "reason": "Needs stationing by tapping creatures and draws only on artifact spells."
+  },
+  "Valakut Exploration": {
+   "verdict": "out",
+   "reason": "One card per land drop; no extra lands, and instants exiled this way are often unusable that turn."
+  },
+  "Venser, Shaper Savant": {
+   "verdict": "in",
+   "reason": "An answer to anything, spell or permanent, at instant speed, uncounterable targets included; in the attack two triggers resolve although one copy stays. Biggest argument against: four mana and the bounce is only for a turn."
+  },
+  "Vibrant Cityscape": {
+   "verdict": "out",
+   "reason": "Enters effectively as a tapped basic; same tempo loss as the other slow fetch lands."
+  },
+  "Vicious Rumors": {
+   "verdict": "out",
+   "reason": "A sorcery that makes each opponent lose one life and one card; small pressure on hands before the attack, but never copied."
+  },
+  "Vindictive Warden": {
+   "verdict": "out",
+   "reason": "A three-mana ping sink with firebending 1; it must attack to give one red."
+  },
+  "Voidforged Titan": {
+   "verdict": "out",
+   "reason": "A five-mana body that draws when something left the field."
+  },
+  "Volt Charge": {
+   "verdict": "close",
+   "reason": "Three damage anywhere, twice, and a loop kill with Reversal. Kolaghan's Command for the same mana adds artifact removal or a creature back; proliferate has little to grow, so this is a redundant outlet."
+  },
+  "War-Trained Slasher": {
+   "verdict": "out",
+   "reason": "A menace body whose clause needs battles."
+  },
+  "Warship Scout": {
+   "verdict": "out",
+   "reason": "A 2/1 for one mana with no text; it cannot profitably attack beside Azula and leaves nothing behind."
+  },
+  "Water Whip": {
+   "verdict": "out",
+   "reason": "A sorcery with a waterbend 5 cost; seven mana worth of work for two bounces and two cards."
+  },
+  "Waterbender Ascension": {
+   "verdict": "out",
+   "reason": "Needs repeated combat damage; one Azula per turn gives a card only after four hits."
+  },
+  "Waterbending Lesson": {
+   "verdict": "out",
+   "reason": "A sorcery draw three for four mana; never copied, while Fact or Fiction is."
+  },
+  "Waterbending Scroll": {
+   "verdict": "out",
+   "reason": "Two mana now and about three to four more per card; slow."
+  },
+  "Watery Grasp": {
+   "verdict": "out",
+   "reason": "A one-mana sorcery-speed lock on one creature, with a five-mana tuck."
+  },
+  "Wayfarer's Bauble": {
+   "verdict": "close",
+   "reason": "Ramps a basic of the missing colour and survives artifact removal once used. It costs three mana over two turns, while signets cost two and work at once; the choice if colour problems outweigh speed."
+  },
+  "Whisper Agent": {
+   "verdict": "out",
+   "reason": "Flash means Azula could copy it, but the result is two 3/2 bodies and two surveils for three mana, no card and no answer."
+  },
+  "White Lotus Hideout": {
+   "verdict": "out",
+   "reason": "Coloured only for Lessons, otherwise a filter that costs one."
+  },
+  "White Lotus Tile": {
+   "verdict": "out",
+   "reason": "Counts shared creature types; the deck has usually one or two Wizards or Humans in play, so four mana for one or two mana, tapped at first."
+  },
+  "Wicked Slumber": {
+   "verdict": "out",
+   "reason": "Four mana to stun creatures; convoke would tap my few creatures."
+  },
+  "Wolfbat": {
+   "verdict": "out",
+   "reason": "A recurring 2/2 flyer without sacrifice use."
+  },
+  "Wrenn's Resolve": {
+   "verdict": "out",
+   "reason": "Two cards for two mana, but only a sorcery; Thrill gives four in the attack for the same price."
+  },
+  "Wurmwall Sweeper": {
+   "verdict": "out",
+   "reason": "Surveil 2 and a slow flyer needing station."
+  },
+  "Xerex Strobe-Knight": {
+   "verdict": "out",
+   "reason": "A Knight per turn after two spells; slow token plan on a tapped body."
+  },
+  "Yue, the Moon Spirit": {
+   "verdict": "out",
+   "reason": "A free noncreature spell each turn for waterbend 5, but she must tap and wait a turn, and five taps equal the cost of the spells here."
+  },
+  "Yuyan Archers": {
+   "verdict": "out",
+   "reason": "One rummage at sorcery speed on a 3/1 reach body; Thrill of Possibility turns the same discard into four cards during the attack."
+  },
+  "Zephyr Charge": {
+   "verdict": "out",
+   "reason": "Flying at two mana per use competes with the instants for combat mana, and Azula does not need to be unblocked."
+  },
+  "Zhao, Ruthless Admiral": {
+   "verdict": "close",
+   "reason": "For three mana he attacks next to Azula and doubles the firebending red to four each turn. He has to attack through blockers every time and gives only red in combat; Electro costs the same, needs no attack and pays per spell."
+  },
+  "Zhao, the Seething Flame": {
+   "verdict": "out",
+   "reason": "A five-mana 5/5 menace without firebending or a spell clause, cast a turn after Azula and unable to help her."
+  },
+  "Zuko's Exile": {
+   "verdict": "out",
+   "reason": "Five mana for one exile at instant speed; answers three types but takes the entire attack turn."
+  },
+  "Zuko's Offense": {
+   "verdict": "out",
+   "reason": "Two damage at sorcery speed, so it is never copied; it kills only the smallest creatures and costs a card."
+  },
+  "Zuko, Avatar Hunter": {
+   "verdict": "close",
+   "reason": "A 2/2 for each red spell cast builds defence and a second route. Only about a third of the spells are red, copies are not casts, and five mana comes after Azula and the engines; interesting in a redder list."
+  },
+  "Zuko, Conflicted": {
+   "verdict": "out",
+   "reason": "Gives a card and one red over two turns and then leaves for an opponent; cheap, but he ends up helping someone else."
+  },
+  "Zuko, Exiled Prince": {
+   "verdict": "out",
+   "reason": "Firebending 3 but four mana on Azula's turn, and the impulse costs three each at main speed or in combat."
+  },
+  "Zuran Orb": {
+   "verdict": "out",
+   "reason": "Trades the lands that Turnabout, Snap and Frantic Search want to untap for life, with no way to replay them."
+  }
+ }
+}

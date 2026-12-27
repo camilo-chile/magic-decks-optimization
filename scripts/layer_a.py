@@ -95,8 +95,10 @@ def normalize(name):
 
 
 def build_index(cards):
-    """Map normalized full names and face names to the card object."""
+    """Map normalized full names and face names to the card object. A card legal in Commander wins a repeated name: tokens and the
+    theme cards of Jumpstart share names with real cards (Earth Rumble was silently left out of the pools, 2026-12-27)."""
     index = {}
+    cards = sorted(cards, key=lambda c: (c.get("legalities") or {}).get("commander") not in ("legal", "restricted", "banned"))
     for card in cards:
         name = card.get("name") or ""
         index.setdefault(normalize(name), card)

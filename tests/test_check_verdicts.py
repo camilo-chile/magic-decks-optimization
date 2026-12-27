@@ -25,7 +25,7 @@ TRIAGE = {"cards": {"Gale": {"class": "serious", "functions": ["removal"], "why"
                     "Breeze": {"class": "serious", "functions": ["removal"], "why": "Bounces one creature at instant speed."},
                     "Twig": {"class": "no", "functions": ["removal"], "why": "One damage at sorcery speed kills nothing here."}}}
 VERDICTS = {
-    "in": {"Gale": {"functions": ["removal"], "beats": "Storm", "why": "Two mana at instant speed against five for Storm."}},
+    "in": {"Gale": {"functions": ["removal"], "why": "The only instant answer of the deck; without it a combo turn goes unanswered."}},
     "out": {"Storm": {"class": "serious", "functions": ["removal"], "better": ["Gale"], "why": WHY,
                       "for_it": "It clears a whole board when the game goes long."},
             "Breeze": {"class": "serious", "functions": ["removal"], "better": ["Gale"],
@@ -73,16 +73,16 @@ def test_vague_or_short_reasons_fail():
     has(problems(build(out__Storm__for_it="")), "strongest case")
 
 
-def test_the_better_card_must_be_in_the_list_share_the_job_and_be_discussed():
+def test_the_cards_doing_the_job_must_be_in_the_list_and_share_it():
     has(problems(build(out__Storm__better=["Breeze"])), "Breeze is not in the list")
     has(problems(build(out__Storm__functions=["draw"])), "Gale does not share its function")
     has(problems(build(out__Storm__better=[])), "names no card of the list")
-    has(problems(build(out__Storm__why="It costs five mana at sorcery speed and the deck taps out for its commander on turn four.")), "never mentions Gale")
+    assert problems(build(out__Storm__why="It costs five mana at sorcery speed and the deck taps out for its commander on turn four.")) == []
 
 
-def test_in_cards_name_the_best_rival():
-    has(problems(build(in__Gale__beats=None)), "names no rival it beats")
-    has(problems(build(in__Gale__beats="Twig")), "is not a serious card left out")
+def test_a_reason_of_card_against_card_fails_on_both_sides():
+    has(problems(build(out__Storm__why="Gale answers the same threat at instant speed for less, and it comes out two turns earlier.")), "card against card")
+    has(problems(build(in__Gale__why="It is much cheaper than Storm and comes out three turns earlier in every game.")), "card against card")
 
 
 def test_copy_claims_are_checked_against_the_other_lists():
@@ -180,6 +180,30 @@ def test_noise_and_late_excuses_are_not_proof():
     has(proof(Storm=excuse), "not declared as a blind card before measuring")
     assert proof(blind=("Storm",), Storm=excuse) == []
     has(proof(Storm={"side": "out", "evidence": "gate", "note": "no"}), "must name the gate rule")
+
+
+def test_reasons_need_the_four_points():
+    fit = "Gale answers at instant speed for two mana, so the deck keeps its mana for the engine on its own turn."
+    good = {"job": "Removes a creature of an opponent.", "doers": ["Gale"], "needed": 1, "needed_from": "sweep 0 to 4 pieces: +1.1 for the first, nothing after", "fit": fit}
+    out = {n: v for n, v in build()["out"].items() if v.get("class") == "serious"}
+    slot = {n: {"side": "out", "evidence": "measured", "slot": "Gale"} for n in out}
+
+    def check(**change):
+        first = sorted(out)[0]
+        rows = {n: dict(good, fit=f"{fit} Row {i}.") for i, n in enumerate(out)}
+        rows[first] = {**rows[first], **change}
+        return cv.reason_problems(DECK, build(), {"cards": rows}, {"cards": slot})
+
+    assert check() == []
+    has(cv.reason_problems(DECK, build(), None, None), "no reasons file")
+    has(cv.reason_problems(DECK, build(), {"cards": {}}, None), "no four-point reason")
+    has(check(needed=3), "argues for the card")
+    has(check(needed=None), "how many cards")
+    has(check(doers=["Twig"], needed=1), "not in the list")
+    has(check(needed_from=""), "density sweep")
+    has(check(fit="Gale answers the same threat at instant speed for less, and it comes out two turns earlier."), "card against card")
+    slot[sorted(out)[0]] = {"side": "out", "evidence": "measured", "slot": "Twig"}
+    has(check(), "not in the list")
 
 
 if __name__ == "__main__":

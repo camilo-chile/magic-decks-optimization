@@ -30,7 +30,7 @@ CACHE_PATH = ROOT / "data" / "cache" / "oracle-tags.json"
 SCANNED_DIR = ROOT / "decks" / "scanned"
 REPORT_PATH = ROOT / "decks" / "reports" / "function-profile.md"
 API = "https://api.scryfall.com/cards/search"
-HEADERS = {"User-Agent": "mazos-magic-personal/1.0 (camiloy.94@gmail.com)", "Accept": "application/json"}
+HEADERS = {"User-Agent": "mazos-magic-deck-tools/1.0", "Accept": "application/json"}
 PAUSE = 0.6  # seconds between requests: Scryfall asks for under 10 per second but answered 429 to 4 per second on the search
 #              endpoint (2026-10-31); a 429 stops the run, never a retry loop
 # Slugs probed on 2026-10-31 (each returned cards); some are parents of others, so counts overlap on purpose.

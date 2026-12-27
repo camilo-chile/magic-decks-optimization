@@ -1,0 +1,2069 @@
+{
+ "plan": "Primary plan: land entries as the engine. Toph makes every nontoken artifact a land, so cheap artifacts, land searchers and recurring earthbent permanents all trigger landfall; Lotus Cobra, Tireless Provisioner, Tracker and Terrasymbiosis turn the entries into mana and cards, and Tannuk, Sabotender, Fireweaver, Baloths, Omnath, Moraug and Springheart Nantuko turn them into a win. Main win lines: (1) Springheart Nantuko attached to an earthbent basic Forest plus Lotus Cobra or Tireless Provisioner: endless land entries, which kill the whole table with any landfall payoff. (2) Bumi, Unleashed plus Strionic Resonator or Lithoform Engine (with Toph), or Bumi plus Ashaya, or Bumi plus Liquimetal Coating (with Toph): unlimited untaps and combats. (3) Godo, Bandit Warlord fetching Helm of the Host: endless combats for eleven mana, without Toph. Backup with the same pieces: Toph earthbends a self-sacrificing artifact each end step (The Stasis Coffin for protection from everything, Mindslaver for an opponent's turn, Karn's Sylex as a one-sided sweeper, Heaped Harvest or Wayfarer's Bauble for ramp). Rules points taken from the card texts and not checked in the rulings: a token copy of an earthbent land is only a land; a permanent exiled or sacrificed as a cost while earthbent still returns; Bumi made a land by Ashaya or by Coating with Toph untaps and may attack in the added combat. Mana note: 35 lands sit under the usual 38 to 40 of landfall because 27 artifacts are land entries too and 18 pieces add mana; adding a land is the first change if hands miss the third drop.",
+ "functions": {
+  "lands": {
+   "needed": 35,
+   "why": "18 basics for the searchers and for Springheart's Forest, eight untapped or conditional fixers, four lands that sacrifice for a basic, two artifact lands, Ba Sing Se, Exotic Orchard and Urza's Cave; actual 35. Below normal landfall numbers because cheap artifacts do the same job after Toph."
+  },
+  "cheap_mana_before_toph": {
+   "needed": 12,
+   "why": "Toph costs four in three colors and nothing starts without her, so she must come on turn three: Sol Ring, Signets, Fellwar Stone, Talismans, Chalice, Mind Stone, Bauble, Cobra, Guide and Elder; actual 12, all at two mana or less."
+  },
+  "land_entries": {
+   "needed": 25,
+   "why": "The fuel. One drop a turn is not enough, so each cheap artifact, land searcher and returning permanent must count; the target is two or more entries per turn from turn four. Actual about 27 nonland artifacts, four sacrifice lands, Harrow, Roiling Regrowth, Crop Rotation, Elder and Earthbender Ascension."
+  },
+  "landfall_payoffs": {
+   "needed": 10,
+   "why": "Entries need several independent payoffs so that no single removal stops them: Cobra, Provisioner, Tracker, Tannuk, Sabotender, Valakut Exploration, Baloths, Omnath, Moraug, Springheart, plus Fireweaver for artifacts and Earthbender Ascension; actual 12."
+  },
+  "combo_pieces_and_tutors": {
+   "needed": 12,
+   "why": "The deck should win by turn six to eight, so it needs overlapping halves: Springheart, Cobra, Provisioner, Bumi, Resonator, Lithoform, Coating, Ashaya, Godo, Helm, Moraug, and Chord, Seismic Sense, Reckless Handling to find them; actual 14."
+  },
+  "outlets_and_recurring_artifacts": {
+   "needed": 9,
+   "why": "Toph's earthbend is wasted if nothing dies: Zuran Orb and Bombardment are free outlets, and Star, Brainstone, Bauble, Harvest, Mite, Mind Stone, Lantern, Coffin, Mindslaver and Sylex sacrifice or exile themselves and return; actual 12."
+  },
+  "card_flow": {
+   "needed": 9,
+   "why": "The hand empties fast with one- and two-mana artifacts: Terrasymbiosis, Tracker, Tannuk, Valakut Exploration, Ichor and Mycosynth Wellspring, Brainstone, Star, Mind Stone and Seismic Sense; actual 10."
+  },
+  "spot_answers": {
+   "needed": 8,
+   "why": "Three opponents can combo or play a hate piece, so answers must be cheap, instant and cover all types: Swords, Path, Beast Within, Chaos Warp, Stroke, Haywire Mite, Origin, Collective Resistance; actual 8, plus Drannith Magistrate and Soul-Guide Lantern as hate."
+  },
+  "sweepers": {
+   "needed": 2,
+   "why": "Only those my lands survive: Blasphemous Act and Karn's Sylex."
+  },
+  "protection": {
+   "needed": 5,
+   "why": "Toph is the engine, and the win turn needs a shield: Swiftfoot Boots, Deflecting Swat, Haystack, The Stasis Coffin, with Origin and Collective Resistance shared from the answers; actual 6."
+  },
+  "wins_without_toph": {
+   "needed": 3,
+   "why": "She will be removed at times: Godo with Helm, Ashaya with Bumi, and Springheart with Ascension or Ba Sing Se as the source of the land creature."
+  }
+ },
+ "list": {
+  "Ancient Den": 1,
+  "Annie Joins Up": 1,
+  "Arcane Signet": 1,
+  "Ashaya, Soul of the Wild": 1,
+  "Ba Sing Se": 1,
+  "Battlefield Forge": 1,
+  "Beast Within": 1,
+  "Blasphemous Act": 1,
+  "Brainstone": 1,
+  "Bumi, Unleashed": 1,
+  "Cabaretti Courtyard": 1,
+  "Chaos Warp": 1,
+  "Chord of Calling": 1,
+  "Chromatic Lantern": 1,
+  "Chromatic Star": 1,
+  "Clifftop Retreat": 1,
+  "Collective Resistance": 1,
+  "Command Tower": 1,
+  "Crop Rotation": 1,
+  "Deflecting Swat": 1,
+  "Drannith Magistrate": 1,
+  "Earthbender Ascension": 1,
+  "Everflowing Chalice": 1,
+  "Evolving Wilds": 1,
+  "Exotic Orchard": 1,
+  "Fellwar Stone": 1,
+  "Fortified Village": 1,
+  "Game Trail": 1,
+  "Goblin Bombardment": 1,
+  "Godo, Bandit Warlord": 1,
+  "Great Divide Guide": 1,
+  "Great Furnace": 1,
+  "Harrow": 1,
+  "Haystack": 1,
+  "Haywire Mite": 1,
+  "Heaped Harvest": 1,
+  "Helm of the Host": 1,
+  "Ichor Wellspring": 1,
+  "Karn's Sylex": 1,
+  "Liquimetal Coating": 1,
+  "Lithoform Engine": 1,
+  "Lotus Cobra": 1,
+  "Mind Stone": 1,
+  "Mindslaver": 1,
+  "Moraug, Fury of Akoum": 1,
+  "Mycosynth Wellspring": 1,
+  "Omnath, Locus of Rage": 1,
+  "Origin of Metalbending": 1,
+  "Path to Exile": 1,
+  "Rampaging Baloths": 1,
+  "Reckless Fireweaver": 1,
+  "Reckless Handling": 1,
+  "Roiling Regrowth": 1,
+  "Rootbound Crag": 1,
+  "Sabotender": 1,
+  "Sakura-Tribe Elder": 1,
+  "Seismic Sense": 1,
+  "Selesnya Signet": 1,
+  "Sol Ring": 1,
+  "Soul-Guide Lantern": 1,
+  "Spire of Industry": 1,
+  "Springheart Nantuko": 1,
+  "Strionic Resonator": 1,
+  "Stroke of Midnight": 1,
+  "Sunpetal Grove": 1,
+  "Swiftfoot Boots": 1,
+  "Swords to Plowshares": 1,
+  "Talisman of Conviction": 1,
+  "Talisman of Impulse": 1,
+  "Tannuk, Memorial Ensign": 1,
+  "Terramorphic Expanse": 1,
+  "Terrasymbiosis": 1,
+  "The Stasis Coffin": 1,
+  "Tireless Provisioner": 1,
+  "Tireless Tracker": 1,
+  "Toph, Hardheaded Teacher": 1,
+  "Urza's Cave": 1,
+  "Valakut Exploration": 1,
+  "Vibrant Cityscape": 1,
+  "Wayfarer's Bauble": 1,
+  "Zuran Orb": 1,
+  "Forest": 10,
+  "Mountain": 5,
+  "Plains": 3
+ },
+ "cards": {
+  "Aang's Defense": {
+   "verdict": "out",
+   "reason": "A blocking-only pump that draws a card; Toph's lands want to enter or attack on my turn, so it advances neither landfall nor a combo and is a one-mana cycler with a condition."
+  },
+  "Aang's Iceberg": {
+   "verdict": "close",
+   "reason": "Flash exile of any nonland permanent for three is a real answer, and unlike Beast Within it leaves no body behind. It is an enchantment, so it gives no landfall under Toph and the answer comes back when it is removed, which is why the instants cover the job first."
+  },
+  "Aang's Journey": {
+   "verdict": "out",
+   "reason": "Two mana to put a basic in hand is no land entry and no acceleration, and there is no Shrine worth the kicker; every other land searcher here triggers landfall."
+  },
+  "Aang, Air Nomad": {
+   "verdict": "out",
+   "reason": "A five-mana flyer that hands out vigilance has nothing to do with land entries or earthbending; my attackers are recurring lands that rarely need to stay home once Stasis Coffin works."
+  },
+  "Aang, the Last Airbender": {
+   "verdict": "out",
+   "reason": "The airbend is a tempo answer the opponent undoes for two mana, and with Toph out he cannot even reuse my artifacts because they are lands and the text says nonland."
+  },
+  "Aardvark Sloth": {
+   "verdict": "out",
+   "reason": "A plain 3/3 lifelinker for four makes no land entry, mana or card."
+  },
+  "Abrade": {
+   "verdict": "close",
+   "reason": "Two-mana instant that kills an early creature or an artifact, and with Liquimetal Coating it destroys any permanent. Haywire Mite and Origin of Metalbending already answer artifacts, and three damage misses many commanders, so it is the next answer in line rather than one of the first."
+  },
+  "Abstergo Entertainment": {
+   "verdict": "close",
+   "reason": "An untapped land that fixes for a fee and later returns Strionic Resonator, Bumi or a wellspring, emptying all graveyards too. If it is earthbent it comes back after exiling itself, but it makes colorless on the early turns when Toph needs three colors."
+  },
+  "Abundant Growth": {
+   "verdict": "out",
+   "reason": "It cycles for one mana and fixes, but as an enchantment it is not a land under Toph; Chromatic Star does the same and is itself a landfall trigger that can recur."
+  },
+  "Adrestia": {
+   "verdict": "out",
+   "reason": "A vehicle that needs an Assassin crew to draw; as an artifact it is one landfall for three mana and the rest of the text is dead here."
+  },
+  "Aerial Boost": {
+   "verdict": "out",
+   "reason": "A one-shot flying pump for one creature with no lasting effect; the combos win through triggers, not through one big hit."
+  },
+  "Air Nomad Student": {
+   "verdict": "out",
+   "reason": "Slow four-mana flyer whose own growth ignores lands and artifacts completely."
+  },
+  "Airbender Ascension": {
+   "verdict": "out",
+   "reason": "It wants a stream of creatures to blink, while this deck's stream is lands and artifacts, and a returned earthbent land is no longer a creature when it enters."
+  },
+  "Airbender's Reversal": {
+   "verdict": "out",
+   "reason": "It only kills attackers or saves one creature at the cost of recasting it; Origin of Metalbending protects Toph for the same mana without losing the board turn."
+  },
+  "Airbending Lesson": {
+   "verdict": "out",
+   "reason": "It draws a card but the owner recasts the permanent for two mana, so against cheap engines at a strong table it is not removal; the deck needs answers that last."
+  },
+  "Alexios, Deimos of Kosmos": {
+   "verdict": "out",
+   "reason": "A shared attacker that wanders around the table does not feed landfall or any combo here."
+  },
+  "Alibou, Ancient Witness": {
+   "verdict": "out",
+   "reason": "Earthbent artifacts do count as artifact creatures, but they already have haste and the deck usually has one or two of them, so five mana buys a single ping of tapped artifacts per attack."
+  },
+  "Allied Teamwork": {
+   "verdict": "out",
+   "reason": "An Ally anthem with about five Allies in the deck; the token and the bonus do nothing for land entries."
+  },
+  "Allies at Last": {
+   "verdict": "out",
+   "reason": "Removal that needs creatures with power already on the board and Allies to be cheap; early on Toph's lands are 2/2s, so it fails when an answer is needed most."
+  },
+  "Altanak, the Thrice-Called": {
+   "verdict": "out",
+   "reason": "Discard for two to return a land is a small ramp trick, but it needs a land in the graveyard first and the seven-mana body does not close; Harrow gives more entries for one mana more."
+  },
+  "Ancient Den": {
+   "verdict": "in",
+   "reason": "An untapped white source that is already an artifact, so it turns on Spire of Industry and gives Reckless Fireweaver a trigger. Earthbent under Springheart Nantuko, its token copies are lands and artifacts at once. Biggest argument against: it adds nothing that a Plains lacks before those cards appear, and it dies to artifact removal."
+  },
+  "Angel of the Ruins": {
+   "verdict": "out",
+   "reason": "Plainscycling only finds a card for hand, and at seven mana it exiles two permanents too late; Mindslaver and the closers have a better claim on that mana."
+  },
+  "Angelic Intervention": {
+   "verdict": "out",
+   "reason": "Protects one creature from one color, not from a sweeper, and its counter makes no entry; Origin of Metalbending also destroys artifacts and enchantments so it is never narrow."
+  },
+  "Annie Joins Up": {
+   "verdict": "in",
+   "reason": "It doubles every trigger of my legends: Toph earthbends twice each end step, Bumi untaps and adds two combats, and Omnath, Moraug and Tannuk trigger twice per land entry. It also deals five damage to a creature when it enters, so it is never a blank. Biggest argument against: it costs four on the same turn as Toph and does very little if Toph is removed."
+  },
+  "Appa, Aang's Companion": {
+   "verdict": "out",
+   "reason": "Gives one attacker flying at four mana; attacks are a side route here and Bumi's land attackers multiply combats instead of needing one evasive hit."
+  },
+  "Appa, Loyal Sky Bison": {
+   "verdict": "out",
+   "reason": "Six mana for a flyer whose airbend cannot target my artifacts once Toph makes them lands."
+  },
+  "Appa, Steadfast Guardian": {
+   "verdict": "out",
+   "reason": "It looks like a mass rescue, but it airbends only nonland permanents, so with Toph out it skips all my artifacts and saves only creatures I then have to recast."
+  },
+  "Apple of Eden, Isu Relic": {
+   "verdict": "out",
+   "reason": "Reading and using one opponent's hand for a turn could recur with earthbend, but each use costs four life, depends on what they hold and refunds them cards; Mindslaver takes the whole turn instead."
+  },
+  "Arbaaz Mir": {
+   "verdict": "close",
+   "reason": "Two mana for a drain on each nontoken artifact or legend, more than thirty cards of this list, plus every returned earthbent artifact. He misses basic lands and all tokens, so he does not finish the Springheart Nantuko loop as Tannuk and Sabotender do."
+  },
+  "Arcane Signet": {
+   "verdict": "in",
+   "reason": "Two mana, any of my three colors, on the turn before Toph; later drawn it is still a land entry that Tannuk, Cobra or Moraug sees. Biggest argument against: cast before Toph it produces mana only and no landfall."
+  },
+  "Arrows of Justice": {
+   "verdict": "out",
+   "reason": "Damage that works only on attackers or blockers does not stop a combo creature or a commander sitting at home."
+  },
+  "Ashaya, Soul of the Wild": {
+   "verdict": "in",
+   "reason": "With Bumi, Unleashed it is a two-card win: Bumi becomes a Forest, untaps from his own trigger and may attack again in every extra combat. Alone it turns each creature I cast into a land entry and is usually a 9/9 or bigger, and Toph can earthbend any creature so it returns when it dies. Biggest argument against: five mana with no immediate effect and it makes my creatures vulnerable to land removal."
+  },
+  "Astral Cornucopia": {
+   "verdict": "close",
+   "reason": "For X equal to zero it is a free land entry under Toph, and at three mana it is a rock of any color. The one-counter version is far below the two-mana rocks before Toph, and drawing a dead X costs a card, so Everflowing Chalice takes the flexible role."
+  },
+  "Avatar Destiny": {
+   "verdict": "out",
+   "reason": "An aura that counts creature cards in my graveyard, which stays nearly empty because my creatures are lands that return."
+  },
+  "Avatar Enthusiasts": {
+   "verdict": "out",
+   "reason": "Grows with other Allies entering and the list has only a handful."
+  },
+  "Awakening of Vitu-Ghazi": {
+   "verdict": "out",
+   "reason": "Nine counters on a land at instant speed make one large hasty attacker for five mana, but the land does not return when it dies as an earthbent one does, so it risks a land for a single chump-blocked attack."
+  },
+  "Aya of Alexandria": {
+   "verdict": "out",
+   "reason": "Menace and Assassin tokens from historic combat damage are an attack plan of small bodies; the deck's attackers are lands and their gain should be entries or mana."
+  },
+  "Ba Sing Se": {
+   "verdict": "in",
+   "reason": "Nearly always an untapped green source because half my lands are basics, and it earthbends on its own for three, so Springheart Nantuko has a land creature even when Toph has been removed. Biggest argument against: the ability is sorcery speed and slow, so on most turns it is a Forest that lacks the basic type."
+  },
+  "Badgermole": {
+   "verdict": "out",
+   "reason": "Five mana for a single earthbend that Toph gives free each turn; trample on lands with counters matters only for a normal attack plan."
+  },
+  "Banefire": {
+   "verdict": "out",
+   "reason": "It is a sorcery, so the unlimited mana of Bumi with Strionic Resonator, which appears during combat, cannot pay for it; in normal play it is an expensive burn spell for one player while Tannuk and Sabotender hit all three."
+  },
+  "Barrels of Blasting Jelly": {
+   "verdict": "close",
+   "reason": "A one-mana artifact is a cheap land entry that also filters colors, and once earthbent it can throw five damage every turn. The damage costs five mana and only hits creatures, while Chromatic Star gives a card for the same slot."
+  },
+  "Battlefield Forge": {
+   "verdict": "in",
+   "reason": "Untapped red or white from the first turn, the two colors my basics supply least, so it helps cast Swords and Toph on time. Biggest argument against: it does not make green, the color of most two-drops."
+  },
+  "Battlefield Improvisation": {
+   "verdict": "out",
+   "reason": "A small combat pump with an equipment clause for two or three equipment in the deck."
+  },
+  "Bayek of Siwa": {
+   "verdict": "out",
+   "reason": "Double strike for historic creatures misses my land attackers unless the land is an artifact, so five mana supports only part of a secondary route."
+  },
+  "Beast Within": {
+   "verdict": "in",
+   "reason": "Instant answer to any permanent for three, including the lands, enchantments and planeswalkers that Swords and Path miss; the 3/3 left behind hardly matters to a deck that wins by triggers. Biggest argument against: three mana held up slows the turn in which I want to chain land entries."
+  },
+  "Bender's Waterskin": {
+   "verdict": "close",
+   "reason": "It untaps every turn, so it pays for a sacrifice artifact or a protection spell on each opponent's turn, and it is a land entry. At three mana it lands on the turn I would rather have Toph, and Chromatic Lantern at the same cost turns all my artifacts into mana sources."
+  },
+  "Big Score": {
+   "verdict": "out",
+   "reason": "Four mana and a discard for two cards and two Treasures; the tokens are not lands under Toph, so it only triggers Fireweaver, and Terrasymbiosis pays more cards for less."
+  },
+  "Bitter Work": {
+   "verdict": "close",
+   "reason": "It earthbends 4 once and draws when a creature with power four attacks, which the earthbent 4/4 itself satisfies, so it refills by itself for a total of seven mana. The draw needs an attack against each player to survive every turn, whereas Terrasymbiosis draws from Toph's own trigger without combat."
+  },
+  "Blasphemous Act": {
+   "verdict": "in",
+   "reason": "For one to three mana it clears a creature board that would stop Bumi or race me; my earthbent lands die and return as new land entries, so the sweep feeds me. Biggest argument against: it also kills Cobra, Tannuk and Toph, so it must be fired before I develop or as a rescue."
+  },
+  "Blazing Crescendo": {
+   "verdict": "out",
+   "reason": "A pump with a one-card impulse; there is no big attacker that needs it."
+  },
+  "Blossoming Sands": {
+   "verdict": "out",
+   "reason": "A tapped dual without any extra function; the reveal and check lands give the same colors untapped."
+  },
+  "Blossoming Tortoise": {
+   "verdict": "close",
+   "reason": "It returns a land from the graveyard when it enters and at each attack, which means fetch lands come back as entries, and it discounts Urza's Cave and Ba Sing Se. The mill finds lands only by luck since artifacts are not lands in the graveyard, and it must survive an attack to repeat."
+  },
+  "Boar-q-pine": {
+   "verdict": "out",
+   "reason": "It grows with my many noncreature spells, but returns no card, mana or land entry for them, while Fireweaver turns the same artifacts into damage to each opponent."
+  },
+  "Bola Slinger": {
+   "verdict": "out",
+   "reason": "Four mana to tap one blocker per attack is a combat trick on a body."
+  },
+  "Boompile": {
+   "verdict": "close",
+   "reason": "My artifacts are lands under Toph, so half the time it is a one-sided sweeper every turn. The coin flip cannot be planned around and it takes Toph and my enchantments with it, while Karn's Sylex lets me choose the size."
+  },
+  "Boros Guildmage": {
+   "verdict": "out",
+   "reason": "Haste and first strike for mana; earthbent lands already have haste."
+  },
+  "Boros Locket": {
+   "verdict": "out",
+   "reason": "A three-mana rock that needs four colored mana to become two cards; too slow next to Mind Stone, even though earthbend would return it."
+  },
+  "Brainstone": {
+   "verdict": "in",
+   "reason": "One mana for a land entry, then two mana to draw three and put two back, which any fetch land or Harrow shuffles away. Earthbent it returns, so it digs three deep every turn cycle toward Springheart or Bumi. Biggest argument against: without Toph and without a shuffle it is only one card and two redraws."
+  },
+  "Brightglass Gearhulk": {
+   "verdict": "close",
+   "reason": "It fetches two cheap permanents, for example Sol Ring and Zuran Orb or Wayfarer's Bauble, and each is a land entry under Toph. The combo pieces cost two or more, so for four mana with demanding double colors it finds support and never the win."
+  },
+  "Brotherhood Headquarters": {
+   "verdict": "out",
+   "reason": "Colorless in practice because there are no Assassins, and it does nothing else."
+  },
+  "Brute Suit": {
+   "verdict": "out",
+   "reason": "A vehicle with vigilance is one land entry and a body that needs a crew; it neither draws nor recurs."
+  },
+  "Bucolic Ranch": {
+   "verdict": "out",
+   "reason": "Colorless without Mounts, so it would only damage the mana."
+  },
+  "Bumi Bash": {
+   "verdict": "out",
+   "reason": "Sorcery removal for four that hits a creature or a land; Chaos Warp and Beast Within do it at instant speed and answer more types."
+  },
+  "Bumi, Eclectic Earthbender": {
+   "verdict": "close",
+   "reason": "He earthbends once and gives each land creature two counters per attack, which snowballs if I have several and refills Terrasymbiosis. For the same five mana Bumi, Unleashed earthbends 4 and gives combats and mana that go infinite, so this one is a slower beatdown copy."
+  },
+  "Bumi, King of Three Trials": {
+   "verdict": "out",
+   "reason": "Counts Lesson cards in the graveyard and the deck runs only one or two, so he is a six-mana 4/4 with nearly no text."
+  },
+  "Bumi, Unleashed": {
+   "verdict": "in",
+   "reason": "The strongest closer: one hit untaps all lands, including my artifacts, and gives a new combat for land creatures. With Strionic Resonator or Lithoform Engine it makes infinite mana and combats, and with Ashaya or Liquimetal Coating he is a land himself and attacks forever; alone he brings a hasty 4/4 land. Biggest argument against: he has no haste and must connect, so he gives the table a turn to answer."
+  },
+  "Buried Ruin": {
+   "verdict": "close",
+   "reason": "It can recover a destroyed Strionic Resonator, Liquimetal Coating or wellspring for two mana, and the sacrifice is fine if it was earthbent. It taps for colorless only and the deck already needs three colors by turn four, so it competes with the last basics."
+  },
+  "Burnished Hart": {
+   "verdict": "close",
+   "reason": "An artifact creature that is a land entry and finds two basics, and earthbent it returns for the same again each turn. The total of six mana for the first use lands it behind Heaped Harvest, which fetches on entry and costs two to reuse."
+  },
+  "Cabaretti Courtyard": {
+   "verdict": "in",
+   "reason": "It enters, sacrifices itself and brings a basic of any of my colors, so one land drop gives two landfall triggers and fixes the third color. Biggest argument against: the basic enters tapped, and unlike Evolving Wilds I cannot hold it to respond with an earthbend."
+  },
+  "Caduceus, Staff of Hermes": {
+   "verdict": "out",
+   "reason": "A lifegain equipment with a high life condition; it protects one attacker and does not touch lands or combos."
+  },
+  "Capital Guard": {
+   "verdict": "out",
+   "reason": "A 2/2 without text gives this deck no entry, mana, card or answer."
+  },
+  "Cathartic Reunion": {
+   "verdict": "close",
+   "reason": "Three cards for two mana when a wellspring or surplus late land pays, which digs to a combo. Discarding two real cards first is a steep cost in a deck that keeps every artifact as a land entry, and it nets nothing."
+  },
+  "Chain Reaction": {
+   "verdict": "out",
+   "reason": "A sweeper that scales with the board, similar to Blasphemous Act but always four mana and not surely lethal; one creature sweeper is enough because my own cheap creatures carry the combo."
+  },
+  "Champion's Helm": {
+   "verdict": "close",
+   "reason": "Toph gets lasting hexproof for four mana in total and the Helm is a land entry that Godo can find. It gives no haste for Bumi or Moraug and costs one more than Swiftfoot Boots."
+  },
+  "Chaos Warp": {
+   "verdict": "in",
+   "reason": "Instant answer to any permanent in red, including indestructible ones and commanders, and in need it can shuffle back my own stolen or neutralised piece. Biggest argument against: the owner may reveal something as good."
+  },
+  "Chord of Calling": {
+   "verdict": "in",
+   "reason": "The best tutor for the plan: at X two it puts Springheart Nantuko or Lotus Cobra into play at instant speed, at five Bumi, at six Godo, and earthbent lands and small creatures help pay by convoke. Biggest argument against: triple green plus X makes it clumsy before six mana."
+  },
+  "Chromatic Lantern": {
+   "verdict": "in",
+   "reason": "With Toph it makes every artifact a mana source of any color, so Zuran Orb, wellsprings and Resonator all become moxen, and it is itself a land entry and fixing. Biggest argument against: three mana, so it competes with playing Toph one turn sooner."
+  },
+  "Chromatic Star": {
+   "verdict": "in",
+   "reason": "One mana for a land entry and a card when it leaves; earthbent it returns and draws again next turn for almost no net mana. It also cashes in with Zuran Orb while keeping its draw. Biggest argument against: without Toph it is only a filter that cycles."
+  },
+  "Citanul Hierophants": {
+   "verdict": "close",
+   "reason": "All my creatures tap for green, and hasty earthbent lands and creatures would add much mana, also after each Bumi untap for lands. At four mana it collides with Toph, and Great Divide Guide does it for noncreature artifacts and lands at two."
+  },
+  "Clifftop Retreat": {
+   "verdict": "in",
+   "reason": "Red or white untapped with any Mountain or Plains, and the deck has eight basics of those types plus searchers. Biggest argument against: it enters tapped beside a hand of only Forests, the commonest basic here."
+  },
+  "Close Encounter": {
+   "verdict": "out",
+   "reason": "Power-based removal that also needs a creature; my early creatures have one to three power."
+  },
+  "Cloud Key": {
+   "verdict": "close",
+   "reason": "Naming artifact makes about twenty five cards cheaper, several of them free entries, and the Key is a land entry. A three-mana setup piece that draws nothing helps only in long chains the deck rarely has without a full hand."
+  },
+  "Cobbled Wings": {
+   "verdict": "out",
+   "reason": "A flying equipment is one land entry; giving Bumi evasion is useful but only when he is already unanswered."
+  },
+  "Collective Resistance": {
+   "verdict": "in",
+   "reason": "One card for two to four mana that destroys an artifact, an enchantment and makes Toph or Bumi hexproof and indestructible, so it is live both as an answer and as the shield of the win turn. Biggest argument against: as pure protection it costs two, while zero-mana tricks win counter wars."
+  },
+  "Combustion Man": {
+   "verdict": "out",
+   "reason": "Five mana and he must attack before he removes something, and the opponent may choose the damage; too slow against combo tables."
+  },
+  "Comet Storm": {
+   "verdict": "close",
+   "reason": "With infinite mana from Bumi and Resonator it kills the whole table at instant speed, and it scales as removal before that. The deck's mana loops already include infinite combats, so its unique use is small and the double red with kicker is costly for normal play."
+  },
+  "Coming In Hot": {
+   "verdict": "out",
+   "reason": "A one-mana combat trick that scries; no function here needs it."
+  },
+  "Command Bridge": {
+   "verdict": "out",
+   "reason": "It enters tapped and asks for a second permanent to be tapped, so in the turns before Toph it costs tempo; the fetch lands fix and give two entries instead."
+  },
+  "Command Tower": {
+   "verdict": "in",
+   "reason": "All three colors untapped with no cost, exactly what a deck with GG, RR and W needs by turn three. Biggest argument against: only that it is nonbasic and searchers cannot fetch it."
+  },
+  "Command the Storm": {
+   "verdict": "out",
+   "reason": "Five mana for five damage to a creature is double the price of Swords or Path and does nothing else."
+  },
+  "Commander's Sphere": {
+   "verdict": "close",
+   "reason": "It fixes, is a land entry and can be sacrificed for free to draw; earthbent it returns, so it works as a free card and entry per turn. Three mana before Toph is its problem, since the deck wants its three-drop turn for Lantern, Provisioner or Terrasymbiosis."
+  },
+  "Compassionate Healer": {
+   "verdict": "out",
+   "reason": "Life and scry for being tapped, without any effect on lands or cards."
+  },
+  "Coretapper": {
+   "verdict": "out",
+   "reason": "Only the Chalice uses charge counters in a relevant way, so its counters have almost no target."
+  },
+  "Crescent Island Temple": {
+   "verdict": "out",
+   "reason": "A Shrine card needs other Shrines; alone it is one Monk for four mana."
+  },
+  "Crop Rotation": {
+   "verdict": "in",
+   "reason": "Sacrificing an earthbent land gives it back, so for one mana I get two entries and any land, usually Urza's Cave or the missing color, at instant speed for a Moraug or Cobra turn. It is one of the two Game Changers I own. Biggest argument against: if the spell is countered or no land is earthbent I lose a land, and there is no overpowering land to find."
+  },
+  "Crystalline Crawler": {
+   "verdict": "close",
+   "reason": "An artifact creature that stores up to four mana and makes one each turn, plus a land entry. It costs exactly as much as Toph, and drops as a small body afterwards, while cheaper rocks get Toph out sooner."
+  },
+  "Cunning Maneuver": {
+   "verdict": "out",
+   "reason": "The Clue is a token, so not a land with Toph; what remains is a combat pump."
+  },
+  "Curator Beastie": {
+   "verdict": "out",
+   "reason": "Its bonus wants colorless creatures entering, but earthbent artifacts are not entering as creatures, so six mana buys a body and a manifest."
+  },
+  "Curious Farm Animals": {
+   "verdict": "close",
+   "reason": "One mana now and two later to destroy an artifact or enchantment is a cheap permanent answer in white. Haywire Mite exiles, is a land entry and can recur by earthbend, so this one is the version without synergy."
+  },
+  "Cursed Recording": {
+   "verdict": "out",
+   "reason": "It copies my few instants and sorceries and can deal me twenty damage; Lithoform Engine copies the triggers the deck really produces."
+  },
+  "Cycle of Renewal": {
+   "verdict": "close",
+   "reason": "Sacrifice an earthbent land, find two basics and get three entries for three mana, the same as Roiling Regrowth. Two such effects plus Heaped Harvest already compete for the three-mana turn, and a third in the opening hand delays Toph."
+  },
+  "Darksteel Citadel": {
+   "verdict": "close",
+   "reason": "An indestructible artifact land that makes Spire live. It makes only colorless while green and three colors are needed early, so Great Furnace and Ancient Den serve the artifact-land role with a color."
+  },
+  "Darksteel Reactor": {
+   "verdict": "out",
+   "reason": "Twenty turns of counters with no meaningful proliferate; it is one land entry for four mana."
+  },
+  "Deflecting Swat": {
+   "verdict": "in",
+   "reason": "Free when Toph is out, it turns a removal spell or counterspell aimed at my combo away or back at its owner, which is the shield for the win turn. Biggest argument against: without a commander in play it is an average three-mana spell, and it does not stop a sweeper."
+  },
+  "Depthshaker Titan": {
+   "verdict": "out",
+   "reason": "Seven mana turns artifacts into attackers and then sacrifices them; earthbend would save only one, so I would lose my mana for one attack."
+  },
+  "Deserter's Disciple": {
+   "verdict": "out",
+   "reason": "Makes a small creature unblockable; Bumi has five power and the lands grow past two."
+  },
+  "Detained by Legionnaires": {
+   "verdict": "out",
+   "reason": "A cheap pacifism that leaves static and activated abilities of commanders working, which are the ones that beat this deck."
+  },
+  "Diligent Zookeeper": {
+   "verdict": "out",
+   "reason": "Grants a bonus by creature types; earthbent lands have none and most of my others are Humans."
+  },
+  "Dispatch": {
+   "verdict": "close",
+   "reason": "With three artifacts it is a one-mana exile without any drawback, and this deck has over twenty. In the first three turns it only taps, when Swords and Path already work, and later the deck needs answers to noncreature permanents more."
+  },
+  "Distract the Guards": {
+   "verdict": "out",
+   "reason": "Three 1/1 tokens for three mana with no payoff for tokens."
+  },
+  "Dragon Moose": {
+   "verdict": "out",
+   "reason": "A hasty 3/3 without other text; Toph already makes hasty attackers from my lands for no card."
+  },
+  "Drannith Magistrate": {
+   "verdict": "in",
+   "reason": "For two mana it stops every opposing commander recast, plus cascade, exile and graveyard casting, while my deck casts from hand and command zone freely. It slows the table for the turns I need to assemble Springheart or Bumi, and convokes for Chord. Biggest argument against: it dies to any small removal or to my own Blasphemous Act, and it makes me the target."
+  },
+  "Drill Too Deep": {
+   "verdict": "out",
+   "reason": "Artifact destruction with a dead Spacecraft clause; Origin of Metalbending covers two types and protects."
+  },
+  "Druid Class": {
+   "verdict": "close",
+   "reason": "Level two gives a second land drop every turn, a repeatable entry the pool hardly offers elsewhere, and level three makes a huge land. It costs five mana in total before the extra drop, and the deck's land entries come from artifacts, so extra lands in hand run out."
+  },
+  "Dualcaster Mage": {
+   "verdict": "out",
+   "reason": "There is no copy spell here that loops with it, so it is a three-mana flash copy of a Harrow or of somebody's spell, waiting in hand."
+  },
+  "Earth Kingdom General": {
+   "verdict": "out",
+   "reason": "A four-mana 2/2 with a single earthbend and some life on the turn when Toph herself should come down."
+  },
+  "Earth Kingdom Jailer": {
+   "verdict": "out",
+   "reason": "Exiles something of mana value three or more on a fragile body, missing the cheap engines of strong decks; the instants answer everything."
+  },
+  "Earth Kingdom Protectors": {
+   "verdict": "close",
+   "reason": "One mana to make another Ally, meaning Toph or Bumi, indestructible is cheap insurance that can stay on the table. It does not stop exile or bounce and gives no landfall, so Swiftfoot Boots and Haystack protect in more cases."
+  },
+  "Earth Kingdom Soldier": {
+   "verdict": "out",
+   "reason": "Two counters on a 3/4 for five mana; Toph gives that for free each turn."
+  },
+  "Earth Rumble": {
+   "verdict": "out",
+   "reason": "Four mana at sorcery speed for a 2/2 land and a fight with whatever I have; the earthbend duplicates Toph and the fight is weak early."
+  },
+  "Earth Rumble Wrestlers": {
+   "verdict": "out",
+   "reason": "A 4/4 trample body for four with reach has no place among combo and landfall pieces."
+  },
+  "Earthbender Ascension": {
+   "verdict": "in",
+   "reason": "One card gives two landfall steps: it makes a land a creature without Toph, so Springheart Nantuko can start, and ramps a basic. After four entries each later land grows an attacker and gives trample, and those counters draw with Terrasymbiosis on opponents' turns too. Biggest argument against: the quest payoff needs time and only helps in combat."
+  },
+  "Earthbending Lesson": {
+   "verdict": "out",
+   "reason": "Four mana to do once what Toph does every turn; a 4/4 land alone does not end games."
+  },
+  "Eel-Hounds": {
+   "verdict": "out",
+   "reason": "Attack pump for one other creature in a deck that wins with triggers and extra combats."
+  },
+  "Eivor, Wolf-Kissed": {
+   "verdict": "out",
+   "reason": "A strong hasty attacker, but six mana for one land from a mill of seven is little for a deck whose six-mana slots end the game."
+  },
+  "Electro, Assaulting Battery": {
+   "verdict": "out",
+   "reason": "Keeps red mana and rewards instants; my mana is mostly green and I run few instants."
+  },
+  "Electrodominance": {
+   "verdict": "close",
+   "reason": "A flexible instant that can drop Springheart or Cobra in response while dealing damage, and a finisher with infinite mana. Paying X plus RR for a small creature is inefficient, and Chord finds the piece instead of needing it in hand."
+  },
+  "Elemental Teachings": {
+   "verdict": "close",
+   "reason": "Two lands of any kind for five at instant speed, with two entries and utility lands reaching the graveyard. Harrow gives three entries for three mana when an earthbent land is sacrificed, and the opponent picks here."
+  },
+  "Elsewhere Flask": {
+   "verdict": "close",
+   "reason": "Two mana for a land entry and a card, and with Toph the sacrifice makes every artifact tap as a basic for a burst of mana. Ichor Wellspring draws again when it dies, so the Flask only wins in the rare burst turn."
+  },
+  "Embodiment of Fury": {
+   "verdict": "close",
+   "reason": "Each landfall turns a land into a hasty 3/3, so land creatures and Springheart hosts exist without Toph and all of them trample. It needs combat to matter and the animated land does not return when it dies, so it costs a real land in the bad case."
+  },
+  "Embodiment of Insight": {
+   "verdict": "out",
+   "reason": "The same landfall animation as Embodiment of Fury for one more mana with vigilance instead of trample, so it closes worse and later."
+  },
+  "Empowered Autogenerator": {
+   "verdict": "close",
+   "reason": "A land entry that grows into large mana, and Bumi's untap would reuse it. It enters tapped at four mana and gives one mana the turn after, so it is late as ramp and surplus afterwards."
+  },
+  "Energybending": {
+   "verdict": "close",
+   "reason": "With Toph every artifact gains basic land types, so for a turn each one taps for mana, and the spell draws a card, a strange but true mana burst. It needs four or more otherwise idle artifacts to be worth holding, and Lantern or Guide give that every turn."
+  },
+  "Enter the Avatar State": {
+   "verdict": "close",
+   "reason": "One mana for hexproof and flying lets Bumi connect through blockers and removal in the winning attack. It is only for that turn and one creature; Collective Resistance also answers artifacts and enchantments when there is no Bumi."
+  },
+  "Escarpment Fortress": {
+   "verdict": "out",
+   "reason": "Five mana draws one card a turn if two creatures attack; Terrasymbiosis draws more for three without attacking."
+  },
+  "Etched Oracle": {
+   "verdict": "out",
+   "reason": "With three colors it enters one counter short of drawing, so it needs Toph's earthbend and five mana in total for three cards; Brainstone digs as deep for three."
+  },
+  "Everflowing Chalice": {
+   "verdict": "in",
+   "reason": "At zero it is a free land entry for Cobra, Tannuk or Moraug once Toph is out; at two it is an early rock that puts her on turn three. Biggest argument against: its mana is colorless in a deck with GG, RR and WW cards."
+  },
+  "Evolving Wilds": {
+   "verdict": "in",
+   "reason": "One land drop gives two entries and any basic; if it is earthbent before sacrificing, it returns for two more entries every turn, one of the best targets for Toph's trigger. Biggest argument against: the basic enters tapped, which costs tempo on turns two and three."
+  },
+  "Exorcise": {
+   "verdict": "close",
+   "reason": "Two mana to exile an artifact, an enchantment or a big creature is flexible. As a sorcery it cannot stop a combo in its turn, and Haywire Mite with Origin cover the same noncreature types at instant speed."
+  },
+  "Exotic Orchard": {
+   "verdict": "in",
+   "reason": "In a three or four player pod it usually makes at least two of my colors untapped, for no cost. Biggest argument against: it depends on opposing lands and may miss white or red on turn one."
+  },
+  "Expedite": {
+   "verdict": "out",
+   "reason": "Haste for a turn and a card; it could let Bumi attack at once, but one-shot haste waits in hand while the Boots give it each turn."
+  },
+  "Explore": {
+   "verdict": "close",
+   "reason": "It replaces itself and, with a spare land in hand, is an entry for two mana and a good Moraug or Cobra turn. With thirty five lands the second land is often missing, and then it is a cantrip while Harrow brings its own lands."
+  },
+  "Explosive Shot": {
+   "verdict": "out",
+   "reason": "Sorcery with four damage to one creature, narrower than everything the deck runs for the same mana."
+  },
+  "Ezio, Brash Novice": {
+   "verdict": "out",
+   "reason": "He adds one counter only when he attacks as a 1/1, which would at best trigger Terrasymbiosis, a job Toph does at my end step without combat."
+  },
+  "Faceless Haven": {
+   "verdict": "out",
+   "reason": "It needs snow mana for its ability and my basics may not be snow, so it is a colorless land."
+  },
+  "Faithless Looting": {
+   "verdict": "close",
+   "reason": "For one mana it digs two cards deep, twice, to find a combo half, and late lands are good discards. It does not net cards and there is little graveyard use, so Seismic Sense and Brainstone find pieces while keeping resources."
+  },
+  "Fall of the First Civilization": {
+   "verdict": "close",
+   "reason": "With Toph my artifacts are lands, so its last chapter leaves me nearly whole while each opponent keeps three nonland permanents, and chapters one and two draw cards and exile an artifact. The effect is announced two turns ahead and depends on her being alive then, so Karn's Sylex is the version I can time."
+  },
+  "Fancy Footwork": {
+   "verdict": "out",
+   "reason": "A combat trick that untaps two creatures; mana value three with no entry."
+  },
+  "Fateful Absence": {
+   "verdict": "close",
+   "reason": "Two-mana instant that destroys a creature or planeswalker at the price of a Clue. It is the fourth-best cheap creature answer; the remaining slots go to answers to all permanent types, but at a creature-heavy table it could come in."
+  },
+  "Fear of Immobility": {
+   "verdict": "out",
+   "reason": "A five-mana body with one stun counter; neither fast nor lasting enough."
+  },
+  "Fellwar Stone": {
+   "verdict": "in",
+   "reason": "A two-mana rock that commonly makes two or more of my colors in a pod, lands Toph on turn three and is a land entry later. Biggest argument against: its color depends on opponents."
+  },
+  "Fertilid's Favor": {
+   "verdict": "out",
+   "reason": "Four mana for one basic and two counters on a creature; Harrow and Roiling Regrowth get two lands for three."
+  },
+  "Fire Nation Archers": {
+   "verdict": "out",
+   "reason": "Two damage to each opponent for five mana is poor even with much mana; Tannuk does one for each land with no cost."
+  },
+  "Fire Nation Attacks": {
+   "verdict": "out",
+   "reason": "Two soldiers for five mana belong in a token deck."
+  },
+  "Fire Nation Cadets": {
+   "verdict": "out",
+   "reason": "Its attack mana needs a Lesson in the graveyard and I run two; as a one-drop, Wayfarer's Bauble gives lasting mana."
+  },
+  "Fire Nation Palace": {
+   "verdict": "close",
+   "reason": "An untapped red source with my many basics, and firebending 4 on a hasty land is mana within the attack that can pay Resonator or Lithoform. The need is narrow since those lands produce mana already, and it is not a basic Mountain for the check lands or the searchers."
+  },
+  "Fire Nation Raider": {
+   "verdict": "out",
+   "reason": "A Clue on a four-mana 4/2 if I attacked; the token is not even a land."
+  },
+  "Fire Nation Soldier": {
+   "verdict": "out",
+   "reason": "A hasty 3/2 deals a little damage early and is dead weight once the deck starts chaining entries."
+  },
+  "Fire Nation Warship": {
+   "verdict": "out",
+   "reason": "A vehicle is one land entry; its death makes only a Clue token and it wants a crew."
+  },
+  "Fire Nation's Conquest": {
+   "verdict": "out",
+   "reason": "One extra power matters with many attackers, and this deck attacks with one or two lands or not at all."
+  },
+  "Fire Sages": {
+   "verdict": "out",
+   "reason": "Mana for attacking with a 2/2 that dies to any blocker."
+  },
+  "Firebender Ascension": {
+   "verdict": "out",
+   "reason": "Bumi and The Boulder have attack triggers, but copying needs four quest counters gathered by attacks, so it starts many turns too late."
+  },
+  "Firebending Lesson": {
+   "verdict": "out",
+   "reason": "Two damage for one mana hits only mana creatures; Swords does all of that and more."
+  },
+  "Fists of Flame": {
+   "verdict": "out",
+   "reason": "A cantrip pump and trample for one attack; it could help Bumi connect, but is only a two-mana cycler otherwise."
+  },
+  "Flopsie, Bumi's Buddy": {
+   "verdict": "out",
+   "reason": "Six mana for a counter on each of a few creatures; her weak evasion does not beat a wide board."
+  },
+  "Flywheel Racer": {
+   "verdict": "out",
+   "reason": "A rock that makes mana only when crewed, too much work for one mana."
+  },
+  "Focus Fire": {
+   "verdict": "out",
+   "reason": "Works only in combat and scales with creatures I do not collect."
+  },
+  "Foggy Swamp Vinebender": {
+   "verdict": "out",
+   "reason": "An evasive 4/3 that grows for five mana; no relation to the engine."
+  },
+  "Fortified Village": {
+   "verdict": "in",
+   "reason": "Green or white untapped when I show a Forest or Plains, and thirteen of those are in the list. Biggest argument against: late in the game with an empty hand it enters tapped."
+  },
+  "Foundry Inspector": {
+   "verdict": "close",
+   "reason": "Makes my artifacts one cheaper, so wellsprings, rocks and Star chain as cheap entries, and he is an entry himself. He adds no card and dies easily; on turn three Provisioner converts every entry into mana for all spells."
+  },
+  "Fresh-Faced Recruit": {
+   "verdict": "out",
+   "reason": "A small first striker for early attacks, which do not advance a deck that wins by triggers around turns six to eight."
+  },
+  "Frog-Squirrels": {
+   "verdict": "out",
+   "reason": "A 2/2 with reach only blocks; for the same mana Sakura-Tribe Elder blocks and also puts a land onto the battlefield."
+  },
+  "Fumigate": {
+   "verdict": "out",
+   "reason": "It costs five and kills Toph with everything else; my earthbent lands return, but Blasphemous Act does the same for far less mana."
+  },
+  "Furnace Host Charger": {
+   "verdict": "out",
+   "reason": "Mountaincycling to hand and a six-mana body; ramp that puts lands into play is the need."
+  },
+  "Furnace Reins": {
+   "verdict": "out",
+   "reason": "Stealing a creature for one attack is damage I do not need."
+  },
+  "Furycalm Snarl": {
+   "verdict": "close",
+   "reason": "Red or white untapped if I show a Mountain or Plains. With only eight of those and ten Forests it is tapped more often than the green duals, and green is the color I need in the first turns."
+  },
+  "Galadhrim Bow": {
+   "verdict": "out",
+   "reason": "Untapping a creature with flash gives no mana here; the equipment is one entry for three."
+  },
+  "Game Trail": {
+   "verdict": "in",
+   "reason": "Red or green, the pair that casts Cobra, Sabotender and Tannuk, untapped with any of fifteen basics in hand. Biggest argument against: it enters tapped once the hand is empty."
+  },
+  "Garruk's Uprising": {
+   "verdict": "close",
+   "reason": "Trample for Bumi and the lands, and a card for each Baloth, Omnath token or big creature entering. Earthbent lands do not enter with power four, so it draws only after a six-mana payoff has resolved, while Terrasymbiosis starts with Toph alone."
+  },
+  "Gather the White Lotus": {
+   "verdict": "out",
+   "reason": "Tokens per Plains and the deck has three Plains."
+  },
+  "Gavel of the Righteous": {
+   "verdict": "out",
+   "reason": "A slow equipment that grows one per turn for one attacker."
+  },
+  "Ghalta and Mavren": {
+   "verdict": "out",
+   "reason": "Seven mana for attackers after an attack; heavy white and green, and Omnath gives bodies from every land without attacking."
+  },
+  "Ghostly Prison": {
+   "verdict": "close",
+   "reason": "A tax on attackers helps against creature decks until the combo arrives. Stasis Coffin with Toph stops all damage and targeting at me for two mana a turn, and at Bracket 4 the usual danger is a combo that a tax ignores."
+  },
+  "Giant Adephage": {
+   "verdict": "out",
+   "reason": "Seven mana and it must connect to copy itself; too slow."
+  },
+  "Giant Beaver": {
+   "verdict": "out",
+   "reason": "A Mount that adds a counter needs riders and combat."
+  },
+  "Glassworks // Shattered Yard": {
+   "verdict": "out",
+   "reason": "Four damage at sorcery speed for three and later one damage per turn for five; both halves are priced above the deck's normal answers and closers."
+  },
+  "Glider Kids": {
+   "verdict": "out",
+   "reason": "A 2/3 flyer that scries has no function in this plan."
+  },
+  "Glider Staff": {
+   "verdict": "out",
+   "reason": "Airbends a creature the owner can recast for two, and as equipment gives flying at a cost of five total; neither side is efficient."
+  },
+  "Glittering Massif": {
+   "verdict": "close",
+   "reason": "It is a Mountain and Plains for the check lands and cycles when drawn late. It always enters tapped, and the deck already accepts tapped basics from four searchers."
+  },
+  "Glorious Sunrise": {
+   "verdict": "close",
+   "reason": "Every turn it gives trample, a card if I have power three, or three mana from a land, so it is never dead. Five mana for one small bonus per turn is late beside Ashaya and Bumi, which threaten to win."
+  },
+  "Goblin Bombardment": {
+   "verdict": "in",
+   "reason": "A free sacrifice outlet for two mana: an earthbent land dies, returns as an entry and deals a damage, and each Elemental of Omnath becomes four damage without combat. It doubles the number of outlets that cash in Ichor Wellspring, Mycosynth Wellspring and Heaped Harvest, since Zuran Orb is the only other free one. Biggest argument against: with Toph alone there is one earthbent land per turn, so its rate is low until a payoff is out."
+  },
+  "Godo, Bandit Warlord": {
+   "verdict": "in",
+   "reason": "A win in one card: he brings Helm of the Host into play and with five more mana the hasty token copies untap and attack forever. The deck has unusual mana for its eleven total, he can be found with Chord, and he takes the Boots if protection matters more. Biggest argument against: six mana outside the landfall plan, and he shows the combo a turn before it starts unless I have eleven mana."
+  },
+  "Golem Foundry": {
+   "verdict": "out",
+   "reason": "Needs three artifact casts for a 3/3 token; the payoff is far below a landfall creature that gives one per entry."
+  },
+  "Grasping Longneck": {
+   "verdict": "out",
+   "reason": "A 4/2 reach blocker for the turn in which I need Provisioner, Lantern or Terrasymbiosis; it is an enchantment, so not even an entry with Toph."
+  },
+  "Great Divide Guide": {
+   "verdict": "in",
+   "reason": "For two mana every land and Ally makes any color, and with Toph that includes all artifacts, so wellsprings, Zuran Orb and Resonator tap for mana. It fixes RGW on turn two for a turn-three Toph with the third land. Biggest argument against: before Toph the artifacts gain nothing, and as a creature it dies to every sweeper."
+  },
+  "Great Furnace": {
+   "verdict": "in",
+   "reason": "Untapped red source and an artifact, so it enables Spire, triggers Fireweaver, and as Springheart's earthbent host creates artifact lands without end. Biggest argument against: artifact removal now hits my land."
+  },
+  "Gruul Turf": {
+   "verdict": "close",
+   "reason": "A two-mana land that returns another land, giving a later drop and a further entry; it can also reset a used land. It enters tapped and is a serious tempo loss on turns two to three if the land or the Turf is removed, just when Toph has to come."
+  },
+  "Hakoda, Selfless Commander": {
+   "verdict": "out",
+   "reason": "Casts Allies from the top, and there are few; his sacrifice only protects a team that largely returns by itself."
+  },
+  "Hangarback Walker": {
+   "verdict": "close",
+   "reason": "For X zero it is only one free entry that dies at once, but at two or four mana it is an artifact land that leaves flyers when sacrificed to Zuran Orb. It takes mana every turn to matter and its Thopters are not lands under Toph, so it is a fair value card, not a piece of a win."
+  },
+  "Hardened Scales": {
+   "verdict": "close",
+   "reason": "One mana makes each earthbend a counter bigger and Terrasymbiosis draw a card more each turn. By itself it does nothing visible before Toph, and size is not what limits this deck; entries are."
+  },
+  "Hardlight Containment": {
+   "verdict": "close",
+   "reason": "One mana to exile a creature as long as an artifact of mine stands, a cheap answer. It is an aura on one of my artifacts, so if the artifact is destroyed or I sacrifice it the creature returns, and it is sorcery speed."
+  },
+  "Harrow": {
+   "verdict": "in",
+   "reason": "Two untapped basics at instant speed, and the sacrificed land returns if it was earthbent, so it makes three entries and refunds most of its mana; with Moraug that is three combats. Biggest argument against: with no earthbent land it is down a land if countered."
+  },
+  "Haru, Hidden Talent": {
+   "verdict": "close",
+   "reason": "A land creature for each other Ally, which includes Toph and Bumi, and with Ashaya and a sacrifice outlet he loops the commander for infinite entries or damage. That loop needs three cards besides Toph, and with some four Allies in the list he does little alone."
+  },
+  "Haunted Cloak": {
+   "verdict": "close",
+   "reason": "Haste, trample and vigilance make Bumi attack the turn he lands and connect through chump blockers, for equip one, and it is an entry. It gives no hexproof, and Swiftfoot Boots serve as haste and protection for one mana less."
+  },
+  "Havi, the All-Father": {
+   "verdict": "out",
+   "reason": "Six mana to return smaller legends when others die; my key legends rarely die in number and he wins nothing."
+  },
+  "Haystack": {
+   "verdict": "in",
+   "reason": "For two mana each turn Toph or Bumi phases out in response to removal, exile or a sweeper, and it is an artifact, so a land entry that stays for the whole game. It protects from what the Boots cannot stop. Biggest argument against: a phased Toph is away until my next turn, so my artifacts stop being lands meanwhile."
+  },
+  "Haywire Mite": {
+   "verdict": "in",
+   "reason": "One mana, an entry, and for green it exiles any noncreature artifact or enchantment at instant speed; earthbent it returns for the next one every turn. With Liquimetal Coating it exiles any noncreature permanent. Biggest argument against: it cannot touch creatures, the commonest threat."
+  },
+  "Headsplitter": {
+   "verdict": "out",
+   "reason": "An aggressive equipment with an Assassin token; nothing here uses it."
+  },
+  "Healer's Hawk": {
+   "verdict": "out",
+   "reason": "A 1/1 flyer with lifelink gains a point per attack; Zuran Orb gives life for free and feeds landfall too."
+  },
+  "Heaped Harvest": {
+   "verdict": "in",
+   "reason": "It enters as a land with Toph and brings a basic, and when sacrificed it brings another; earthbent, two mana gives three entries and two basics each turn. Also sacrificed free to Zuran Orb. Biggest argument against: before Toph it is a three-mana Rampant Growth."
+  },
+  "Heartbeat of Spring": {
+   "verdict": "close",
+   "reason": "With Springheart Nantuko on an earthbent Forest it is a complete loop, since each new Forest pays the two mana for the next, and it doubles rocks as well under Toph. But all opponents untap with doubled mana before I do, which at a fast table can hand over the win."
+  },
+  "Helm of the Host": {
+   "verdict": "in",
+   "reason": "The other half of Godo's infinite combats, found by him directly. If drawn, it is a land entry and copies my best creature every turn, for example Tracker, Omnath or a second Toph trigger, as a nonlegendary token. Biggest argument against: nine mana for the first copy makes it the worst early draw in the list."
+  },
+  "Hidden Blade": {
+   "verdict": "out",
+   "reason": "Assassin equipment with flash; first strike does nothing for entries or combos."
+  },
+  "Hidden Footblade": {
+   "verdict": "close",
+   "reason": "One red mana gives haste to a creature such as Bumi by attaching itself only with first strike that turn, and the equip of two then gives haste; it is a cheap entry too. It grants no protection, so it is a poorer Boots."
+  },
+  "Hippo-Cows": {
+   "verdict": "out",
+   "reason": "A five-mana trampling body with no text about lands competes with Bumi and Ashaya, who start infinite combats."
+  },
+  "Hog-Monkey Rampage": {
+   "verdict": "out",
+   "reason": "A fight that needs a creature already bigger than the target."
+  },
+  "Hookblade": {
+   "verdict": "out",
+   "reason": "Flying for one attacker on my turn costs little, but only Bumi wants it and only after he survived a turn."
+  },
+  "Horizon Stone": {
+   "verdict": "out",
+   "reason": "Keeps unspent mana as colorless between steps; Bumi's loops do not need that and five mana for storage is a slow turn."
+  },
+  "Horrid Vigor": {
+   "verdict": "out",
+   "reason": "Indestructible only for a turn; Origin and Collective Resistance protect as well and answer permanents besides."
+  },
+  "Hour of Revelation": {
+   "verdict": "close",
+   "reason": "With Toph all my artifacts and lands survive while every opponent loses the whole board, often for WWW. Three white from my green-heavy mana is hard and Toph and my engines die too, so the adjustable Karn's Sylex takes the slot."
+  },
+  "How to Start a Riot": {
+   "verdict": "out",
+   "reason": "Menace and a temporary power bonus for a token team."
+  },
+  "Hunted Witness": {
+   "verdict": "out",
+   "reason": "Two chump blocks for one mana are of little use, and Goblin Bombardment here already has returning lands to sacrifice."
+  },
+  "Hunter's Bow": {
+   "verdict": "out",
+   "reason": "Bite removal attached to an equipment is an entry, but it depends on my small creatures' power at sorcery speed."
+  },
+  "Ichor Wellspring": {
+   "verdict": "in",
+   "reason": "Two mana for a land entry and a card, then a second card when it is sacrificed to Zuran Orb or Bombardment; earthbent it returns and draws a third. It never costs a card at any moment of the game. Biggest argument against: without Toph and an outlet it is a slow cycler."
+  },
+  "Inscription of Abundance": {
+   "verdict": "out",
+   "reason": "Counters, life or fight in a flexible spell, but none of the modes is one this deck lacks."
+  },
+  "Insidious Fungus": {
+   "verdict": "close",
+   "reason": "One green mana for an answer to artifact or enchantment, or a card plus a land drop when nothing needs killing. It is no artifact so it does not recur or enter as a land; with Ashaya it would, so it stays the first reserve behind Haywire Mite."
+  },
+  "Inspiring Overseer": {
+   "verdict": "out",
+   "reason": "A 2/1 flyer that draws one card; Ichor Wellspring gives the card for less and is a land entry."
+  },
+  "Intrepid Tenderfoot": {
+   "verdict": "out",
+   "reason": "Three mana for one counter each turn is worse than Toph's free two, and the mana should go to Clues or recurring artifacts."
+  },
+  "Intrusive Packbeast": {
+   "verdict": "out",
+   "reason": "It removes two blockers for a turn at five mana, but my combat wins repeat without end, so one blocker less is not what they lack."
+  },
+  "Invasion Reinforcements": {
+   "verdict": "out",
+   "reason": "Two Ally bodies at instant speed matter only to Haru, who is not in the list."
+  },
+  "Invasion Tactics": {
+   "verdict": "out",
+   "reason": "Draws only when Allies hit a player, and lands are not Allies."
+  },
+  "Iroh, Firebending Instructor": {
+   "verdict": "out",
+   "reason": "Attack anthem in a deck with few attackers."
+  },
+  "Iroh, Tea Master": {
+   "verdict": "out",
+   "reason": "Giving away my permanents for growing Ally tokens is a different plan and it would hand lands to opponents."
+  },
+  "It of the Horrid Swarm": {
+   "verdict": "out",
+   "reason": "Even with emerge it costs seven minus a small creature, for two insects; the seven-mana place belongs to Omnath, who makes 5/5s per entry."
+  },
+  "Jasmine Dragon Tea Shop": {
+   "verdict": "close",
+   "reason": "It taps for any color to cast Toph or Bumi and makes bodies with spare mana. For all other spells it is colorless, and early green for Cobra or Guide matters more than the fifth-turn use."
+  },
+  "Jeong Jeong's Deserters": {
+   "verdict": "out",
+   "reason": "One counter on a 1/2 body is not worth a card."
+  },
+  "Jet's Brainwashing": {
+   "verdict": "out",
+   "reason": "The Clue is no land entry and the stolen creature is one attack."
+  },
+  "Jet, Freedom Fighter": {
+   "verdict": "out",
+   "reason": "Removal by number of creatures needs a wide board that I do not have."
+  },
+  "Jungle Shrine": {
+   "verdict": "close",
+   "reason": "All three colors on one land, always tapped. The deck already uses turn one or two for fetch lands that enter with tapped basics, so another tapped land would delay Toph."
+  },
+  "Justice Strike": {
+   "verdict": "close",
+   "reason": "A cheap instant that kills most creatures by their own power. It fails against low-power combo creatures and commanders, which are the ones to answer at this level, where Swords and Path never fail."
+  },
+  "Karn's Bastion": {
+   "verdict": "out",
+   "reason": "Proliferate for four mana with only counters on a land or two; it costs a colored source."
+  },
+  "Karn's Sylex": {
+   "verdict": "in",
+   "reason": "My artifacts are lands with Toph, so for X two or three it destroys the opponents' rocks, engines and creatures and leaves my mana; exiled while earthbent it returns, giving a sweep each turn. Meanwhile it turns off paying life for spells and fetch lands. Biggest argument against: it also kills my own Cobra, Tannuk and enchantments at that size."
+  },
+  "Karsus Depthguard": {
+   "verdict": "out",
+   "reason": "A blocker that needs extra power to attack, with no contribution to entries, mana or cards."
+  },
+  "Katara, Heroic Healer": {
+   "verdict": "out",
+   "reason": "Five mana for a counter on each of a few creatures."
+  },
+  "Kavaron Harrier": {
+   "verdict": "out",
+   "reason": "A one-mana artifact creature is a cheap entry, but its text is a temporary attacker; Haywire Mite gives an entry plus an answer."
+  },
+  "Keen-Eyed Raven": {
+   "verdict": "out",
+   "reason": "One counter on another creature and a small flyer; no role."
+  },
+  "Kindly Customer": {
+   "verdict": "out",
+   "reason": "Two mana for a 1/1 and a card without an entry; Ichor Wellspring is better suited because it is a land with Toph and draws twice."
+  },
+  "Kitesail": {
+   "verdict": "out",
+   "reason": "A flying equipment for one attacker, no protection and no haste."
+  },
+  "Koala-Sheep": {
+   "verdict": "out",
+   "reason": "Three life once on a 3/2; Stasis Coffin with Toph prevents all damage each turn for the same card cost."
+  },
+  "Komodo Rhino": {
+   "verdict": "out",
+   "reason": "A fragile 5/2 trampler for four mana competes with Toph's own turn and brings nothing when it enters."
+  },
+  "Kyoshi Battle Fan": {
+   "verdict": "out",
+   "reason": "A land entry with a 1/1 Ally token and a tiny bonus; cheap but it neither draws nor recurs value."
+  },
+  "Kyoshi Island Plaza": {
+   "verdict": "close",
+   "reason": "Four mana for a basic onto the battlefield, one entry, since it is the only Shrine worth playing. Solemn Simulacrum does that with two entries and a card, so the Plaza is only extra redundancy for ramp."
+  },
+  "Kyoshi Village": {
+   "verdict": "out",
+   "reason": "A tapped dual whose late card costs five mana; other lands give untapped mana and Urza's Cave gives late use."
+  },
+  "Kyoshi Warrior Guard": {
+   "verdict": "out",
+   "reason": "A 2/3 body without text; an Ally, but Haru, the only card that would care, is not in the list."
+  },
+  "Kyoshi Warriors": {
+   "verdict": "out",
+   "reason": "Two bodies for four mana in a deck without go-wide payoffs."
+  },
+  "Labyrinth Adversary": {
+   "verdict": "out",
+   "reason": "Stops one blocker per attack for mana; Bumi's trample largely covers that."
+  },
+  "Lava Coil": {
+   "verdict": "out",
+   "reason": "Good removal of small creatures but sorcery speed and narrow; Swords, Path and Chaos Warp handle all sizes at instant speed."
+  },
+  "Layla Hassan": {
+   "verdict": "close",
+   "reason": "She returns an artifact or legend from the graveyard as she enters, for instance Bumi, Resonator or Liquimetal Coating. Four mana for one card on a body is slow, and earthbend and Zuran Orb already bring back what I choose to sacrifice."
+  },
+  "Leaves from the Vine": {
+   "verdict": "out",
+   "reason": "A slow Saga for two counters and perhaps a card; milling artifacts and combo pieces is a cost."
+  },
+  "Legion Guildmage": {
+   "verdict": "out",
+   "reason": "Six mana and tapping for three damage each is a weak use of infinite mana since it needs to untap each time."
+  },
+  "Lightning Axe": {
+   "verdict": "out",
+   "reason": "One-mana removal that costs a second card, and only for creatures."
+  },
+  "Lightning Strike": {
+   "verdict": "out",
+   "reason": "Three damage does not stop larger commanders, and Swords costs less."
+  },
+  "Liquimetal Coating": {
+   "verdict": "in",
+   "reason": "With Toph any permanent it makes an artifact is also a land: on Bumi it means he untaps and attacks in every extra combat, an infinite with one other card. It also saves Toph from Karn's Sylex, lets me earthbend a creature, and turns Haywire Mite or Origin into universal removal. Biggest argument against: without Toph or a partner it does nothing except enter."
+  },
+  "Lithoform Engine": {
+   "verdict": "in",
+   "reason": "A second Strionic Resonator: copying Bumi's trigger untaps the Engine and all lands and repeats without end. Outside the combo it copies Toph's earthbend, a landfall of Omnath, or for more mana an artifact spell. Biggest argument against: four mana on the turn that belongs to Toph."
+  },
+  "Long-Range Sensor": {
+   "verdict": "out",
+   "reason": "Discover 4 after two attacks and a mana is slow, and the attack must happen every turn."
+  },
+  "Lotus Cobra": {
+   "verdict": "in",
+   "reason": "Every land and, with Toph, every nontoken artifact returns a mana, so rocks and wellsprings chain in one turn. With Springheart Nantuko on an earthbent Forest it pays the loop for infinite lands. Biggest argument against: a 2/1 that opponents kill on sight, and it is weak drawn late alone."
+  },
+  "Loyal Fire Sage": {
+   "verdict": "out",
+   "reason": "Firebending and five-mana Ally tokens do not fit entries."
+  },
+  "Lux Artillery": {
+   "verdict": "out",
+   "reason": "Needs thirty counters; the deck places two a turn."
+  },
+  "Lux Cannon": {
+   "verdict": "close",
+   "reason": "Repeatable removal of any permanent, and earthbent it is hasty so it starts charging at once. It costs four and three turns for the first shot, and returning after death loses the counters, too slow for this level."
+  },
+  "Mai, Jaded Edge": {
+   "verdict": "out",
+   "reason": "Prowess attacker with double strike, a different deck."
+  },
+  "Make a Stand": {
+   "verdict": "close",
+   "reason": "Saves Toph, Cobra, Tannuk and Bumi from a damage or destroy sweeper and lands do not care. At three mana held up it is a costly guard against one kind of effect, whereas Haystack also covers exile for the essential creature."
+  },
+  "Masked Vandal": {
+   "verdict": "out",
+   "reason": "The exile needs a creature card in my graveyard, which is often missing since many of my creatures return or stay."
+  },
+  "Master Piandao": {
+   "verdict": "out",
+   "reason": "Five mana and an attack for a possible Ally or Equipment; few hits in this list."
+  },
+  "Master's Rebuke": {
+   "verdict": "out",
+   "reason": "Damage based on my creature's power with few powerful creatures early."
+  },
+  "Match the Odds": {
+   "verdict": "out",
+   "reason": "A growing token when opponents have many creatures; no landfall."
+  },
+  "Mechanical Glider": {
+   "verdict": "close",
+   "reason": "A one-mana land entry that attaches at once and gives Bumi flying to connect past blockers for his untap trigger. When Bumi is absent it is only an entry, and Boots do more for him because haste and hexproof decide whether he attacks."
+  },
+  "Meteor Sword": {
+   "verdict": "out",
+   "reason": "Seven mana to destroy a permanent; earthbent it would return and destroy again, but the mana is that of Omnath, who wins."
+  },
+  "Meticulous Excavation": {
+   "verdict": "close",
+   "reason": "Three mana returns an artifact or a creature to be cast again as another entry, and it dodges removal. With zero-cost artifacts it needs three triggers of mana per loop, more than the deck usually has, so it is only a slow combo piece."
+  },
+  "Mind Stone": {
+   "verdict": "in",
+   "reason": "A two-mana rock that becomes a card when mana is enough, and earthbent it returns from its own sacrifice, so it draws every turn. Biggest argument against: colorless mana in a three-color deck."
+  },
+  "Mindless Automaton": {
+   "verdict": "out",
+   "reason": "Four mana for a body that converts counters to one card; Toph's counters would give a card each turn, but the terms are poor beside Terrasymbiosis."
+  },
+  "Mindslaver": {
+   "verdict": "in",
+   "reason": "Earthbent by Toph it returns after its own sacrifice, so for four mana a turn I control an opponent's turn each round, which strips their cards and wins against the last one. It also has a land entry of its own and can be found with Reckless Handling. Biggest argument against: ten mana for the first use, and only one of three opponents is locked."
+  },
+  "Mishra's Bauble": {
+   "verdict": "close",
+   "reason": "A free artifact is a free entry for Cobra, Tannuk or Moraug and gives a card next turn; earthbent it draws each turn. It ties with the last cheap entries, and it is weak before Toph, where Wayfarer's Bauble ramps."
+  },
+  "Misthios's Fury": {
+   "verdict": "out",
+   "reason": "Three damage to a creature is narrow and the equipment clause unreliable."
+  },
+  "Moldgraf Monstrosity": {
+   "verdict": "out",
+   "reason": "Seven mana for a body that returns random creatures upon death; no landfall value."
+  },
+  "Momo, Friendly Flier": {
+   "verdict": "out",
+   "reason": "He discounts flying creatures, and my list contains none."
+  },
+  "Momo, Playful Pet": {
+   "verdict": "out",
+   "reason": "A 1/1 flyer whose death gives a food, a counter or a scry; none of these is worth a card beside Star or Lantern at one mana."
+  },
+  "Momo, Rambunctious Rascal": {
+   "verdict": "out",
+   "reason": "Four damage to a tapped creature misses untapped combo creatures, at three mana and sorcery timing."
+  },
+  "Mongoose Lizard": {
+   "verdict": "out",
+   "reason": "Mountaincycling to hand or a big menace body for six; neither is a function here."
+  },
+  "Moraug, Fury of Akoum": {
+   "verdict": "in",
+   "reason": "Each entry in my main phase, so each artifact, fetch land or Harrow basic too, gives another combat in which my hasty earthbent lands untap and grow. With the Springheart loop it is infinite attacks, and Annie Joins Up doubles them. Biggest argument against: six mana, and it does little if I have no attackers beyond one land."
+  },
+  "Mossfire Valley": {
+   "verdict": "out",
+   "reason": "It does not make mana on its own on turn one, which hurts a deck of one- and two-drops."
+  },
+  "Most Valuable Slayer": {
+   "verdict": "out",
+   "reason": "One power and first strike for an attacker does not help Bumi pass a board, where flying, haste or removal would."
+  },
+  "Moxite Refinery": {
+   "verdict": "out",
+   "reason": "Moves counters around; nothing here wins with counters."
+  },
+  "Mycosynth Wellspring": {
+   "verdict": "in",
+   "reason": "An entry that finds a basic for the drop, then another when it is sacrificed or an earthbent copy returns, so land drops never stop with thirty five lands. Biggest argument against: the basic goes to hand, so it is a little slower than Heaped Harvest."
+  },
+  "Neonate's Rush": {
+   "verdict": "out",
+   "reason": "One damage kills only the smallest mana creatures, so it is a three-mana cantrip with no land entry."
+  },
+  "Nutrient Block": {
+   "verdict": "close",
+   "reason": "A one-mana entry that draws when it leaves and an easy Zuran Orb target; indestructible as well. Chromatic Star is the same with cheaper activation and mana filtering, and the third copy of this small effect is where the hand gets too slow."
+  },
+  "Omashu City": {
+   "verdict": "out",
+   "reason": "A tapped dual whose card costs five mana in total."
+  },
+  "Omnath, Locus of Rage": {
+   "verdict": "in",
+   "reason": "Each land and artifact becomes a 5/5, fetches and Harrow make two or three, and each dying Elemental does three damage anywhere, so sweepers finish the table for me. He gives the Springheart loop an infinite board. Biggest argument against: seven mana, the most in my list for a permanent, so he is only for a developed board."
+  },
+  "Orchard Strider": {
+   "verdict": "out",
+   "reason": "Landcycling to hand and a heavy body with Food tokens."
+  },
+  "Oreplate Pangolin": {
+   "verdict": "out",
+   "reason": "A growing artifact creature that asks mana for each counter."
+  },
+  "Organic Extinction": {
+   "verdict": "close",
+   "reason": "All my artifacts tap for improvise and all my earthbent lands return, while nonartifact creatures die. It costs far more than Blasphemous Act and mostly the same creatures survive or die, but late with many artifacts it is comparable."
+  },
+  "Origin of Metalbending": {
+   "verdict": "in",
+   "reason": "For two mana it destroys an artifact or enchantment, or makes Toph or Bumi indestructible, so it always has a target in this deck. Biggest argument against: its protection does not stop exile or bounce."
+  },
+  "Origin of the Hidden Ones": {
+   "verdict": "out",
+   "reason": "Four damage and two tokens over three turns."
+  },
+  "Ostrich-Horse": {
+   "verdict": "out",
+   "reason": "Three mana for a land in hand from three milled cards is unsure and slower than direct ramp."
+  },
+  "Ovalchase Dragster": {
+   "verdict": "out",
+   "reason": "A hasty vehicle needs a crew and does nothing but attack."
+  },
+  "Overpowering Attack": {
+   "verdict": "close",
+   "reason": "After Toph or another commander hit it costs three and gives a combat and a second main phase, in which Moraug counts new land drops. The freerunning needs Toph herself to connect, else it is a five-mana single combat, so Bumi and Moraug handle combat multiplication."
+  },
+  "Palazzo Archers": {
+   "verdict": "out",
+   "reason": "It punishes flying attackers only, and Stasis Coffin with Toph covers all attackers."
+  },
+  "Parhelion Patrol": {
+   "verdict": "out",
+   "reason": "Mentor flyer in a deck without a creature beat plan."
+  },
+  "Path of Ancestry": {
+   "verdict": "close",
+   "reason": "It taps for all three colors and scries when I cast Humans, Warriors or Allies, several legends here. It always enters tapped, and a turn lost in the first three costs more than a scry gives."
+  },
+  "Path to Exile": {
+   "verdict": "in",
+   "reason": "Exiles any creature for one white at instant speed, which is what stops a commander or combo creature before my own turn. Biggest argument against: it gives the opponent a land in the early turns."
+  },
+  "Path to Redemption": {
+   "verdict": "out",
+   "reason": "A slow aura that does not stop abilities unless I pay five more."
+  },
+  "Patrolling Peacemaker": {
+   "verdict": "out",
+   "reason": "Proliferates when opponents target things, but counters are few here and its body dies early."
+  },
+  "Pentad Prism": {
+   "verdict": "close",
+   "reason": "Two mana now for two mana later in any colors, so Toph comes on turn three, and it is an entry. It runs empty after two uses, whereas a Talisman gives mana every turn and is itself untapped again by Bumi."
+  },
+  "Pillar Launch": {
+   "verdict": "out",
+   "reason": "It could untap an earthbent land for one mana, but that is a trick worth a mana, not a card."
+  },
+  "Planar Cleansing": {
+   "verdict": "close",
+   "reason": "As a sweeper it leaves my artifacts and lands with Toph present. It costs six with triple white and removes all my creatures and enchantments too, while Karn's Sylex does it repeatedly at the size I pick."
+  },
+  "Planar Outburst": {
+   "verdict": "close",
+   "reason": "Land creatures are safe from it, so it is one-sided for my earthbent lands. It costs five and kills Toph and the landfall creatures, which matter more than those lands, so Blasphemous Act is the cheaper reset."
+  },
+  "Planetarium of Wan Shi Tong": {
+   "verdict": "out",
+   "reason": "A free spell from the top once a turn after a scry is strong, but six mana for value on the next turn competes with cards that end the game."
+  },
+  "Pristine Talisman": {
+   "verdict": "out",
+   "reason": "A three-mana colorless rock with one life; the two-mana rocks fix and Lantern does more at three."
+  },
+  "Quick-Draw Katana": {
+   "verdict": "out",
+   "reason": "As an artifact it is a two-mana entry, but its attack bonus helps no route here, while Boots at the same price protect and give haste."
+  },
+  "Rabaroo Troop": {
+   "verdict": "out",
+   "reason": "Plainscycling to hand and a lifegain flyer at five mana; no win and no entry."
+  },
+  "Radiant Summit": {
+   "verdict": "close",
+   "reason": "A Mountain Plains that fetch-type effects for basics cannot find, untapped with two basics. It gives the two lesser colors, and in opening hands with one basic it enters tapped, but it would be the next dual in."
+  },
+  "Ragost, Deft Gastronaut": {
+   "verdict": "close",
+   "reason": "Each artifact is Food, so for one mana an earthbent artifact deals three to each opponent and returns, and with Zuran Orb's life he untaps at each end step. That is a real clock for two mana to cast, but it uses up artifacts that feed my entries and mana and needs earthbend each time; he deserves a test in Fireweaver's slot."
+  },
+  "Rally the Peasants": {
+   "verdict": "out",
+   "reason": "Two power for the team needs a wide attack; my earthbent lands come one or two at a time."
+  },
+  "Rampaging Baloths": {
+   "verdict": "in",
+   "reason": "Every land and artifact entry gives a 4/4, so one turn with a fetch and a rock yields a new army that survives without Toph. It is a second Omnath for one mana less and finishes the loop with infinite Beasts. Biggest argument against: tokens have no haste and wait for a turn, so a sweeper answers it."
+  },
+  "Rampant Growth": {
+   "verdict": "close",
+   "reason": "Two mana for a tapped basic, one entry and Toph on turn three. The two-mana rocks do that untapped the same turn and are themselves lands under Toph, and Sakura-Tribe Elder also blocks, so sorcery ramp is the next step if rocks prove fragile."
+  },
+  "Ran and Shaw": {
+   "verdict": "out",
+   "reason": "A five-mana dragon wanting Dragons or Lessons in the graveyard."
+  },
+  "Raucous Audience": {
+   "verdict": "close",
+   "reason": "A two-mana green dork that makes two when I control a creature with power four, like Bumi or a Beast. The body dies easily and gives only one mana early, while Great Divide Guide turns the whole board into fixing."
+  },
+  "Raucous Carnival": {
+   "verdict": "out",
+   "reason": "A dual that enters tapped until someone is low on life, exactly the wrong turns."
+  },
+  "Raucous Entertainer": {
+   "verdict": "out",
+   "reason": "Counters for creatures entering this turn; earthbent lands do not enter in that turn."
+  },
+  "Raven Clan War-Axe": {
+   "verdict": "out",
+   "reason": "Equipment with trample and power for one attacker; the search has no target."
+  },
+  "Razor Rings": {
+   "verdict": "out",
+   "reason": "It kills only creatures in combat, so an opposing engine or commander at home is safe from it."
+  },
+  "Rebellious Captives": {
+   "verdict": "out",
+   "reason": "Six mana once for an earthbend that Toph makes free every turn, on a 2/2 that does nothing before."
+  },
+  "Reckless Fireweaver": {
+   "verdict": "in",
+   "reason": "Each artifact deals one to all opponents, including Treasure from Provisioner, the Clues of Tracker and returned earthbent artifacts, so he is a two-mana clock. In the Springheart loop on an artifact land or with Provisioner he wins on the spot. Biggest argument against: basics do not trigger him, so he is weaker than Tannuk or Sabotender when the hand holds lands."
+  },
+  "Reckless Handling": {
+   "verdict": "in",
+   "reason": "For two mana it finds the artifact the turn needs: Strionic Resonator for Bumi, Stasis Coffin for defense, Mindslaver late. Biggest argument against: the random discard can throw away the found card or the other half of the combo, above all when my hand is small."
+  },
+  "Reconstruct History": {
+   "verdict": "out",
+   "reason": "It returns one of each type, but my graveyard rarely holds more than an artifact and an instant, and it costs four."
+  },
+  "Redirect Lightning": {
+   "verdict": "close",
+   "reason": "A one-mana Deflecting Swat for five life, able to protect Toph or turn a counterspell. It needs payment in life or two mana and handles one target only; it is the first protection card to add if tables bring more removal."
+  },
+  "Relic of Legends": {
+   "verdict": "close",
+   "reason": "Three-mana rock of any color and an entry, and untapped Toph, Tannuk or Bumi give another mana. It is equal in cost to Lantern, which converts all artifacts at once, and gives nothing extra when Toph is removed."
+  },
+  "Resourceful Defense": {
+   "verdict": "close",
+   "reason": "When an earthbent land dies its counters move, and they trigger Terrasymbiosis again. It is a three-mana support card for counters, but counters are not my way to win and it makes no entry."
+  },
+  "Return the Favor": {
+   "verdict": "close",
+   "reason": "For three mana it copies my landfall or Toph trigger or a big spell, and it turns away removal too. Double red plus one always up makes it harder to hold than Swat, which is free at the critical time."
+  },
+  "Return to Nature": {
+   "verdict": "close",
+   "reason": "Instant for artifact, enchantment or one graveyard card. Origin of Metalbending covers the first two and can protect Toph, and Soul-Guide Lantern handles whole graveyards."
+  },
+  "Righteous Blow": {
+   "verdict": "out",
+   "reason": "Two damage only to an attacking or blocking creature leaves alone the utility creatures that this deck must stop."
+  },
+  "Rockalanche": {
+   "verdict": "close",
+   "reason": "With ten Forests in the list it makes a sizable land for three mana without Toph, and again later from the graveyard. It gives one large attacker without evasion, while Earthbender Ascension makes the land creature for Springheart plus a basic at the same cost."
+  },
+  "Rocky Rebuke": {
+   "verdict": "out",
+   "reason": "Depends on my creature's power, which is low in the early turns."
+  },
+  "Rogue's Passage": {
+   "verdict": "close",
+   "reason": "It makes Bumi unblockable for four, which starts the infinite combats through any board, and it is found by Crop Rotation or Urza's Cave. It makes colorless and is needed only when Bumi survives a turn, so it is the next utility land."
+  },
+  "Roiling Regrowth": {
+   "verdict": "in",
+   "reason": "Harrow's sibling: an earthbent land sacrificed returns, two basics arrive, and all three are entries at instant speed on any turn. Early it still fixes both missing colors. Biggest argument against: the basics enter tapped, so it does not refund mana like Harrow."
+  },
+  "Roku's Mastery": {
+   "verdict": "out",
+   "reason": "A burn spell for creatures only, dearer than Swords at every size, and with double red from a green mana base."
+  },
+  "Rootbound Crag": {
+   "verdict": "in",
+   "reason": "Red or green, untapped with a Mountain or Forest, which are fifteen of my basics, so it is nearly always ready for turn-two Cobra. Biggest argument against: as a first land it enters tapped."
+  },
+  "Rough Rhino Cavalry": {
+   "verdict": "out",
+   "reason": "Five mana for an attacker whose red combat mana has no use; Bumi at that price untaps all my lands."
+  },
+  "Rugged Prairie": {
+   "verdict": "close",
+   "reason": "It turns one red or white into WW or RR, which helps pay Blasphemous Act or white answers in a green base. Alone it gives colorless on turn one and never green."
+  },
+  "Rumble Arena": {
+   "verdict": "close",
+   "reason": "An untapped land with a scry that fixes for one mana, and if earthbent has vigilance. The extra mana for color delays two-drops, so real duals come first."
+  },
+  "Run Amok": {
+   "verdict": "out",
+   "reason": "One attack pump; it helps Bumi connect once, but the slot then does nothing in all turns without Bumi."
+  },
+  "Rustvale Bridge": {
+   "verdict": "close",
+   "reason": "An indestructible artifact dual, resistant when sweepers hit my artifacts. It enters tapped, and the two untapped artifact lands serve Spire and Fireweaver without costing tempo."
+  },
+  "Saber-Tooth Moose-Lion": {
+   "verdict": "out",
+   "reason": "Forestcycling to hand, else a seven-power body for six."
+  },
+  "Sabotender": {
+   "verdict": "in",
+   "reason": "For two mana each land or artifact entering deals one to every opponent; fetches and Harrow make that two or three per card, and with the Springheart loop it kills the table immediately. Biggest argument against: 2/1 body that dies to anything, and one damage per entry is slow without a chain."
+  },
+  "Sakura-Tribe Elder": {
+   "verdict": "in",
+   "reason": "A blocker on turn two that becomes a basic on the battlefield, putting Toph on turn three, and later an instant entry at no mana for Cobra or Moraug. Biggest argument against: it is not an artifact, so it cannot be earthbent and reused without Ashaya."
+  },
+  "Sami, Ship's Engineer": {
+   "verdict": "out",
+   "reason": "A token Robot each turn needs two tapped creatures and tokens do not count as lands."
+  },
+  "Sandbenders' Storm": {
+   "verdict": "out",
+   "reason": "Either a conditional removal or one earthbend, for four mana."
+  },
+  "Say Its Name": {
+   "verdict": "out",
+   "reason": "Mills three to return one card to hand and the Altanak clause is impossible with one copy."
+  },
+  "Secluded Steppe": {
+   "verdict": "out",
+   "reason": "A tapped land that makes only white, my least needed color, and its cycling needs that same white."
+  },
+  "Secret Tunnel": {
+   "verdict": "close",
+   "reason": "This land itself cannot be blocked, so earthbent it hits each turn, and four mana makes two creatures sharing a type unblockable, such as Toph and Bumi, both Allies. It is colorless, and that cost is felt every early turn while the use comes late."
+  },
+  "Seed of Hope": {
+   "verdict": "out",
+   "reason": "One mana to look at two cards for a permanent is a small cantrip that can mill a combo piece."
+  },
+  "Seismic Sense": {
+   "verdict": "in",
+   "reason": "One mana to look at four or more cards and take Springheart, Cobra, Bumi or a needed land, and artifacts on the battlefield count as lands with Toph so it digs even deeper. Biggest argument against: at one or two lands it finds little, and it cannot take artifacts."
+  },
+  "Seismic Tutelage": {
+   "verdict": "out",
+   "reason": "Doubling counters on one attacker in an aura exposes two cards to a removal."
+  },
+  "Selesnya Signet": {
+   "verdict": "in",
+   "reason": "Two-mana ramp that gives green and white, my hardest pair for Swords and Chord together, and a land entry later. Biggest argument against: it needs a mana to be fed, so alone it cannot cast on curve with one land."
+  },
+  "Senu, Keen-Eyed Protector": {
+   "verdict": "out",
+   "reason": "Returns only when a legend attacks unblocked, and my legends mostly stay home to keep the engine running."
+  },
+  "Settlement Blacksmith": {
+   "verdict": "out",
+   "reason": "It draws only if one of my two equipments is in play, so it is usually a 3/3 for three mana."
+  },
+  "Shared Roots": {
+   "verdict": "close",
+   "reason": "The same as Rampant Growth, a tapped basic for two and one entry, and a Lesson that nothing here uses. The rocks do it untapped and are entries under Toph too, so it is a replacement if artifact hate is common."
+  },
+  "Sigiled Sentinel": {
+   "verdict": "out",
+   "reason": "One counter and vigilance for a turn; the counter would draw with Terrasymbiosis once, which Toph already does each turn."
+  },
+  "Sigurd, Jarl of Ravensthorpe": {
+   "verdict": "out",
+   "reason": "A Saga commander, and there are no Sagas in the list."
+  },
+  "Skyblinder Staff": {
+   "verdict": "out",
+   "reason": "Weak evasion on an equipment with a high equip cost."
+  },
+  "Skyknight Legionnaire": {
+   "verdict": "out",
+   "reason": "A 2/2 flying haste attacker for Toph's colors, but two damage per turn is not a clock at 120 total life."
+  },
+  "Slag Strider": {
+   "verdict": "close",
+   "reason": "Affinity makes it cheap and for one mana each artifact becomes a damage; earthbent artifacts return. It costs double red and mana per damage, and Goblin Bombardment does the same for free with creatures."
+  },
+  "Slagwoods Bridge": {
+   "verdict": "close",
+   "reason": "A tapped, indestructible artifact land in red and green. The main objection is the tapped entry in the first turns; the untapped duals with these colors, Crag and Game Trail, do more for the curve."
+  },
+  "Sledding Otter-Penguin": {
+   "verdict": "out",
+   "reason": "Three mana per counter on a 2/3 is a poor mana sink next to Clues, Bauble or Mindslaver."
+  },
+  "Sokka, Wolf Cove's Protector": {
+   "verdict": "out",
+   "reason": "A 3/3 with vigilance and nothing else on the turn I want Provisioner or Tannuk."
+  },
+  "Sol Ring": {
+   "verdict": "in",
+   "reason": "One mana for two, Toph on turn two or three, and a land entry if it is drawn after her. Biggest argument against: colorless mana does not pay Toph's three colors, so hands with it still need the right lands."
+  },
+  "Solar Array": {
+   "verdict": "out",
+   "reason": "A three-mana rock whose sunburst gift serves few artifacts."
+  },
+  "Solemn Simulacrum": {
+   "verdict": "close",
+   "reason": "It gives two entries, itself and a basic, and a card when it is sacrificed; earthbent it returns and does all again. It costs four like Toph, and Heaped Harvest does the same repeated entry a turn earlier."
+  },
+  "Solstice Revelations": {
+   "verdict": "out",
+   "reason": "Counts Mountains, of which I have five, so it seldom casts the spell free."
+  },
+  "Soul-Guide Lantern": {
+   "verdict": "in",
+   "reason": "One mana for an entry, exile of a card, and later all graveyards or a card; earthbent it returns, so I can take opposing graveyards each turn. It is my only graveyard answer and strong decks use graveyards. Biggest argument against: low power if nobody uses the graveyard, where it only cycles."
+  },
+  "Southern Air Temple": {
+   "verdict": "out",
+   "reason": "One counter for each creature I have, no other Shrine."
+  },
+  "Sparring Dummy": {
+   "verdict": "close",
+   "reason": "An artifact creature that is an entry and may give a milled land each turn. It can mill Springheart or Bumi and hits only a third of the time, so Tracker and Seismic Sense give steadier cards."
+  },
+  "Spartan Veteran": {
+   "verdict": "out",
+   "reason": "A one-mana attacker that needs two mana per power; the deck uses its first turns for rocks."
+  },
+  "Spire of Industry": {
+   "verdict": "in",
+   "reason": "Any color for one life once an artifact is there, and the list has almost thirty, many at one or two mana. Biggest argument against: on turn one without an artifact it is colorless."
+  },
+  "Springheart Nantuko": {
+   "verdict": "in",
+   "reason": "The most compact win: attached to a land that Toph earthbent, each entry makes a token copy of that land, which triggers the next copy, and Lotus Cobra or Tireless Provisioner pays the difference. It costs two mana, can be fetched by Chord or Seismic Sense, and alone makes a land or an insect on every entry. Biggest argument against: the enchanted land can be answered in response, losing the turn."
+  },
+  "Stalwart Valkyrie": {
+   "verdict": "out",
+   "reason": "Its cheap cost wants creature cards in my graveyard, where few arrive, and a 3/2 flyer ends nothing."
+  },
+  "Starfall Invocation": {
+   "verdict": "out",
+   "reason": "A five-mana sweeper that returns one creature; Blasphemous Act is far cheaper."
+  },
+  "Steel Overseer": {
+   "verdict": "out",
+   "reason": "A 1/1 for few artifact creatures, even if earthbent artifacts count."
+  },
+  "Sterling Hound": {
+   "verdict": "out",
+   "reason": "A 3/2 with surveil for three gives one entry and no card."
+  },
+  "Stocking the Pantry": {
+   "verdict": "close",
+   "reason": "Each earthbend stores a counter for a card at two mana, for one mana invested. It also counts Earthbender Ascension, but each card costs two extra, whereas Terrasymbiosis draws two at once for free."
+  },
+  "Stone Quarry": {
+   "verdict": "out",
+   "reason": "Always tapped, without green and without an extra use; Clifftop Retreat and Battlefield Forge give the same two colors untapped."
+  },
+  "Storm-Kiln Artist": {
+   "verdict": "out",
+   "reason": "Treasures per instant or sorcery need a spell count this list does not have."
+  },
+  "Strionic Resonator": {
+   "verdict": "in",
+   "reason": "Copying Bumi's combat trigger untaps all lands, and Resonator is one with Toph, so it repeats for infinite mana and combats. Before that it doubles Toph's earthbend or a landfall trigger each turn for two mana, and it is a cheap entry. Biggest argument against: outside Bumi it returns little per activation."
+  },
+  "Stroke of Midnight": {
+   "verdict": "in",
+   "reason": "Instant that destroys any nonland permanent at the price of a 1/1, so it handles what Haywire Mite and Swords cannot, like planeswalkers and commanders with an engine. Biggest argument against: three mana, so I choose between it and developing on turn three."
+  },
+  "Suki, Kyoshi Warrior": {
+   "verdict": "out",
+   "reason": "Her power and attack tokens need a wide board of creatures, while my board is artifacts and lands."
+  },
+  "Sun Warriors": {
+   "verdict": "out",
+   "reason": "Combat mana by number of creatures, for a wide board."
+  },
+  "Sun-Blessed Peak": {
+   "verdict": "out",
+   "reason": "A tapped dual with a late card for five mana."
+  },
+  "Sunpetal Grove": {
+   "verdict": "in",
+   "reason": "Green or white, untapped with any of thirteen basics, so it gives early green and the white for Swords and Toph. Biggest argument against: tapped when it is the first land of the game."
+  },
+  "Surge Conductor": {
+   "verdict": "out",
+   "reason": "Proliferates when artifacts enter, but there is usually one creature with counters to grow."
+  },
+  "Survivors' Encampment": {
+   "verdict": "out",
+   "reason": "Colorless unless I tap a creature, and creatures before turn four are one or two mana makers themselves."
+  },
+  "Swiftfoot Boots": {
+   "verdict": "in",
+   "reason": "Hexproof keeps Toph on the table and haste makes Bumi, Godo or Moraug attack the turn they arrive, before the table can answer; it is a two-mana entry that Godo finds. Biggest argument against: equip costs a mana each time and it does not stop sweepers."
+  },
+  "Swords to Plowshares": {
+   "verdict": "in",
+   "reason": "One mana, instant, exiles any creature, so it is the answer I can hold while still using my turn for the combo. Biggest argument against: only creatures, and white is my thinnest color."
+  },
+  "Talisman of Conviction": {
+   "verdict": "in",
+   "reason": "Untapped red or white for two mana covers the two colors that my basics lack, and puts Toph on turn three. Biggest argument against: no green, and it hurts a little each time."
+  },
+  "Talisman of Impulse": {
+   "verdict": "in",
+   "reason": "Red or green for two mana with no feeding needed, so it lets me cast a one-drop the same turn and Toph next turn. Biggest argument against: the damage adds up when used every turn."
+  },
+  "Tannuk, Memorial Ensign": {
+   "verdict": "in",
+   "reason": "Deals one to each opponent per entry and draws a card at the second entry in a turn, which a fetch land or a Toph artifact with a land drop does easily; Annie doubles him. He ends the game in the Springheart loop. Biggest argument against: at three mana he takes the slot of ramp the turn before Toph."
+  },
+  "Tax Collector": {
+   "verdict": "out",
+   "reason": "One turn of taxed spells or one detained creature is short; Drannith Magistrate for the same mana restricts the table permanently."
+  },
+  "Templar Knight": {
+   "verdict": "out",
+   "reason": "The search needs five Knights attacking; single copy."
+  },
+  "Temple of Triumph": {
+   "verdict": "out",
+   "reason": "A tapped dual with a scry in the colors that matter least."
+  },
+  "Terramorphic Expanse": {
+   "verdict": "in",
+   "reason": "Second Evolving Wilds: two entries for one drop, all three colors, and it repeats if earthbent. Biggest argument against: the tapped basic slows the turn before Toph."
+  },
+  "Terrasymbiosis": {
+   "verdict": "in",
+   "reason": "Toph's own end step puts two counters on a land, so for three mana it draws two cards every turn without an attack or further mana, the best card flow for this commander; Bumi draws four. Biggest argument against: it does nothing if Toph is removed and I have no other earthbend."
+  },
+  "The Aesir Escape Valhalla": {
+   "verdict": "out",
+   "reason": "A loop for a card in the graveyard with counters, slow and single target."
+  },
+  "The Animus": {
+   "verdict": "out",
+   "reason": "It is a two-mana entry, but its copies depend on legendary creatures in graveyards and would turn Toph into something else, stopping her artifact text."
+  },
+  "The Boulder, Ready to Rumble": {
+   "verdict": "close",
+   "reason": "He earthbends each attack for the number of strong creatures and would feed Terrasymbiosis on every combat with Bumi. He must attack as a 4/4 without evasion or haste, while Toph does this at my end step without risk."
+  },
+  "The Capitoline Triad": {
+   "verdict": "out",
+   "reason": "A ten-mana emblem from thirty mana of cards in the graveyard, the opposite of my returning permanents."
+  },
+  "The Cave of Two Lovers": {
+   "verdict": "out",
+   "reason": "Tokens, a land for hand and an earthbend across three turns for four mana."
+  },
+  "The Earth King": {
+   "verdict": "close",
+   "reason": "His Bear lets him find a basic for each strong attacker, and a repeated search of two or three lands is several entries. He costs Toph's turn and must attack through blockers, while fetch lands and Harrow do it from a safe place."
+  },
+  "The Last Agni Kai": {
+   "verdict": "out",
+   "reason": "A fight that depends on my small early creatures; its red mana trick has no payoff here."
+  },
+  "The Mycosynth Gardens": {
+   "verdict": "close",
+   "reason": "It becomes a copy of Resonator, Wellspring or Sol Ring and is then still used as an artifact, so it is a spare combo piece in a land slot. It taps for color only with an added mana, which costs in the first turns."
+  },
+  "The Stasis Coffin": {
+   "verdict": "in",
+   "reason": "When Toph has earthbent it, its exile brings it back tapped, so for two mana in every turn cycle I have protection from everything until my next turn: no attacks that hurt, no burn, no targeting. That buys all the turns the combos need. Biggest argument against: used without the earthbend it is a single Fog, and it takes Toph's trigger each turn."
+  },
+  "Thermo-Alchemist": {
+   "verdict": "out",
+   "reason": "One damage per turn and a few spells; Sabotender counts entries, which are many more."
+  },
+  "Thornglint Bridge": {
+   "verdict": "close",
+   "reason": "Indestructible artifact dual with my main color and white. It is always tapped, and Fortified Village and Sunpetal Grove give the same colors untapped, so it enters only if artifact count matters more."
+  },
+  "Threefold Thunderhulk": {
+   "verdict": "out",
+   "reason": "Seven mana for small artifact tokens which are not lands under Toph."
+  },
+  "Thrill of Possibility": {
+   "verdict": "out",
+   "reason": "Card selection without gain; it does not net a card or produce an entry."
+  },
+  "Thriving Bluff": {
+   "verdict": "out",
+   "reason": "A tapped dual; the untapped duals and Courtyard cover the colors."
+  },
+  "Thriving Grove": {
+   "verdict": "close",
+   "reason": "Green plus the missing color on one land, always tapped. It fixes best among tapped duals, but my turn one is already used by the fetch lands that also bring two entries."
+  },
+  "Thriving Heath": {
+   "verdict": "out",
+   "reason": "Tapped and tied to white, of which I need the least; Fortified Village and Sunpetal Grove give white with green untapped."
+  },
+  "Ticket Booth // Tunnel of Hate": {
+   "verdict": "out",
+   "reason": "A manifest and a late double strike; neither side is worth its mana without a combat plan."
+  },
+  "Tiger-Dillo": {
+   "verdict": "out",
+   "reason": "It cannot attack or block without a creature of power four, which this deck often does not have before turn five."
+  },
+  "Tireless Provisioner": {
+   "verdict": "in",
+   "reason": "A Treasure per entry pays for the next spell at once, so it is the second Lotus Cobra: it also completes the Springheart loop, storing mana instead of losing it. The Treasure triggers Reckless Fireweaver as an artifact. Biggest argument against: three mana with a fragile body, and Treasure tokens are not lands with Toph."
+  },
+  "Tireless Tracker": {
+   "verdict": "in",
+   "reason": "A Clue per land and per artifact means a steady flow of cards for all spare mana, and the Clues feed Fireweaver. Biggest argument against: each card costs two mana, and at three mana it wants to be played before the entries, on Toph's turns."
+  },
+  "Titan Forge": {
+   "verdict": "out",
+   "reason": "Three turns and nine mana for a 9/9 without evasion."
+  },
+  "Titania, Nature's Force": {
+   "verdict": "close",
+   "reason": "Replays Forests from the graveyard and each one makes a 5/3; with the loop on a Forest she makes infinite Elementals. Artifacts are not Forests, so she misses half of my entries that Baloths and Omnath see, and she costs six."
+  },
+  "Titania, Protector of Argoth": {
+   "verdict": "close",
+   "reason": "Zuran Orb turns every land and artifact into a 5/3 at instant speed, and each fetch land gives one, while she returns a land on entry. She needs lands to go away to do more than one entry, which strips my mana when a sweeper follows; Baloths grow from what the deck already does."
+  },
+  "Tome of Legends": {
+   "verdict": "close",
+   "reason": "A two-mana entry that gives a card for each Toph cast or attack, at one mana. Toph would rather stay out of combat, so it is about one card in most games, whereas Ichor Wellspring always draws two with an outlet."
+  },
+  "Toph, Hardheaded Teacher": {
+   "verdict": "in",
+   "reason": "Each spell I cast earthbends one, so many lands come back from sacrifice and wellsprings, Bauble and Coffin can all be reused in the same turn; every cast also draws one with Terrasymbiosis once a turn. She works without the commander. Biggest argument against: she costs four as Toph does, and in the first turn gives only a few 1/1 lands."
+  },
+  "Toph, the Blind Bandit": {
+   "verdict": "close",
+   "reason": "On turn three she earthbends a land, so Springheart can start a turn earlier without the commander, and she can be repeated if she returns. Later the commander already does it for free, and Earthbender Ascension does the same on turn three with a basic added."
+  },
+  "Toucan-Puffin": {
+   "verdict": "out",
+   "reason": "A 2/2 flyer with two power for a turn has no effect on entries, cards or mana."
+  },
+  "Towering Viewpoint": {
+   "verdict": "close",
+   "reason": "An artifact wall that is a two-mana entry, blocks well early and gives Bumi flying for three so that he connects. Its flying is a repeated safe use, but blocking is no function I lack with Coffin, and Boots give speed."
+  },
+  "Trapped in the Screen": {
+   "verdict": "close",
+   "reason": "Exiles an artifact, creature or enchantment for three with ward, a solid answer. It is a permanent, so it returns the card when a mass enchantment removal or my own Karn's Sylex at three hits it."
+  },
+  "Travel Preparations": {
+   "verdict": "out",
+   "reason": "Up to four counters for four mana total would draw twice with Terrasymbiosis, but only if I have two creatures and that enchantment."
+  },
+  "Treetop Freedom Fighters": {
+   "verdict": "out",
+   "reason": "A 2/1 and a 1/1 token for three mana suit a team attack, not this engine."
+  },
+  "True Ancestry": {
+   "verdict": "close",
+   "reason": "Two mana to return any permanent, for example Bumi, Springheart or a fetch land, plus a Clue. It is a fine rebuild card but dead in the first turns, and the plan has several independent wins instead of depending on a single recovered piece."
+  },
+  "Truefire Captain": {
+   "verdict": "out",
+   "reason": "Double red and double white from a green base for a damage body that my combos never use."
+  },
+  "Trusty Boomerang": {
+   "verdict": "out",
+   "reason": "A one-mana entry that comes back to my hand by tapping, so in theory a repeated entry for one mana after equip and use. Each cycle needs three mana and an untapped creature, far more than the earthbent Star."
+  },
+  "Tundra Wall": {
+   "verdict": "out",
+   "reason": "A 0/4 wall blocks early, but Elder blocks for the same mana and ramps, and Towering Viewpoint would be an artifact wall."
+  },
+  "Turn Inside Out": {
+   "verdict": "out",
+   "reason": "Three power for a turn and a manifest if it dies; no route of this deck depends on one big hit."
+  },
+  "Turtle-Duck": {
+   "verdict": "out",
+   "reason": "It blocks well for one mana, but the first turn is for Sol Ring, Bauble or Star, which are entries later."
+  },
+  "Ty Lee, Artful Acrobat": {
+   "verdict": "out",
+   "reason": "Removes one blocker per attack; no entry and no protection."
+  },
+  "Ulvenwald Mysteries": {
+   "verdict": "out",
+   "reason": "My nontoken creatures die rarely, and an earthbent land counts but that is about one Clue a turn, with two more mana to draw it; Terrasymbiosis draws from the same earthbend for nothing."
+  },
+  "Uncle Iroh": {
+   "verdict": "out",
+   "reason": "Makes Lessons cheaper; I have two or three."
+  },
+  "United Front": {
+   "verdict": "out",
+   "reason": "X Ally tokens with counters need a payoff for bodies; the only one here is Bombardment at one damage each."
+  },
+  "Unleash Fury": {
+   "verdict": "out",
+   "reason": "Doubling an attacker for one hit removes at most one player, while Bumi with Resonator repeats the attack against all."
+  },
+  "Urza's Cave": {
+   "verdict": "in",
+   "reason": "Finds any land onto the battlefield for three, itself returning when it was earthbent, which means two entries every turn cycle, and Crop Rotation can find it. Biggest argument against: it is colorless in the first turns."
+  },
+  "Valakut Exploration": {
+   "verdict": "in",
+   "reason": "Each entry shows a card I may play as long as it stays exiled this turn, so chains of lands and rocks feed on themselves, and what I do not play becomes damage to each opponent at my end step. It wins with the infinite landfall by finding any payoff. Biggest argument against: cards not used are lost, including combo pieces."
+  },
+  "Vengeful Villagers": {
+   "verdict": "out",
+   "reason": "It taps a creature when it attacks as a 3/3; the artifact sacrifice returns if earthbent, but Orb does it free at any time."
+  },
+  "Verge Rangers": {
+   "verdict": "out",
+   "reason": "Play lands from the top only if an opponent has more lands, and with Toph I nearly always have the most."
+  },
+  "Vibrant Cityscape": {
+   "verdict": "in",
+   "reason": "Third searcher of the Evolving Wilds kind, two entries for one drop and any color, and earthbent it is a repeated ramp. Biggest argument against: with Evolving Wilds, Terramorphic Expanse and Courtyard it is the fourth land whose mana arrives a turn late."
+  },
+  "Viewpoint Synchronization": {
+   "verdict": "close",
+   "reason": "Two basics onto the battlefield and one to hand for five, or three if a commander has connected. Toph does not always attack, and at five mana I want Bumi or Ashaya rather than a second layer of ramp."
+  },
+  "Volt Charge": {
+   "verdict": "out",
+   "reason": "Three damage and proliferate on one or two lands."
+  },
+  "Wake the Past": {
+   "verdict": "close",
+   "reason": "Returns all artifacts at once, each an entry with Toph, for a large Tannuk or Moraug turn after a sweeper. Seven mana and a full graveyard are both needed, and my artifacts mostly return one at a time through earthbend."
+  },
+  "Wandering Musicians": {
+   "verdict": "out",
+   "reason": "A power bonus for attackers on a four-mana body that must attack itself, in a deck with one or two attackers."
+  },
+  "War-Trained Slasher": {
+   "verdict": "out",
+   "reason": "A 4/3 with menace; its other clause needs battles, which nobody here plays."
+  },
+  "Warship Scout": {
+   "verdict": "out",
+   "reason": "A 2/1 for one mana without text gives nothing to a deck that wants mana or entries on turn one."
+  },
+  "Wary Thespian": {
+   "verdict": "out",
+   "reason": "Two looks of surveil on a 3/1 do not find the combo reliably, and it gives neither mana nor an entry."
+  },
+  "Water Tribe Captain": {
+   "verdict": "out",
+   "reason": "A five-mana team pump could use spare mana, but the team here is too small and Tracker's Clues use the mana better."
+  },
+  "Water Tribe Rallier": {
+   "verdict": "close",
+   "reason": "With waterbend my artifacts pay for the five, so each turn it can look at four cards and take Springheart, Cobra or a small creature. The creatures of power three or less are about ten, so it misses often, while Chord puts the one I need directly into play."
+  },
+  "Wayfarer's Bauble": {
+   "verdict": "in",
+   "reason": "One mana early, then two for a basic that gives Toph on turn three; with her out it is an entry, and earthbent it gives two more each turn for two mana. Biggest argument against: three mana in total for one land before the earthbend begins."
+  },
+  "What Must Be Done": {
+   "verdict": "out",
+   "reason": "Five mana to destroy all artifacts and creatures hits my own engine, since being lands does not save artifacts here; the return mode is a slow recursion."
+  },
+  "White Lotus Hideout": {
+   "verdict": "close",
+   "reason": "An untapped land that gives any color for an extra mana. That filter costs a mana on each early turn, so it loses against duals which give two of my three colors directly."
+  },
+  "White Lotus Tile": {
+   "verdict": "out",
+   "reason": "A tapped four-mana rock whose mana counts creatures sharing a type; Humans are perhaps two."
+  },
+  "Wind-Scarred Crag": {
+   "verdict": "out",
+   "reason": "A tapped red-white dual with one life."
+  },
+  "Wolf Cove Villager": {
+   "verdict": "out",
+   "reason": "A 2/2 for one mana that enters tapped; it has no text to connect with lands or artifacts."
+  },
+  "Wood Elves": {
+   "verdict": "close",
+   "reason": "Three mana for an untapped Forest, one entry and a body, and with Springheart attached and Lotus Cobra out the copies chain through all my Forests. It costs the turn before Toph and repeats a role held by Harrow, which gives up to three entries, but it is one of the first cards I would test."
+  },
+  "Wrenn and Realmbreaker": {
+   "verdict": "close",
+   "reason": "All lands and, with Toph, all artifacts make any color, and each turn a land becomes a creature that can carry Springheart. Great Divide Guide and Lantern already do the first and Toph the second; at three mana with GG it must also be defended from attacks."
+  },
+  "Wrenn's Resolve": {
+   "verdict": "close",
+   "reason": "Two cards for two mana that stay playable until my next turn end, which nets one card at a cheap price. The exiled combo piece may be lost if it comes too early, and it makes no entry; Valakut Exploration gives that effect every land."
+  },
+  "Wurmwall Sweeper": {
+   "verdict": "out",
+   "reason": "A two-mana entry with surveil 2; the station needs tapped creatures and gives only a flyer."
+  },
+  "Yip Yip!": {
+   "verdict": "out",
+   "reason": "A pump with flying for an Ally; it could help Bumi connect once."
+  },
+  "Yuyan Archers": {
+   "verdict": "out",
+   "reason": "A 3/1 that loots once can throw away a late land, yet it nets no card and is no land entry."
+  },
+  "Zhao, the Seething Flame": {
+   "verdict": "out",
+   "reason": "Five mana for a 5/5 with menace, the same price as Bumi, who untaps the lands and wins with one other piece."
+  },
+  "Zuko's Exile": {
+   "verdict": "close",
+   "reason": "It exiles an artifact, creature or enchantment at instant speed with no colored mana. Five mana is too much for one answer at this level when Beast Within and Stroke of Midnight cost three."
+  },
+  "Zuko's Offense": {
+   "verdict": "out",
+   "reason": "Two damage at sorcery speed kills only a mana creature; Swords at one mana kills all."
+  },
+  "Zuko, Avatar Hunter": {
+   "verdict": "out",
+   "reason": "Soldier tokens for red spells and I have few red spells."
+  },
+  "Zuko, Exiled Prince": {
+   "verdict": "out",
+   "reason": "Combat mana and a card for three mana each; it needs attacks, and Valakut Exploration shows cards for no mana."
+  },
+  "Zuran Orb": {
+   "verdict": "in",
+   "reason": "A free artifact, so a free entry, and a free sacrifice outlet at instant speed: earthbent lands come back as new entries, wellsprings and Harvest pay on death, and lands exiled or stolen in response give life. Its life also buys time against aggressive starts. Biggest argument against: before Toph it has no use except life, and it never wins alone."
+  }
+ }
+}

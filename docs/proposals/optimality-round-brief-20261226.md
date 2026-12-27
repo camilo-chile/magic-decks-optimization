@@ -106,3 +106,62 @@ that only shines there is not missed; (4) search, groups, restarts and confirmat
 **Collection update during the round (2026-12-26, 13:41 export, `ManaBox_Collection_2026-12-26_gift.csv`)**: new names Raven Eagle (Ezio, Azula) and Dai Li Agents (Ezio), given to the agents in
 `data/cache/optimality/new-cards-20261226.json`; the other 11 cards are extra copies. When the agents end and before the copies are shared: rebuild the pools (`scripts/build_pools.py`), add the triage row and verdict of both
 cards, and refresh the free full-art basics (4 foil TLA lands left the collection).
+
+## 9. Four-point reasons (owner, 2026-12-27)
+"X is out because Y is better" is not a reason: both could play. Each deck delivers `decks/phase2/optimal/<slug>.reasons.json`, `{"cards": {"<name>": {"job": "...", "doers": ["..."], "needed": 4, "fit": "..."}}}`, for every serious card left out.
+- `job`: what the card does in THIS deck's plan. `doers`: the cards of the final list that already do it. `needed`: how many the plan needs (from the plan file or the pod, never made up to match the count). `fit`: why those work better with the rest of the deck, naming at least one.
+- The card that would leave for it and what the whole deck loses are the measurement row (`slot`, `delta_W`) of `measure.json`. When the number favors the card left out, say so and say why it stays out (under the mark of 0.50, or a declared blind spot).
+- If the plan needs more cards of that job than the list has, the card is a candidate to enter, not a card to excuse: report it.
+- `python scripts/check_verdicts.py reasons <slug>` checks it. Cards of the same job may share `job`, `doers` and `needed`; the `fit` is written for each card. A script may fill the shared fields; a sentence pasted on many cards is refused.
+
+## 10. The mark is 0.50 (coordinator, 2026-12-26 23:50, agreed with the owner on 2026-12-27)
+A swap enters only when it is worth +0.50 or more returned alone from the final list, instead of 0.20: the errors that the independent review found in the four engines were larger than 0.20, so a smaller gain can be an error of the model.
+The mark was set AFTER the Kilo search had shown Thunderhulk +0.49 and Viewpoint +0.24, so it is not a rule fixed beforehand for those two: they are shown to the owner as close calls. Gains from 0.20 to 0.50 are listed in every report, never hidden.
+
+## 11. No silent mistakes (owner, 2026-12-27)
+
+Ozai and Electro were about to leave Azula because the simulator's pilot played Ozai badly; only the owner's doubt found it. He must never
+be the alarm. A swap reaches him only when THREE independent checks agree, and a simulator number alone never takes a card out:
+1. **Use**: logs show that the card that leaves and the card that enters are both played as an expert would (timing, abilities, triggers).
+2. **Real decks**: `scripts/edhrec_alarm.py`. Every card it flags as LEAVES or OUT gets an answer about THIS deck's plan, and its use in the
+   engine is checked as in 1, because a card that the engine plays badly looks bad without anyone noticing. RARE cards that enter are
+   examined for a blind spot that favors them. Popularity is not power: a flag asks, it does not decide.
+3. **Expert, blind**: a reviewer who sees both cards and the deck but no simulator number.
+When they disagree, today's card stays and the disagreement is shown to the owner.
+These checks cover EVERY owned card of the pool, not only the suspicious ones: `scripts/card_ledger.py` lists the checks each card has and
+exits with 1 while one is missing. Files per deck in `decks/phase2/optimal/`: `<slug>.usage.json` (written by the simulator's agent, every
+card that it measures: {"cards": {name: {"ok": bool, "note": str}}}) and `<slug>.expert.json` (blind reviewer, every card:
+{"cards": {name: {"verdict": "in|close|out", "reason": str}}}). A card the simulator does not model is decided without it.
+
+## 12. Order of the work, so that nothing is measured twice (owner, 2026-12-27)
+
+1. Complete pool. 2. Use of every modelled card audited and all faults fixed in one engine change; audit again. 3. Blind expert on every
+owned card. 4. Candidates = expert "in" or "close" + popular in real decks + today's cards. 5. ONE measuring run on those. 6. Conflicts
+answered in writing, copies shared. 7. Forge, only for the final lists. No step starts before the previous one of that deck is done.
+
+## 13. Functions before cards (owner, 2026-12-27)
+
+"Electro keeps the mana for three, so Horizon Stone leaves" is card against card: the deck may want BOTH. Every decision starts from the
+deck: (1) its plan and its weak points, from logs and from play; (2) for each function, how many pieces the plan needs, tested as a DENSITY
+sweep of the whole deck (one piece less, today's, one, two and three more, with the best cards of that job entering together and the least
+useful cards of OTHER jobs leaving); (3) only then which cards fill that number. A card leaves because its function is above the number
+that helps, or because the whole deck gains, never because another card of the same job exists. The odds of drawing at least one piece are
+part of the answer. First sweeps: Azula mana keeping (Electro, Horizon Stone, Ozai, The Last Agni Kai: her firebending mana is lost, 30 % in
+the logs of the old engine), ramp, evasion, haste and protection; Ezio team evasion, ramp, Assassins; Toph wipe insurance, land recursion, landfall
+payoffs, counters; Kilo protection, tap outlets, proliferate. An expert "out" that leans on another card is not accepted: it is measured.
+
+## 14. What the review of all the owner's messages added (2026-12-27)
+
+- `reasons.json` rows need `needed_from` (the density sweep that gives the number). A fit that rests on one better card is refused. A
+  "doer" does the job itself: a tutor is not a doer of the job of the card it finds. The same for the cards that stay in.
+- The final list is compared with EVERY earlier version in `decks/history/` (base, iterations 1, 2, 3 and 3.5), the same table for the
+  four decks. It must be the best of all; none may be weaker than iteration 3.
+- Every card of an earlier version is measured again (in `<slug>.candidates.json`): Gavel of the Righteous was lost in iteration 2.
+- Owner-proven cards leave only with +0.50 against their best seat in every stress test, and he decides. Toph: Hardened Scales, Annie Joins
+  Up, Terrasymbiosis, The Earth King, Seismic Tutelage, Horizon Stone, The Stasis Coffin. Ezio: Etrata the Silencer, Eagle Vision, Cover of
+  Darkness, Propaganda, Magister Sphinx, Ramses. Azula: Electro, Ozai, Archmage Emeritus, Horizon Stone, Propaganda.
+- Mindslaver: he played it and disliked it, because it turns the whole table against him. The engine does not see that cost: it does
+  not enter on a number alone; report it to him as his choice.
+- Time (owner, 2026-12-27, lowered from 4 h): at most 2 hours of measuring per deck, about 1 h to choose the list and 1 h to give every card its row. Short runs first, long ones only for what
+  can still pass the mark. No open search. At the limit, deliver what is proven; today's card stays wherever the proof is missing.
+- Kilo plays Spanish copies only. No purchases, no loans. Priority: Ezio, Toph, Azula, Kilo.

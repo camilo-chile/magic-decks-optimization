@@ -1,0 +1,5542 @@
+{
+ "plan_functions": {
+  "land_entries": "a card that makes a land enter beyond the natural land drop: land ramp onto the battlefield, fetch lands, extra land drops, land recursion, and cheap or returning artifacts that enter as lands with Toph out",
+  "earthbend": "an extra source of earthbend or land animation besides the commander",
+  "counters": "adds, doubles, proliferates or preserves +1/+1 counters (or other counters the deck uses)",
+  "landfall_payoffs": "turns land entries into cards, mana, bodies or damage",
+  "through_wide_board": "helps the closing route beat eight or more small chump blockers",
+  "through_big_creatures": "helps the closing route beat two or more creatures bigger than ours",
+  "mana_sinks": "a repeatable or scalable use for surplus mana"
+ },
+ "in": {
+  "Sol Ring": {
+   "functions": [
+    "ramp"
+   ],
+   "beats": "Everflowing Chalice",
+   "why": "One mana for two every turn, on turn 1; cast after Toph it is also a land entry. The Chalice needs {2} for one mana and {4} for two."
+  },
+  "Arcane Signet": {
+   "functions": [
+    "ramp"
+   ],
+   "beats": "Selesnya Signet",
+   "why": "Two mana for any of the three colors with no input mana; the Selesnya Signet needs {1} each time and never makes red."
+  },
+  "Talisman of Impulse": {
+   "functions": [
+    "ramp"
+   ],
+   "beats": "Mind Stone",
+   "why": "Makes red or green on turn 2 toward {1}{R}{G}{W}; Mind Stone draws a card later but gives only colorless in a three-color deck."
+  },
+  "Talisman of Conviction": {
+   "functions": [
+    "ramp"
+   ],
+   "beats": "Fellwar Stone",
+   "why": "Makes red or white, the two colors with the fewest sources here (17 each against 20 green), whatever the opponents play. Fellwar measured 0.4 points better at casting Toph by turn 4, inside the noise, and it depends on their lands."
+  },
+  "Lotus Cobra": {
+   "functions": [
+    "ramp",
+    "payoff"
+   ],
+   "beats": "Relic of Legends",
+   "why": "Two mana before Toph, and with her out every fetch, artifact and Harrow entry gives a mana of any color: it pays for the turns with three or four entries. The Relic costs three and starts with Toph."
+  },
+  "Great Divide Guide": {
+   "functions": [
+    "ramp"
+   ],
+   "beats": "Bender's Waterskin",
+   "why": "Turn 2, and it gives every land and every Ally a mana of any color: it fixes the hand before Toph and turns idle artifacts into mana after her. The Waterskin is one mana for three."
+  },
+  "Sakura-Tribe Elder": {
+   "functions": [
+    "land_entries",
+    "ramp",
+    "creature_body"
+   ],
+   "beats": "Explore",
+   "why": "Blocks, then fetches a basic at instant speed: never stranded without an extra land in hand, as Explore is, and it holds the ground once."
+  },
+  "Rampant Growth": {
+   "functions": [
+    "land_entries",
+    "ramp"
+   ],
+   "beats": "Elemental Teachings",
+   "why": "Turn 2 basic of the missing color, so Toph can arrive on turn 3. Elemental Teachings finds more, but at five mana it competes with the finishers."
+  },
+  "Shared Roots": {
+   "functions": [
+    "land_entries",
+    "ramp"
+   ],
+   "beats": "Roiling Regrowth",
+   "why": "Same turn-2 jump, and as a Lesson it adds a counter with the Hardheaded Teacher. Regrowth gives more entries but costs three; without Roots Toph lands by turn 4 in 82.4 % of the games instead of 83.7 %."
+  },
+  "Wayfarer's Bauble": {
+   "functions": [
+    "land_entries",
+    "ramp"
+   ],
+   "beats": "Burnished Hart",
+   "why": "One mana on turn 1, a real land by turn 2 or 3; with Toph it is an entry, and earthbent it goes and comes back for {2} every turn. The Hart costs three plus three."
+  },
+  "Harrow": {
+   "functions": [
+    "land_entries",
+    "ramp"
+   ],
+   "beats": "Roiling Regrowth",
+   "why": "The two basics enter untapped, so it costs one real mana, and with an earthbent land sacrificed it is three entries at instant speed. Regrowth brings them tapped."
+  },
+  "Cycle of Renewal": {
+   "functions": [
+    "land_entries"
+   ],
+   "beats": "Burnished Hart",
+   "why": "Three mana at instant speed for two basics plus the return of an earthbent land: three entries on any turn. The Hart needs six mana for the same, and it is a Lesson for the Teacher."
+  },
+  "Heaped Harvest": {
+   "functions": [
+    "land_entries",
+    "ramp"
+   ],
+   "beats": "Roiling Regrowth",
+   "why": "Three mana: with Toph two entries at once, and earthbent it is three more entries and two basics for {2} every turn. Regrowth costs the same and happens once."
+  },
+  "Tireless Provisioner": {
+   "functions": [
+    "payoff",
+    "ramp"
+   ],
+   "beats": "Titania, Protector of Argoth",
+   "why": "Three mana and each entry gives a Treasure at once, so a turn pays for the next spells, each token pings with the Fireweaver, and it closes the Nantuko loop. Titania starts at five mana and waits for a land to die."
+  },
+  "Wrenn and Realmbreaker": {
+   "functions": [
+    "ramp",
+    "protection",
+    "recursion"
+   ],
+   "beats": "Relic of Legends",
+   "why": "Survives creature and artifact removal, gives mana to every artifact-land, makes a land hexproof and digs a permanent when needed. The Relic measured one point faster (58 % against 57 % by turn 10), a tie, and it stops with Toph."
+  },
+  "Earthbender Ascension": {
+   "functions": [
+    "land_entries",
+    "payoff",
+    "earthbend"
+   ],
+   "beats": "The Cave of Two Lovers",
+   "why": "Three mana: earthbend 2, a basic on the battlefield, and from the fourth entry a counter with trample per land. The Cave takes three turns and its land goes to the hand."
+  },
+  "The Earth King": {
+   "functions": [
+    "land_entries",
+    "payoff"
+   ],
+   "beats": "Druid Class",
+   "why": "A 4/4 Bear at once, and each attack fetches a basic per creature of power 4 or more: earthbent lands qualify, and so do the Beasts of Baloths, so the ramp repeats every turn. A proven card of the owner."
+  },
+  "Crop Rotation": {
+   "functions": [
+    "land_entries",
+    "tutor"
+   ],
+   "beats": "Reckless Handling",
+   "why": "One mana at instant speed: an earthbent land pays and returns, two entries, and it finds Gruul Turf for the loop or Secret Tunnel for the hit. Handling is sorcery speed and may discard what it found."
+  },
+  "Blossoming Tortoise": {
+   "functions": [
+    "land_entries",
+    "engine",
+    "recursion",
+    "creature_body"
+   ],
+   "beats": "Druid Class",
+   "why": "Four mana: a land back on entry and again on every attack, every activated ability of our artifact-lands {1} cheaper (Wayfarer's Bauble, the Coffin, the Harvest), land creatures +1/+1. The Class pays five mana before its first extra land. The owner's card; in the model the gain is small."
+  },
+  "Terrasymbiosis": {
+   "functions": [
+    "draw",
+    "counters"
+   ],
+   "beats": "Garruk's Uprising",
+   "why": "Two or three cards every turn from Toph's own trigger, with no attack needed. The Uprising needs a creature of power 4 to enter, and only five cards of the list bring one."
+  },
+  "Tireless Tracker": {
+   "functions": [
+    "draw",
+    "payoff",
+    "mana_sinks"
+   ],
+   "beats": "Ulvenwald Mysteries",
+   "why": "A Clue for every land entry, before Toph too, and it grows as they are spent. The Mysteries needs one of our nontoken creatures to die each time."
+  },
+  "Valakut Exploration": {
+   "functions": [
+    "draw",
+    "through_wide_board"
+   ],
+   "beats": "Bitter Work",
+   "why": "Each entry is a card to play or a point of damage to every opponent, so late entries never go to waste. Bitter Work draws only after an attack with power 4."
+  },
+  "Tannuk, Memorial Ensign": {
+   "functions": [
+    "payoff",
+    "draw",
+    "through_wide_board"
+   ],
+   "beats": "Thermo-Alchemist",
+   "why": "Hits each opponent for every entry and draws on the second one each turn: with 2.8 entries a turn it is a drain and a card. The Alchemist does one a turn plus one per spell and draws nothing."
+  },
+  "Ichor Wellspring": {
+   "functions": [
+    "draw",
+    "land_entries"
+   ],
+   "beats": "Mycosynth Wellspring",
+   "why": "A card on entering and a card on dying: sacrificed as a land to Harrow, Crop Rotation, Zuran Orb or Bombardment while earthbent it draws two each cycle. The Mycosynth one only puts basic lands in hand, for the same two mana."
+  },
+  "Mishra's Bauble": {
+   "functions": [
+    "draw",
+    "land_entries"
+   ],
+   "beats": "Commander's Sphere",
+   "why": "Zero mana: a free entry, a free card, a free earthbend target every turn, and the zero-mana artifact of the Gruul Turf loop. The Sphere does the last part for three mana."
+  },
+  "Stocking the Pantry": {
+   "functions": [
+    "draw",
+    "counters"
+   ],
+   "beats": "Tome of Legends",
+   "why": "One mana, and every counter placed becomes a card for {2} later: Toph feeds it each turn, the Teacher on each spell. The Tome needs Toph to attack, which she does not want to do."
+  },
+  "Soul-Guide Lantern": {
+   "functions": [
+    "graveyard_hate",
+    "draw"
+   ],
+   "beats": "Return to Nature",
+   "why": "The one answer to graveyard decks, and never dead: one mana, an entry, a card, and earthbent it exiles or draws again each turn. Return to Nature takes one card, once."
+  },
+  "Sabotender": {
+   "functions": [
+    "payoff",
+    "through_wide_board"
+   ],
+   "beats": "Omnath, Locus of Rage",
+   "why": "Two mana and every land entry hits each opponent, blockers or not, with or without Toph. Omnath asks for seven mana before the first body."
+  },
+  "Reckless Fireweaver": {
+   "functions": [
+    "payoff",
+    "through_wide_board"
+   ],
+   "beats": "Thermo-Alchemist",
+   "why": "Two mana; artifacts cast, returned by earthbend, and every Treasure, Food and Clue hit each opponent. In its slot the Alchemist wins about 4 points less often by turn 10."
+  },
+  "Arbaaz Mir": {
+   "functions": [
+    "payoff",
+    "through_wide_board"
+   ],
+   "beats": "Fire Nation Archers",
+   "why": "Two mana; each nontoken artifact and legendary, and each earthbent artifact that comes back, hits all opponents and gains life, which also untaps Ragost. The Archers need five mana per 2 damage."
+  },
+  "Ragost, Deft Gastronaut": {
+   "functions": [
+    "win_line",
+    "payoff",
+    "mana_sinks"
+   ],
+   "beats": "Alibou, Ancient Witness",
+   "why": "Two mana, then {1} for 3 damage to every opponent, with an earthbent artifact that returns as the Food; any life gained untaps it. Alibou costs five and hits one target after attacking."
+  },
+  "Goblin Bombardment": {
+   "functions": [
+    "win_line",
+    "engine"
+   ],
+   "beats": "Mindslaver",
+   "why": "Free outlet: earthbent lands and artifacts die for damage and return, it finishes the Turf loop, and it answers small creatures. Two mana, no turn lost."
+  },
+  "Springheart Nantuko": {
+   "functions": [
+    "payoff",
+    "engine",
+    "mana_sinks",
+    "landfall_payoffs"
+   ],
+   "beats": "Embodiment of Insight",
+   "why": "Two mana; bestowed on an earthbent basic it copies the land with each entry, and with Cobra or Provisioner that never stops. The Embodiment lends bodies for one turn at five mana."
+  },
+  "Bumi, Unleashed": {
+   "functions": [
+    "earthbend",
+    "win_line",
+    "through_big_creatures",
+    "haste"
+   ],
+   "beats": "Badgermole",
+   "why": "Earthbend 4 is a hasty 4/4 land at once, the 5/4 trampler untaps all our lands on a hit, and with Ashaya or the Coating he attacks without end. Badgermole gives trample and no finish."
+  },
+  "Liquimetal Coating": {
+   "functions": [
+    "engine",
+    "removal"
+   ],
+   "beats": "Path to Exile",
+   "why": "With Toph out it makes Bumi a land, which ends the game when he connects; it also lets the Origin or the Resistance destroy any permanent. Toph can earthbend a creature it touches so that it returns if it dies, at a price: it becomes a 0/0 with two counters. Path is one answer to one creature."
+  },
+  "Ashaya, Soul of the Wild": {
+   "functions": [
+    "payoff",
+    "ramp",
+    "engine"
+   ],
+   "beats": "Titania, Nature's Force",
+   "why": "Every nontoken creature becomes a Forest that taps for mana and enters as landfall, and with Bumi the combats never end. Nature's Force makes 5/3s only from Forests entering."
+  },
+  "Toph, Hardheaded Teacher": {
+   "functions": [
+    "earthbend",
+    "engine",
+    "recursion"
+   ],
+   "beats": "Toph, the Blind Bandit",
+   "why": "Earthbend on every spell we cast, a used spell back for a discarded card on entry, and she drives the Gruul Turf loop. The Bandit earthbends once."
+  },
+  "Annie Joins Up": {
+   "functions": [
+    "removal",
+    "payoff",
+    "engine",
+    "through_big_creatures"
+   ],
+   "beats": "Strionic Resonator",
+   "why": "Kills a creature on entry and doubles every trigger of our legends for good: two earthbends each end step, Tannuk, Arbaaz and Bumi twice. The Resonator asks {2} per copy, one a turn."
+  },
+  "Seismic Tutelage": {
+   "functions": [
+    "counters",
+    "win_line"
+   ],
+   "beats": "Unleash Fury",
+   "why": "Doubles the counters at every attack and keeps them: on Secret Tunnel, which cannot be blocked, 4 becomes 8, 16, 32. Unleash Fury doubles once. Proven by the owner; never on a land that will die and return."
+  },
+  "Hardened Scales": {
+   "functions": [
+    "counters"
+   ],
+   "beats": "Patrolling Peacemaker",
+   "why": "One green mana and every earthbend is one bigger, so Terrasymbiosis draws one more each turn. The Peacemaker costs three and waits for opponents to commit crimes. Works for the owner."
+  },
+  "Zuran Orb": {
+   "functions": [
+    "engine",
+    "lifegain"
+   ],
+   "beats": "Lithoform Engine",
+   "why": "Zero mana: an entry, a free outlet at instant speed for earthbent lands, and life against aggression. The Engine costs four and two more per copy."
+  },
+  "Brightglass Gearhulk": {
+   "functions": [
+    "tutor",
+    "land_entries",
+    "draw"
+   ],
+   "beats": "Reckless Handling",
+   "why": "Fetches two cards (Sol Ring, Zuran Orb, a Bauble, Scales, the Mite) with a 4/4 body that is itself a land entry. Handling finds one and discards at random."
+  },
+  "Chord of Calling": {
+   "functions": [
+    "tutor",
+    "mana_sinks"
+   ],
+   "beats": "Reckless Handling",
+   "why": "Instant, and it puts the creature onto the battlefield: Bumi with the Coating out, Baloths before a Harrow, Ashaya for the Bombardment loop. Idle creatures and earthbent lands pay."
+  },
+  "Seismic Sense": {
+   "functions": [
+    "draw",
+    "tutor"
+   ],
+   "beats": "Cathartic Reunion",
+   "why": "One mana, digs as deep as our lands, artifacts included (six to ten cards by the middle game), for the creature or the land that is missing. The Reunion costs two cards to see three."
+  },
+  "Swords to Plowshares": {
+   "functions": [
+    "removal"
+   ],
+   "beats": "Dispatch",
+   "why": "One white mana, instant, exiles any creature on turn 1. Dispatch only taps until three artifacts are out."
+  },
+  "Fateful Absence": {
+   "functions": [
+    "removal"
+   ],
+   "beats": "Exorcise",
+   "why": "Two mana, instant, any creature or planeswalker of any size, also in answer to a combo. Exorcise is a sorcery and misses creatures of power 3 or less."
+  },
+  "Beast Within": {
+   "functions": [
+    "removal"
+   ],
+   "beats": "Path to Exile",
+   "why": "Instant, any permanent, lands included, for one green, and what is left is always a 3/3. Path stops creatures only."
+  },
+  "Haywire Mite": {
+   "functions": [
+    "removal",
+    "land_entries",
+    "lifegain"
+   ],
+   "beats": "Insidious Fungus",
+   "why": "One mana: an entry, then exile an artifact or enchantment for {G}, and earthbent it returns to do it again; the Gearhulk finds it. The Fungus destroys for {2} and stays dead."
+  },
+  "Origin of Metalbending": {
+   "functions": [
+    "removal",
+    "protection"
+   ],
+   "beats": "Horrid Vigor",
+   "why": "Two mana, instant: destroys an artifact or enchantment, or gives a counter and indestructible; the counter draws with Terrasymbiosis. The Vigor has only the second half."
+  },
+  "Collective Resistance": {
+   "functions": [
+    "removal",
+    "protection"
+   ],
+   "beats": "Return to Nature",
+   "why": "For {1}{G}{G}{G} it destroys an artifact, an enchantment and saves Toph with hexproof and indestructible; for two mana any one of the three."
+  },
+  "Planar Outburst": {
+   "functions": [
+    "wipe"
+   ],
+   "beats": "Hour of Revelation",
+   "why": "Destroys only nonland creatures: earthbent lands, artifact creatures and all our enchantments stay, and with Ashaya everything of ours. The Hour also kills our eight enchantments, and asks for three white."
+  },
+  "Drannith Magistrate": {
+   "functions": [
+    "tax_defense"
+   ],
+   "beats": "Ghostly Prison",
+   "why": "Two mana, and three opponents cannot cast their commanders, nor from the graveyard or exile. It is disruption and not part of the plan. Ghostly Prison only taxes attacks."
+  },
+  "Redirect Lightning": {
+   "functions": [
+    "protection",
+    "removal"
+   ],
+   "beats": "Return the Favor",
+   "why": "One red mana, plus {2} or 5 life, turns a removal spell on its owner's side; it can be cast on the winning turn. The Favor costs three for the same mode."
+  },
+  "The Stasis Coffin": {
+   "functions": [
+    "protection",
+    "tax_defense"
+   ],
+   "beats": "Swiftfoot Boots",
+   "why": "Earthbent it leaves and returns each turn: for {2} we have protection from everything until our next turn, every round. It stops attacks and targeted damage on us; the Boots guard one creature. The owner has seen it decide a game."
+  },
+  "Command Tower": {
+   "functions": [
+    "land"
+   ],
+   "beats": "Rumble Arena",
+   "why": "Any of the three colors, untapped, always. The Arena gives colorless or asks {1} for a color."
+  },
+  "Exotic Orchard": {
+   "functions": [
+    "land"
+   ],
+   "beats": "Spire of Industry",
+   "why": "Against three opponents it nearly always makes our colors for free; the Spire needs an artifact out, and there is none in most openings."
+  },
+  "Rootbound Crag": {
+   "functions": [
+    "land"
+   ],
+   "beats": "Slagwoods Bridge",
+   "why": "Red or green, untapped with any of 15 basic Mountains and Forests. The Bridge always enters tapped."
+  },
+  "Sunpetal Grove": {
+   "functions": [
+    "land"
+   ],
+   "beats": "Thornglint Bridge",
+   "why": "Green or white, untapped with any of 16 basic Forests and Plains; the Bridge costs a turn each time it is drawn early."
+  },
+  "Clifftop Retreat": {
+   "functions": [
+    "land"
+   ],
+   "beats": "Rustvale Bridge",
+   "why": "Red or white, the hardest pair for this deck, untapped with a Mountain or a Plains. The Bridge is the same pair, tapped."
+  },
+  "Game Trail": {
+   "functions": [
+    "land"
+   ],
+   "beats": "Great Furnace",
+   "why": "Two colors, untapped with a Mountain or Forest in hand. The Furnace makes only red and dies to artifact removal."
+  },
+  "Fortified Village": {
+   "functions": [
+    "land"
+   ],
+   "beats": "Kyoshi Village",
+   "why": "Green or white, untapped with a Forest or Plains in hand, on the turns when Toph is due. Kyoshi Village is always tapped and pays its card back only for five mana."
+  },
+  "Furycalm Snarl": {
+   "functions": [
+    "land"
+   ],
+   "beats": "Radiant Summit",
+   "why": "Red or white with a Mountain or Plains to reveal from turn 1; the Summit wants two basics out first. They measured even (82.2 and 82.6 % for Toph by turn 4), so the built card stays."
+  },
+  "Battlefield Forge": {
+   "functions": [
+    "land"
+   ],
+   "beats": "Radiant Summit",
+   "why": "Untapped red or white alone on turn 1 or 2, where the Summit enters tapped until two basics are out."
+  },
+  "Evolving Wilds": {
+   "functions": [
+    "land_entries",
+    "land"
+   ],
+   "beats": "Cabaretti Courtyard",
+   "why": "Fixes any color, two entries, and earthbent it is sacrificed and returns every turn for a land each time. The Courtyard is gone as soon as it enters, so Toph's trigger never finds it."
+  },
+  "Terramorphic Expanse": {
+   "functions": [
+    "land_entries",
+    "land"
+   ],
+   "beats": "Sun-Blessed Peak",
+   "why": "The second of three fetches: the zero-mana target of Toph's trigger, worth two entries and a real land each turn. The Peak asks {4} for a card."
+  },
+  "Vibrant Cityscape": {
+   "functions": [
+    "land_entries",
+    "land"
+   ],
+   "beats": "Jungle Shrine",
+   "why": "The third fetch; it also fixes, and it is the engine that turns the commander's trigger into land each turn. The Shrine fixes better on one turn and then does nothing with Toph."
+  },
+  "Ba Sing Se": {
+   "functions": [
+    "land",
+    "earthbend",
+    "mana_sinks"
+   ],
+   "beats": "Darksteel Citadel",
+   "why": "A green source that earthbends 2 for three mana, a second fetch cycle in the same turn. The Citadel is colorless and only resists."
+  },
+  "Secret Tunnel": {
+   "functions": [
+    "land",
+    "evasion",
+    "mana_sinks"
+   ],
+   "beats": "Rogue's Passage",
+   "why": "Cannot be blocked itself: earthbent, it carries Tutelage or a pile of counters into any player for no mana. The Passage asks {4} each turn."
+  },
+  "Urza's Cave": {
+   "functions": [
+    "land",
+    "tutor",
+    "land_entries",
+    "mana_sinks"
+   ],
+   "beats": "Buried Ruin",
+   "why": "Earthbent, it fetches any land for {3} and returns: Gruul Turf for the loop, Ba Sing Se, a fetch. The Ruin returns one artifact to hand."
+  },
+  "Gruul Turf": {
+   "functions": [
+    "land",
+    "recursion",
+    "engine"
+   ],
+   "beats": "Karn's Bastion",
+   "why": "Two mana from one land, replays a fetch or a used artifact, and is a piece of the loop with the Teacher and an outlet. The Bastion is colorless and asks {4} to add one counter each."
+  },
+  "Rampaging Baloths": {
+   "functions": [
+    "payoff",
+    "creature_body",
+    "through_wide_board"
+   ],
+   "beats": "Embodiment of Fury",
+   "why": "A 4/4 body for every land entry, those of the end step included, that stays on the table to block a wide board or two big creatures and attacks the next turn. Embodiment of Fury animates our own lands for one turn and risks them."
+  },
+  "Stroke of Midnight": {
+   "functions": [
+    "removal"
+   ],
+   "beats": "Path to Exile",
+   "why": "Any nonland permanent at instant speed for three mana, a combo piece or a lock included; what it leaves is a 1/1. Path answers creatures only."
+  },
+  "Make a Stand": {
+   "functions": [
+    "protection",
+    "combat_trick"
+   ],
+   "beats": "Deflecting Swat",
+   "why": "Three mana and the whole team survives a destroy wipe or a bad block, the earthbent lands and the artifact creatures with their counters. Swat saves one target and does nothing against a wipe."
+  },
+  "Chaos Warp": {
+   "functions": [
+    "removal"
+   ],
+   "beats": "Hardlight Containment",
+   "why": "Any permanent at instant speed, indestructible or recurring commanders included, shuffled away for three mana. The Containment is a sorcery for creatures that goes when its artifact goes."
+  },
+  "Wood Elves": {
+   "functions": [
+    "land_entries",
+    "ramp",
+    "creature_body"
+   ],
+   "beats": "Chromatic Lantern",
+   "why": "Three mana for a Forest that enters untapped, so two in truth, a land entry with every payoff out, and a body that blocks or feeds Bombardment. The Lantern fixes colors and enters as one land too, but only with Toph out."
+  },
+  "Rugged Prairie": {
+   "functions": [
+    "land"
+   ],
+   "beats": "Radiant Summit",
+   "why": "With one red or white source it makes two red or two white, for the Gearhulk and Planar Outburst, or one of each for Justice Strike, and it never enters tapped. The Summit gives one mana of one color."
+  },
+  "Elsewhere Flask": {
+   "functions": [
+    "draw",
+    "land_entries",
+    "engine"
+   ],
+   "beats": "Commander's Sphere",
+   "why": "Two mana for a card and, with Toph, a land entry; it is its own free outlet, so earthbent it gives a card and an entry every turn for no mana, and each entry pings with Arbaaz and Fireweaver. The Sphere does the same for three mana. Sacrifice it at the end step: the lands lose their other abilities that turn."
+  },
+  "Justice Strike": {
+   "functions": [
+    "removal"
+   ],
+   "beats": "Path to Exile",
+   "why": "Two mana at instant speed, from an empty board, for every creature whose power is at least its toughness, which is nearly every fast attacker; 89 draws of a hundred have both colors by turn 4. Path costs one and hits walls too, but gives the opponent a land in a deck that wins around turn 10 to 12."
+  }
+ },
+ "out": {
+  "Fire Nation Archers": {
+   "class": "serious",
+   "functions": [
+    "mana_sinks",
+    "through_wide_board",
+    "payoff"
+   ],
+   "better": [
+    "Reckless Fireweaver"
+   ],
+   "why": "The Archers cost four, then five mana per activation for 2 damage to each opponent. Reckless Fireweaver costs two and does 1 for each artifact that enters, with no mana: with it the simulator wins 42 % by turn 10, with the Archers 39 %.",
+   "for_it": "They need nothing else on the table, drain through any board and leave a 2/2 each time, so they win a stalled game with the commander gone."
+  },
+  "Legion Guildmage": {
+   "class": "serious",
+   "functions": [
+    "mana_sinks",
+    "through_wide_board",
+    "win_line"
+   ],
+   "better": [
+    "Ragost, Deft Gastronaut",
+    "Tannuk, Memorial Ensign"
+   ],
+   "why": "Six mana and a tap for 3 damage to each opponent, once a turn on a 2/2. Ragost does the same 3 damage for {1} and an artifact that comes back, and Tannuk pings all three for each land with no mana.",
+   "for_it": "A two-mana body that is never dead: it taps a blocker or an attacker early and drains without any other piece late."
+  },
+  "Toph, the Blind Bandit": {
+   "class": "serious",
+   "functions": [
+    "earthbend",
+    "through_big_creatures",
+    "win_line",
+    "creature_body"
+   ],
+   "better": [
+    "Bumi, Unleashed",
+    "Toph, Hardheaded Teacher"
+   ],
+   "why": "Nearly level in the model. She earthbends 2 once and is a big body with no trample or evasion, one chump block a turn. Toph, Hardheaded Teacher earthbends on every spell for one mana more, and Bumi, Unleashed earthbends 4 and gives another combat.",
+   "for_it": "For three mana a fetch goes and returns at once, and with Ashaya plus Bombardment or Zuran Orb she is an endless loop that Chord finds."
+  },
+  "Druid Class": {
+   "class": "serious",
+   "functions": [
+    "land_entries",
+    "lifegain",
+    "payoff"
+   ],
+   "better": [
+    "Blossoming Tortoise"
+   ],
+   "why": "Five mana in two payments before the first extra land drop, and by then the hand seldom holds two lands. Blossoming Tortoise is four mana, returns a land at once and again every time it attacks, and makes the artifact abilities cheaper.",
+   "for_it": "It is an enchantment, so it survives creature wipes, costs only two on an early turn and gains life on every entry."
+  },
+  "Omnath, Locus of Rage": {
+   "class": "serious",
+   "functions": [
+    "payoff",
+    "win_line",
+    "creature_body"
+   ],
+   "better": [
+    "Rampaging Baloths",
+    "Sabotender"
+   ],
+   "why": "Seven mana with two red and two green, and the 5/5s wait a turn. Rampaging Baloths does the same with 4/4s a turn earlier and in one color; Sabotender turns the same entries into damage to all opponents from turn 2.",
+   "for_it": "Each entry is a 5/5 and each Elemental that dies is 3 damage, so a wipe with four of them kills a player."
+  },
+  "Titania, Nature's Force": {
+   "class": "serious",
+   "functions": [
+    "payoff",
+    "recursion",
+    "creature_body"
+   ],
+   "better": [
+    "Rampaging Baloths",
+    "Ashaya, Soul of the Wild"
+   ],
+   "why": "Six mana, and only Forests entering count: the list has ten, and artifacts are lands with Toph but never Forests. Rampaging Baloths costs the same and counts every land, artifacts included.",
+   "for_it": "With Ashaya out every creature is a Forest, so each one brings a 5/3, and she replays Forests from the graveyard."
+  },
+  "Embodiment of Fury": {
+   "class": "serious",
+   "functions": [
+    "payoff",
+    "through_wide_board",
+    "creature_body"
+   ],
+   "better": [
+    "Rampaging Baloths",
+    "Sabotender"
+   ],
+   "why": "Its bodies are our own lands for one turn: each 3/3 that attacks costs a mana and a normal land that dies in combat is gone. For two mana more Rampaging Baloths makes 4/4s that stay; Sabotender turns the same entry into damage no blocker stops.",
+   "for_it": "Four mana, trample for every earthbent land, and a hasty 3/3 per entry on the turn it lands: with Bumi's extra combat it is a real kill."
+  },
+  "Embodiment of Insight": {
+   "class": "serious",
+   "functions": [
+    "payoff",
+    "earthbend",
+    "creature_body"
+   ],
+   "better": [
+    "Springheart Nantuko",
+    "Earthbender Ascension"
+   ],
+   "why": "Five mana for 3/3s that last one turn and have no trample, so any small blocker stops them. Springheart Nantuko makes bodies that stay for two; Earthbender Ascension earthbends and adds a counter with trample for each entry.",
+   "for_it": "Vigilance is better than it looks: the earthbent lands attack and still tap for mana, and the bodies do not cost a land's mana as with Fury."
+  },
+  "Alibou, Ancient Witness": {
+   "class": "serious",
+   "functions": [
+    "payoff",
+    "win_line",
+    "haste",
+    "creature_body"
+   ],
+   "better": [
+    "Ragost, Deft Gastronaut",
+    "Bumi, Unleashed"
+   ],
+   "why": "Five mana, needs an artifact creature attacking, and hits one target for the number of tapped artifacts, three or four here. Ragost costs two and does 3 to each of three opponents for {1} without attacking.",
+   "for_it": "An earthbent artifact is an artifact creature with haste, so Alibou can shoot the turn he lands, and the scry finds the next piece. The owner likes him and finds him expensive."
+  },
+  "Thermo-Alchemist": {
+   "class": "serious",
+   "functions": [
+    "payoff",
+    "through_wide_board"
+   ],
+   "better": [
+    "Reckless Fireweaver",
+    "Arbaaz Mir"
+   ],
+   "why": "One damage to each opponent a turn plus one for each instant and sorcery we cast. Reckless Fireweaver counts every artifact that enters, returns included, and every token of Provisioner and Tracker: about 4 points more by turn 10. Arbaaz Mir also gains life.",
+   "for_it": "Two mana, works on turn 3 without the commander or any other card, and blocks as a 0/3. The first card to take if the Fireweaver is missing."
+  },
+  "Bumi, Eclectic Earthbender": {
+   "class": "serious",
+   "functions": [
+    "earthbend",
+    "counters",
+    "through_wide_board",
+    "creature_body"
+   ],
+   "better": [
+    "Bumi, Unleashed",
+    "Hardened Scales"
+   ],
+   "why": "Five mana for earthbend 1 and counters only when he attacks and survives. Bumi, Unleashed costs the same, earthbends 4 at once and has the endless combat with Ashaya or the Coating.",
+   "for_it": "Two counters on every land creature each attack grow a wide earthbent team fast, and with Ashaya and an outlet his entry is a loop."
+  },
+  "Badgermole": {
+   "class": "serious",
+   "functions": [
+    "earthbend",
+    "through_big_creatures",
+    "creature_body"
+   ],
+   "better": [
+    "Bumi, Unleashed"
+   ],
+   "why": "Five mana for earthbend 2 and trample. Bumi, Unleashed is the same price with twice the earthbend, trample on the body and a finish; one five-drop of this kind is what the curve bears beside Ashaya and two six-drops.",
+   "for_it": "Trample on everything with a counter solves the chump blockers for the whole land army, and its entry loops with Ashaya and Bombardment."
+  },
+  "The Boulder, Ready to Rumble": {
+   "class": "serious",
+   "functions": [
+    "earthbend",
+    "payoff",
+    "creature_body"
+   ],
+   "better": [
+    "Annie Joins Up",
+    "Earthbender Ascension"
+   ],
+   "why": "It earthbends only when it attacks, and as many as our creatures of power 4: one or two in most turns. Annie Joins Up costs the same, kills a creature and doubles Toph's own earthbend every turn without combat.",
+   "for_it": "Four mana for a 4/4 that counts itself, so it earthbends at least once per attack and grows with each earthbent land."
+  },
+  "Earth Kingdom General": {
+   "class": "serious",
+   "functions": [
+    "earthbend",
+    "lifegain",
+    "creature_body"
+   ],
+   "better": [
+    "Earthbender Ascension",
+    "Toph, Hardheaded Teacher"
+   ],
+   "why": "Four mana for one earthbend 2 and 2 life or so a turn. Earthbender Ascension does the earthbend for three, brings a land and keeps adding counters.",
+   "for_it": "With Ashaya and an outlet it loops, and the life each turn untaps Ragost."
+  },
+  "Haru, Hidden Talent": {
+   "class": "serious",
+   "functions": [
+    "earthbend",
+    "creature_body"
+   ],
+   "better": [
+    "Toph, Hardheaded Teacher"
+   ],
+   "why": "Earthbends when another Ally enters, and the list has four besides the commander. Toph, Hardheaded Teacher earthbends on each of the other spells too.",
+   "for_it": "Two mana, and with Ashaya every Ally that dies comes back and earthbends itself again: a loop with any free outlet."
+  },
+  "Earthbending Lesson": {
+   "class": "serious",
+   "functions": [
+    "earthbend"
+   ],
+   "better": [
+    "Bumi, Unleashed",
+    "Ba Sing Se"
+   ],
+   "why": "Four mana at sorcery speed for one hasty 4/4 land. Bumi, Unleashed adds one mana and brings the same earthbend plus a 5/4 trampler that wins games.",
+   "for_it": "A surprise attacker that returns if it dies, and as a Lesson the Teacher puts two more counters on a land."
+  },
+  "Rockalanche": {
+   "class": "serious",
+   "functions": [
+    "earthbend",
+    "win_line"
+   ],
+   "better": [
+    "Bumi, Unleashed",
+    "Seismic Tutelage"
+   ],
+   "why": "X is the Forests in play: with ten in the list it is two or three on the turn it matters. Bumi, Unleashed always earthbends 4; Seismic Tutelage doubles what is already there each attack.",
+   "for_it": "Three mana, a second use from the graveyard, and with Ashaya every creature counts as a Forest."
+  },
+  "The Cave of Two Lovers": {
+   "class": "serious",
+   "functions": [
+    "land_entries",
+    "earthbend",
+    "tutor"
+   ],
+   "better": [
+    "Earthbender Ascension"
+   ],
+   "why": "It earthbends on its third turn and its land goes to the hand. Earthbender Ascension earthbends and puts the land onto the battlefield the turn it is cast, for one mana less.",
+   "for_it": "It finds Secret Tunnel, the best carrier of Tutelage, and leaves two bodies for Bombardment."
+  },
+  "Awakening of Vitu-Ghazi": {
+   "class": "serious",
+   "functions": [
+    "win_line",
+    "counters",
+    "combat_trick"
+   ],
+   "better": [
+    "Seismic Tutelage",
+    "Make a Stand"
+   ],
+   "why": "Five mana for nine counters on one land, which a single chump blocker stops. Seismic Tutelage costs four, stays, and on Secret Tunnel its counters connect every turn; Make a Stand protects the counters already there for three.",
+   "for_it": "Instant and hasty: at the end of an opponent's turn, or on an unblockable Tunnel, it is 9 damage from nowhere and nine cards with Terrasymbiosis."
+  },
+  "Banefire": {
+   "class": "serious",
+   "functions": [
+    "win_line",
+    "removal",
+    "mana_sinks"
+   ],
+   "better": [
+    "Ragost, Deft Gastronaut",
+    "Bumi, Unleashed"
+   ],
+   "why": "All our mana hits one of three players. Ragost gives 3 to each for {1} every turn, and Bumi turns the lands into attackers and attacks again after each hit.",
+   "for_it": "It cannot be countered or prevented from X 5 on, and it kills a creature when needed."
+  },
+  "Comet Storm": {
+   "class": "serious",
+   "functions": [
+    "win_line",
+    "removal",
+    "mana_sinks"
+   ],
+   "better": [
+    "Ragost, Deft Gastronaut",
+    "Goblin Bombardment"
+   ],
+   "why": "Three targets for 5 each cost nine mana. Ragost does 9 damage around the table for {1} each turn, and Goblin Bombardment is the free outlet of two endless loops.",
+   "for_it": "Instant, one-sided wipe of several creatures in the middle game, and a finish that ignores blockers."
+  },
+  "Mindslaver": {
+   "class": "serious",
+   "functions": [
+    "engine",
+    "win_line"
+   ],
+   "better": [
+    "Goblin Bombardment",
+    "Bumi, Unleashed"
+   ],
+   "why": "Ten mana for the first turn (six and four), then four each round and Toph's only earthbend, so no fetch or Harvest comes back: some two entries a turn lost. It takes one opponent of three; the other two play on and unite against us, which is what happened when the owner played it. If she dies, or it is bounced, it does not return: nothing in the list fetches it or brings it back from the graveyard. Bumi, Unleashed ends the game with one connection, and Goblin Bombardment is the outlet of the loops at two mana.",
+   "for_it": "With Toph it is a lock without any other card: earthbent it comes back even when exiled, and against the last opponent it is a won game. It also lets us spend his removal on his friends."
+  },
+  "Overpowering Attack": {
+   "class": "serious",
+   "functions": [
+    "win_line"
+   ],
+   "better": [
+    "Bumi, Unleashed"
+   ],
+   "why": "One extra combat, for three mana only if Toph hit a player that turn, otherwise five. Bumi gives one at every hit, untaps the lands and stays for the next turns with four counters on a land.",
+   "for_it": "The untap covers all attackers, not only lands, and with Tutelage it is one more doubling. A card of the owner."
+  },
+  "Unleash Fury": {
+   "class": "serious",
+   "functions": [
+    "combat_trick",
+    "win_line"
+   ],
+   "better": [
+    "Seismic Tutelage",
+    "Make a Stand"
+   ],
+   "why": "It doubles the power of one creature for one combat, and does nothing if it is blocked. Seismic Tutelage doubles the counters for good at every attack, and Make a Stand works for the whole team, also in defense.",
+   "for_it": "Two mana at instant speed: on an unblocked Secret Tunnel with 10 counters it is 20 damage by surprise."
+  },
+  "Wake the Past": {
+   "class": "serious",
+   "functions": [
+    "recursion",
+    "win_line"
+   ],
+   "better": [
+    "Blossoming Tortoise",
+    "Wrenn and Realmbreaker"
+   ],
+   "why": "Seven mana, and our sacrificed artifacts mostly return by earthbend, so the graveyard holds two or three. Blossoming Tortoise puts land back for four and again at each attack.",
+   "for_it": "After an artifact wipe it is a full rebuild and five or more entries at once."
+  },
+  "Bitter Work": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "earthbend",
+    "mana_sinks"
+   ],
+   "better": [
+    "Terrasymbiosis",
+    "Ba Sing Se"
+   ],
+   "why": "One card per attack with power 4, and one earthbend 4 a game for four mana. Terrasymbiosis draws two or three each turn without attacking.",
+   "for_it": "It sees each player attacked, so a spread attack can draw three, and the earthbend 4 is a real body late."
+  },
+  "Garruk's Uprising": {
+   "class": "serious",
+   "functions": [
+    "evasion",
+    "through_wide_board",
+    "draw"
+   ],
+   "better": [
+    "Terrasymbiosis",
+    "Secret Tunnel"
+   ],
+   "why": "Trample is good and the draw small: few cards here bring a creature of power 4. Terrasymbiosis draws each turn from the commander's trigger; Secret Tunnel connects without trample.",
+   "for_it": "It gives trample to the entire land army, the Beasts of Baloths draw a card each, and it replaces itself with one big creature out."
+  },
+  "Glorious Sunrise": {
+   "class": "serious",
+   "functions": [
+    "evasion",
+    "draw",
+    "ramp"
+   ],
+   "better": [
+    "Terrasymbiosis",
+    "Valakut Exploration"
+   ],
+   "why": "Five mana for a card or trample each turn from the next combat on. Terrasymbiosis gives two or three cards a turn for three mana.",
+   "for_it": "Always has a useful mode: trample to finish, three green mana, or a card with a creature of power 3."
+  },
+  "Aang's Iceberg": {
+   "class": "serious",
+   "functions": [
+    "removal"
+   ],
+   "better": [
+    "Beast Within",
+    "Fateful Absence"
+   ],
+   "why": "Three mana for an exile that ends when the enchantment leaves. Beast Within costs the same, is final and hits lands; Fateful Absence takes a creature for two.",
+   "for_it": "Flash, exile, any nonland permanent: it answers indestructible commanders and can be recast to the table's surprise by its own sacrifice."
+  },
+  "Abrade": {
+   "class": "serious",
+   "functions": [
+    "removal"
+   ],
+   "better": [
+    "Collective Resistance",
+    "Fateful Absence"
+   ],
+   "why": "Three damage misses most creatures worth a card after turn 5. Collective Resistance also destroys the artifact and can do three jobs at once; Fateful Absence kills any size for the same two mana.",
+   "for_it": "Early it kills the mana creature or the rock for two mana, whichever is there: it is never without a target."
+  },
+  "Allies at Last": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "through_big_creatures"
+   ],
+   "better": [
+    "Fateful Absence",
+    "Annie Joins Up"
+   ],
+   "why": "It needs two creatures with power on our side, so it is dead on an empty board, just when a wipe or a commander has put us behind. Fateful Absence asks for nothing; Annie does 5 and stays.",
+   "for_it": "With Toph and one more Ally it costs {G}, and two earthbent lands add their power, so it kills anything at instant speed without risk."
+  },
+  "Bumi Bash": {
+   "class": "serious",
+   "functions": [
+    "removal"
+   ],
+   "better": [
+    "Fateful Absence",
+    "Swords to Plowshares"
+   ],
+   "why": "Four mana at sorcery speed for one creature. Swords and Fateful Absence do it at instant speed for one and two.",
+   "for_it": "With artifacts counted as lands the damage is ten or more by turn 7, and the second mode takes a problem land."
+  },
+  "Close Encounter": {
+   "class": "serious",
+   "functions": [
+    "removal"
+   ],
+   "better": [
+    "Fateful Absence",
+    "Beast Within"
+   ],
+   "why": "Needs a creature of ours with power at that moment. Fateful Absence needs none for the same two mana, and Beast Within takes any permanent for one more.",
+   "for_it": "One-sided damage at instant speed, so the earthbent land never risks its counters."
+  },
+  "Dispatch": {
+   "class": "serious",
+   "functions": [
+    "removal"
+   ],
+   "better": [
+    "Swords to Plowshares",
+    "Fateful Absence"
+   ],
+   "why": "Until three artifacts are out it only taps a creature, and with about sixteen artifacts in 99 cards that is a middle-game state. Swords exiles from turn 1 and Fateful Absence kills on turn 2.",
+   "for_it": "One mana, exile, no gift to the opponent; Treasures, Foods and Clues count for metalcraft, so Provisioner turns it on alone."
+  },
+  "Earth Kingdom Jailer": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "creature_body"
+   ],
+   "better": [
+    "Beast Within",
+    "Fateful Absence"
+   ],
+   "why": "Sorcery speed on a 3-mana body that any wipe removes, giving the permanent back, and it misses everything under mana value 3. Beast Within is instant and final.",
+   "for_it": "A body and an answer in one card, and with Toph's Coating trick or Ashaya its return exiles again."
+  },
+  "Exorcise": {
+   "class": "serious",
+   "functions": [
+    "removal"
+   ],
+   "better": [
+    "Fateful Absence",
+    "Origin of Metalbending"
+   ],
+   "why": "A sorcery that misses creatures of power 3 or less, the engines that beat us most often. Fateful Absence kills any creature or planeswalker at instant speed for the same two mana; the Origin covers artifacts and enchantments at instant speed.",
+   "for_it": "Exile for two mana over three card types: it answers indestructible and recursive permanents that destroy effects do not. A card of the owner."
+  },
+  "Hardlight Containment": {
+   "class": "serious",
+   "functions": [
+    "removal"
+   ],
+   "better": [
+    "Swords to Plowshares",
+    "Fateful Absence"
+   ],
+   "why": "Sorcery speed, needs an artifact in play, and the creature returns when that artifact is destroyed, by a sweep or by one Naturalize. Swords exiles for one mana for good, and Fateful Absence works from an empty board at instant speed.",
+   "for_it": "One white mana for any creature, no gift to its owner, and ward for the Coffin or the Lantern it sits on."
+  },
+  "Hunter's Bow": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "evasion"
+   ],
+   "better": [
+    "Fateful Absence",
+    "Annie Joins Up"
+   ],
+   "why": "One bite at sorcery speed that depends on the power we have. Fateful Absence kills at instant speed from an empty board for the same mana, and Annie deals 5 on entry and stays as an engine.",
+   "for_it": "It is an artifact: with Toph an entry, a one-sided bite and ward for {2} on her, all for two mana."
+  },
+  "Insidious Fungus": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "land_entries",
+    "creature_body"
+   ],
+   "better": [
+    "Haywire Mite"
+   ],
+   "why": "Destroys for {2} and is gone. Haywire Mite costs one too, exiles for {G}, is an entry with Toph and returns when earthbent.",
+   "for_it": "One mana, found by the Gearhulk, and when there is nothing to destroy it draws and puts a land onto the battlefield."
+  },
+  "Master's Rebuke": {
+   "class": "serious",
+   "functions": [
+    "removal"
+   ],
+   "better": [
+    "Fateful Absence",
+    "Beast Within"
+   ],
+   "why": "A bite that needs a creature of ours with power. Fateful Absence works on an empty board for the same mana, and Beast Within has no wrong target.",
+   "for_it": "Instant, one-sided, hits planeswalkers, and an earthbent land with five counters kills nearly anything."
+  },
+  "Rocky Rebuke": {
+   "class": "serious",
+   "functions": [
+    "removal"
+   ],
+   "better": [
+    "Fateful Absence",
+    "Beast Within"
+   ],
+   "why": "The same bite without the planeswalkers, equally dead when we have no creature. Fateful Absence kills either with no board, and Beast Within takes any permanent for one mana more.",
+   "for_it": "Two green-heavy mana at instant speed, easy to cast on any hand of this deck."
+  },
+  "Return to Nature": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "graveyard_hate"
+   ],
+   "better": [
+    "Collective Resistance",
+    "Soul-Guide Lantern"
+   ],
+   "why": "One target per card. Collective Resistance destroys both an artifact and an enchantment and protects; Soul-Guide Lantern exiles whole graveyards and draws a card.",
+   "for_it": "Three modes at instant speed for two mana, so it always finds a target in a pod."
+  },
+  "Sandbenders' Storm": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "earthbend"
+   ],
+   "better": [
+    "Fateful Absence",
+    "Ba Sing Se"
+   ],
+   "why": "Four mana for either half, and it misses creatures of power 3 or less. Fateful Absence kills any size for two; Ba Sing Se earthbends again each turn.",
+   "for_it": "Never dead: at instant speed it is a big creature killed or a surprise 3/3 blocker, or a fetch cycle on their turn."
+  },
+  "Trapped in the Screen": {
+   "class": "serious",
+   "functions": [
+    "removal"
+   ],
+   "better": [
+    "Beast Within",
+    "Fateful Absence"
+   ],
+   "why": "A sorcery-speed exile for three that any enchantment removal undoes. Beast Within is instant, final and hits more types.",
+   "for_it": "Ward {2} makes it hard to undo, and it exiles, so recursion and indestructible do not help them."
+  },
+  "Barrels of Blasting Jelly": {
+   "class": "serious",
+   "functions": [
+    "land_entries",
+    "removal"
+   ],
+   "better": [
+    "Wayfarer's Bauble",
+    "Fateful Absence"
+   ],
+   "why": "It nets no mana (one in, one out) and its shot costs five and hits a creature only. Wayfarer's Bauble costs one too and brings a real land each cycle.",
+   "for_it": "A one-mana artifact that fixes any color once a turn from turn 1, and earthbent it is 5 damage every turn late."
+  },
+  "Blasphemous Act": {
+   "class": "serious",
+   "functions": [
+    "wipe"
+   ],
+   "better": [
+    "Planar Outburst"
+   ],
+   "why": "Thirteen damage kills Toph, the artifact creatures and every earthbent land with its counters, so we start again too. Planar Outburst leaves the lands, the Gearhulk and all counters standing.",
+   "for_it": "It costs one red mana against a real wide board, often on turn 5, where the Outburst always costs five, and earthbent lands return tapped. The closest call among the wipes."
+  },
+  "Boompile": {
+   "class": "serious",
+   "functions": [
+    "wipe"
+   ],
+   "better": [
+    "Planar Outburst"
+   ],
+   "why": "Four mana and a coin each turn, starting a turn later: the wipe we need arrives when the coin says. Planar Outburst arrives when cast.",
+   "for_it": "With Toph out it is a repeatable wipe that spares all our lands and artifacts and that a pod must respect."
+  },
+  "Chain Reaction": {
+   "class": "serious",
+   "functions": [
+    "wipe"
+   ],
+   "better": [
+    "Planar Outburst"
+   ],
+   "why": "Four mana, and with six creatures out it deals 6 to ours as well, earthbent lands included. Planar Outburst spares them for one mana more.",
+   "for_it": "A mana cheaper, and the earthbent lands come back tapped, each one an entry."
+  },
+  "Hour of Revelation": {
+   "class": "serious",
+   "functions": [
+    "wipe"
+   ],
+   "better": [
+    "Planar Outburst"
+   ],
+   "why": "It destroys our eight enchantments, Wrenn and all our creatures with theirs, and if Toph is not out our artifacts too; it asks for {W}{W}{W} with 17 white lands of 38. Planar Outburst keeps the engine and asks for two.",
+   "for_it": "For three mana on a normal table it takes every rock, enchantment and creature of three opponents and leaves our artifact-lands: the strongest swing of the pool when we hold few enchantments."
+  },
+  "Karn's Sylex": {
+   "class": "serious",
+   "functions": [
+    "wipe"
+   ],
+   "better": [
+    "Planar Outburst"
+   ],
+   "why": "Three mana, enters tapped, then X more at sorcery speed, and X of 3 to 5 takes our own drains with it. While it is out Redirect Lightning cannot be paid with life. Planar Outburst is one payment on the turn we need it.",
+   "for_it": "Its exile cost brings it back when earthbent: a one-sided wipe of small permanents every turn while Toph lives."
+  },
+  "Organic Extinction": {
+   "class": "serious",
+   "functions": [
+    "wipe"
+   ],
+   "better": [
+    "Planar Outburst"
+   ],
+   "why": "Ten mana less our untapped artifacts, four or five on a good turn, and it kills the earthbent lands. Planar Outburst costs five whatever we have and spares them.",
+   "for_it": "With six artifacts it costs about the same and spares the Gearhulk and the Mite."
+  },
+  "Planar Cleansing": {
+   "class": "serious",
+   "functions": [
+    "wipe"
+   ],
+   "better": [
+    "Planar Outburst"
+   ],
+   "why": "Six mana with three white, and it destroys our enchantments and Wrenn. Planar Outburst is a mana cheaper and leaves both.",
+   "for_it": "It takes artifacts, enchantments and planeswalkers of three opponents while Toph keeps our artifacts as lands."
+  },
+  "Fall of the First Civilization": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "removal",
+    "wipe"
+   ],
+   "better": [
+    "Planar Outburst",
+    "Terrasymbiosis"
+   ],
+   "why": "The wipe comes two turns later, everyone sees it, and each player keeps the best three. Planar Outburst acts at once. The two cards also go to an opponent.",
+   "for_it": "Three mana for two cards, an artifact exiled and a wipe that spares our artifact-lands. A card of the owner."
+  },
+  "Starfall Invocation": {
+   "class": "serious",
+   "functions": [
+    "wipe",
+    "recursion"
+   ],
+   "better": [
+    "Planar Outburst"
+   ],
+   "why": "Five mana destroys all creatures, earthbent lands too. Planar Outburst costs the same and spares lands and artifact creatures. Its endless loop with Dualcaster Mage costs eight mana, empties the board and only decks one opponent.",
+   "for_it": "With the gift it brings back Bumi or Moraug at once, and with the Mage it is a two-card combo now allowed."
+  },
+  "Dualcaster Mage": {
+   "class": "serious",
+   "functions": [
+    "other",
+    "creature_body",
+    "win_line"
+   ],
+   "better": [
+    "Goblin Bombardment",
+    "Bumi, Unleashed"
+   ],
+   "why": "Alone it copies a Harrow or a removal spell for three mana with two red. Its combo with Starfall Invocation leaves an empty table and one opponent without library. Goblin Bombardment is the outlet of two real loops, and Bumi ends the game from one connection with Ashaya or the Coating.",
+   "for_it": "Flash and a copy of the opponent's best spell; two-card combos are allowed now and the pool has its partner."
+  },
+  "Appa, Steadfast Guardian": {
+   "class": "serious",
+   "functions": [
+    "protection",
+    "creature_body"
+   ],
+   "better": [
+    "Make a Stand",
+    "The Stasis Coffin"
+   ],
+   "why": "Four mana held up, then {2} more for every creature we want back, and with Toph it cannot save artifacts because they are lands. Make a Stand saves all of them for three and the Coffin works each turn for {2}.",
+   "for_it": "At instant speed it saves the whole team from any wipe, exile included, and each recast leaves a 1/1 and fires the entry triggers again."
+  },
+  "Champion's Helm": {
+   "class": "serious",
+   "functions": [
+    "protection"
+   ],
+   "better": [
+    "Redirect Lightning",
+    "The Stasis Coffin"
+   ],
+   "why": "Three mana and one more to guard a single legend against targeted effects only. Redirect Lightning protects any permanent for one red mana and turns the spell on them.",
+   "for_it": "It is an artifact, an entry with Toph, and hexproof for the whole game."
+  },
+  "Swiftfoot Boots": {
+   "class": "serious",
+   "functions": [
+    "protection",
+    "haste"
+   ],
+   "better": [
+    "The Stasis Coffin",
+    "Redirect Lightning"
+   ],
+   "why": "Two mana and {1} in our own turn to guard one creature from targeting; wipes and edicts still take it. Redirect Lightning acts on the winning turn and for any permanent; the Coffin guards us against attacks and burn each round.",
+   "for_it": "Permanent, an entry with Toph, haste for Bumi so he attacks the turn he lands, and 38 % of the public Toph decks play it. One of the closest calls."
+  },
+  "Enter the Avatar State": {
+   "class": "serious",
+   "functions": [
+    "protection"
+   ],
+   "better": [
+    "Make a Stand",
+    "Redirect Lightning"
+   ],
+   "why": "One mana to counter one removal spell on one creature of ours. Redirect Lightning does it for one mana and life and points the spell at them; Make a Stand saves the whole team.",
+   "for_it": "One white mana, and lifelink with flying on a creature full of counters can swing a race."
+  },
+  "Haystack": {
+   "class": "serious",
+   "functions": [
+    "protection"
+   ],
+   "better": [
+    "The Stasis Coffin",
+    "Redirect Lightning"
+   ],
+   "why": "Two mana and two more each time to save one creature, and Toph phased out means our artifacts stop being lands until our turn. Redirect Lightning keeps her on the table and hurts them.",
+   "for_it": "It repeats every turn, beats exile, wipes and bounce, and is an entry with Toph."
+  },
+  "Horrid Vigor": {
+   "class": "serious",
+   "functions": [
+    "protection",
+    "combat_trick"
+   ],
+   "better": [
+    "Origin of Metalbending"
+   ],
+   "why": "Two mana to save one creature from destruction, no help against exile. Origin of Metalbending does that for the same two mana with a counter that stays and draws, and otherwise destroys an artifact or enchantment.",
+   "for_it": "Deathtouch turns any blocker or trampling attacker into a kill: with Bumi it is nearly unblockable damage. A card of the owner."
+  },
+  "Resourceful Defense": {
+   "class": "serious",
+   "functions": [
+    "counters",
+    "protection"
+   ],
+   "better": [
+    "Hardened Scales",
+    "Seismic Tutelage"
+   ],
+   "why": "Three mana to move two or three counters when an earthbent land goes, one or two small gains a turn. Seismic Tutelage doubles a whole pile each attack; Hardened Scales adds from the first turn for one mana.",
+   "for_it": "Every fetch cycle leaves its counters on another land, so the army grows although the lands keep dying, and it softens a wipe."
+  },
+  "Return the Favor": {
+   "class": "serious",
+   "functions": [
+    "protection",
+    "combat_trick"
+   ],
+   "better": [
+    "Redirect Lightning",
+    "Make a Stand"
+   ],
+   "why": "Three mana for one mode. Redirect Lightning does the same change of target for one red mana and life, and for the same three mana Make a Stand answers the wipe that no redirect touches.",
+   "for_it": "Copying is real here: Toph's trigger, Harrow, or an opponent's best spell. A card of the owner, never dead."
+  },
+  "Ghostly Prison": {
+   "class": "serious",
+   "functions": [
+    "tax_defense"
+   ],
+   "better": [
+    "The Stasis Coffin",
+    "Drannith Magistrate"
+   ],
+   "why": "Three mana to slow attacks; it does nothing against combos and drains. The Coffin stops all attacks on us for {2} a turn; the Magistrate stops commanders.",
+   "for_it": "The deck wins from turn 8 on and its creatures attack, so two mana per attacker for three opponents buys real time."
+  },
+  "Roiling Regrowth": {
+   "class": "serious",
+   "functions": [
+    "land_entries",
+    "ramp"
+   ],
+   "better": [
+    "Harrow",
+    "Shared Roots"
+   ],
+   "why": "Harrow is the same card with untapped lands, two mana better. Against Shared Roots it is even in the simulator, and Roots brings Toph a turn earlier: the built card stays.",
+   "for_it": "With an earthbent land it is three entries at instant speed, thins two basics and feeds the Tortoise. The next ramp card to enter."
+  },
+  "Burnished Hart": {
+   "class": "serious",
+   "functions": [
+    "land_entries",
+    "ramp",
+    "creature_body"
+   ],
+   "better": [
+    "Heaped Harvest",
+    "Cycle of Renewal"
+   ],
+   "why": "Six mana in two payments for two lands, and {3} again each cycle. Heaped Harvest costs three, gives the first land at once and repeats for {2}.",
+   "for_it": "Colorless, a body, and earthbent it is three entries and two lands every turn, the biggest cycle of the pool."
+  },
+  "Explore": {
+   "class": "serious",
+   "functions": [
+    "land_entries",
+    "ramp",
+    "draw"
+   ],
+   "better": [
+    "Rampant Growth",
+    "Mishra's Bauble"
+   ],
+   "why": "It needs a second land in hand to be ramp, and on turn 2 that costs the land of turn 3. Rampant Growth finds the color by itself.",
+   "for_it": "It never costs a card, and late with a fetch in hand it is two entries and a draw for two mana."
+  },
+  "Elemental Teachings": {
+   "class": "serious",
+   "functions": [
+    "land_entries",
+    "ramp"
+   ],
+   "better": [
+    "Cycle of Renewal",
+    "Harrow"
+   ],
+   "why": "Five mana for two lands chosen by an opponent. Cycle of Renewal gives two basics for three at the same instant speed.",
+   "for_it": "It can name Gruul Turf, Secret Tunnel, a fetch and a dual, and the two in the graveyard are fuel for the Tortoise."
+  },
+  "Mycosynth Wellspring": {
+   "class": "serious",
+   "functions": [
+    "land_entries",
+    "draw"
+   ],
+   "better": [
+    "Ichor Wellspring",
+    "Heaped Harvest"
+   ],
+   "why": "It finds a basic for the hand, not the battlefield, and we play one land a turn. Ichor Wellspring draws any card; Heaped Harvest puts the land in play.",
+   "for_it": "Two basics from one card secure every land drop and thin the library, and it cycles with earthbend."
+  },
+  "Chromatic Star": {
+   "class": "serious",
+   "functions": [
+    "land_entries",
+    "draw"
+   ],
+   "better": [
+    "Mishra's Bauble",
+    "Soul-Guide Lantern"
+   ],
+   "why": "One mana and one more to turn it over; the mana comes back only in color. Mishra's Bauble does the same for nothing and Soul-Guide Lantern adds the graveyards.",
+   "for_it": "It fixes a color, draws even when destroyed or used as fuel for Harrow, and cycles for {1} that it returns."
+  },
+  "Nutrient Block": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "land_entries"
+   ],
+   "better": [
+    "Soul-Guide Lantern",
+    "Mishra's Bauble"
+   ],
+   "why": "{2} for each card. Soul-Guide Lantern draws for {1} and exiles graveyards; the Bauble for zero.",
+   "for_it": "Indestructible, so it survives artifact wipes, and its 3 life untaps Ragost."
+  },
+  "Brainstone": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "land_entries"
+   ],
+   "better": [
+    "Mishra's Bauble",
+    "Soul-Guide Lantern"
+   ],
+   "why": "{2} each time and no card gained: three drawn, two put back. Mishra's Bauble gains one for free.",
+   "for_it": "With a fetch or Harrow the two bad cards are shuffled away, which is real selection toward a combo piece."
+  },
+  "Commander's Sphere": {
+   "class": "serious",
+   "functions": [
+    "ramp",
+    "draw"
+   ],
+   "better": [
+    "Great Divide Guide",
+    "Mishra's Bauble"
+   ],
+   "why": "Three mana for one mana of any color and a card later. Great Divide Guide costs two and gives a color to every land; the Bauble is the free card each turn without the three mana.",
+   "for_it": "Free sacrifice at any moment: a card, an entry and the rock back each turn with Toph. A card of the owner."
+  },
+  "Boros Locket": {
+   "class": "serious",
+   "functions": [
+    "ramp",
+    "draw"
+   ],
+   "better": [
+    "Talisman of Conviction",
+    "Ichor Wellspring"
+   ],
+   "why": "Three mana, only red or white, and four colored mana for its two cards. Talisman of Conviction gives the same colors a turn earlier, and Ichor Wellspring draws its two for nothing more.",
+   "for_it": "Two cards per cycle when earthbent is the most any rock here draws, and hybrid costs are easy late."
+  },
+  "Mind Stone": {
+   "class": "serious",
+   "functions": [
+    "ramp",
+    "draw"
+   ],
+   "better": [
+    "Talisman of Impulse",
+    "Soul-Guide Lantern"
+   ],
+   "why": "Colorless mana does not cast {R}{G}{W}. Talisman of Impulse makes a color on turn 2; for the card, Soul-Guide Lantern asks the same {1} and costs one less.",
+   "for_it": "A rock early and, earthbent, a card for {1} every turn late, so it is never a dead draw."
+  },
+  "Fellwar Stone": {
+   "class": "serious",
+   "functions": [
+    "ramp"
+   ],
+   "better": [
+    "Talisman of Conviction"
+   ],
+   "why": "Its color depends on the opponents' lands. Talisman of Conviction always gives red or white, our scarcer colors; the measured difference is 0.4 points for Toph by turn 4, noise, so the built card stays.",
+   "for_it": "In a pod of three it usually gives any of our colors, without damage."
+  },
+  "Selesnya Signet": {
+   "class": "serious",
+   "functions": [
+    "ramp"
+   ],
+   "better": [
+    "Talisman of Conviction",
+    "Arcane Signet"
+   ],
+   "why": "It needs {1} to make {G}{W}, so it does nothing alone after Toph taps us out, and it never makes red. Talisman of Conviction gives red or white by itself.",
+   "for_it": "It turns a colorless mana from Sol Ring or Secret Tunnel into two of the three colors of the commander."
+  },
+  "Everflowing Chalice": {
+   "class": "serious",
+   "functions": [
+    "land_entries",
+    "ramp"
+   ],
+   "better": [
+    "Talisman of Conviction",
+    "Mishra's Bauble"
+   ],
+   "why": "For {2} it makes colorless: in the Talisman's slot Toph by turn 4 falls from 82.2 to 80.4 %. As a zero-mana entry, Mishra's Bauble also draws.",
+   "for_it": "It scales: free entry and loop piece at zero, a rock at two, two mana at four."
+  },
+  "Bender's Waterskin": {
+   "class": "serious",
+   "functions": [
+    "ramp"
+   ],
+   "better": [
+    "Great Divide Guide",
+    "Wood Elves"
+   ],
+   "why": "Three mana for one mana, though in every turn. Great Divide Guide gives a color to all lands for two, and Wood Elves for the same three is a land entry and a body.",
+   "for_it": "It untaps in each opponent's turn, so it pays Swords, the Mite and part of the Coffin without touching our lands."
+  },
+  "Relic of Legends": {
+   "class": "serious",
+   "functions": [
+    "ramp"
+   ],
+   "better": [
+    "Wrenn and Realmbreaker",
+    "Great Divide Guide"
+   ],
+   "why": "It is one mana without a legend, and Toph is the only sure one. Wrenn and Realmbreaker gives mana to every artifact-land, survives artifact removal and digs a card; in Wrenn's slot the Relic measured a tie. Great Divide Guide fixes the lands before Toph for one mana less.",
+   "for_it": "The first pass undersold it: tapping a legend needs no haste, so with Toph out it costs one net mana on arrival and gives two or three every turn, any color."
+  },
+  "Abundant Growth": {
+   "class": "serious",
+   "functions": [
+    "ramp",
+    "draw"
+   ],
+   "better": [
+    "Mishra's Bauble",
+    "Great Divide Guide"
+   ],
+   "why": "One mana, a card and one color, but it is no artifact, so no entry, and the land that carries it cannot be sacrificed. Mishra's Bauble costs nothing and repeats.",
+   "for_it": "It never costs a card, fixes on turn 1, and on an idle artifact it creates a mana that lasts."
+  },
+  "Foundry Inspector": {
+   "class": "serious",
+   "functions": [
+    "ramp",
+    "creature_body"
+   ],
+   "better": [
+    "Lotus Cobra",
+    "Great Divide Guide"
+   ],
+   "why": "It saves one on each of 16 artifacts, half of them at zero or one mana already. Lotus Cobra returns a mana for every entry, artifacts included.",
+   "for_it": "An artifact body itself, it makes the turns with Harvest, Coating and Coffin cheaper and the one-mana ones free."
+  },
+  "Horizon Stone": {
+   "class": "serious",
+   "functions": [
+    "ramp",
+    "engine"
+   ],
+   "better": [
+    "Great Divide Guide",
+    "Lotus Cobra"
+   ],
+   "why": "Five mana to keep what we did not spend, and the deck has sinks at any moment: Ba Sing Se, Clues, Ragost, the Cave. Lotus Cobra makes new mana with every entry for two.",
+   "for_it": "With Cobra's landfall mana and Bumi's untaps it stores a turn's surplus to pay both six-drops the next. A proven card of the owner in Azula."
+  },
+  "Heartbeat of Spring": {
+   "class": "serious",
+   "functions": [
+    "ramp"
+   ],
+   "better": [
+    "Lotus Cobra",
+    "Tireless Provisioner"
+   ],
+   "why": "It doubles our lands and those of three opponents, who untap before us. Lotus Cobra and Tireless Provisioner give extra mana only to us, and they close the Nantuko loop as well as it does.",
+   "for_it": "With seven lands it is seven more mana the turn after, enough for a six-drop and a Chord in the same turn."
+  },
+  "Energybending": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "ramp"
+   ],
+   "better": [
+    "Mishra's Bauble",
+    "Great Divide Guide"
+   ],
+   "why": "One turn of basic types and a card for {2}. Great Divide Guide gives the colors every turn, the Bauble the card for nothing.",
+   "for_it": "With five idle artifact-lands it nets three mana and a card at instant speed, and it is a Lesson."
+  },
+  "Crystalline Crawler": {
+   "class": "serious",
+   "functions": [
+    "ramp",
+    "counters",
+    "creature_body",
+    "engine"
+   ],
+   "better": [
+    "Great Divide Guide",
+    "Hardened Scales"
+   ],
+   "why": "Four mana, the turn of Toph, and returned by earthbend it enters without the counters, a plain 1/1. Great Divide Guide costs two and does not depend on counters.",
+   "for_it": "Cast with three colors it returns three mana at once, four with Scales, and earthbent it adds a mana of any color each turn."
+  },
+  "Storm-Kiln Artist": {
+   "class": "serious",
+   "functions": [
+    "ramp",
+    "creature_body",
+    "payoff"
+   ],
+   "better": [
+    "Tireless Provisioner"
+   ],
+   "why": "Four mana, and Treasures for our 17 instants and sorceries only. Tireless Provisioner costs three and makes one for every land entry, almost three a turn.",
+   "for_it": "It copies nothing but turns each Harrow, Swords or free Swat into a mana, and with 16 artifacts it hits hard."
+  },
+  "Altanak, the Thrice-Called": {
+   "class": "serious",
+   "functions": [
+    "recursion",
+    "creature_body",
+    "land_entries",
+    "ramp"
+   ],
+   "better": [
+    "Blossoming Tortoise",
+    "Rampant Growth"
+   ],
+   "why": "Its discard needs a land in the graveyard, so on turn 2 it is dead where Rampant Growth is not; later it returns one land once. Blossoming Tortoise returns one on each attack.",
+   "for_it": "Two mana at instant speed that cannot be countered, a fetch returned is two entries, and late it is an 8/8 trampler that draws when targeted."
+  },
+  "Kyoshi Island Plaza": {
+   "class": "serious",
+   "functions": [
+    "land_entries",
+    "ramp"
+   ],
+   "better": [
+    "Heaped Harvest"
+   ],
+   "why": "Alone it counts itself: four mana, one basic. Heaped Harvest is three mana, one basic now and one each cycle.",
+   "for_it": "An enchantment that brings a land untouched by creature or artifact removal."
+  },
+  "Cathartic Reunion": {
+   "class": "serious",
+   "functions": [
+    "draw"
+   ],
+   "better": [
+    "Seismic Sense",
+    "Terrasymbiosis"
+   ],
+   "why": "Two cards from hand to see three: a net loss with the Reunion itself, and dead with an empty hand. Seismic Sense takes the best of six or more for one mana.",
+   "for_it": "Discarded lands are not lost with the Tortoise, and it turns two late basics into three cards. A card of the owner."
+  },
+  "Tome of Legends": {
+   "class": "serious",
+   "functions": [
+    "draw"
+   ],
+   "better": [
+    "Stocking the Pantry",
+    "Soul-Guide Lantern"
+   ],
+   "why": "After its first page it draws only if Toph enters again or attacks, and a 3/3 without evasion that keeps our artifacts as lands should not attack. Stocking the Pantry counts every earthbend instead.",
+   "for_it": "Two mana, an entry and a sure card; earthbent and sacrificed it returns with a new page. A card of the owner."
+  },
+  "Reckless Handling": {
+   "class": "serious",
+   "functions": [
+    "tutor"
+   ],
+   "better": [
+    "Brightglass Gearhulk",
+    "Chord of Calling"
+   ],
+   "why": "It finds one artifact and may discard it at random; measured in three different slots it wins nothing beyond the error. Brightglass Gearhulk finds two and leaves a body; Chord puts Bumi or Baloths into play.",
+   "for_it": "Two mana for the Coating, the Coffin or the Orb, and 2 damage to all when it discards an artifact; with Bumi in hand it completes the fastest win of the list."
+  },
+  "True Ancestry": {
+   "class": "serious",
+   "functions": [
+    "recursion"
+   ],
+   "better": [
+    "Toph, Hardheaded Teacher",
+    "Blossoming Tortoise"
+   ],
+   "why": "It needs a good card dead already, so it is a poor draw in the first five turns. Toph, Hardheaded Teacher returns a spell and stays as an engine; Blossoming Tortoise returns a land to the battlefield at each attack.",
+   "for_it": "Two mana, any permanent: a destroyed Moraug, Bumi or Coating back in hand, a Clue, and a Lesson for the Teacher."
+  },
+  "Reconstruct History": {
+   "class": "serious",
+   "functions": [
+    "recursion"
+   ],
+   "better": [
+    "Toph, Hardheaded Teacher",
+    "Wrenn and Realmbreaker"
+   ],
+   "why": "Four mana at sorcery speed, and only late does the graveyard hold two or three types. Toph, Hardheaded Teacher is one spell back and a body for the same mana.",
+   "for_it": "From turn 7 on it is often three cards for one, the best rate of recursion in the pool after a wipe."
+  },
+  "Ulvenwald Mysteries": {
+   "class": "serious",
+   "functions": [
+    "draw"
+   ],
+   "better": [
+    "Tireless Tracker"
+   ],
+   "why": "A Clue for each nontoken creature that dies: with us one earthbent land a turn. Tireless Tracker gives one for each entry, almost three a turn, for the same mana.",
+   "for_it": "It turns a wipe into a handful of Clues, leaves a 1/1 for each spent, and as an enchantment it stays."
+  },
+  "Patrolling Peacemaker": {
+   "class": "serious",
+   "functions": [
+    "counters",
+    "engine",
+    "creature_body"
+   ],
+   "better": [
+    "Hardened Scales",
+    "Seismic Tutelage"
+   ],
+   "why": "It grows our counters when opponents commit crimes, so its value is in their hands. Hardened Scales acts on each of our triggers from turn 1 for one mana.",
+   "for_it": "In a pod somebody is targeted nearly every turn, each time all earthbent lands grow, and as an artifact it returns with its two counters."
+  },
+  "Surge Conductor": {
+   "class": "serious",
+   "functions": [
+    "counters",
+    "engine",
+    "creature_body"
+   ],
+   "better": [
+    "Hardened Scales",
+    "Annie Joins Up"
+   ],
+   "why": "Proliferate adds one counter to the two or three earthbent lands we usually keep, and only when an artifact enters. Hardened Scales costs one instead of three; Annie doubles the earthbend itself.",
+   "for_it": "It pushes the Ascension over four counters, feeds the Pantry and Terrasymbiosis, and the Bauble cycle triggers it every turn."
+  },
+  "Karn's Bastion": {
+   "class": "serious",
+   "functions": [
+    "counters",
+    "land"
+   ],
+   "better": [
+    "Gruul Turf",
+    "Ba Sing Se"
+   ],
+   "why": "Colorless, and five mana with its own tap for one counter on each. Ba Sing Se makes green and earthbends 2 for three.",
+   "for_it": "It costs no spell slot and late, with four earthbent lands, it is four power a turn at instant speed."
+  },
+  "Strionic Resonator": {
+   "class": "serious",
+   "functions": [
+    "engine"
+   ],
+   "better": [
+    "Annie Joins Up",
+    "Springheart Nantuko"
+   ],
+   "why": "{2} each time for one copied trigger. Annie Joins Up copies them all for nothing. Measured against six cards of the list it never gained more than a point.",
+   "for_it": "Two mana, an entry, and a second earthbend each turn is a second fetch cycle; with Bumi's trigger it untaps itself again and again."
+  },
+  "Lithoform Engine": {
+   "class": "serious",
+   "functions": [
+    "engine",
+    "mana_sinks"
+   ],
+   "better": [
+    "Annie Joins Up",
+    "Goblin Bombardment"
+   ],
+   "why": "Four mana and {2} per copy. Annie costs the same four, does it for free on every legend trigger and deals 5 to a creature on entry.",
+   "for_it": "It copies activated abilities too: a fetch, the Coffin, Ragost's shot; and creature spells, so no ability of the deck is out of its reach."
+  },
+  "Hangarback Walker": {
+   "class": "serious",
+   "functions": [
+    "counters",
+    "creature_body"
+   ],
+   "better": [
+    "Rampaging Baloths",
+    "Sakura-Tribe Elder"
+   ],
+   "why": "Mana for size: X of 2 costs four for a 2/2 and two flyers. Returned by earthbend it enters with X 0, dies at once and gives nothing the second time. Rampaging Baloths makes a 4/4 for each land that enters.",
+   "for_it": "Earthbent it is a land with extra counters, each one a flyer when it dies, so it is insurance against wipes and good fuel for Bombardment."
+  },
+  "Steel Overseer": {
+   "class": "serious",
+   "functions": [
+    "counters",
+    "creature_body"
+   ],
+   "better": [
+    "Hardened Scales"
+   ],
+   "why": "It counts only artifact creatures: the Gearhulk, the Mite, itself and an earthbent artifact. Hardened Scales grows every earthbent land.",
+   "for_it": "With haste from an earthbend it starts at once, and an early Overseer that survives grows every turn."
+  },
+  "Meticulous Excavation": {
+   "class": "serious",
+   "functions": [
+    "engine",
+    "protection"
+   ],
+   "better": [
+    "Goblin Bombardment",
+    "Redirect Lightning"
+   ],
+   "why": "{2}{W} a time, only in our turn, and the permanent must be cast again. Goblin Bombardment resets earthbent artifacts for free; Redirect Lightning protects in their turn, the Excavation cannot.",
+   "for_it": "One mana to cast, and with spare mana it buys back the entry of the Gearhulk, Solemn or the Harvest as often as we can pay; cheap artifacts become a land entry for {2}{W} plus their cost."
+  },
+  "Meteor Sword": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "land_entries"
+   ],
+   "better": [
+    "Beast Within",
+    "Annie Joins Up"
+   ],
+   "why": "Seven mana for a removal spell. Beast Within does it for three at instant speed; to repeat the Sword we need Toph's earthbend, an outlet and a full turn each time.",
+   "for_it": "With Toph, an earthbent Sword and Bombardment destroy any permanent, lands included, every turn: a slow lock on three opponents."
+  },
+  "Astral Cornucopia": {
+   "class": "serious",
+   "functions": [
+    "land_entries",
+    "ramp"
+   ],
+   "better": [
+    "Mishra's Bauble",
+    "Sol Ring"
+   ],
+   "why": "Three mana for one, six for two. At X 0 it is a free entry and nothing else, where Mishra's Bauble draws.",
+   "for_it": "A zero-mana artifact for the Gruul Turf loop and for Fireweaver, and a land that never costs a card's mana early."
+  },
+  "The Mycosynth Gardens": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "better": [
+    "Urza's Cave",
+    "Gruul Turf"
+   ],
+   "why": "Colorless, and to copy an artifact it pays its value again, late. Urza's Cave finds the land we need and returns when earthbent.",
+   "for_it": "A land that becomes a second Sol Ring for {1} or a second Harvest, without using a spell slot."
+  },
+  "Haunted Cloak": {
+   "class": "serious",
+   "functions": [
+    "haste",
+    "evasion"
+   ],
+   "better": [
+    "Bumi, Unleashed",
+    "Secret Tunnel"
+   ],
+   "why": "Three mana and an equip for one attacker: earthbent lands already have haste. Secret Tunnel gives real evasion as a land.",
+   "for_it": "Haste and trample for Baloths or Ashaya, vigilance on an earthbent land that still taps, and an entry with Toph."
+  },
+  "Hookblade": {
+   "class": "serious",
+   "functions": [
+    "evasion"
+   ],
+   "better": [
+    "Secret Tunnel"
+   ],
+   "why": "Flying for one creature, and two mana to move it when that land dies. Secret Tunnel cannot be blocked at all, is itself the attacker and costs a land drop.",
+   "for_it": "Two mana, attaches free on entry, and Tutelage with Hookblade is a clock over any ground board. A card of the owner."
+  },
+  "Senu, Keen-Eyed Protector": {
+   "class": "serious",
+   "functions": [
+    "evasion",
+    "creature_body"
+   ],
+   "better": [
+    "Secret Tunnel",
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A small flyer whose return needs a legend of ours unblocked, and our legends are not attackers except Bumi. Secret Tunnel connects each turn without help.",
+   "for_it": "Two mana, blocks flyers, scries, dodges removal by exiling itself and comes back attacking for free. A card of the owner."
+  },
+  "Lightning Axe": {
+   "class": "serious",
+   "functions": [
+    "removal"
+   ],
+   "better": [
+    "Swords to Plowshares",
+    "Fateful Absence"
+   ],
+   "why": "It costs a card or five more mana and kills only up to five toughness. Swords exiles anything for one mana with no discard.",
+   "for_it": "One red mana, instant, five damage, and a discarded land or fetch is fuel for the Tortoise."
+  },
+  "Zuko, Exiled Prince": {
+   "class": "serious",
+   "functions": [
+    "mana_sinks",
+    "draw",
+    "creature_body"
+   ],
+   "better": [
+    "Valakut Exploration",
+    "Tireless Tracker"
+   ],
+   "why": "Three mana for each card, which must be played the same turn. Valakut Exploration exiles a playable card for each entry with no mana; Tracker's Clue costs {2} and waits.",
+   "for_it": "A real sink with no limit per turn: with Cobra and nine lands it is three cards every turn from one creature."
+  },
+  "United Front": {
+   "class": "serious",
+   "functions": [
+    "win_line",
+    "mana_sinks",
+    "counters"
+   ],
+   "better": [
+    "Bumi, Unleashed",
+    "Hardened Scales"
+   ],
+   "why": "X tokens that wait a turn and die to any wipe. Bumi puts four counters on a land and attacks again at each hit, and Hardened Scales adds to every counter for one mana.",
+   "for_it": "It is a whole army from an empty board, and the counter on every earthbent land draws through Terrasymbiosis and Pantry."
+  },
+  "Ancient Den": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "better": [
+    "Clifftop Retreat",
+    "Battlefield Forge"
+   ],
+   "why": "One color, and artifact removal takes it. Clifftop Retreat gives white or red; basics, which twelve cards of the list can fetch, cover the single-color sources.",
+   "for_it": "Untapped white that pings with Arbaaz and Fireweaver when played, and Ragost can eat it."
+  },
+  "Great Furnace": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "better": [
+    "Game Trail",
+    "Battlefield Forge"
+   ],
+   "why": "A red source that dies to artifact removal, does not turn on Crag or Clifftop Retreat and cannot be fetched. Game Trail makes two colors. In a Mountain's place it measured 82.1 against 82.2 % for Toph by turn 4.",
+   "for_it": "It costs nearly nothing over a Mountain and adds a hit with Arbaaz and Fireweaver each time it enters."
+  },
+  "Darksteel Citadel": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "better": [
+    "Secret Tunnel",
+    "Ba Sing Se"
+   ],
+   "why": "Colorless in a deck of three colors, and resistance is little since earthbent lands return. Secret Tunnel, our colorless land, cannot be blocked.",
+   "for_it": "Indestructible: earthbent it blocks all day, carries Tutelage without risk and stays after a wipe with its counters."
+  },
+  "Rustvale Bridge": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "better": [
+    "Clifftop Retreat",
+    "Furycalm Snarl"
+   ],
+   "why": "Always tapped. Clifftop Retreat and Furycalm Snarl make the same colors untapped on the turns when Toph is due.",
+   "for_it": "Indestructible and an artifact: it pings with Arbaaz and Fireweaver and carries counters through a wipe."
+  },
+  "Slagwoods Bridge": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "better": [
+    "Rootbound Crag",
+    "Game Trail"
+   ],
+   "why": "Always tapped, while Rootbound Crag and Game Trail are the same pair untapped with 15 basics to support them.",
+   "for_it": "Red and green, indestructible, and one more artifact for Ragost and the drains."
+  },
+  "Thornglint Bridge": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "better": [
+    "Sunpetal Grove",
+    "Fortified Village"
+   ],
+   "why": "Always tapped. Sunpetal Grove and Fortified Village give green or white at once with 16 basics behind them.",
+   "for_it": "Green and white that survives any destroy effect, a safe home for Tutelage and its counters."
+  },
+  "Jungle Shrine": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "better": [
+    "Vibrant Cityscape",
+    "Furycalm Snarl"
+   ],
+   "why": "The three colors, a turn late. Vibrant Cityscape is a turn late too, finds the color, gives two entries and cycles every turn with Toph. In Furycalm Snarl's slot the Shrine measured 82.6 against 82.2 %, noise.",
+   "for_it": "It is the best fixer the list lacks: in Urza's Cave's slot Toph arrives by turn 4 in 83.6 % of the games instead of 82.2 %."
+  },
+  "Radiant Summit": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "better": [
+    "Furycalm Snarl"
+   ],
+   "why": "Tapped before two basics are out, just when red or white is urgent. Furycalm Snarl needs only a basic in hand. Measured 82.6 against 82.2 %: a tie, and the built card stays.",
+   "for_it": "It is a Mountain and a Plains by type, so it turns on the Crag, the Grove and the Retreat, and enters untapped from turn 3 on."
+  },
+  "Rumble Arena": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "better": [
+    "Exotic Orchard",
+    "Command Tower"
+   ],
+   "why": "A color costs {1}, so on turn 4 it does not cast Toph with four lands. Exotic Orchard gives the color free against three opponents.",
+   "for_it": "Any color late, a scry on every entry, also when it returns, and vigilance once earthbent: it attacks and taps."
+  },
+  "Spire of Industry": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "better": [
+    "Exotic Orchard",
+    "Battlefield Forge"
+   ],
+   "why": "Without an artifact it is colorless, and most hands have none by turn 3: in the Snarl's slot Toph by turn 4 falls to 80.8 %. Exotic Orchard works from turn 1.",
+   "for_it": "With Toph out and 16 artifacts it is any color, untapped, for one life."
+  },
+  "Cabaretti Courtyard": {
+   "class": "serious",
+   "functions": [
+    "land_entries",
+    "land"
+   ],
+   "better": [
+    "Evolving Wilds",
+    "Gruul Turf"
+   ],
+   "why": "It sacrifices itself on entering, so it is never there for Toph's end-step trigger. Evolving Wilds waits for it and repeats every turn. In the Snarl's slot Toph by turn 4 falls to 81.5 %.",
+   "for_it": "Two entries with no activation and one life for Ragost the moment it is played."
+  },
+  "Kyoshi Village": {
+   "class": "serious",
+   "functions": [
+    "land",
+    "draw"
+   ],
+   "better": [
+    "Fortified Village",
+    "Soul-Guide Lantern"
+   ],
+   "why": "Tapped, and {4} for the card. Fortified Village gives the same colors untapped.",
+   "for_it": "It replaces itself late, and earthbent it is a card every turn for {4} without a spell slot."
+  },
+  "Omashu City": {
+   "class": "serious",
+   "functions": [
+    "land",
+    "draw"
+   ],
+   "better": [
+    "Game Trail",
+    "Soul-Guide Lantern"
+   ],
+   "why": "Tapped on the turns that count; the card costs {4}. Game Trail makes red or green at once.",
+   "for_it": "A dual that becomes a card in long games, and again each turn with an earthbend."
+  },
+  "Sun-Blessed Peak": {
+   "class": "serious",
+   "functions": [
+    "land",
+    "draw"
+   ],
+   "better": [
+    "Clifftop Retreat",
+    "Soul-Guide Lantern"
+   ],
+   "why": "Tapped, and its card asks {4}. Clifftop Retreat is the same pair, untapped with any of 13 basics.",
+   "for_it": "The hardest color pair of the deck on a land that late in the game is a card every turn."
+  },
+  "Buried Ruin": {
+   "class": "serious",
+   "functions": [
+    "land",
+    "recursion"
+   ],
+   "better": [
+    "Urza's Cave",
+    "Wrenn and Realmbreaker"
+   ],
+   "why": "Colorless, and it returns one artifact to hand for {2}. Urza's Cave puts any land onto the battlefield, the Turf included.",
+   "for_it": "It answers a destroyed Coating, Harvest or Coffin at no spell slot, and earthbent it does it again."
+  },
+  "Rogue's Passage": {
+   "class": "serious",
+   "functions": [
+    "land",
+    "evasion"
+   ],
+   "better": [
+    "Secret Tunnel"
+   ],
+   "why": "{4} each turn for one creature. Secret Tunnel is unblockable for free as an earthbent attacker and offers the same help for two creatures that share a type.",
+   "for_it": "It works for any creature: Ashaya as large as our lands or a land with Tutelage kills a player from behind any board."
+  },
+  "Adrestia": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "Three mana for a Vehicle that must be crewed; islandwalk works only against a player with an Island and its card needs an Assassin crew, of which the list has one, Arbaaz."
+  },
+  "Aang, Air Nomad": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "tax_defense"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "Vigilance would let earthbent lands attack and still tap, but five mana for that alone adds no entry, no drain and no card; the Elder costs two and leaves a land."
+  },
+  "Uncle Iroh": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "The list has five Lessons at one to three mana, so his discount saves little; the firebending mana disappears after combat."
+  },
+  "Bumi, King of Three Trials": {
+   "class": "no",
+   "functions": [
+    "counters",
+    "earthbend"
+   ],
+   "compared_as": "counters",
+   "better": [
+    "Hardened Scales"
+   ],
+   "why": "Six mana, and X counts Lessons in the graveyard: five in the whole list, so usually one mode, a single earthbend 3 or three counters."
+  },
+  "Electro, Assaulting Battery": {
+   "class": "no",
+   "functions": [
+    "ramp"
+   ],
+   "compared_as": "ramp",
+   "better": [
+    "Talisman of Conviction"
+   ],
+   "why": "Three mana with two red for {R} on each of our 17 instants and sorceries, which are mostly green or white; the Talisman is a sure mana on turn 2."
+  },
+  "Zuko, Avatar Hunter": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "Five mana, then a 2/2 for each red spell: thirteen in the list, one every few turns, and the 2/2s have no evasion."
+  },
+  "Cursed Recording": {
+   "class": "no",
+   "functions": [
+    "other"
+   ],
+   "compared_as": "other",
+   "better": [],
+   "why": "Four mana before it copies one Harrow or Swords a turn, and with 17 instants and sorceries the seventh deals 20 damage to us."
+  },
+  "Firebender Ascension": {
+   "class": "no",
+   "functions": [
+    "engine"
+   ],
+   "compared_as": "engine",
+   "better": [
+    "Liquimetal Coating"
+   ],
+   "why": "It needs four attack triggers from our own creatures before it copies one, and Bumi and the Tortoise are the main ones with such a trigger."
+  },
+  "Citanul Hierophants": {
+   "class": "no",
+   "functions": [
+    "ramp"
+   ],
+   "compared_as": "ramp",
+   "better": [
+    "Talisman of Conviction"
+   ],
+   "why": "Four mana on Toph's turn for green mana from creatures, earthbent lands that could already tap included; it dies to the same removal that hits the team."
+  },
+  "Abstergo Entertainment": {
+   "class": "no",
+   "functions": [
+    "land",
+    "recursion"
+   ],
+   "compared_as": "land",
+   "better": [
+    "Furycalm Snarl"
+   ],
+   "why": "Colorless or {1} for a color, and its recursion exiles every graveyard, ours included, where the Tortoise finds its lands."
+  },
+  "Angelic Intervention": {
+   "class": "no",
+   "functions": [
+    "protection"
+   ],
+   "compared_as": "protection",
+   "better": [
+    "Redirect Lightning"
+   ],
+   "why": "Two mana to save one creature from one color with a counter; Redirect Lightning costs one red mana, covers any permanent and hurts the caster."
+  },
+  "Electrodominance": {
+   "class": "no",
+   "functions": [
+    "win_line",
+    "removal"
+   ],
+   "compared_as": "win_line",
+   "better": [
+    "Seismic Tutelage"
+   ],
+   "why": "X damage to one of three players with two red; the free spell it allows is small because the X went to the damage."
+  },
+  "Slag Strider": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "compared_as": "removal",
+   "better": [
+    "Fateful Absence"
+   ],
+   "why": "Seven mana less the artifacts in play, and each sacrifice costs {1} for one damage; Goblin Bombardment does it free from turn 2."
+  },
+  "Trusty Boomerang": {
+   "class": "no",
+   "functions": [
+    "combat_trick"
+   ],
+   "compared_as": "combat_trick",
+   "better": [
+    "Make a Stand"
+   ],
+   "why": "With Toph each recast is a land entry, but the round trip of cast, equip and use costs three mana to tap one creature."
+  },
+  "Verge Rangers": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "creature_body"
+   ],
+   "compared_as": "draw",
+   "better": [
+    "Soul-Guide Lantern"
+   ],
+   "why": "It plays lands from the library only while an opponent has more lands, and with Toph our artifacts count as lands, so that is rare after turn 5."
+  },
+  "Raucous Audience": {
+   "class": "no",
+   "functions": [
+    "ramp"
+   ],
+   "compared_as": "ramp",
+   "better": [
+    "Talisman of Conviction"
+   ],
+   "why": "A two-mana creature that makes only green, the color we lack least, and two of it only with a creature of power 4."
+  },
+  "Long-Range Sensor": {
+   "class": "no",
+   "functions": [
+    "engine"
+   ],
+   "compared_as": "engine",
+   "better": [
+    "Liquimetal Coating"
+   ],
+   "why": "Three mana and two attacks on players before the first discover 4 at sorcery speed; the drain plan attacks late."
+  },
+  "Aang, the Last Airbender": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "creature_body"
+   ],
+   "compared_as": "removal",
+   "better": [
+    "Fateful Absence"
+   ],
+   "why": "Four mana to exile a permanent that its owner casts again for {2}: a delay, and with Toph it cannot reset our own artifacts because they are lands."
+  },
+  "Water Tribe Rallier": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "creature_body"
+   ],
+   "compared_as": "draw",
+   "better": [
+    "Soul-Guide Lantern"
+   ],
+   "why": "Each look costs five taps of artifacts, creatures or lands and finds a creature of power 3 or less in the top four, or nothing; the big pieces, Bumi and Baloths, are out of its reach."
+  },
+  "Aang's Defense": {
+   "class": "no",
+   "functions": [
+    "combat_trick",
+    "draw"
+   ],
+   "compared_as": "combat_trick",
+   "better": [
+    "Make a Stand"
+   ],
+   "why": "Only pumps a creature of ours that is already blocking; this deck wants to block little and gets no value from the trick beyond a cantrip."
+  },
+  "Aang's Journey": {
+   "class": "no",
+   "functions": [
+    "other"
+   ],
+   "compared_as": "other",
+   "better": [],
+   "why": "Puts a basic land in hand, never on the battlefield, so it neither accelerates nor triggers landfall; the kicked version needs Shrines we lack."
+  },
+  "Aardvark Sloth": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "lifegain"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A four-mana body with lifelink and no other text: no landfall, no counters, no artifacts, nothing the plan uses."
+  },
+  "Aerial Boost": {
+   "class": "no",
+   "functions": [
+    "combat_trick",
+    "evasion"
+   ],
+   "compared_as": "combat_trick",
+   "better": [
+    "Make a Stand"
+   ],
+   "why": "One-turn +2/+2 and flying on one creature; a single-use trick does not close a three-opponent game for this deck."
+  },
+  "Air Nomad Student": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A four-mana flyer that slowly grows only while it stays home; it offers nothing to lands, landfall or the win."
+  },
+  "Airbender Ascension": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "engine"
+   ],
+   "compared_as": "removal",
+   "better": [
+    "Fateful Absence"
+   ],
+   "why": "Needs four creatures to enter before it re-enters anything, and the opening airbend only delays one creature the owner can recast for {2}."
+  },
+  "Airbender's Reversal": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "protection"
+   ],
+   "compared_as": "removal",
+   "better": [
+    "Fateful Absence"
+   ],
+   "why": "Only destroys an attacking creature; its other mode saves one of our creatures, which earthbent lands do not need since they return."
+  },
+  "Airbending Lesson": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "draw"
+   ],
+   "compared_as": "removal",
+   "better": [
+    "Fateful Absence"
+   ],
+   "why": "Three mana for a temporary bounce that lets the owner recast for {2}; it even dodges commander tax for them, and it answers nothing for good."
+  },
+  "Alexios, Deimos of Kosmos": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "The creature changes controller each upkeep and attacks our opponents for everyone; it serves no function of this deck."
+  },
+  "Allied Teamwork": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "Anthem only for Allies plus one 1/1 token; the deck has a handful of Allies at most."
+  },
+  "Angel of the Ruins": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "creature_body"
+   ],
+   "compared_as": "removal",
+   "better": [
+    "Fateful Absence"
+   ],
+   "why": "Seven mana for the exile trigger; plainscycling is the usual use, which makes it a slow answer and a slow threat."
+  },
+  "Appa, Aang's Companion": {
+   "class": "no",
+   "functions": [
+    "evasion",
+    "creature_body"
+   ],
+   "compared_as": "evasion",
+   "better": [
+    "Secret Tunnel"
+   ],
+   "why": "Only gives flying to one other attacker when this four-mana creature attacks; too narrow to open a wide board."
+  },
+  "Appa, Loyal Sky Bison": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "evasion"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "Six mana; its airbend mode targets only our nonland permanents, so artifacts and earthbent lands are excluded under Toph."
+  },
+  "Apple of Eden, Isu Relic": {
+   "class": "no",
+   "functions": [
+    "other"
+   ],
+   "compared_as": "other",
+   "better": [],
+   "why": "Four mana plus activation and 4 life to borrow one opponent's hand for a turn; no landfall or counter value beyond being an artifact."
+  },
+  "Arrows of Justice": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "compared_as": "removal",
+   "better": [
+    "Fateful Absence"
+   ],
+   "why": "Three mana and only hits attacking or blocking creatures; it cannot answer utility creatures or anything that stays home."
+  },
+  "Avatar Destiny": {
+   "class": "no",
+   "functions": [
+    "recursion",
+    "creature_body"
+   ],
+   "compared_as": "recursion",
+   "better": [
+    "Wrenn and Realmbreaker"
+   ],
+   "why": "The bonus counts creature cards in our graveyard, which this deck does not fill, and the aura needs a creature first."
+  },
+  "Avatar Enthusiasts": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "counters"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "Grows only when other Allies enter and the deck has very few of them, so it stays a small three-drop."
+  },
+  "Aya of Alexandria": {
+   "class": "no",
+   "functions": [
+    "payoff",
+    "creature_body"
+   ],
+   "compared_as": "payoff",
+   "better": [
+    "Springheart Nantuko"
+   ],
+   "why": "Makes Assassin tokens only when historic creatures connect; this deck does not build its game around combat by historic creatures."
+  },
+  "Battlefield Improvisation": {
+   "class": "no",
+   "functions": [
+    "combat_trick"
+   ],
+   "compared_as": "combat_trick",
+   "better": [
+    "Make a Stand"
+   ],
+   "why": "A +2/+2 trick that moves Equipment; the deck does not rely on Equipment or on winning single combats."
+  },
+  "Bayek of Siwa": {
+   "class": "no",
+   "functions": [
+    "payoff",
+    "creature_body"
+   ],
+   "compared_as": "payoff",
+   "better": [
+    "Springheart Nantuko"
+   ],
+   "why": "Five mana to give double strike only to historic creatures on our turn; most of our earthbent basics do not qualify."
+  },
+  "Big Score": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "compared_as": "draw",
+   "better": [
+    "Soul-Guide Lantern"
+   ],
+   "why": "Four mana and a discard to draw two and make two Treasure tokens, which are not lands under Toph."
+  },
+  "Blazing Crescendo": {
+   "class": "no",
+   "functions": [
+    "combat_trick",
+    "draw"
+   ],
+   "compared_as": "combat_trick",
+   "better": [
+    "Make a Stand"
+   ],
+   "why": "A small pump plus one temporary card; it does not advance lands, counters or the finish."
+  },
+  "Blossoming Sands": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "compared_as": "land",
+   "better": [
+    "Furycalm Snarl"
+   ],
+   "why": "Always enters tapped for two of the three colors and a single point of life; untapped duals and basics do the job."
+  },
+  "Boar-q-pine": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "Grows only from noncreature spells; no interaction with lands, landfall or our counters engine."
+  },
+  "Bola Slinger": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "Four-mana backup creature that taps one blocker when it attacks; far below the deck's other ways through."
+  },
+  "Boros Guildmage": {
+   "class": "no",
+   "functions": [
+    "haste"
+   ],
+   "compared_as": "haste",
+   "better": [
+    "Bumi, Unleashed"
+   ],
+   "why": "Activated haste or first strike for one creature; earthbent lands already have haste."
+  },
+  "Brotherhood Headquarters": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "compared_as": "land",
+   "better": [
+    "Furycalm Snarl"
+   ],
+   "why": "Colored mana only for Assassin or freerunning spells, so it is a colorless land here."
+  },
+  "Brute Suit": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A vigilant vehicle with no ability that uses lands or counters; as a three-mana artifact-land drop it is below any rock."
+  },
+  "Bucolic Ranch": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "compared_as": "land",
+   "better": [
+    "Furycalm Snarl"
+   ],
+   "why": "Colorless unless casting Mounts, and the activation only finds Mount cards, which the deck does not play."
+  },
+  "Caduceus, Staff of Hermes": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "lifegain"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "The big bonus only works at 30 or more life and equipping costs WW; without that it just gives lifelink."
+  },
+  "Capital Guard": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A two-mana creature with no rules text at all; it contributes nothing to lands, counters or closing."
+  },
+  "Cloud Key": {
+   "class": "no",
+   "functions": [
+    "engine"
+   ],
+   "compared_as": "engine",
+   "better": [
+    "Liquimetal Coating"
+   ],
+   "why": "Only shaves one generic mana from one card type and makes no mana, so as a rock it is worse than any signet."
+  },
+  "Cobbled Wings": {
+   "class": "no",
+   "functions": [
+    "evasion"
+   ],
+   "compared_as": "evasion",
+   "better": [
+    "Secret Tunnel"
+   ],
+   "why": "Flying for one equipped creature is a single-attacker answer; as a two-mana artifact-land it offers nothing else."
+  },
+  "Combustion Man": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "creature_body"
+   ],
+   "compared_as": "removal",
+   "better": [
+    "Fateful Absence"
+   ],
+   "why": "The removal happens only when this five-mana creature attacks, and the controller may just take the damage instead."
+  },
+  "Coming In Hot": {
+   "class": "no",
+   "functions": [
+    "combat_trick"
+   ],
+   "compared_as": "combat_trick",
+   "better": [
+    "Make a Stand"
+   ],
+   "why": "A one-mana first-strike trick; nothing for lands, counters, removal or closing."
+  },
+  "Command Bridge": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "compared_as": "land",
+   "better": [
+    "Furycalm Snarl"
+   ],
+   "why": "Enters tapped and must tap another permanent or be sacrificed; other duals and fetches are cleaner."
+  },
+  "Command the Storm": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "compared_as": "removal",
+   "better": [
+    "Fateful Absence"
+   ],
+   "why": "Five mana for 5 damage to one creature; far too expensive next to Swords or a bite."
+  },
+  "Compassionate Healer": {
+   "class": "no",
+   "functions": [
+    "lifegain"
+   ],
+   "compared_as": "lifegain",
+   "better": [
+    "Zuran Orb"
+   ],
+   "why": "Gains 1 life and scries only when it becomes tapped; no connection to the plan."
+  },
+  "Coretapper": {
+   "class": "no",
+   "functions": [
+    "counters"
+   ],
+   "compared_as": "counters",
+   "better": [
+    "Hardened Scales"
+   ],
+   "why": "Adds charge counters only, never +1/+1 counters, and the deck has almost nothing that wants charges."
+  },
+  "Crescent Island Temple": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "Makes prowess Monk tokens based on Shrines controlled; we are not a Shrine deck."
+  },
+  "Cunning Maneuver": {
+   "class": "no",
+   "functions": [
+    "combat_trick",
+    "draw"
+   ],
+   "compared_as": "combat_trick",
+   "better": [
+    "Make a Stand"
+   ],
+   "why": "A +3/+1 pump with a Clue; the Clue is a token, so it is not even a land with Toph."
+  },
+  "Curator Beastie": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "counters"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "Six mana; its bonus helps only colorless creatures entering afterwards, far too late to matter."
+  },
+  "Curious Farm Animals": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "compared_as": "removal",
+   "better": [
+    "Fateful Absence"
+   ],
+   "why": "Needs two more mana and its own death to destroy an artifact or enchantment, and it cannot touch creatures."
+  },
+  "Darksteel Reactor": {
+   "class": "no",
+   "functions": [
+    "win_line"
+   ],
+   "compared_as": "win_line",
+   "better": [
+    "Seismic Tutelage"
+   ],
+   "why": "Needs twenty charge counters at one per upkeep and nothing in the deck speeds it up enough."
+  },
+  "Depthshaker Titan": {
+   "class": "no",
+   "functions": [
+    "win_line",
+    "haste"
+   ],
+   "compared_as": "win_line",
+   "better": [
+    "Seismic Tutelage"
+   ],
+   "why": "Seven mana, and the artifacts it animates are our lands, which it sacrifices at end of turn unless earthbent."
+  },
+  "Deserter's Disciple": {
+   "class": "no",
+   "functions": [
+    "evasion"
+   ],
+   "compared_as": "evasion",
+   "better": [
+    "Secret Tunnel"
+   ],
+   "why": "Makes only a creature with power 2 or less unblockable, while our threats are large."
+  },
+  "Detained by Legionnaires": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "compared_as": "removal",
+   "better": [
+    "Fateful Absence"
+   ],
+   "why": "An aura that stops attacks and blocks but leaves abilities working, and only touches creatures."
+  },
+  "Diligent Zookeeper": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "Buffs non-Human creatures by their types; a four-mana lord with no landfall or counter relevance."
+  },
+  "Distract the Guards": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "Three 1/1 tokens; the freerunning discount needs an Assassin or commander to connect, and nothing here uses tokens alone."
+  },
+  "Dragon Moose": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A four-mana haste creature with no other ability."
+  },
+  "Drill Too Deep": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "compared_as": "removal",
+   "better": [
+    "Fateful Absence"
+   ],
+   "why": "Its other mode needs a Spacecraft or Planet, so it is only artifact destruction, which Abrade does with more reach."
+  },
+  "Earth Kingdom Protectors": {
+   "class": "no",
+   "functions": [
+    "protection"
+   ],
+   "compared_as": "protection",
+   "better": [
+    "Redirect Lightning"
+   ],
+   "why": "Must sacrifice itself to give indestructible to another Ally, with no help against exile or bounce."
+  },
+  "Earth Kingdom Soldier": {
+   "class": "no",
+   "functions": [
+    "counters",
+    "creature_body"
+   ],
+   "compared_as": "counters",
+   "better": [
+    "Hardened Scales"
+   ],
+   "why": "Five mana for two single counters; far too small a counter effect for the price."
+  },
+  "Earth Rumble Wrestlers": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A four-mana body that only gains +1/+0 and trample with a landfall that turn."
+  },
+  "Eel-Hounds": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "combat_trick"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A four-mana attacker that pumps one other creature; no land or counter value."
+  },
+  "Eivor, Wolf-Kissed": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "Six mana and needs to connect before it puts a land from the top of the library onto the battlefield."
+  },
+  "Empowered Autogenerator": {
+   "class": "no",
+   "functions": [
+    "ramp"
+   ],
+   "compared_as": "ramp",
+   "better": [
+    "Talisman of Conviction"
+   ],
+   "why": "Four mana, enters tapped and starts at one mana; far slower than land ramp or a two-mana rock."
+  },
+  "Escarpment Fortress": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "creature_body"
+   ],
+   "compared_as": "draw",
+   "better": [
+    "Soul-Guide Lantern"
+   ],
+   "why": "Five-mana defender whose draw needs two attackers, which this deck does not regularly send."
+  },
+  "Etched Oracle": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "compared_as": "draw",
+   "better": [
+    "Soul-Guide Lantern"
+   ],
+   "why": "Sunburst gives only three counters in three colors, short of the four needed to draw without extra help."
+  },
+  "Expedite": {
+   "class": "no",
+   "functions": [
+    "haste",
+    "draw"
+   ],
+   "compared_as": "haste",
+   "better": [
+    "Bumi, Unleashed"
+   ],
+   "why": "Haste for one creature and a card; earthbent lands already have haste."
+  },
+  "Explosive Shot": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "compared_as": "removal",
+   "better": [
+    "Fateful Absence"
+   ],
+   "why": "Sorcery, creature only, four damage; instant exile or bites do this job better."
+  },
+  "Ezio, Brash Novice": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A small attacker that only grows itself; no lands, landfall or removal."
+  },
+  "Faceless Haven": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "compared_as": "land",
+   "better": [
+    "Furycalm Snarl"
+   ],
+   "why": "Its creature mode needs three snow mana and the deck's basics are not a snow package, so it is a colorless land."
+  },
+  "Faithless Looting": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "compared_as": "draw",
+   "better": [
+    "Soul-Guide Lantern"
+   ],
+   "why": "Trades cards for cards with no net gain; the deck wants real card advantage."
+  },
+  "Fancy Footwork": {
+   "class": "no",
+   "functions": [
+    "combat_trick"
+   ],
+   "compared_as": "combat_trick",
+   "better": [
+    "Make a Stand"
+   ],
+   "why": "Untaps and pumps two creatures for a turn; a combat trick that adds nothing to the plan."
+  },
+  "Fear of Immobility": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "compared_as": "removal",
+   "better": [
+    "Fateful Absence"
+   ],
+   "why": "Five mana to tap one creature with a single stun counter; a delay rather than an answer."
+  },
+  "Fertilid's Favor": {
+   "class": "no",
+   "functions": [
+    "ramp",
+    "counters"
+   ],
+   "compared_as": "ramp",
+   "better": [
+    "Talisman of Conviction"
+   ],
+   "why": "Four mana for one basic onto the battlefield and two counters; Cultivate-class ramp costs less."
+  },
+  "Fire Nation Attacks": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "Five mana for two 2/2 tokens whose firebending mana only lasts through combat."
+  },
+  "Fire Nation Cadets": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A one-drop whose mana needs a Lesson in the graveyard and only lasts during combat."
+  },
+  "Fire Nation Palace": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "compared_as": "land",
+   "better": [
+    "Furycalm Snarl"
+   ],
+   "why": "A mono-red land whose activation gives combat-only mana; a basic Mountain is fetchable and better."
+  },
+  "Fire Nation Raider": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A four-mana creature that only makes a Clue if we already attacked that turn."
+  },
+  "Fire Nation Soldier": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A three-mana haste creature with no other text."
+  },
+  "Fire Nation Warship": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A crewed vehicle with reach that leaves a Clue token when it dies; a weak three-mana artifact-land."
+  },
+  "Fire Nation's Conquest": {
+   "class": "no",
+   "functions": [
+    "other"
+   ],
+   "compared_as": "other",
+   "better": [],
+   "why": "A +1/+0 anthem adds almost nothing to the big earthbent creatures."
+  },
+  "Fire Sages": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A small attacker with its own counter activation; it does not interact with lands."
+  },
+  "Firebending Lesson": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "compared_as": "removal",
+   "better": [
+    "Fateful Absence"
+   ],
+   "why": "Two damage for one mana or five for five; a conditional creature-only answer."
+  },
+  "Fists of Flame": {
+   "class": "no",
+   "functions": [
+    "combat_trick",
+    "draw"
+   ],
+   "compared_as": "combat_trick",
+   "better": [
+    "Make a Stand"
+   ],
+   "why": "One-turn pump and trample on a single creature; the power bonus is small without heavy draw."
+  },
+  "Flopsie, Bumi's Buddy": {
+   "class": "no",
+   "functions": [
+    "counters",
+    "evasion"
+   ],
+   "compared_as": "counters",
+   "better": [
+    "Hardened Scales"
+   ],
+   "why": "Six mana for one counter on each creature, and a single chump blocker still stops each attacker without trample."
+  },
+  "Flywheel Racer": {
+   "class": "no",
+   "functions": [
+    "ramp",
+    "creature_body"
+   ],
+   "compared_as": "ramp",
+   "better": [
+    "Talisman of Conviction"
+   ],
+   "why": "Only taps for mana while it is a creature, so as an artifact-land it needs crewing to do anything."
+  },
+  "Focus Fire": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "compared_as": "removal",
+   "better": [
+    "Fateful Absence"
+   ],
+   "why": "Only damages attacking or blocking creatures."
+  },
+  "Foggy Swamp Vinebender": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "evasion"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "Evasion only against power 2 or less and an expensive self-counter ability."
+  },
+  "Fresh-Faced Recruit": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A two-mana creature with first strike only on our turn."
+  },
+  "Frog-Squirrels": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A small reach creature with no other text."
+  },
+  "Fumigate": {
+   "class": "no",
+   "functions": [
+    "wipe",
+    "lifegain"
+   ],
+   "compared_as": "wipe",
+   "better": [
+    "Planar Outburst"
+   ],
+   "why": "Five-mana wipe that kills our own creature engines too, while other owned wipes spare far more of our side."
+  },
+  "Furnace Host Charger": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A six-mana haste body; cycling it only finds a Mountain to hand."
+  },
+  "Furnace Reins": {
+   "class": "no",
+   "functions": [
+    "other"
+   ],
+   "compared_as": "other",
+   "better": [],
+   "why": "Borrows a creature for one turn at sorcery speed; only with Goblin Bombardment on the table does it not go back."
+  },
+  "Galadhrim Bow": {
+   "class": "no",
+   "functions": [
+    "combat_trick"
+   ],
+   "compared_as": "combat_trick",
+   "better": [
+    "Make a Stand"
+   ],
+   "why": "A flash Equipment giving +1/+2 and reach; no lands or counter value beyond being an artifact."
+  },
+  "Gather the White Lotus": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "Five mana for 1/1 tokens per Plains; the deck has few Plains-typed lands and no anthem."
+  },
+  "Gavel of the Righteous": {
+   "class": "no",
+   "functions": [
+    "combat_trick"
+   ],
+   "compared_as": "combat_trick",
+   "better": [
+    "Make a Stand"
+   ],
+   "why": "A slowly charging Equipment that needs several turns before it matters."
+  },
+  "Ghalta and Mavren": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "Seven mana and only works when we attack; too expensive as a finisher."
+  },
+  "Giant Adephage": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "Seven mana and needs to connect before it copies itself."
+  },
+  "Giant Beaver": {
+   "class": "no",
+   "functions": [
+    "counters"
+   ],
+   "compared_as": "counters",
+   "better": [
+    "Hardened Scales"
+   ],
+   "why": "Puts one counter on a saddler only while attacking and saddled, needing three power of other creatures."
+  },
+  "Glassworks // Shattered Yard": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "compared_as": "removal",
+   "better": [
+    "Fateful Absence"
+   ],
+   "why": "Three mana at sorcery speed for 4 damage to one creature; the drain half costs five more for 1 per turn."
+  },
+  "Glider Kids": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A three-mana flyer that scries 1; no role in the plan."
+  },
+  "Glider Staff": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "evasion"
+   ],
+   "compared_as": "removal",
+   "better": [
+    "Fateful Absence"
+   ],
+   "why": "The airbend is only a temporary delay of one creature and the Equipment gives flying to a single attacker."
+  },
+  "Glittering Massif": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "compared_as": "land",
+   "better": [
+    "Furycalm Snarl"
+   ],
+   "why": "A Mountain Plains that always enters tapped; cycling does not make up for losing tempo."
+  },
+  "Golem Foundry": {
+   "class": "no",
+   "functions": [
+    "payoff"
+   ],
+   "compared_as": "payoff",
+   "better": [
+    "Springheart Nantuko"
+   ],
+   "why": "Needs three artifact casts per 3/3 token, and the tokens are not lands."
+  },
+  "Grasping Longneck": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "lifegain"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A reach body with two life on death; nothing for lands or counters."
+  },
+  "Hakoda, Selfless Commander": {
+   "class": "no",
+   "functions": [
+    "protection"
+   ],
+   "compared_as": "protection",
+   "better": [
+    "Redirect Lightning"
+   ],
+   "why": "Needs Hakoda sacrificed to protect the team, and its top-of-library casting only works for the few Allies."
+  },
+  "Havi, the All-Father": {
+   "class": "no",
+   "functions": [
+    "recursion",
+    "creature_body"
+   ],
+   "compared_as": "recursion",
+   "better": [
+    "Wrenn and Realmbreaker"
+   ],
+   "why": "Six mana and its recursion only returns legendary creatures with lower mana value."
+  },
+  "Headsplitter": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "An Assassin token with a tiny Equipment; no lands or counter value beyond one artifact entry."
+  },
+  "Healer's Hawk": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "lifegain"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A one-drop flyer with lifelink that does nothing for the plan."
+  },
+  "Hidden Blade": {
+   "class": "no",
+   "functions": [
+    "combat_trick"
+   ],
+   "compared_as": "combat_trick",
+   "better": [
+    "Make a Stand"
+   ],
+   "why": "Flash first strike Equipment whose deathtouch needs an Assassin; we have almost none."
+  },
+  "Hidden Footblade": {
+   "class": "no",
+   "functions": [
+    "haste"
+   ],
+   "compared_as": "haste",
+   "better": [
+    "Bumi, Unleashed"
+   ],
+   "why": "Haste for one creature, which earthbent lands already have; a weak one-mana artifact."
+  },
+  "Hippo-Cows": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A five-mana trample body with no other ability."
+  },
+  "Hog-Monkey Rampage": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "compared_as": "removal",
+   "better": [
+    "Fateful Absence"
+   ],
+   "why": "A two-way fight that only adds a counter at power 4 or more; one-sided bites are better."
+  },
+  "How to Start a Riot": {
+   "class": "no",
+   "functions": [
+    "combat_trick"
+   ],
+   "compared_as": "combat_trick",
+   "better": [
+    "Make a Stand"
+   ],
+   "why": "Menace for one creature plus a small pump; menace fails against many chump blockers."
+  },
+  "Hunted Witness": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A one-drop that leaves a 1/1 token; no role here."
+  },
+  "Inspiring Overseer": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "creature_body"
+   ],
+   "compared_as": "draw",
+   "better": [
+    "Soul-Guide Lantern"
+   ],
+   "why": "A single card on a three-mana flyer; the deck's artifacts and landfall draw more."
+  },
+  "Intrepid Tenderfoot": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A two-drop with an expensive sorcery-speed self pump."
+  },
+  "Intrusive Packbeast": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "Five mana to tap two creatures once; it only matters on an attack turn."
+  },
+  "Invasion Reinforcements": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "Two small bodies for two mana with flash; no lands or counters."
+  },
+  "Invasion Tactics": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "combat_trick"
+   ],
+   "compared_as": "draw",
+   "better": [
+    "Soul-Guide Lantern"
+   ],
+   "why": "Five mana for one turn of +2/+2 and draw only when Allies connect."
+  },
+  "Iroh, Firebending Instructor": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A small attack anthem that needs a wide attacking team."
+  },
+  "Iroh, Tea Master": {
+   "class": "no",
+   "functions": [
+    "other"
+   ],
+   "compared_as": "other",
+   "better": [],
+   "why": "Hands one of our permanents to an opponent to make a token; a slow trade that does nothing for lands or landfall."
+  },
+  "It of the Horrid Swarm": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "Eight mana or an emerge sacrifice for two 1/1 tokens and a big body."
+  },
+  "Jasmine Dragon Tea Shop": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "compared_as": "land",
+   "better": [
+    "Furycalm Snarl"
+   ],
+   "why": "Colorless unless casting Allies, and its token activation costs five mana plus tapping the land."
+  },
+  "Jeong Jeong's Deserters": {
+   "class": "no",
+   "functions": [
+    "counters",
+    "creature_body"
+   ],
+   "compared_as": "counters",
+   "better": [
+    "Hardened Scales"
+   ],
+   "why": "A two-drop giving one +1/+1 counter once."
+  },
+  "Jet's Brainwashing": {
+   "class": "no",
+   "functions": [
+    "combat_trick"
+   ],
+   "compared_as": "combat_trick",
+   "better": [
+    "Make a Stand"
+   ],
+   "why": "Removes one blocker or borrows one creature for a turn."
+  },
+  "Jet, Freedom Fighter": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "creature_body"
+   ],
+   "compared_as": "removal",
+   "better": [
+    "Fateful Absence"
+   ],
+   "why": "Five mana, and its damage counts only our creatures, so it is weak until the board is already wide."
+  },
+  "Karsus Depthguard": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A defender that needs power 5 to attack."
+  },
+  "Katara, Heroic Healer": {
+   "class": "no",
+   "functions": [
+    "counters",
+    "lifegain"
+   ],
+   "compared_as": "counters",
+   "better": [
+    "Hardened Scales"
+   ],
+   "why": "Five mana for one counter on each other creature once."
+  },
+  "Kavaron Harrier": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A one-drop that pays two for a temporary token attacker."
+  },
+  "Keen-Eyed Raven": {
+   "class": "no",
+   "functions": [
+    "counters",
+    "creature_body"
+   ],
+   "compared_as": "counters",
+   "better": [
+    "Hardened Scales"
+   ],
+   "why": "Three mana for a flyer and one counter; negligible effect."
+  },
+  "Kindly Customer": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "creature_body"
+   ],
+   "compared_as": "draw",
+   "better": [
+    "Soul-Guide Lantern"
+   ],
+   "why": "A two-mana body drawing one card; our artifacts draw better and also make land entries."
+  },
+  "Kitesail": {
+   "class": "no",
+   "functions": [
+    "evasion"
+   ],
+   "compared_as": "evasion",
+   "better": [
+    "Secret Tunnel"
+   ],
+   "why": "Flying for one creature at a total of four mana; as a two-mana artifact it does nothing else."
+  },
+  "Koala-Sheep": {
+   "class": "no",
+   "functions": [
+    "lifegain",
+    "creature_body"
+   ],
+   "compared_as": "lifegain",
+   "better": [
+    "Zuran Orb"
+   ],
+   "why": "Three life on a three-mana body."
+  },
+  "Komodo Rhino": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A four-mana trample body with no other ability."
+  },
+  "Kyoshi Battle Fan": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A 1/1 Ally token with a tiny Equipment; only a minor artifact entry."
+  },
+  "Kyoshi Warrior Guard": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A two-mana creature with no rules text."
+  },
+  "Kyoshi Warriors": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "Four mana for two small Ally bodies; no lands or counters."
+  },
+  "Labyrinth Adversary": {
+   "class": "no",
+   "functions": [
+    "evasion",
+    "creature_body"
+   ],
+   "compared_as": "evasion",
+   "better": [
+    "Secret Tunnel"
+   ],
+   "why": "Stops only one blocker per attack for two extra mana."
+  },
+  "Lava Coil": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "compared_as": "removal",
+   "better": [
+    "Fateful Absence"
+   ],
+   "why": "Sorcery four damage to one creature; instant exile and bites do this better."
+  },
+  "Layla Hassan": {
+   "class": "no",
+   "functions": [
+    "recursion",
+    "creature_body"
+   ],
+   "compared_as": "recursion",
+   "better": [
+    "Wrenn and Realmbreaker"
+   ],
+   "why": "Returns one card to hand on entry; repeats only when Assassins connect, which we rarely have."
+  },
+  "Leaves from the Vine": {
+   "class": "no",
+   "functions": [
+    "counters",
+    "recursion"
+   ],
+   "compared_as": "counters",
+   "better": [
+    "Hardened Scales"
+   ],
+   "why": "Slow Saga giving two single counters and a Food token; the mill adds little."
+  },
+  "Lightning Strike": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "compared_as": "removal",
+   "better": [
+    "Fateful Absence"
+   ],
+   "why": "Three damage for two mana kills only small creatures and is weak burn for a finish."
+  },
+  "Loyal Fire Sage": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "Six mana for a single 1/1 token and combat-only red mana."
+  },
+  "Lux Artillery": {
+   "class": "no",
+   "functions": [
+    "win_line"
+   ],
+   "compared_as": "win_line",
+   "better": [
+    "Seismic Tutelage"
+   ],
+   "why": "Needs thirty counters among permanents before it deals damage, out of reach in most games."
+  },
+  "Lux Cannon": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "compared_as": "removal",
+   "better": [
+    "Fateful Absence"
+   ],
+   "why": "Four mana and three turns of charging before it destroys a single permanent."
+  },
+  "Mai, Jaded Edge": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A prowess two-drop that needs noncreature spells to matter."
+  },
+  "Masked Vandal": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "compared_as": "removal",
+   "better": [
+    "Fateful Absence"
+   ],
+   "why": "Only works if a creature card sits in our graveyard, which this deck rarely has early."
+  },
+  "Master Piandao": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "creature_body"
+   ],
+   "compared_as": "draw",
+   "better": [
+    "Soul-Guide Lantern"
+   ],
+   "why": "Five-mana attacker whose card selection only finds Allies, Equipment or Lessons."
+  },
+  "Match the Odds": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "counters"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A single token sized by opponents creatures at sorcery speed, easy to chump or kill."
+  },
+  "Mechanical Glider": {
+   "class": "no",
+   "functions": [
+    "evasion"
+   ],
+   "compared_as": "evasion",
+   "better": [
+    "Secret Tunnel"
+   ],
+   "why": "One-mana Equipment giving one creature flying; a minor artifact entry with a narrow use."
+  },
+  "Mindless Automaton": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "counters"
+   ],
+   "compared_as": "draw",
+   "better": [
+    "Soul-Guide Lantern"
+   ],
+   "why": "Four-mana artifact creature whose draw costs its own counters; needs discards to keep going."
+  },
+  "Misthios's Fury": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "compared_as": "removal",
+   "better": [
+    "Fateful Absence"
+   ],
+   "why": "Three damage to a creature, with the bonus needing Equipment we mostly lack."
+  },
+  "Moldgraf Monstrosity": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "recursion"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "Seven mana, and its death return is random creature cards from a graveyard we do not fill."
+  },
+  "Momo, Friendly Flier": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A discount for flying spells that the deck hardly has."
+  },
+  "Momo, Playful Pet": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "counters"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A one-drop flyer whose value only comes when it leaves the battlefield."
+  },
+  "Momo, Rambunctious Rascal": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "creature_body"
+   ],
+   "compared_as": "removal",
+   "better": [
+    "Fateful Absence"
+   ],
+   "why": "Only damages a tapped creature, so it needs an attack or ability first."
+  },
+  "Mongoose Lizard": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "Six mana for a menace body with 1 damage; mountaincycling only fetches a land to hand."
+  },
+  "Mossfire Valley": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "compared_as": "land",
+   "better": [
+    "Furycalm Snarl"
+   ],
+   "why": "Filter land that makes no colored mana without another source; duals and tri-lands are cleaner."
+  },
+  "Most Valuable Slayer": {
+   "class": "no",
+   "functions": [
+    "combat_trick"
+   ],
+   "compared_as": "combat_trick",
+   "better": [
+    "Make a Stand"
+   ],
+   "why": "One-turn +1/+0 and first strike for one attacker."
+  },
+  "Moxite Refinery": {
+   "class": "no",
+   "functions": [
+    "counters"
+   ],
+   "compared_as": "counters",
+   "better": [
+    "Hardened Scales"
+   ],
+   "why": "Pays two mana to convert counters between objects; it creates none."
+  },
+  "Neonate's Rush": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "draw"
+   ],
+   "compared_as": "removal",
+   "better": [
+    "Fateful Absence"
+   ],
+   "why": "One damage to a creature and its controller; only kills tiny creatures."
+  },
+  "Orchard Strider": {
+   "class": "no",
+   "functions": [
+    "lifegain",
+    "ramp"
+   ],
+   "compared_as": "lifegain",
+   "better": [
+    "Zuran Orb"
+   ],
+   "why": "Six mana for two Food tokens; landcycling only puts a basic into hand."
+  },
+  "Oreplate Pangolin": {
+   "class": "no",
+   "functions": [
+    "counters"
+   ],
+   "compared_as": "counters",
+   "better": [
+    "Hardened Scales"
+   ],
+   "why": "Pays one mana per other artifact for a single counter on itself."
+  },
+  "Origin of the Hidden Ones": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "creature_body"
+   ],
+   "compared_as": "removal",
+   "better": [
+    "Fateful Absence"
+   ],
+   "why": "Four mana for 4 damage then two 1/1 tokens; the attack chapter needs Assassins to matter."
+  },
+  "Ostrich-Horse": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "creature_body"
+   ],
+   "compared_as": "draw",
+   "better": [
+    "Soul-Guide Lantern"
+   ],
+   "why": "Mills three for a chance at a land to hand on a small body."
+  },
+  "Ovalchase Dragster": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "haste"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A vehicle with trample and haste that needs crew; as a four-mana artifact-land it is weak."
+  },
+  "Palazzo Archers": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "Reach body that only punishes attacking flyers."
+  },
+  "Parhelion Patrol": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "counters"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A flying vigilant mentor that needs to attack to add one counter."
+  },
+  "Path of Ancestry": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "compared_as": "land",
+   "better": [
+    "Furycalm Snarl"
+   ],
+   "why": "Always enters tapped and its scry needs Human, Warrior or Ally creature spells, a minor bonus over a tri-land."
+  },
+  "Path to Redemption": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "compared_as": "removal",
+   "better": [
+    "Fateful Absence"
+   ],
+   "why": "An aura stopping attacks and blocks only; exiling costs five more later."
+  },
+  "Pentad Prism": {
+   "class": "no",
+   "functions": [
+    "ramp"
+   ],
+   "compared_as": "ramp",
+   "better": [
+    "Talisman of Conviction"
+   ],
+   "why": "Gives only as much mana as the counters it entered with, a temporary two-mana artifact-land."
+  },
+  "Pillar Launch": {
+   "class": "no",
+   "functions": [
+    "combat_trick"
+   ],
+   "compared_as": "combat_trick",
+   "better": [
+    "Make a Stand"
+   ],
+   "why": "A one-turn +2/+2, reach and untap; nothing for lands or closing."
+  },
+  "Planetarium of Wan Shi Tong": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "compared_as": "draw",
+   "better": [
+    "Soul-Guide Lantern"
+   ],
+   "why": "Six mana before it starts giving value from scrying."
+  },
+  "Pristine Talisman": {
+   "class": "no",
+   "functions": [
+    "ramp",
+    "lifegain"
+   ],
+   "compared_as": "ramp",
+   "better": [
+    "Talisman of Conviction"
+   ],
+   "why": "A three-mana colorless rock; the life is minor, and the two Talismans of our colors come a turn earlier."
+  },
+  "Quick-Draw Katana": {
+   "class": "no",
+   "functions": [
+    "combat_trick"
+   ],
+   "compared_as": "combat_trick",
+   "better": [
+    "Make a Stand"
+   ],
+   "why": "Gives +2/+0 and first strike to one creature on our turn only."
+  },
+  "Rabaroo Troop": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "evasion"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A five-mana body whose landfall only gives itself flying; the cycling just finds a Plains to hand."
+  },
+  "Rally the Peasants": {
+   "class": "no",
+   "functions": [
+    "combat_trick"
+   ],
+   "compared_as": "combat_trick",
+   "better": [
+    "Make a Stand"
+   ],
+   "why": "Team +2/+0 for a turn; it does not get attackers past blockers."
+  },
+  "Ran and Shaw": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A five-mana flyer whose copy needs a Lesson or Dragon graveyard we do not have."
+  },
+  "Raucous Carnival": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "compared_as": "land",
+   "better": [
+    "Furycalm Snarl"
+   ],
+   "why": "Red-white dual that enters tapped until someone is at 13 life or less."
+  },
+  "Raucous Entertainer": {
+   "class": "no",
+   "functions": [
+    "counters"
+   ],
+   "compared_as": "counters",
+   "better": [
+    "Hardened Scales"
+   ],
+   "why": "One mana and a tap for counters that only reach creatures which entered that turn, a narrow window."
+  },
+  "Raven Clan War-Axe": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "An Equipment whose tutor names a card this deck does not build around."
+  },
+  "Razor Rings": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "compared_as": "removal",
+   "better": [
+    "Fateful Absence"
+   ],
+   "why": "Only damages attacking or blocking creatures."
+  },
+  "Rebellious Captives": {
+   "class": "no",
+   "functions": [
+    "earthbend",
+    "creature_body"
+   ],
+   "compared_as": "earthbend",
+   "better": [
+    "Ba Sing Se"
+   ],
+   "why": "A two-drop whose one-time earthbend 2 costs six mana."
+  },
+  "Righteous Blow": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "compared_as": "removal",
+   "better": [
+    "Fateful Absence"
+   ],
+   "why": "Two damage and only to attacking or blocking creatures."
+  },
+  "Roku's Mastery": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "compared_as": "removal",
+   "better": [
+    "Fateful Absence"
+   ],
+   "why": "X burn that only hits creatures; Banefire and Comet Storm also hit faces."
+  },
+  "Rough Rhino Cavalry": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A five-mana body whose pump costs eight mana."
+  },
+  "Run Amok": {
+   "class": "no",
+   "functions": [
+    "combat_trick"
+   ],
+   "compared_as": "combat_trick",
+   "better": [
+    "Make a Stand"
+   ],
+   "why": "A +3/+3 and trample trick for one attacker."
+  },
+  "Saber-Tooth Moose-Lion": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "Six mana body; its cycling only finds a Forest to hand."
+  },
+  "Sami, Ship's Engineer": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "Makes a Robot token only when two creatures are tapped at our end step."
+  },
+  "Say Its Name": {
+   "class": "no",
+   "functions": [
+    "recursion"
+   ],
+   "compared_as": "recursion",
+   "better": [
+    "Wrenn and Realmbreaker"
+   ],
+   "why": "Mills three to return a creature or land card; recovering Altanak needs three copies and only one is owned."
+  },
+  "Secluded Steppe": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "compared_as": "land",
+   "better": [
+    "Furycalm Snarl"
+   ],
+   "why": "A tapped mono-white land; a fetchable basic Plains is better despite the cycling."
+  },
+  "Seed of Hope": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "compared_as": "draw",
+   "better": [
+    "Soul-Guide Lantern"
+   ],
+   "why": "Mills two and takes a permanent card at random odds; marginal selection."
+  },
+  "Settlement Blacksmith": {
+   "class": "no",
+   "functions": [
+    "draw",
+    "creature_body"
+   ],
+   "compared_as": "draw",
+   "better": [
+    "Soul-Guide Lantern"
+   ],
+   "why": "Draws only if we already control Equipment, which is rare here."
+  },
+  "Sigiled Sentinel": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "counters"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "Three mana for one counter once on a vigilant creature."
+  },
+  "Sigurd, Jarl of Ravensthorpe": {
+   "class": "no",
+   "functions": [
+    "counters",
+    "creature_body"
+   ],
+   "compared_as": "counters",
+   "better": [
+    "Hardened Scales"
+   ],
+   "why": "Its counters need Sagas we barely play."
+  },
+  "Skyblinder Staff": {
+   "class": "no",
+   "functions": [
+    "evasion"
+   ],
+   "compared_as": "evasion",
+   "better": [
+    "Secret Tunnel"
+   ],
+   "why": "Only stops flying blockers, and most chump blockers are on the ground."
+  },
+  "Skyknight Legionnaire": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "evasion"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A three-mana flying haste body with no other text."
+  },
+  "Sledding Otter-Penguin": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A three-mana self-pump with no other ability."
+  },
+  "Sokka, Wolf Cove's Protector": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A three-mana vigilant creature with no other ability."
+  },
+  "Solar Array": {
+   "class": "no",
+   "functions": [
+    "ramp"
+   ],
+   "compared_as": "ramp",
+   "better": [
+    "Talisman of Conviction"
+   ],
+   "why": "Three-mana rock whose sunburst bonus applies only to the next artifact cast that turn."
+  },
+  "Solstice Revelations": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "compared_as": "draw",
+   "better": [
+    "Soul-Guide Lantern"
+   ],
+   "why": "Free cast depends on Mountain count, which is small, so it is mostly a three-mana draw of one card."
+  },
+  "Southern Air Temple": {
+   "class": "no",
+   "functions": [
+    "counters"
+   ],
+   "compared_as": "counters",
+   "better": [
+    "Hardened Scales"
+   ],
+   "why": "Counters scale with Shrines, and the deck does not run a Shrine package."
+  },
+  "Sparring Dummy": {
+   "class": "no",
+   "functions": [
+    "recursion",
+    "creature_body"
+   ],
+   "compared_as": "recursion",
+   "better": [
+    "Wrenn and Realmbreaker"
+   ],
+   "why": "A defender that mills one card per turn for a small chance of a land to hand."
+  },
+  "Spartan Veteran": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A one-drop with first strike on our turn and a mana pump."
+  },
+  "Stalwart Valkyrie": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A four-mana flyer whose alternate cost needs a creature card in the graveyard."
+  },
+  "Sterling Hound": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A three-mana artifact body with surveil 2 once."
+  },
+  "Stone Quarry": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "compared_as": "land",
+   "better": [
+    "Furycalm Snarl"
+   ],
+   "why": "A tapped red-white dual with nothing else."
+  },
+  "Suki, Kyoshi Warrior": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A four-mana creature that only makes tokens when attacking."
+  },
+  "Sun Warriors": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A combat-only mana creature with a five-mana token ability."
+  },
+  "Survivors' Encampment": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "compared_as": "land",
+   "better": [
+    "Furycalm Snarl"
+   ],
+   "why": "Colored mana only by tapping a creature, otherwise colorless."
+  },
+  "Tax Collector": {
+   "class": "no",
+   "functions": [
+    "tax_defense"
+   ],
+   "compared_as": "tax_defense",
+   "better": [
+    "Drannith Magistrate"
+   ],
+   "why": "One-turn tax or detain on a two-mana body; a minor delay."
+  },
+  "Templar Knight": {
+   "class": "no",
+   "functions": [
+    "tutor",
+    "creature_body"
+   ],
+   "compared_as": "tutor",
+   "better": [
+    "Urza's Cave"
+   ],
+   "why": "Needs five attacking Templar Knights to search for anything."
+  },
+  "Temple of Triumph": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "compared_as": "land",
+   "better": [
+    "Furycalm Snarl"
+   ],
+   "why": "A tapped red-white dual with scry 1."
+  },
+  "The Aesir Escape Valhalla": {
+   "class": "no",
+   "functions": [
+    "counters",
+    "recursion"
+   ],
+   "compared_as": "counters",
+   "better": [
+    "Hardened Scales"
+   ],
+   "why": "Three-chapter Saga that needs a big permanent card in the graveyard to do much."
+  },
+  "The Animus": {
+   "class": "no",
+   "functions": [
+    "other"
+   ],
+   "compared_as": "other",
+   "better": [],
+   "why": "Copies legendary creature cards from graveyards at sorcery speed; no land or counter value."
+  },
+  "The Capitoline Triad": {
+   "class": "no",
+   "functions": [
+    "win_line"
+   ],
+   "compared_as": "win_line",
+   "better": [
+    "Seismic Tutelage"
+   ],
+   "why": "Needs thirty total mana value of historic cards in our graveyard, far beyond reach."
+  },
+  "The Last Agni Kai": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "compared_as": "removal",
+   "better": [
+    "Fateful Absence"
+   ],
+   "why": "A two-way fight whose mana retention only matters with red surplus damage."
+  },
+  "Threefold Thunderhulk": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "Seven mana before it starts making tokens, and the tokens are not lands."
+  },
+  "Thrill of Possibility": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "compared_as": "draw",
+   "better": [
+    "Soul-Guide Lantern"
+   ],
+   "why": "Card filtering that nets no extra cards."
+  },
+  "Thriving Bluff": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "compared_as": "land",
+   "better": [
+    "Furycalm Snarl"
+   ],
+   "why": "A tapped dual with nothing else."
+  },
+  "Thriving Grove": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "compared_as": "land",
+   "better": [
+    "Furycalm Snarl"
+   ],
+   "why": "Always tapped two-color land with no payoff when it enters."
+  },
+  "Thriving Heath": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "compared_as": "land",
+   "better": [
+    "Furycalm Snarl"
+   ],
+   "why": "Tapped land for white plus one chosen color; slower than every untapped dual."
+  },
+  "Ticket Booth // Tunnel of Hate": {
+   "class": "no",
+   "functions": [
+    "engine",
+    "creature_body"
+   ],
+   "compared_as": "engine",
+   "better": [
+    "Liquimetal Coating"
+   ],
+   "why": "Manifest dread once; the upper door needs six mana for attack-only double strike."
+  },
+  "Tiger-Dillo": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A two-mana creature that cannot attack without another power-4 creature and does nothing else."
+  },
+  "Titan Forge": {
+   "class": "no",
+   "functions": [
+    "win_line"
+   ],
+   "compared_as": "win_line",
+   "better": [
+    "Seismic Tutelage"
+   ],
+   "why": "Needs three activations at three mana each before making one 9/9 token."
+  },
+  "Toucan-Puffin": {
+   "class": "no",
+   "functions": [
+    "evasion",
+    "creature_body"
+   ],
+   "compared_as": "evasion",
+   "better": [
+    "Secret Tunnel"
+   ],
+   "why": "A three-mana flyer giving a one-turn +2/+0."
+  },
+  "Towering Viewpoint": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "evasion"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A defender artifact whose flying grant costs three each time."
+  },
+  "Travel Preparations": {
+   "class": "no",
+   "functions": [
+    "counters"
+   ],
+   "compared_as": "counters",
+   "better": [
+    "Hardened Scales"
+   ],
+   "why": "Two single counters, twice; too small a counter effect."
+  },
+  "Treetop Freedom Fighters": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A three-mana haste body plus a 1/1 Ally token."
+  },
+  "Truefire Captain": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "counters"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A four-mana attacker with mentor and a damage reflection that needs the opponent to hit it."
+  },
+  "Tundra Wall": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A plain defender wall with no other ability at all."
+  },
+  "Turn Inside Out": {
+   "class": "no",
+   "functions": [
+    "combat_trick"
+   ],
+   "compared_as": "combat_trick",
+   "better": [
+    "Make a Stand"
+   ],
+   "why": "A +3/+0 trick that only leaves a face-down 2/2 if the creature dies."
+  },
+  "Turtle-Duck": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A one-drop whose attack boost costs three mana each turn."
+  },
+  "Ty Lee, Artful Acrobat": {
+   "class": "no",
+   "functions": [
+    "evasion",
+    "creature_body"
+   ],
+   "compared_as": "evasion",
+   "better": [
+    "Secret Tunnel"
+   ],
+   "why": "Stops one blocker per attack for one mana, on a small three-mana body."
+  },
+  "Vengeful Villagers": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "Needs to attack and sacrifice something to stun a single creature."
+  },
+  "Viewpoint Synchronization": {
+   "class": "no",
+   "functions": [
+    "ramp"
+   ],
+   "compared_as": "ramp",
+   "better": [
+    "Talisman of Conviction"
+   ],
+   "why": "Five mana unless freerunning, which needs the commander to deal combat damage; too slow."
+  },
+  "Volt Charge": {
+   "class": "no",
+   "functions": [
+    "removal",
+    "counters"
+   ],
+   "compared_as": "removal",
+   "better": [
+    "Fateful Absence"
+   ],
+   "why": "Three mana for 3 damage and a one-time proliferate is weak on both halves."
+  },
+  "Wandering Musicians": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A four-mana body with a small attack anthem; seven copies do not change that."
+  },
+  "War-Trained Slasher": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "Menace body that only doubles power against battles."
+  },
+  "Warship Scout": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A one-drop with no rules text."
+  },
+  "Wary Thespian": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A two-drop that surveils 1; only a tiny selection effect."
+  },
+  "Water Tribe Captain": {
+   "class": "no",
+   "functions": [
+    "mana_sinks",
+    "creature_body"
+   ],
+   "compared_as": "mana_sinks",
+   "better": [
+    "Secret Tunnel"
+   ],
+   "why": "Five mana for +1/+1 until end of turn does not break a board."
+  },
+  "What Must Be Done": {
+   "class": "no",
+   "functions": [
+    "wipe",
+    "recursion"
+   ],
+   "compared_as": "wipe",
+   "better": [
+    "Planar Outburst"
+   ],
+   "why": "Its wipe destroys artifacts, which are our lands, and its other mode returns only one permanent."
+  },
+  "White Lotus Hideout": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "compared_as": "land",
+   "better": [
+    "Furycalm Snarl"
+   ],
+   "why": "Any color without the filter only for Lessons or Shrines; a poor colorless land here."
+  },
+  "White Lotus Tile": {
+   "class": "no",
+   "functions": [
+    "ramp"
+   ],
+   "compared_as": "ramp",
+   "better": [
+    "Talisman of Conviction"
+   ],
+   "why": "Four mana, enters tapped, and scales with shared creature types we do not build around."
+  },
+  "Wind-Scarred Crag": {
+   "class": "no",
+   "functions": [
+    "land"
+   ],
+   "compared_as": "land",
+   "better": [
+    "Furycalm Snarl"
+   ],
+   "why": "A tapped red-white dual with one life."
+  },
+  "Wolf Cove Villager": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A one-drop that enters tapped with no other text."
+  },
+  "Wrenn's Resolve": {
+   "class": "no",
+   "functions": [
+    "draw"
+   ],
+   "compared_as": "draw",
+   "better": [
+    "Soul-Guide Lantern"
+   ],
+   "why": "Two cards that expire at the end of the next turn, a one-shot weaker than repeatable landfall draw."
+  },
+  "Wurmwall Sweeper": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "evasion"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A spacecraft needing four charge counters from stationing before it even flies."
+  },
+  "Yip Yip!": {
+   "class": "no",
+   "functions": [
+    "combat_trick"
+   ],
+   "compared_as": "combat_trick",
+   "better": [
+    "Make a Stand"
+   ],
+   "why": "A one-turn +2/+2 and flying for Allies."
+  },
+  "Yuyan Archers": {
+   "class": "no",
+   "functions": [
+    "creature_body",
+    "draw"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A two-drop that loots once on entry."
+  },
+  "Zhao, the Seething Flame": {
+   "class": "no",
+   "functions": [
+    "creature_body"
+   ],
+   "compared_as": "creature_body",
+   "better": [
+    "Sakura-Tribe Elder"
+   ],
+   "why": "A five-mana menace creature with no other text."
+  },
+  "Zuko's Exile": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "compared_as": "removal",
+   "better": [
+    "Fateful Absence"
+   ],
+   "why": "Five mana to exile one permanent; far costlier than Swords, Beast Within or Exorcise."
+  },
+  "Zuko's Offense": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "compared_as": "removal",
+   "better": [
+    "Fateful Absence"
+   ],
+   "why": "Two damage for one mana at sorcery speed, too small for most threats."
+  },
+  "Godo, Bandit Warlord": {
+   "class": "serious",
+   "functions": [
+    "win_line",
+    "tutor",
+    "payoff",
+    "creature_body"
+   ],
+   "better": [
+    "Bumi, Unleashed",
+    "Rampaging Baloths"
+   ],
+   "why": "Eleven mana over one or two turns for a win that uses nothing the deck does, and with the Helm drawn or exiled he is a plain 3/3. Bumi, Unleashed gives the extra combats at five with four counters on a land, and Rampaging Baloths turns the land entries that come anyway into 4/4s.",
+   "for_it": "The fastest finish by far in the simulator: with the Helm the ideal list won 56 games of a hundred by turn 10, this one about 41; he wins alone from an empty board."
+  },
+  "Helm of the Host": {
+   "class": "serious",
+   "functions": [
+    "engine",
+    "win_line"
+   ],
+   "better": [
+    "Annie Joins Up",
+    "Bumi, Unleashed"
+   ],
+   "why": "Four mana and five to equip before the first copy, and the creature must live until combat. Annie Joins Up doubles every trigger of our legends for four mana and deals 5 to a creature on entry; Bumi, Unleashed ends the game from one connection.",
+   "for_it": "Untouched it copies the Gearhulk, Baloths or Moraug each combat, and with Godo it is a complete win."
+  },
+  "Path to Exile": {
+   "class": "serious",
+   "functions": [
+    "removal"
+   ],
+   "better": [
+    "Swords to Plowshares",
+    "Stroke of Midnight"
+   ],
+   "why": "It answers creatures only and gives a land to the opponent. Swords to Plowshares is the same mana with life instead, and Stroke of Midnight takes the artifact or enchantment that locks or combos as well, which creature removal cannot.",
+   "for_it": "One mana at instant speed that exiles, the cheapest tempo there is on the turn of Toph."
+  },
+  "Deflecting Swat": {
+   "class": "serious",
+   "functions": [
+    "protection"
+   ],
+   "better": [
+    "Make a Stand",
+    "Redirect Lightning"
+   ],
+   "why": "It covers one target, and the earthbent army dies to wipes, which aim at nothing. Make a Stand saves the whole team from those, and Redirect Lightning turns the removal spell around for one red mana and life.",
+   "for_it": "Free while Toph is out, so the winning turn spends all its mana with protection up, and it covers exile and bounce."
+  },
+  "Inscription of Abundance": {
+   "class": "serious",
+   "functions": [
+    "counters",
+    "removal",
+    "lifegain",
+    "combat_trick"
+   ],
+   "better": [
+    "Beast Within",
+    "Chaos Warp"
+   ],
+   "why": "As an answer it needs a creature of ours bigger than theirs and only touches creatures. Beast Within and Chaos Warp take any permanent from an empty board for one mana more; as counters it is two on one creature, where Hardened Scales works every turn.",
+   "for_it": "Two mana and never dead: two counters that draw two with Terrasymbiosis, life, or a fight with an earthbent land that returns if it dies. The owner's card."
+  },
+  "Chromatic Lantern": {
+   "class": "serious",
+   "functions": [
+    "ramp",
+    "engine"
+   ],
+   "better": [
+    "Great Divide Guide",
+    "Wrenn and Realmbreaker"
+   ],
+   "why": "Great Divide Guide gives the same color from every land and Ally for one mana less and is there on turn 2; Wrenn and Realmbreaker does it for the artifact-lands and also digs. The three-mana place goes to a land entry, level with the Lantern in the simulator.",
+   "for_it": "Fixes all three colors on turn 3, survives creature removal, and with Toph out every artifact taps for mana."
+  },
+  "Titania, Protector of Argoth": {
+   "class": "serious",
+   "functions": [
+    "recursion",
+    "payoff",
+    "creature_body"
+   ],
+   "better": [
+    "Rampaging Baloths",
+    "Blossoming Tortoise"
+   ],
+   "why": "Five mana with a double green for one 5/3 at a time, and only when a land of ours dies. Rampaging Baloths makes a body for each entry, two or three a turn, without losing anything, and Blossoming Tortoise returns a land now and at each attack. Level in the simulator (40 against 41).",
+   "for_it": "A wipe or our own sacrifices leave 5/3s behind, the best insurance for an army of earthbent lands."
+  },
+  "Moraug, Fury of Akoum": {
+   "class": "serious",
+   "functions": [
+    "win_line",
+    "payoff",
+    "creature_body"
+   ],
+   "better": [
+    "Rampaging Baloths",
+    "Bumi, Unleashed"
+   ],
+   "why": "Without haste he adds little the turn he lands: 0.7 land entries in the main phase, measured, and 1.8 a turn while he lives, with utility creatures and 2/2 lands as the army. An empty slot in his place costs half a point. Rampaging Baloths leaves a 4/4 for the same entries, end-step ones included, and Bumi, Unleashed gives the extra combat for one mana less.",
+   "for_it": "With the Nantuko loop the combats never end, and he untaps the earthbent lands each time."
+  },
+  "Solemn Simulacrum": {
+   "class": "serious",
+   "functions": [
+    "land_entries",
+    "ramp",
+    "draw",
+    "creature_body"
+   ],
+   "better": [
+    "Heaped Harvest",
+    "Wood Elves"
+   ],
+   "why": "Four mana on the turn of Toph, the slowest of 21 ramp cards: with an empty card in his place the deck wins as often (18.8 against 18.7 of a hundred by turn 10). Heaped Harvest repeats for {2} and Wood Elves bring a dual or a Forest untapped for three.",
+   "for_it": "Two entries, a card when it dies and a body that blocks; earthbent it fetches again each time."
+  }
+ },
+ "floors": {
+  "ramp": {
+   "card": "Talisman of Conviction",
+   "why": "Red or white on turn 2 from any land, a land entry with Toph; without it she is cast by turn 4 in 82.2 % of the games instead of 83.7 %."
+  },
+  "draw": {
+   "card": "Soul-Guide Lantern",
+   "why": "A card for {1}, again each turn when earthbent, and it is also the answer to graveyards."
+  },
+  "removal": {
+   "card": "Fateful Absence",
+   "why": "Two mana at instant speed for any creature or planeswalker; it needs no board of ours."
+  },
+  "wipe": {
+   "card": "Planar Outburst",
+   "why": "The only sweeper, and it spares earthbent lands, artifact creatures and all our enchantments."
+  },
+  "protection": {
+   "card": "Redirect Lightning",
+   "why": "One red mana on the winning turn sends their removal somewhere else."
+  },
+  "tutor": {
+   "card": "Urza's Cave",
+   "why": "It costs a land drop, not a spell, and finds Gruul Turf, a fetch or Secret Tunnel."
+  },
+  "land": {
+   "card": "Furycalm Snarl",
+   "why": "Red or white untapped with one of 13 basics in hand; ties with Radiant Summit and Jungle Shrine in the measurements."
+  },
+  "win_line": {
+   "card": "Seismic Tutelage",
+   "why": "Kills from Secret Tunnel in three attacks with no other card; the owner has won with it."
+  },
+  "engine": {
+   "card": "Liquimetal Coating",
+   "why": "An entry for two mana that makes Bumi a land and the game end when he connects."
+  },
+  "payoff": {
+   "card": "Springheart Nantuko",
+   "why": "A body for each entry at two mana, and the Cobra or Provisioner loop when bestowed."
+  },
+  "recursion": {
+   "card": "Wrenn and Realmbreaker",
+   "why": "Its -2 puts a permanent in hand; the mana it gives artifact-lands is the main job."
+  },
+  "evasion": {
+   "card": "Secret Tunnel",
+   "why": "A land that cannot be blocked and carries every counter we put on it."
+  },
+  "haste": {
+   "card": "Bumi, Unleashed",
+   "why": "Earthbent lands have haste by rule, so his 4/4 land attacks the turn he enters."
+  },
+  "graveyard_hate": {
+   "card": "Soul-Guide Lantern",
+   "why": "One mana, found by the Gearhulk, exiles all opposing graveyards and draws otherwise."
+  },
+  "combat_trick": {
+   "card": "Make a Stand",
+   "why": "The whole team indestructible at instant speed for three mana; a trick for one creature has to beat that."
+  },
+  "creature_body": {
+   "card": "Sakura-Tribe Elder",
+   "why": "Two mana: it blocks once and becomes a basic on the battlefield, so its body always leaves a land."
+  },
+  "lifegain": {
+   "card": "Zuran Orb",
+   "why": "Two life for each earthbent land that comes back, with an entry each time, at zero mana."
+  },
+  "tax_defense": {
+   "card": "Drannith Magistrate",
+   "why": "Two mana, and three opponents are left without their commanders; it stops spells and not attacks."
+  },
+  "other": {
+   "card": null,
+   "why": "A catch-all of the first pass for effects with no job in this deck, such as borrowing or copying things; the list has no card for it."
+  },
+  "land_entries": {
+   "card": "Shared Roots",
+   "why": "Two mana for a basic on the battlefield; it is what lets Toph arrive on turn 3."
+  },
+  "earthbend": {
+   "card": "Ba Sing Se",
+   "why": "A second fetch cycle for three mana, on a land that also makes green."
+  },
+  "counters": {
+   "card": "Hardened Scales",
+   "why": "One mana, one more counter on every earthbend, one more card with Terrasymbiosis."
+  },
+  "landfall_payoffs": {
+   "card": "Springheart Nantuko",
+   "why": "The cheapest body per land entry, and the loop piece with Cobra or Provisioner."
+  },
+  "through_wide_board": {
+   "card": "Arbaaz Mir",
+   "why": "Hits each opponent for every artifact and legend that enters, whatever they have to block."
+  },
+  "through_big_creatures": {
+   "card": "Annie Joins Up",
+   "why": "Five damage on entry, then doubled triggers that go around any creature."
+  },
+  "mana_sinks": {
+   "card": "Secret Tunnel",
+   "why": "{4} makes two of ours unblockable, on a land that already attacks unblocked."
+  }
+ },
+ "changes": [
+  {
+   "out": "Fire Nation Archers",
+   "in": "Reckless Fireweaver",
+   "margin": "clear",
+   "why": "Drain for drain: two mana instead of four, and no five-mana activations; every artifact that enters or returns and every Treasure, Food or Clue hits each opponent. 42 % against 39 % by turn 10."
+  },
+  {
+   "out": "Druid Class",
+   "in": "Blossoming Tortoise",
+   "margin": "slight",
+   "why": "Five mana before the first extra drop against a land back at once, one more each attack and cheaper artifact abilities. The model gives it 0.4 to 0.7 points and does not count the discount nor the pump."
+  },
+  {
+   "out": "Legion Guildmage",
+   "in": "Elsewhere Flask",
+   "margin": "slight",
+   "why": "Six mana a turn for 3 damage each give way to a card and a land entry a turn for free. With opponents that answer, 1.5 more games of a hundred by turn 10 and 2.6 by turn 12."
+  },
+  {
+   "out": "Toph, the Blind Bandit",
+   "in": "Rampaging Baloths",
+   "margin": "slight",
+   "why": "Level in the model. One earthbend and a body without evasion against a 4/4 for each entry, which also hold the ground against a wide board, something the model does not count and the way this deck loses."
+  },
+  {
+   "out": "Path to Exile",
+   "in": "Liquimetal Coating",
+   "margin": "slight",
+   "why": "One answer less, eight instant or repeatable ones remain, against a two-mana entry that ends the game with Bumi and lets the Origin and the Resistance destroy any permanent: 41 % against 38 % by turn 10 with another card in its slot. Stroke of Midnight and Chaos Warp stay, so the answers to any permanent are as many as today."
+  },
+  {
+   "out": "Solemn Simulacrum",
+   "in": "Justice Strike",
+   "margin": "slight",
+   "why": "The slowest of 21 ramp cards gives way to a two-mana instant answer, back to three with Swords and Fateful Absence. Pace does not change, and the odds of holding a cheap answer by turn 4 go from 21 to 30 %."
+  }
+ ]
+}

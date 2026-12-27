@@ -13,7 +13,7 @@ Kolaghan's Command and more). The causes, and what fixes each one:
 | Cause | Fix |
 |---|---|
 | Cards left out with no written reason | The verdict rule: every owned card in the deck's colors gets one, checked by a script |
-| Weak reasons ("no slot", "another deck's") | A reason names the card of the list that does the job better and says why |
+| Weak reasons ("no slot", "another deck's") | Superseded 2026-12-27: a reason is about the deck and the number of pieces a job needs, never "card Y is better" (optimality brief, section 13) |
 | The build started from the previous list and inherited its cuts | The list is built blind, from the pool; today's deck is opened only afterwards |
 | Decks built in series, each frozen: good copies fell between decks | Every deck is built as if all the owned copies were free; one joint step shares the scarce copies at the end |
 | False "no copy is free" claims | `scripts/check_verdicts.py` checks every copy claim against the lists |
@@ -48,15 +48,14 @@ at the cost of a third one. It binds step 4 and the review:
   attacking, so for her it is a luxury and Hidden Footblade keeps its slot unless Ezio's build leaves Cover out.
 
 ## The verdict rule
-**No card stays out of a deck without a written reason, and that reason says why a card of the list is better.**
+**No card stays out of a deck without a written reason about the DECK: how many pieces of its job help, and what one more gives or costs.**
 
 A verdict is a comparison made with THIS commander on the battlefield, from the Oracle text, in a 3 to 4 player pod: mana cost and
 speed, how often the card is live, what it does alone, what it does with the deck's other pieces, how it plays from behind.
 
-- Good: "Mortify costs three and hits one permanent; Kolaghan's Command costs three too, but its two modes are both copied while
-  Azula attacks, so it trades for two cards or three."
-- Not reasons: no room, enough of these already, lower synergy or inclusion, does not fit, "it is another deck's card". If the list
-  already has enough of a job, compare the card with the WEAKEST card doing that job; if it is better than that one, it goes in.
+- Card against card is not a reason (owner, 2026-12-27): two cards of one job may both belong. Say how many pieces of the job help
+  THIS deck (density sweep) and what the deck loses or gains with one more.
+- Not reasons: no room, enough of these already without that number, lower synergy or inclusion, does not fit, "it is another deck's card".
 - Never argue with copies. Judge the card. Scarce copies are settled in step 4.
 - Before writing "cannot", "does not work" or "never", read the Oracle text again. Never judge a card from memory.
 - Make the honest case for the card first (`for_it`). If it beats your reason, change the list, not the text.
@@ -100,15 +99,15 @@ the holders), the reviews of old lists or the dashboard data.
 
 ```json
 {"plan_functions": {"name": "definition"},
- "in":  {"Card": {"functions": ["draw"], "beats": "Best serious card left out that shares a job", "why": "..."}},
- "out": {"Card": {"class": "serious", "functions": ["draw"], "better": ["Card of the list"], "why": "...", "for_it": "..."}},
+ "in":  {"Card": {"functions": ["draw"], "why": "..."}},
+ "out": {"Card": {"class": "serious", "functions": ["draw"], "better": ["Cards of the list that do this job"], "why": "...", "for_it": "..."}},
  "floors": {"draw": {"card": "Weakest card of the list doing this job", "why": "why it still earns its slot"},
             "lifegain": {"card": null, "why": "why the deck skips this job"}},
  "changes": [{"out": "Card", "in": "Card", "margin": "clear", "why": "..."}]}
 ```
 
-- Every nonbasic card of the list goes in `in`, lands included. `beats` may be null only when no serious card shares its job.
-- `out` by hand: every serious card, every card of today's deck that leaves, every mandatory card. The reason mentions the better card.
+- Every nonbasic card of the list goes in `in`, lands included. `why` says what the deck loses without it.
+- `out` by hand: every serious card, every card of today's deck that leaves, every mandatory card. The reason is about the deck, never card against card.
 - `floors`: one entry per function the triage used. Then `python scripts/check_verdicts.py fill <slug>` writes the verdicts of the `no`
   cards from the triage reason and the floor. Read the filled rows: a wrong one becomes a serious verdict or goes in the list.
 - `changes`: every card that enters or leaves today's deck, paired; use `null` for a basic land.

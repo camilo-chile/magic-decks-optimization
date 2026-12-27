@@ -1,0 +1,1138 @@
+{
+ "engine": "v2 (FROZEN.md5)",
+ "method": "150 or 200 logged games per pod, seed 7300001, card forced into the opening hand; then 10,000 paired games against a blank",
+ "cards": {
+  "Storm-Kiln Artist": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 548 (mean turn 5.4; 688 plays: before 587, after 80, combat 21); copied by her trigger 21; lines after it: removes 5, takes 6, draws 4, kills 2; most common: \"we lose Storm-Kiln Artist\" 304 / \"opponent # aims removal at Storm-Kiln Artist\" 119. Against a blank card in the same hand: W +2.8 (se 0.4), cards drawn -2.06, copies +0.13. Counts only, no game read by hand."
+  },
+  "Archmage Emeritus": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 493 (mean turn 5.6; 602 plays: before 505, after 78, combat 19); copied by her trigger 19; lines after it: draws 14, takes 5, removes 5; discarded unplayed 23; most common: \"we lose Archmage Emeritus\" 274 / \"opponent # aims removal at Archmage Emeritus\" 114. Against a blank card in the same hand: W +2.6 (se 0.4), cards drawn +6.18, copies -0.58. Counts only, no game read by hand."
+  },
+  "Electro, Assaulting Battery": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 309 (mean turn 5.2; 329 plays: before 284, combat 5, after 40); copied by her trigger 5; lines after it: draws 11, takes 1; discarded unplayed 302; most common: \">> Electro, Assaulting Battery attacks opponent #\" 515 / \"Electro, Assaulting Battery deals # \" 441. Against a blank card in the same hand: W +0.6 (se 0.3), cards drawn -0.33, copies -0.27. Counts only, no game read by hand."
+  },
+  "Dualcaster Mage": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 361 (mean turn 6.3; 440 plays: combat 439, their turns 1); copied by her trigger 439; lines after it: kills 61, takes 521, draws 2307, removes 237, bounces 41; discarded unplayed 40; most common: \"@could Dualcaster Mage\" 289 / \"COMBO Snap + Dualcaster Mage\" 194. Against a blank card in the same hand: W +3.1 (se 0.4), cards drawn +0.70, copies -0.43. Counts only, no game read by hand."
+  },
+  "Torrential Gearhulk": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 138 (mean turn 7.5; 151 plays: combat 141, their turns 10); copied by her trigger 139; lines after it: removes 3, takes 127, draws 1; discarded unplayed 568; most common: \">> Torrential Gearhulk attacks opponent #\" 61 / \"returns Torrential Gearhulk\" 54. Against a blank card in the same hand: W +0.6 (se 0.2), cards drawn +0.40, copies +0.29. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 201; of the other 39 it is cast in 20, discarded later in 6, still held in 13. Starting on the board: W +3.5. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Ozai, the Phoenix King": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 244 (mean turn 7.3; 262 plays: before 248, after 13, combat 1); copied by her trigger 1; lines after it: draws 3; discarded unplayed 343; most common: \">> Ozai, the Phoenix King attacks opponent #\" 549 / \"Ozai, the Phoenix King deals # \" 452. Against a blank card in the same hand: W +0.1 (se 0.3), cards drawn -0.20, copies +0.05. Counts only, no game read by hand."
+  },
+  "Godo, Bandit Warlord": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 301 (mean turn 7.6; 343 plays: before 249, after 90, combat 4); copied by her trigger 4; lines after it: takes 258, draws 2; discarded unplayed 66; most common: \"equip Helm of the Host to Godo, Bandit Warlord\" 163 / \"we lose Godo, Bandit Warlord\" 147. Against a blank card in the same hand: W +2.7 (se 0.4), cards drawn -1.63, copies -0.60. Counts only, no game read by hand."
+  },
+  "Nightscape Familiar": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 571 (mean turn 3.4; 695 plays: before 656, after 34, combat 5); copied by her trigger 5; lines after it: draws 4, removes 3, takes 1; discarded unplayed 27; most common: \"we lose Nightscape Familiar\" 380 / \"opponent # aims removal at Nightscape Familiar\" 147. Against a blank card in the same hand: W +1.6 (se 0.4), cards drawn +0.05, copies -0.12. Counts only, no game read by hand."
+  },
+  "Goblin Electromancer": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 409 (mean turn 3.7; 412 plays: before 399, after 10, combat 3); copied by her trigger 3; lines after it: draws 7, removes 2; discarded unplayed 159; most common: \"we lose Goblin Electromancer\" 269 / \"opponent # aims removal at Goblin Electromancer\" 94. Against a blank card in the same hand: W -0.0 (se 0.4), cards drawn -0.09, copies -0.19. Counts only, no game read by hand."
+  },
+  "Stormcatch Mentor": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 521 (mean turn 3.9; 542 plays: before 515, after 23, combat 4); copied by her trigger 4; lines after it: draws 7, removes 2; discarded unplayed 53; most common: \"we lose Stormcatch Mentor\" 343 / \"opponent # aims removal at Stormcatch Mentor\" 111. Against a blank card in the same hand: W -0.9 (se 0.4), cards drawn -0.13, copies -0.19. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 4; of the other 236 it is cast in 210, discarded later in 13, still held in 13. Starting on the board: W +3.1. Playing it sooner, later or keeping it longer was tried twice in the calibration; the best setting is in tune.txt."
+  },
+  "Thermo-Alchemist": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 414 (mean turn 3.5; 418 plays: before 400, after 14, combat 4); copied by her trigger 4; lines after it: draws 5, removes 3, takes 1; discarded unplayed 157; most common: \"we lose Thermo-Alchemist\" 267 / \"opponent # aims removal at Thermo-Alchemist\" 106. Against a blank card in the same hand: W +0.6 (se 0.3), cards drawn -0.38, copies -0.32. Counts only, no game read by hand."
+  },
+  "Venser, Shaper Savant": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 38 (mean turn 5.9; 38 plays: combat 18, answer 18, their turns 2); copied by her trigger 20; lines after it: bounces 49, removes 4, kills 1; discarded unplayed 550; most common: \">> Venser, Shaper Savant attacks opponent #\" 24 / \"Venser, Shaper Savant deals # \" 23. Against a blank card in the same hand: W +0.2 (se 0.1), cards drawn -0.02, copies +0.01. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 201; of the other 39 it is cast in 22, discarded later in 13, still held in 4. Starting on the board: W +1.7. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Malcolm, the Eyes": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 384 (mean turn 3.8; 387 plays: before 374, after 10, combat 3); copied by her trigger 3; lines after it: draws 5, removes 2; discarded unplayed 180; most common: \">> Malcolm, the Eyes attacks opponent #\" 1213 / \"Malcolm, the Eyes deals # \" 1135. Against a blank card in the same hand: W -0.8 (se 0.4), cards drawn +0.11, copies -0.24. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 37; of the other 203 it is cast in 159, discarded later in 29, still held in 15. Starting on the board: W +2.2. Playing it sooner, later or keeping it longer was tried twice in the calibration; the best setting is in tune.txt."
+  },
+  "Jhoira, Weatherlight Captain": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 118 (mean turn 5.8; 119 plays: combat 4, before 87, after 28); copied by her trigger 4; lines after it: draws 3; discarded unplayed 450; most common: \"we lose Jhoira, Weatherlight Captain\" 64 / \"opponent # aims removal at Jhoira, Weatherlight Captain\" 21. Against a blank card in the same hand: W +0.1 (se 0.2), cards drawn +0.17, copies -0.05. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 149; of the other 91 it is cast in 45, discarded later in 25, still held in 21. Starting on the board: W +12.3. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Lion Vulture": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 193 (mean turn 5.9; 195 plays: combat 9, before 131, after 55); copied by her trigger 9; lines after it: removes 1, takes 2, draws 43; discarded unplayed 346; most common: \">> Lion Vulture attacks opponent #\" 315 / \"Lion Vulture deals # \" 261. Against a blank card in the same hand: W +0.8 (se 0.3), cards drawn +0.50, copies -0.10. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 77; of the other 163 it is cast in 76, discarded later in 50, still held in 37. Starting on the board: W +14.2. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Azula, On the Hunt": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 118 (mean turn 5.7; 118 plays: combat 3, before 88, after 27); copied by her trigger 3; lines after it: draws 3; discarded unplayed 451; most common: \">> Azula, On the Hunt attacks opponent #\" 122 / \"Azula, On the Hunt deals # \" 95. Against a blank card in the same hand: W +0.2 (se 0.2), cards drawn +0.13, copies -0.08. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 148; of the other 92 it is cast in 44, discarded later in 27, still held in 21. Starting on the board: W +14.5. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Zuko, Exiled Prince": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 127 (mean turn 5.4; 128 plays: combat 4, before 93, after 31); copied by her trigger 4; lines after it: draws 2; discarded unplayed 443; most common: \"ability Zuko, Exiled Prince\" 160 / \">> Zuko, Exiled Prince attacks opponent #\" 102. Against a blank card in the same hand: W -0.2 (se 0.2), cards drawn +0.01, copies -0.04. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 148; of the other 92 it is cast in 49, discarded later in 23, still held in 20. Starting on the board: W +4.0. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Ran and Shaw": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 69 (mean turn 6.5; 70 plays: before 45, after 25); lines after it: draws 2; discarded unplayed 521; most common: \">> Ran and Shaw attacks opponent #\" 100 / \"Ran and Shaw deals # \" 86. Against a blank card in the same hand: W -0.4 (se 0.1), cards drawn -0.07, copies -0.04. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 177; of the other 63 it is cast in 26, discarded later in 20, still held in 17. Starting on the board: W +3.0. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Cruel Administrator": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 63 (mean turn 6.5; 63 plays: before 44, after 19); lines after it: draws 2; discarded unplayed 511; most common: \">> Cruel Administrator attacks opponent #\" 65 / \"Cruel Administrator deals # \" 51. Against a blank card in the same hand: W -0.4 (se 0.1), cards drawn -0.05, copies -0.04. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 178; of the other 62 it is cast in 26, discarded later in 20, still held in 16. Starting on the board: W +6.8. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Dragonfly Swarm": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 255 (mean turn 4.6; 255 plays: combat 6, before 221, after 28); copied by her trigger 6; lines after it: removes 3, draws 4, takes 2; discarded unplayed 266; most common: \">> Dragonfly Swarm attacks opponent #\" 441 / \"Dragonfly Swarm deals # \" 409. Against a blank card in the same hand: W -0.8 (se 0.3), cards drawn -0.20, copies -0.21. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 53; of the other 187 it is cast in 113, discarded later in 40, still held in 34. Starting on the board: W +1.2. Playing it sooner, later or keeping it longer was tried twice in the calibration; the best setting is in tune.txt."
+  },
+  "Nebelgast Herald": {
+   "ok": false,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 60 (mean turn 6.0; 60 plays: combat 59, after 1); copied by her trigger 57; lines after it: removes 1; discarded unplayed 496; most common: \">> Nebelgast Herald attacks opponent #\" 218 / \"Nebelgast Herald deals # \" 187. Against a blank card in the same hand: W -0.6 (se 0.2), cards drawn -0.02, copies +0.04. NOT PLAYED WELL: the pilot blocks and attacks with it badly (-0.8 when it starts on the board). Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 161; of the other 79 it is cast in 26, discarded later in 33, still held in 20. Starting on the board: W -0.8. Playing it sooner, later or keeping it longer was tried twice in the calibration; the best setting is in tune.txt."
+  },
+  "Ty Lee, Chi Blocker": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 102 (mean turn 5.1; 102 plays: combat 51, their turns 51); copied by her trigger 50; lines after it: removes 3; discarded unplayed 457; most common: \">> Ty Lee, Chi Blocker attacks opponent #\" 61 / \"Ty Lee, Chi Blocker deals # \" 59. Against a blank card in the same hand: W -0.4 (se 0.2), cards drawn -0.04, copies +0.01. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 149; of the other 91 it is cast in 44, discarded later in 29, still held in 18. Starting on the board: W +1.2. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Evie Frye": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 363 (mean turn 3.2; 366 plays: before 335, after 26, combat 5); copied by her trigger 5; lines after it: draws 7, removes 3, takes 1; discarded unplayed 189; most common: \"ability Evie Frye\" 487 / \"we lose Evie Frye\" 254. Against a blank card in the same hand: W +0.8 (se 0.4), cards drawn +0.66, copies -0.25. Counts only, no game read by hand."
+  },
+  "Jacob Frye": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 138 (mean turn 4.5; 138 plays: before 121, combat 2, after 15); copied by her trigger 2; lines after it: draws 2; discarded unplayed 428; most common: \">> Jacob Frye attacks opponent #\" 89 / \"Jacob Frye deals # \" 86. Against a blank card in the same hand: W -0.1 (se 0.2), cards drawn -0.08, copies -0.13. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 148; of the other 92 it is cast in 54, discarded later in 22, still held in 16. Starting on the board: W +1.5. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Lydia Frye": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 119 (mean turn 4.1; 119 plays: before 105, after 12, combat 2); copied by her trigger 2; lines after it: draws 1; discarded unplayed 456; most common: \">> Lydia Frye attacks opponent #\" 182 / \"Lydia Frye deals # \" 176. Against a blank card in the same hand: W +0.0 (se 0.2), cards drawn -0.01, copies -0.06. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 160; of the other 80 it is cast in 50, discarded later in 21, still held in 9. Starting on the board: W +5.1. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Lo and Li, Twin Tutors": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 33 (mean turn 5.7; 33 plays: before 26, after 7); lines after it: takes 29; discarded unplayed 549; most common: \"we lose Lo and Li, Twin Tutors\" 19 / \"opponent # aims removal at Lo and Li, Twin Tutors\" 8. Against a blank card in the same hand: W +0.5 (se 0.1), cards drawn +0.22, copies +0.05. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 201; of the other 39 it is cast in 16, discarded later in 14, still held in 9. Starting on the board: W +2.8. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Loyal Inventor": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 166 (mean turn 4.3; 166 plays: before 149, combat 3, after 14); copied by her trigger 3; lines after it: takes 148, removes 2, draws 2; discarded unplayed 397; most common: \"we lose Loyal Inventor\" 76 / \"opponent # counters Loyal Inventor\" 21. Against a blank card in the same hand: W -0.7 (se 0.3), cards drawn +0.06, copies -0.01. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 132; of the other 108 it is cast in 67, discarded later in 24, still held in 17. Starting on the board: W +2.2. Playing it sooner, later or keeping it longer was tried twice in the calibration; the best setting is in tune.txt."
+  },
+  "Merciless Harlequin": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 233 (mean turn 4.6; 234 plays: before 218, after 15, combat 1); copied by her trigger 1; lines after it: draws 210; discarded unplayed 324; most common: \"we lose Merciless Harlequin\" 138 / \">> Merciless Harlequin attacks opponent #\" 103. Against a blank card in the same hand: W +0.8 (se 0.3), cards drawn +0.33, copies -0.15. Counts only, no game read by hand."
+  },
+  "Thorn of the Black Rose": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 222 (mean turn 6.1; 228 plays: combat 9, before 147, after 72); copied by her trigger 9; lines after it: removes 1, takes 2, draws 72; discarded unplayed 282; most common: \"we lose Thorn of the Black Rose\" 144 / \"returns Thorn of the Black Rose\" 42. Against a blank card in the same hand: W +1.8 (se 0.3), cards drawn +0.91, copies -0.07. Counts only, no game read by hand."
+  },
+  "Royal Assassin": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 221 (mean turn 5.3; 221 plays: combat 7, before 186, after 28); copied by her trigger 7; lines after it: removes 3, draws 4, takes 2; discarded unplayed 292; most common: \"Royal Assassin kills an attacker\" 209 / \"we lose Royal Assassin\" 122. Against a blank card in the same hand: W -0.1 (se 0.3), cards drawn -0.05, copies -0.20. Counts only, no game read by hand."
+  },
+  "Deadeye Navigator": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 24 (mean turn 8.8; 24 plays: before 14, after 10); lines after it: draws 1; discarded unplayed 559; most common: \"returns Deadeye Navigator\" 18 / \"we lose Deadeye Navigator\" 15. Against a blank card in the same hand: W -0.1 (se 0.1), cards drawn +0.01, copies +0.01. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 201; of the other 39 it is cast in 12, discarded later in 15, still held in 12. Starting on the board: W +3.3. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Yue, the Moon Spirit": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 125 (mean turn 5.5; 125 plays: combat 3, before 94, after 28); copied by her trigger 3; lines after it: draws 3; discarded unplayed 446; most common: \"we lose Yue, the Moon Spirit\" 72 / \"opponent # aims removal at Yue, the Moon Spirit\" 23. Against a blank card in the same hand: W -0.5 (se 0.2), cards drawn -0.10, copies -0.09. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 148; of the other 92 it is cast in 48, discarded later in 25, still held in 19. Starting on the board: W +1.7. Playing it sooner, later or keeping it longer was tried twice in the calibration; the best setting is in tune.txt."
+  },
+  "Embodiment of Fury": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 69 (mean turn 4.7; 69 plays: before 58, after 11); lines after it: draws 1; discarded unplayed 499; most common: \">> Embodiment of Fury attacks opponent #\" 97 / \"Embodiment of Fury deals # \" 92. Against a blank card in the same hand: W -0.3 (se 0.1), cards drawn -0.07, copies -0.05. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 177; of the other 63 it is cast in 33, discarded later in 16, still held in 14. Starting on the board: W +1.6. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Moraug, Fury of Akoum": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 48 (mean turn 8.1; 48 plays: after 19, before 29); lines after it: draws 1; discarded unplayed 534; most common: \"returns Moraug, Fury of Akoum\" 44 / \">> Moraug, Fury of Akoum attacks opponent #\" 19. Against a blank card in the same hand: W -0.5 (se 0.1), cards drawn +0.05, copies -0.02. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 193; of the other 47 it is cast in 20, discarded later in 10, still held in 17. Starting on the board: W +4.9. Playing it sooner, later or keeping it longer was tried twice in the calibration; the best setting is in tune.txt."
+  },
+  "Crystalline Crawler": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 287 (mean turn 5.4; 292 plays: combat 7, before 243, after 42); copied by her trigger 7; lines after it: draws 7, takes 1; discarded unplayed 276; most common: \"we lose Crystalline Crawler\" 136 / \"opponent # counters Crystalline Crawler\" 40. Against a blank card in the same hand: W +1.8 (se 0.3), cards drawn +0.13, copies -0.04. Counts only, no game read by hand."
+  },
+  "Adéwalé, Breaker of Chains": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 101 (mean turn 5.0; 101 plays: before 86, after 13, combat 2); copied by her trigger 2; lines after it: draws 2; discarded unplayed 468; most common: \"we lose Adéwalé, Breaker of Chains\" 67 / \">> Adéwalé, Breaker of Chains attacks opponent #\" 56. Against a blank card in the same hand: W -0.3 (se 0.2), cards drawn -0.07, copies -0.06. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 160; of the other 80 it is cast in 46, discarded later in 22, still held in 12. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Professor Zei, Anthropologist": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 341 (mean turn 3.5; 341 plays: before 311, after 24, combat 6); copied by her trigger 6; lines after it: draws 5, removes 4; discarded unplayed 206; most common: \"ability Professor Zei, Anthropologist\" 933 / \"we lose Professor Zei, Anthropologist\" 233. Against a blank card in the same hand: W +3.8 (se 0.4), cards drawn +1.22, copies -0.26. Counts only, no game read by hand."
+  },
+  "Xerex Strobe-Knight": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 229 (mean turn 4.3; 229 plays: before 205, combat 4, after 20); copied by her trigger 4; lines after it: removes 2, draws 3, takes 1; discarded unplayed 305; most common: \"we lose Xerex Strobe-Knight\" 135 / \"opponent # aims removal at Xerex Strobe-Knight\" 38. Against a blank card in the same hand: W -0.5 (se 0.3), cards drawn -0.15, copies -0.13. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 77; of the other 163 it is cast in 98, discarded later in 35, still held in 30. Starting on the board: W +2.4. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Solemn Simulacrum": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 207 (mean turn 5.6; 207 plays: combat 9, before 148, after 50); copied by her trigger 9; lines after it: removes 1, takes 2, draws 5; discarded unplayed 322; most common: \"we lose Solemn Simulacrum\" 105 / \">> Solemn Simulacrum attacks opponent #\" 74. Against a blank card in the same hand: W +1.9 (se 0.3), cards drawn +0.33, copies +0.04. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 77; of the other 163 it is cast in 85, discarded later in 41, still held in 37. Starting on the board: W +5.0. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Thought Monitor": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 67 (mean turn 6.7; 67 plays: before 52, after 15); lines after it: draws 129; discarded unplayed 542; most common: \">> Thought Monitor attacks opponent #\" 96 / \"Thought Monitor deals # \" 85. Against a blank card in the same hand: W +0.4 (se 0.1), cards drawn +0.30, copies +0.01. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 201; of the other 39 it is cast in 26, discarded later in 6, still held in 7. Starting on the board: W +1.1. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Zuko, Avatar Hunter": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 69 (mean turn 6.5; 70 plays: before 46, after 24); lines after it: draws 2; discarded unplayed 521; most common: \"returns Zuko, Avatar Hunter\" 46 / \"we lose Zuko, Avatar Hunter\" 31. Against a blank card in the same hand: W -0.4 (se 0.1), cards drawn +0.03, copies -0.02. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 177; of the other 63 it is cast in 26, discarded later in 20, still held in 17. Starting on the board: W +3.4. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Trophy Mage": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 232 (mean turn 4.4; 233 plays: before 209, combat 4, after 20); copied by her trigger 4; lines after it: removes 2, draws 1, takes 1; discarded unplayed 303; most common: \"we lose Trophy Mage\" 136 / \">> Trophy Mage attacks opponent #\" 111. Against a blank card in the same hand: W +1.0 (se 0.3), cards drawn +0.01, copies -0.05. Counts only, no game read by hand."
+  },
+  "Phyrexian Metamorph": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 90 (mean turn 5.0; 90 plays: combat 2, before 74, after 14); copied by her trigger 2; lines after it: draws 1; discarded unplayed 468; most common: \"opponent # counters Phyrexian Metamorph\" 16 / \"casts Phyrexian Metamorph free\" 2. Against a blank card in the same hand: W -0.3 (se 0.2), cards drawn +0.03, copies -0.03. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 161; of the other 79 it is cast in 40, discarded later in 22, still held in 17. Starting on the board: W +1.5. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Combustion Man": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 60 (mean turn 6.5; 60 plays: before 43, after 17); lines after it: draws 2; discarded unplayed 512; most common: \"we lose Combustion Man\" 26 / \">> Combustion Man attacks opponent #\" 23. Against a blank card in the same hand: W -0.4 (se 0.1), cards drawn +0.03, copies -0.01. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 178; of the other 62 it is cast in 25, discarded later in 20, still held in 17. Starting on the board: W +3.7. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Fire Nation Sentinels": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 27 (mean turn 6.1; 27 plays: before 20, after 7); discarded unplayed 552; most common: \">> Fire Nation Sentinels attacks opponent #\" 20 / \"Fire Nation Sentinels deals # \" 18. Against a blank card in the same hand: W +0.1 (se 0.1), cards drawn +0.06, copies +0.01. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 201; of the other 39 it is cast in 14, discarded later in 15, still held in 10. Starting on the board: W +6.2. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Fire Sages": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 357 (mean turn 3.4; 357 plays: before 323, after 30, combat 4); copied by her trigger 4; lines after it: draws 5, removes 1, takes 2; discarded unplayed 197; most common: \">> Fire Sages attacks opponent #\" 451 / \"Fire Sages deals # \" 387. Against a blank card in the same hand: W +0.0 (se 0.3), cards drawn -0.26, copies -0.33. Counts only, no game read by hand."
+  },
+  "Koh, the Face Stealer": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 46 (mean turn 8.1; 46 plays: before 30, after 16); lines after it: removes 41, draws 1; discarded unplayed 533; most common: \"returns Koh, the Face Stealer\" 44 / \"we lose Koh, the Face Stealer\" 18. Against a blank card in the same hand: W -0.4 (se 0.1), cards drawn +0.08, copies -0.01. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 193; of the other 47 it is cast in 19, discarded later in 9, still held in 19. Starting on the board: W +3.5. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Labyrinth Adversary": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 74 (mean turn 4.7; 74 plays: before 66, after 8); lines after it: draws 1; discarded unplayed 497; most common: \">> Labyrinth Adversary attacks opponent #\" 113 / \"Labyrinth Adversary deals # \" 108. Against a blank card in the same hand: W -0.4 (se 0.1), cards drawn -0.04, copies -0.05. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 177; of the other 63 it is cast in 35, discarded later in 15, still held in 13. Starting on the board: W +0.7. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Most Valuable Slayer": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 57 (mean turn 4.4; 57 plays: before 56, after 1); discarded unplayed 535; most common: \">> Most Valuable Slayer attacks opponent #\" 66 / \"Most Valuable Slayer deals # \" 64. Against a blank card in the same hand: W +0.1 (se 0.1), cards drawn +0.05, copies +0.00. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 200; of the other 40 it is cast in 29, discarded later in 7, still held in 4. Starting on the board: W +4.5. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "North Pole Patrol": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 119 (mean turn 4.3; 119 plays: before 108, combat 2, after 9); copied by her trigger 2; lines after it: draws 2; discarded unplayed 456; most common: \"we lose North Pole Patrol\" 46 / \"opponent # counters North Pole Patrol\" 19. Against a blank card in the same hand: W +0.4 (se 0.2), cards drawn +0.13, copies +0.03. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 160; of the other 80 it is cast in 51, discarded later in 20, still held in 9. Starting on the board: W +8.4. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Sol Ring": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 600 (mean turn 1.1; 753 plays: before 726, after 24, combat 3); copied by her trigger 3; lines after it: draws 5, kills 1, takes 1; most common: \"we lose Sol Ring\" 230 / \"opponent # counters Sol Ring\" 19. Against a blank card in the same hand: W +9.6 (se 0.5), cards drawn +0.64, copies +0.38. Counts only, no game read by hand."
+  },
+  "Arcane Signet": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 600 (mean turn 2.3; 718 plays: before 692, combat 3, after 23); copied by her trigger 3; lines after it: removes 3, takes 3, draws 2; most common: \"opponent # counters Arcane Signet\" 24 / \"Theater exiles Arcane Signet\" 5. Against a blank card in the same hand: W +6.3 (se 0.5), cards drawn +0.38, copies +0.07. Counts only, no game read by hand."
+  },
+  "Chromatic Lantern": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 599 (mean turn 3.1; 694 plays: before 683, combat 2, after 9); copied by her trigger 2; lines after it: removes 1, takes 1, draws 22; discarded unplayed 2; most common: \"we lose Chromatic Lantern\" 187 / \"opponent # counters Chromatic Lantern\" 82. Against a blank card in the same hand: W +3.6 (se 0.5), cards drawn +0.09, copies -0.29. Counts only, no game read by hand."
+  },
+  "Dimir Signet": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 600 (mean turn 2.1; 716 plays: before 696, after 19, combat 1); copied by her trigger 1; lines after it: draws 1, removes 1, takes 1, kills 1; most common: \"opponent # counters Dimir Signet\" 26 / \"takes Dimir Signet\" 4. Against a blank card in the same hand: W +4.7 (se 0.5), cards drawn +0.37, copies +0.01. Counts only, no game read by hand."
+  },
+  "Izzet Signet": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 600 (mean turn 2.1; 711 plays: before 690, after 20, combat 1); copied by her trigger 1; lines after it: draws 1; most common: \"opponent # counters Izzet Signet\" 21 / \"takes Izzet Signet\" 5. Against a blank card in the same hand: W +4.5 (se 0.5), cards drawn +0.53, copies +0.07. Counts only, no game read by hand."
+  },
+  "Rakdos Signet": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 600 (mean turn 2.1; 716 plays: before 679, after 32, combat 5); copied by her trigger 5; lines after it: removes 3, draws 1, takes 2; most common: \"opponent # counters Rakdos Signet\" 26 / \"casts Rakdos Signet free\" 5. Against a blank card in the same hand: W +3.6 (se 0.5), cards drawn -0.01, copies +0.10. Counts only, no game read by hand."
+  },
+  "Mind Stone": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 600 (mean turn 2.3; 736 plays: before 706, after 28, combat 2); copied by her trigger 2; lines after it: draws 9, removes 1, takes 1; most common: \"ability Mind Stone\" 148 / \"opponent # counters Mind Stone\" 23. Against a blank card in the same hand: W +4.6 (se 0.5), cards drawn +0.43, copies -0.17. Counts only, no game read by hand."
+  },
+  "Everflowing Chalice": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 600 (mean turn 2.4; 718 plays: before 698, after 16, combat 4); copied by her trigger 4; lines after it: draws 3, removes 3, takes 3; discarded unplayed 1; most common: \"opponent # counters Everflowing Chalice\" 22 / \"takes Everflowing Chalice\" 10. Against a blank card in the same hand: W +4.7 (se 0.5), cards drawn +0.27, copies +0.19. Counts only, no game read by hand."
+  },
+  "Bender's Waterskin": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 598 (mean turn 3.1; 598 plays: before 597, combat 1); copied by her trigger 1; lines after it: draws 20, removes 1, takes 1; discarded unplayed 2; most common: \"opponent # counters Bender's Waterskin\" 76 / \"casts Bender's Waterskin free\" 1. Against a blank card in the same hand: W +6.0 (se 0.5), cards drawn +0.80, copies +0.09. Counts only, no game read by hand."
+  },
+  "Fellwar Stone": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 600 (mean turn 2.4; 600 plays: before 599, combat 1); copied by her trigger 1; lines after it: removes 1, takes 1; most common: \"opponent # counters Fellwar Stone\" 15 / \"we lose Fellwar Stone\" 2. Against a blank card in the same hand: W +6.0 (se 0.5), cards drawn +0.43, copies +0.06. Counts only, no game read by hand."
+  },
+  "Commander's Sphere": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 598 (mean turn 3.1; 598 plays: before 597, combat 1); copied by her trigger 1; lines after it: draws 21, removes 1, takes 1; discarded unplayed 2; most common: \"ability Commander's Sphere\" 321 / \"opponent # counters Commander's Sphere\" 69. Against a blank card in the same hand: W +5.2 (se 0.5), cards drawn +0.81, copies -0.09. Counts only, no game read by hand."
+  },
+  "Solar Array": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 598 (mean turn 3.1; 598 plays: before 597, combat 1); copied by her trigger 1; lines after it: removes 1, takes 1, draws 17; discarded unplayed 2; most common: \"opponent # counters Solar Array\" 54 / \"we lose Solar Array\" 2. Against a blank card in the same hand: W +3.6 (se 0.5), cards drawn +0.24, copies +0.04. Counts only, no game read by hand."
+  },
+  "Relic of Legends": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 598 (mean turn 3.0; 598 plays: before 598); lines after it: draws 17; discarded unplayed 2; most common: \"opponent # counters Relic of Legends\" 58 / \"we lose Relic of Legends\" 2. Against a blank card in the same hand: W +5.1 (se 0.5), cards drawn +0.30, copies +0.07. Counts only, no game read by hand."
+  },
+  "Pristine Talisman": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 598 (mean turn 3.1; 598 plays: before 597, combat 1); copied by her trigger 1; lines after it: removes 1, takes 1, draws 18; discarded unplayed 2; most common: \"opponent # counters Pristine Talisman\" 73 / \"we lose Pristine Talisman\" 4. Against a blank card in the same hand: W +2.5 (se 0.5), cards drawn +0.34, copies +0.22. Counts only, no game read by hand."
+  },
+  "Cryogen Relic": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 414 (mean turn 3.4; 414 plays: before 368, after 37, combat 9); copied by her trigger 9; lines after it: draws 462, removes 4, takes 3; discarded unplayed 115; most common: \"ability Cryogen Relic\" 259 / \"we lose Cryogen Relic\" 78. Against a blank card in the same hand: W +5.1 (se 0.4), cards drawn +1.16, copies -0.07. Counts only, no game read by hand."
+  },
+  "Dimir Locket": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 598 (mean turn 3.1; 598 plays: before 597, combat 1); copied by her trigger 1; lines after it: draws 22, removes 1, takes 1; discarded unplayed 2; most common: \"ability Dimir Locket\" 181 / \"opponent # counters Dimir Locket\" 67. Against a blank card in the same hand: W +4.5 (se 0.5), cards drawn +0.91, copies +0.08. Counts only, no game read by hand."
+  },
+  "Pentad Prism": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 391 (mean turn 2.4; 391 plays: before 391); discarded unplayed 192; most common: \"opponent # counters Pentad Prism\" 14 / \"we lose Pentad Prism\" 2. Against a blank card in the same hand: W -0.0 (se 0.3), cards drawn -0.14, copies -0.24. Counts only, no game read by hand."
+  },
+  "Crystal Skull, Isu Spyglass": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 550 (mean turn 4.1; 550 plays: before 540, after 6, combat 4); copied by her trigger 4; lines after it: draws 8, removes 3, takes 4; discarded unplayed 26; most common: \"opponent # counters Crystal Skull, Isu Spyglass\" 81 / \"casts Crystal Skull, Isu Spyglass free\" 4. Against a blank card in the same hand: W +3.1 (se 0.5), cards drawn +0.05, copies -0.08. Counts only, no game read by hand."
+  },
+  "Swiftfoot Boots": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 469 (mean turn 2.9; 530 plays: before 490, after 34, combat 6); copied by her trigger 6; lines after it: draws 19, removes 4, takes 1; discarded unplayed 126; most common: \"equip Swiftfoot Boots to Fire Lord Azula\" 442 / \"we lose Swiftfoot Boots\" 175. Against a blank card in the same hand: W +1.1 (se 0.4), cards drawn -0.05, copies -0.07. Counts only, no game read by hand."
+  },
+  "Champion's Helm": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 339 (mean turn 4.5; 372 plays: before 334, combat 4, after 34); copied by her trigger 4; lines after it: removes 4, takes 2, draws 3; discarded unplayed 251; most common: \"equip Champion's Helm to Fire Lord Azula\" 278 / \"we lose Champion's Helm\" 78. Against a blank card in the same hand: W +0.5 (se 0.3), cards drawn -0.17, copies -0.17. Counts only, no game read by hand."
+  },
+  "Haunted Cloak": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 222 (mean turn 4.2; 242 plays: before 214, combat 3, after 25); copied by her trigger 3; lines after it: removes 2, draws 1; discarded unplayed 417; most common: \"equip Haunted Cloak to Fire Lord Azula\" 91 / \"we lose Haunted Cloak\" 59. Against a blank card in the same hand: W -0.3 (se 0.2), cards drawn -0.13, copies -0.10. Counts only, no game read by hand."
+  },
+  "Hidden Footblade": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 101 (mean turn 5.6; 116 plays: before 82, after 2, combat 21, answer 11); copied by her trigger 32; lines after it: removes 19, draws 2, takes 1; discarded unplayed 438; most common: \"@could Hidden Footblade\" 182 / \"we lose Hidden Footblade\" 25. Against a blank card in the same hand: W -0.2 (se 0.3), cards drawn -0.16, copies -0.21. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 68; of the other 172 it is cast in 40, discarded later in 75, still held in 57. Starting on the board: W +0.1. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Glamdring, Foe-hammer // Gleam of Death": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 257 (mean turn 6.0; 262 plays: before 249, after 6, combat 7); copied by her trigger 7; lines after it: removes 2; discarded unplayed 177; most common: \"ability Glamdring, Foe-hammer\" 668 / \"equip Glamdring, Foe-hammer to Fire Lord Azula\" 205. Against a blank card in the same hand: W +5.2 (se 0.4), cards drawn -0.64, copies -0.29. Counts only, no game read by hand."
+  },
+  "Helm of the Host": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 143 (mean turn 6.0; 153 plays: combat 4, before 111, after 38); copied by her trigger 4; lines after it: draws 3; discarded unplayed 506; most common: \"equip Helm of the Host to Fire Lord Azula\" 92 / \"Godo fetches Helm of the Host\" 53. Against a blank card in the same hand: W -0.0 (se 0.2), cards drawn +0.01, copies +0.08. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 167; of the other 73 it is cast in 43, discarded later in 12, still held in 18. Starting on the board: W +3.1. four mana to cast and five to equip; hasty copy of Azula seen in the logs. On the board from the start +3.1. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Mask of Griselbrand": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 186 (mean turn 5.4; 186 plays: before 168, combat 5, after 13); copied by her trigger 5; lines after it: removes 3, takes 2; discarded unplayed 318; most common: \"equip Mask of Griselbrand to Fire Lord Azula\" 101 / \"we lose Mask of Griselbrand\" 38. Against a blank card in the same hand: W -0.0 (se 0.3), cards drawn +0.07, copies -0.19. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 77; of the other 163 it is cast in 80, discarded later in 39, still held in 44. Starting on the board: W +2.0. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Mechanical Glider": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 268 (mean turn 5.3; 268 plays: before 253, after 15); lines after it: draws 1; discarded unplayed 271; most common: \"equip Mechanical Glider to Fire Lord Azula\" 73 / \"we lose Mechanical Glider\" 66. Against a blank card in the same hand: W -0.2 (se 0.3), cards drawn -0.14, copies -0.28. Counts only, no game read by hand."
+  },
+  "Assassin Gauntlet": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 101 (mean turn 6.0; 101 plays: before 96, combat 2, after 3); copied by her trigger 2; lines after it: draws 2, kills 1; discarded unplayed 423; most common: \"equip Assassin Gauntlet to Fire Lord Azula\" 30 / \"we lose Assassin Gauntlet\" 20. Against a blank card in the same hand: W -0.2 (se 0.2), cards drawn +0.20, copies -0.16. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 133; of the other 107 it is cast in 42, discarded later in 33, still held in 32. Starting on the board: W +1.2. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Tome of Legends": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 489 (mean turn 2.9; 578 plays: before 557, after 19, combat 2); copied by her trigger 2; lines after it: draws 95, removes 1, takes 1; discarded unplayed 110; most common: \"ability Tome of Legends\" 1135 / \"we lose Tome of Legends\" 203. Against a blank card in the same hand: W +4.8 (se 0.4), cards drawn +2.01, copies -0.06. Counts only, no game read by hand."
+  },
+  "Horizon Stone": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 96 (mean turn 6.6; 100 plays: before 83, after 17); lines after it: kills 1; discarded unplayed 569; most common: \"we lose Horizon Stone\" 25 / \"opponent # counters Horizon Stone\" 15. Against a blank card in the same hand: W +0.0 (se 0.1), cards drawn -0.02, copies +0.01. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 190; of the other 50 it is cast in 26, discarded later in 11, still held in 13. Starting on the board: W +8.2. five mana with a hand of eight cards on turn 1: it goes first when the hand is over seven. On the board from the start it is worth +8.2. Playing it sooner, later or keeping it longer was tried twice in the calibration; the best setting is in tune.txt."
+  },
+  "Cursed Recording": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 230 (mean turn 6.0; 230 plays: before 200, combat 5, after 25); copied by her trigger 5; lines after it: removes 1, takes 2, draws 4; discarded unplayed 301; most common: \"we lose Cursed Recording\" 51 / \"opponent # counters Cursed Recording\" 39. Against a blank card in the same hand: W -1.2 (se 0.3), cards drawn -0.05, copies -0.33. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 78; of the other 162 it is cast in 101, discarded later in 31, still held in 30. Starting on the board: W +3.1. Playing it sooner, later or keeping it longer was tried twice in the calibration; the best setting is in tune.txt."
+  },
+  "Strionic Resonator": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 468 (mean turn 3.0; 468 plays: before 448, after 17, combat 3); copied by her trigger 3; lines after it: draws 17, removes 3, takes 1; discarded unplayed 103; most common: \"Strionic Resonator copies the trigger\" 354 / \"we lose Strionic Resonator\" 189. Against a blank card in the same hand: W -1.6 (se 0.4), cards drawn +0.22, copies -0.41. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 23; of the other 217 it is cast in 192, discarded later in 13, still held in 12. Starting on the board: W +1.0. Playing it sooner, later or keeping it longer was tried twice in the calibration; the best setting is in tune.txt."
+  },
+  "Lithoform Engine": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 144 (mean turn 5.1; 144 plays: before 133, after 10, combat 1); copied by her trigger 1; lines after it: draws 2; discarded unplayed 421; most common: \"Lithoform Engine copies the trigger\" 79 / \"we lose Lithoform Engine\" 41. Against a blank card in the same hand: W -0.7 (se 0.2), cards drawn +0.05, copies -0.13. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 148; of the other 92 it is cast in 59, discarded later in 17, still held in 16. Starting on the board: W +1.4. Playing it sooner, later or keeping it longer was tried twice in the calibration; the best setting is in tune.txt."
+  },
+  "Insight Engine": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 362 (mean turn 4.1; 362 plays: combat 7, before 308, after 47); copied by her trigger 7; lines after it: draws 54, takes 3, removes 2; discarded unplayed 169; most common: \"ability Insight Engine\" 634 / \"we lose Insight Engine\" 132. Against a blank card in the same hand: W +4.2 (se 0.4), cards drawn +2.05, copies -0.10. Counts only, no game read by hand."
+  },
+  "The Stasis Coffin": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 123 (mean turn 4.2; 123 plays: before 111, after 10, combat 2); copied by her trigger 2; lines after it: draws 2; discarded unplayed 447; most common: \"we lose The Stasis Coffin\" 27 / \"opponent # counters The Stasis Coffin\" 17. Against a blank card in the same hand: W -0.2 (se 0.2), cards drawn -0.05, copies -0.04. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 160; of the other 80 it is cast in 53, discarded later in 16, still held in 11. Starting on the board: W +0.7. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Soul-Guide Lantern": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 558 (mean turn 1.1; 558 plays: before 556, after 2); lines after it: draws 45; discarded unplayed 42; most common: \"ability Soul-Guide Lantern\" 512 / \"opponent # counters Soul-Guide Lantern\" 22. Against a blank card in the same hand: W +4.3 (se 0.4), cards drawn +1.08, copies -0.05. Counts only, no game read by hand."
+  },
+  "Karn's Sylex": {
+   "ok": false,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 21 (mean turn 7.2; 21 plays: before 13, after 7, combat 1); copied by her trigger 1; discarded unplayed 527; most common: \"ability Karn's Sylex\" 18 / \"opponent # counters Karn's Sylex\" 2. Against a blank card in the same hand: W -0.4 (se 0.1), cards drawn +0.01, copies -0.02. NOT PLAYED WELL: the lock on paying life costs us more than the pilot sees (-4.3 when it starts on the board) and the exile ability is hardly used. Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 177; of the other 63 it is cast in 9, discarded later in 31, still held in 23. Starting on the board: W -4.3. Playing it sooner, later or keeping it longer was tried twice in the calibration; the best setting is in tune.txt."
+  },
+  "Mindslaver": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 19 (mean turn 7.9; 19 plays: before 13, after 6); lines after it: removes 2, draws 1; discarded unplayed 550; most common: \"ability Mindslaver\" 11 / \"we lose Mindslaver\" 6. Against a blank card in the same hand: W -0.0 (se 0.1), cards drawn +0.02, copies +0.00. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 201; of the other 39 it is cast in 12, discarded later in 13, still held in 14. Starting on the board: W +1.8. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Cloud Key": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 360 (mean turn 4.3; 360 plays: before 347, after 12, combat 1); copied by her trigger 1; lines after it: draws 3; discarded unplayed 198; most common: \"we lose Cloud Key\" 98 / \"opponent # counters Cloud Key\" 42. Against a blank card in the same hand: W -0.4 (se 0.3), cards drawn -0.18, copies -0.26. Counts only, no game read by hand."
+  },
+  "Mishra's Bauble": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 600 (mean turn 1.0; 600 plays: before 600); most common: \"we lose Mishra's Bauble\" 47 / \"opponent # counters Mishra's Bauble\" 21. Against a blank card in the same hand: W +5.7 (se 0.4), cards drawn +1.00, copies +0.03. Counts only, no game read by hand."
+  },
+  "Elsewhere Flask": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 378 (mean turn 2.9; 378 plays: before 353, after 22, combat 3); copied by her trigger 3; lines after it: draws 373, removes 2, takes 2; discarded unplayed 176; most common: \"we lose Elsewhere Flask\" 119 / \"opponent # counters Elsewhere Flask\" 12. Against a blank card in the same hand: W +2.8 (se 0.4), cards drawn +0.73, copies -0.16. Counts only, no game read by hand."
+  },
+  "Theater of Horrors": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 361 (mean turn 4.6; 411 plays: combat 19, before 311, after 81); copied by her trigger 19; lines after it: removes 5, takes 8, draws 11, kills 3; discarded unplayed 209; most common: \"ability Theater of Horrors\" 263 / \"we lose Theater of Horrors\" 144. Against a blank card in the same hand: W +0.7 (se 0.4), cards drawn -0.13, copies -0.08. Counts only, no game read by hand."
+  },
+  "Black Market Connections": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 499 (mean turn 3.4; 499 plays: before 499); lines after it: draws 8; discarded unplayed 87; most common: \"we lose Black Market Connections\" 213 / \"opponent # counters Black Market Connections\" 42. Against a blank card in the same hand: W +8.6 (se 0.5), cards drawn +1.99, copies -0.06. Counts only, no game read by hand."
+  },
+  "Propaganda": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 320 (mean turn 4.6; 354 plays: combat 7, before 292, after 55); copied by her trigger 7; lines after it: draws 9, takes 1; discarded unplayed 287; most common: \"we lose Propaganda\" 100 / \"opponent # counters Propaganda\" 34. Against a blank card in the same hand: W +0.7 (se 0.3), cards drawn +0.17, copies -0.08. Counts only, no game read by hand."
+  },
+  "Frostcliff Siege": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 104 (mean turn 4.2; 104 plays: before 102, after 1, combat 1); copied by her trigger 1; lines after it: draws 3; discarded unplayed 480; most common: \"we lose Frostcliff Siege\" 33 / \"opponent # counters Frostcliff Siege\" 9. Against a blank card in the same hand: W -0.3 (se 0.2), cards drawn -0.04, copies -0.06. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 178; of the other 62 it is cast in 49, discarded later in 8, still held in 5. Starting on the board: W +0.8. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Cover of Darkness": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 398 (mean turn 3.6; 398 plays: before 391, after 5, combat 2); copied by her trigger 2; lines after it: removes 2; discarded unplayed 171; most common: \"we lose Cover of Darkness\" 119 / \"opponent # counters Cover of Darkness\" 13. Against a blank card in the same hand: W -0.5 (se 0.3), cards drawn -0.26, copies -0.21. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 38; of the other 202 it is cast in 171, discarded later in 18, still held in 13. Starting on the board: W +2.2. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Coastal Piracy": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 90 (mean turn 5.9; 90 plays: before 88, after 2); discarded unplayed 477; most common: \"we lose Coastal Piracy\" 18 / \"opponent # counters Coastal Piracy\" 9. Against a blank card in the same hand: W +0.2 (se 0.2), cards drawn +0.17, copies -0.06. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 162; of the other 78 it is cast in 43, discarded later in 22, still held in 13. Starting on the board: W +5.1. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Waterbender Ascension": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 390 (mean turn 3.3; 390 plays: before 380, after 8, combat 2); copied by her trigger 2; lines after it: draws 3, removes 1; discarded unplayed 178; most common: \"we lose Waterbender Ascension\" 137 / \"opponent # counters Waterbender Ascension\" 6. Against a blank card in the same hand: W -1.0 (se 0.3), cards drawn -0.14, copies -0.31. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 38; of the other 202 it is cast in 165, discarded later in 24, still held in 13. Starting on the board: W +1.2. Playing it sooner, later or keeping it longer was tried twice in the calibration; the best setting is in tune.txt."
+  },
+  "Firebender Ascension": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 412 (mean turn 3.5; 412 plays: before 402, after 7, combat 3); copied by her trigger 3; lines after it: draws 6, removes 2, takes 1; discarded unplayed 158; most common: \"we lose Firebender Ascension\" 142 / \"opponent # counters Firebender Ascension\" 12. Against a blank card in the same hand: W +0.5 (se 0.3), cards drawn -0.11, copies -0.35. Counts only, no game read by hand."
+  },
+  "Goblin Bombardment": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 280 (mean turn 3.3; 280 plays: before 258, after 19, combat 3); copied by her trigger 3; lines after it: removes 1; discarded unplayed 281; most common: \"opponent # counters Goblin Bombardment\" 6 / \"*** WE WIN turn #: unbounded army with Goblin Bombardment\" 4. Against a blank card in the same hand: W -0.8 (se 0.3), cards drawn -0.26, copies -0.17. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 75; of the other 165 it is cast in 118, discarded later in 32, still held in 15. Starting on the board: W +0.1. Playing it sooner, later or keeping it longer was tried twice in the calibration; the best setting is in tune.txt."
+  },
+  "Intruder Alarm": {
+   "ok": false,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 0; discarded unplayed 572; most common: \"DEATH kind spell mana # hand: Abandon Attachments; Consider;\" 1 / \"DEATH kind spell mana # hand: Turnabout; Intruder Alarm; Fra\" 1. Against a blank card in the same hand: W +0.0 (se 0.0), cards drawn +0.00, copies +0.00. NOT PLAYED WELL: only its line with Xerex Strobe-Knight is modelled, it is never cast without that card; the other rows use it as the blank card. Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 201; of the other 39 it is cast in 0, discarded later in 25, still held in 14. Starting on the board: W -13.1. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "The Revelations of Ezio": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 66 (mean turn 6.5; 66 plays: before 51, after 13, combat 2); copied by her trigger 2; lines after it: removes 62, draws 1, takes 1; discarded unplayed 491; most common: \"opponent # counters The Revelations of Ezio\" 5 / \"casts The Revelations of Ezio free\" 2. Against a blank card in the same hand: W -0.3 (se 0.2), cards drawn -0.11, copies -0.06. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 161; of the other 79 it is cast in 29, discarded later in 31, still held in 19. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Narset, Parter of Veils": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 359 (mean turn 4.8; 399 plays: before 366, after 30, combat 3); copied by her trigger 3; lines after it: takes 358, draws 4; discarded unplayed 226; most common: \"opponent # counters Narset, Parter of Veils\" 32 / \"takes Narset, Parter of Veils\" 5. Against a blank card in the same hand: W +2.9 (se 0.4), cards drawn -0.37, copies -0.26. Counts only, no game read by hand."
+  },
+  "Cramped Vents // Access Maze": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 73 (mean turn 6.0; 73 plays: before 59, after 13, combat 1); copied by her trigger 1; lines after it: removes 68, draws 3; discarded unplayed 499; most common: \"we lose Cramped Vents\" 11 / \"opponent # counters Cramped Vents\" 6. Against a blank card in the same hand: W -0.3 (se 0.2), cards drawn -0.03, copies -0.02. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 178; of the other 62 it is cast in 35, discarded later in 15, still held in 12. Starting on the board: W +0.6. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Imprisoned in the Moon": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 257 (mean turn 5.2; 289 plays: before 241, after 42, combat 6); copied by her trigger 6; lines after it: removes 272, draws 8, takes 4; discarded unplayed 395; most common: \"opponent # counters Imprisoned in the Moon\" 26 / \"casts Imprisoned in the Moon free\" 6. Against a blank card in the same hand: W -0.5 (se 0.3), cards drawn +0.00, copies -0.10. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 94; of the other 146 it is cast in 103, discarded later in 33, still held in 10. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Honest Work": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 179 (mean turn 4.4; 179 plays: before 152, after 26, combat 1); copied by her trigger 1; lines after it: removes 179, draws 3; discarded unplayed 399; most common: \"opponent # counters Honest Work\" 2 / \"DEATH kind graveyard mana # hand: Theater of Horrors; Honest\" 1. Against a blank card in the same hand: W -0.0 (se 0.3), cards drawn -0.11, copies -0.16. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 134; of the other 106 it is cast in 79, discarded later in 19, still held in 8. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Unable to Scream": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 179 (mean turn 4.4; 179 plays: before 152, after 26, combat 1); copied by her trigger 1; lines after it: removes 178, draws 3; discarded unplayed 399; most common: \"opponent # counters Unable to Scream\" 3 / \"DEATH kind graveyard mana # hand: Theater of Horrors; Unable\" 1. Against a blank card in the same hand: W -0.0 (se 0.3), cards drawn -0.13, copies -0.16. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 134; of the other 106 it is cast in 79, discarded later in 19, still held in 8. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Amphibian Downpour": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 205 (mean turn 5.3; 228 plays: combat 146, their turns 82); copied by her trigger 143; lines after it: removes 493, kills 1, draws 1; discarded unplayed 442; most common: \"@could Amphibian Downpour\" 19 / \"opponent # counters Amphibian Downpour\" 13. Against a blank card in the same hand: W +0.1 (se 0.2), cards drawn +0.01, copies +0.08. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 110; of the other 130 it is cast in 69, discarded later in 39, still held in 22. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Comet Storm": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 31 (mean turn 9.5; 31 plays: their turns 3, combat 19, answer 9); copied by her trigger 18; lines after it: kills 44, removes 6, draws 6; discarded unplayed 23; most common: \"@could Comet Storm\" 526 / \"LETHAL Comet Storm X=#\" 82. Against a blank card in the same hand: W +0.4 (se 0.4), cards drawn -1.47, copies -0.92. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 1; of the other 239 it is cast in 11, discarded later in 9, still held in 219. kept for the kill: held with the mana for it 7.7 turns a game and never thrown away; when it is cast it takes out one to three opponents. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Electrodominance": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 471 (mean turn 6.0; 571 plays: combat 496, their turns 75); copied by her trigger 486; lines after it: removes 557, takes 500, draws 53, kills 22; discarded unplayed 55; most common: \"@could Electrodominance\" 66 / \"opponent # counters Electrodominance\" 28. Against a blank card in the same hand: W -0.2 (se 0.4), cards drawn +0.14, copies +0.73. Counts only, no game read by hand."
+  },
+  "Roku's Mastery": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 43 (mean turn 5.9; 43 plays: combat 42, their turns 1); copied by her trigger 42; lines after it: removes 84, draws 5; discarded unplayed 492; most common: \"@could Roku's Mastery\" 43 / \"opponent # counters Roku's Mastery\" 2. Against a blank card in the same hand: W -0.8 (se 0.2), cards drawn +0.11, copies +0.07. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 134; of the other 106 it is cast in 17, discarded later in 59, still held in 30. Playing it sooner, later or keeping it longer was tried twice in the calibration; the best setting is in tune.txt."
+  },
+  "Banefire": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 147 (mean turn 6.8; 147 plays: after 39, before 108); lines after it: draws 9, kills 7, removes 135; discarded unplayed 330; most common: \"opponent # counters Banefire\" 5 / \"DEATH kind spell mana # hand: Abandon Attachments; Consider;\" 1. Against a blank card in the same hand: W -1.1 (se 0.3), cards drawn -0.13, copies -0.16. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 43; of the other 197 it is cast in 64, discarded later in 77, still held in 56. Playing it sooner, later or keeping it longer was tried twice in the calibration; the best setting is in tune.txt."
+  },
+  "Narset's Reversal": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 210 (mean turn 7.4; 481 plays: answer 125, combat 356); copied by her trigger 436; lines after it: kills 64, bounces 219, takes 434, removes 93, draws 550; most common: \"@could Narset's Reversal\" 356 / \"COMBO Narset's Reversal + Frantic Search\" 183. Against a blank card in the same hand: W +6.8 (se 0.4), cards drawn -4.00, copies -1.16. Counts only, no game read by hand."
+  },
+  "Return the Favor": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 230 (mean turn 6.3; 250 plays: answer 103, combat 147); copied by her trigger 193; lines after it: removes 192, draws 767, takes 221, kills 22, bounces 51; discarded unplayed 324; most common: \"@could Return the Favor\" 137 / \"COMBO Return the Favor + Storm-Kiln Artist\" 27. Against a blank card in the same hand: W +0.9 (se 0.3), cards drawn +0.93, copies -0.29. Counts only, no game read by hand."
+  },
+  "Frantic Search": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 268 (mean turn 6.0; 353 plays: combat 343, their turns 10); copied by her trigger 343; lines after it: draws 1455, removes 34, takes 49, kills 9, bounces 9; discarded unplayed 2; most common: \"COMBO Narset's Reversal + Frantic Search\" 282 / \"*** WE WIN turn #: Reversal + Frantic Search\" 253. Against a blank card in the same hand: W +9.5 (se 0.5), cards drawn -0.87, copies -0.66. Counts only, no game read by hand."
+  },
+  "Turnabout": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 80 (mean turn 8.2; 243 plays: their turns 5, combat 238); copied by her trigger 238; lines after it: draws 39, removes 14, takes 159, kills 7; discarded unplayed 4; most common: \"@could Turnabout\" 360 / \"COMBO Narset's Reversal + Turnabout\" 207. Against a blank card in the same hand: W +3.6 (se 0.4), cards drawn -2.89, copies -0.59. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 0; of the other 240 it is cast in 32, discarded later in 1, still held in 207. Starting on the board: W +0.2. kept for its line with the Reversal or for the burst turn; held 5 turns a game, used as a line piece. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Snap": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 308 (mean turn 6.3; 484 plays: combat 435, their turns 34, answer 15); copied by her trigger 437; lines after it: bounces 925, draws 41, removes 36, kills 8, takes 142; discarded unplayed 8; most common: \"COMBO Snap + Dualcaster Mage\" 205 / \"@could Snap\" 176. Against a blank card in the same hand: W +2.5 (se 0.4), cards drawn +0.25, copies +0.01. Counts only, no game read by hand."
+  },
+  "Mystical Teachings": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 555 (mean turn 5.5; 816 plays: combat 600, their turns 216); copied by her trigger 589; lines after it: takes 1482, removes 64, draws 109, kills 129, bounces 243; discarded unplayed 7; most common: \"buries Mystical Teachings\" 51 / \"opponent # counters Mystical Teachings\" 46. Against a blank card in the same hand: W +17.7 (se 0.5), cards drawn -7.60, copies -1.93. Counts only, no game read by hand."
+  },
+  "Shred Memory": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 6 (mean turn 7.3; 6 plays: combat 6); copied by her trigger 6; lines after it: draws 15, removes 1, takes 1; discarded unplayed 68; most common: \"ability Shred Memory\" 603 / \"@could Shred Memory\" 53. Against a blank card in the same hand: W +5.0 (se 0.5), cards drawn -2.59, copies -1.00. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 8; of the other 232 it is cast in 3, discarded later in 12, still held in 217. cast 1 %, but transmuted in most games (ability lines): it is a tutor for two-mana cards. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Entomb": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 488 (mean turn 2.8; 490 plays: their turns 389, combat 101); copied by her trigger 99; lines after it: takes 495, removes 8, draws 10; discarded unplayed 57; most common: \"@could Entomb\" 55 / \"opponent # counters Entomb\" 17. Against a blank card in the same hand: W +9.0 (se 0.5), cards drawn -3.80, copies -0.93. Counts only, no game read by hand."
+  },
+  "Brainstorm": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 513 (mean turn 2.6; 651 plays: their turns 444, combat 207); copied by her trigger 204; lines after it: draws 2630, kills 7, takes 18, removes 16, bounces 17; discarded unplayed 83; most common: \"Gearhulk casts Brainstorm\" 24 / \"opponent # counters Brainstorm\" 18. Against a blank card in the same hand: W +3.8 (se 0.4), cards drawn +3.07, copies -0.03. Counts only, no game read by hand."
+  },
+  "Opt": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 476 (mean turn 2.8; 598 plays: their turns 412, combat 186); copied by her trigger 182; lines after it: draws 818, takes 16, kills 7, removes 19, bounces 5; discarded unplayed 98; most common: \"@could Opt\" 21 / \"Gearhulk casts Opt\" 17. Against a blank card in the same hand: W +4.5 (se 0.4), cards drawn +0.76, copies -0.10. Counts only, no game read by hand."
+  },
+  "Consider": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 486 (mean turn 2.6; 602 plays: their turns 424, combat 178); copied by her trigger 174; lines after it: draws 877, bounces 38, takes 16, kills 5, removes 14; discarded unplayed 94; most common: \"Gearhulk casts Consider\" 23 / \"@could Consider\" 21. Against a blank card in the same hand: W +4.6 (se 0.4), cards drawn +0.71, copies +0.01. Counts only, no game read by hand."
+  },
+  "Thirst for Knowledge": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 486 (mean turn 5.5; 626 plays: combat 458, their turns 168); copied by her trigger 450; lines after it: draws 3453, bounces 18, takes 59, kills 13, removes 39; discarded unplayed 4; most common: \"casts Thirst for Knowledge free\" 40 / \"@could Thirst for Knowledge\" 29. Against a blank card in the same hand: W +8.3 (se 0.5), cards drawn +3.35, copies -0.01. Counts only, no game read by hand."
+  },
+  "Big Score": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 510 (mean turn 5.6; 753 plays: combat 596, their turns 157); copied by her trigger 584; lines after it: draws 2791, removes 32, bounces 62, kills 21, takes 92; discarded unplayed 3; most common: \"Gearhulk casts Big Score\" 75 / \"opponent # counters Big Score\" 46. Against a blank card in the same hand: W +10.9 (se 0.4), cards drawn +2.96, copies +0.43. Counts only, no game read by hand."
+  },
+  "Thrill of Possibility": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 549 (mean turn 4.2; 727 plays: combat 386, their turns 341); copied by her trigger 379; lines after it: draws 2333, kills 12, takes 63, removes 33, bounces 12; discarded unplayed 15; most common: \"Gearhulk casts Thrill of Possibility\" 35 / \"casts Thrill of Possibility free\" 33. Against a blank card in the same hand: W +7.1 (se 0.4), cards drawn +2.32, copies +0.01. Counts only, no game read by hand."
+  },
+  "Fact or Fiction": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 513 (mean turn 5.6; 671 plays: combat 516, their turns 155); copied by her trigger 509; lines after it: takes 2912, draws 53, removes 43, kills 15, bounces 23; discarded unplayed 9; most common: \"casts Fact or Fiction free\" 44 / \"Gearhulk casts Fact or Fiction\" 37. Against a blank card in the same hand: W +8.8 (se 0.5), cards drawn -1.28, copies +0.35. Counts only, no game read by hand."
+  },
+  "Pull from Tomorrow": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 279 (mean turn 7.2; 303 plays: combat 278, their turns 25); copied by her trigger 277; lines after it: draws 4456, takes 4, kills 21, removes 27; discarded unplayed 21; most common: \"@could Pull from Tomorrow\" 129 / \"opponent # counters Pull from Tomorrow\" 12. Against a blank card in the same hand: W +6.3 (se 0.4), cards drawn +4.69, copies -0.12. Counts only, no game read by hand."
+  },
+  "Abandon Attachments": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 543 (mean turn 4.0; 700 plays: combat 325, their turns 375); copied by her trigger 319; lines after it: draws 2134, takes 45, removes 26, bounces 6, kills 8; discarded unplayed 9; most common: \"@could Abandon Attachments\" 29 / \"Gearhulk casts Abandon Attachments\" 28. Against a blank card in the same hand: W +6.9 (se 0.5), cards drawn +2.39, copies +0.00. Counts only, no game read by hand."
+  },
+  "Expedite": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 458 (mean turn 4.6; 546 plays: combat 262, their turns 223, before 61); copied by her trigger 256; lines after it: draws 931, removes 17, takes 20, bounces 4, kills 5; discarded unplayed 137; most common: \"@could Expedite\" 41 / \"casts Expedite free\" 18. Against a blank card in the same hand: W +3.4 (se 0.4), cards drawn +0.80, copies +0.08. Counts only, no game read by hand."
+  },
+  "Fists of Flame": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 388 (mean turn 5.3; 466 plays: combat 330, their turns 136); copied by her trigger 324; lines after it: draws 880, removes 53, kills 69, takes 19, bounces 4; discarded unplayed 146; most common: \"@could Fists of Flame\" 53 / \"casts Fists of Flame free\" 24. Against a blank card in the same hand: W +3.3 (se 0.4), cards drawn +0.82, copies +0.10. Counts only, no game read by hand."
+  },
+  "Blazing Crescendo": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 268 (mean turn 6.1; 291 plays: combat 271, their turns 15, answer 5); copied by her trigger 275; lines after it: takes 592, draws 58, removes 31, kills 14; discarded unplayed 150; most common: \"@could Blazing Crescendo\" 65 / \"casts Blazing Crescendo free\" 25. Against a blank card in the same hand: W +2.5 (se 0.4), cards drawn -0.12, copies +0.16. Counts only, no game read by hand."
+  },
+  "Cunning Maneuver": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 222 (mean turn 6.0; 523 plays: combat 510, their turns 8, answer 5); copied by her trigger 513; lines after it: draws 214, removes 34, kills 16, takes 291; discarded unplayed 208; most common: \"Cunning Maneuver and the Reversal return to hand\" 292 / \"@could Cunning Maneuver\" 75. Against a blank card in the same hand: W +1.5 (se 0.3), cards drawn +0.52, copies +0.50. Counts only, no game read by hand."
+  },
+  "Energybending": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 366 (mean turn 5.1; 383 plays: combat 241, their turns 142); copied by her trigger 239; lines after it: draws 697, removes 16, takes 14, bounces 4, kills 3; discarded unplayed 132; most common: \"@could Energybending\" 29 / \"casts Energybending free\" 18. Against a blank card in the same hand: W +3.1 (se 0.4), cards drawn +0.88, copies +0.09. Counts only, no game read by hand."
+  },
+  "Neonate's Rush": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 314 (mean turn 5.6; 330 plays: combat 253, their turns 77); copied by her trigger 246; lines after it: removes 281, draws 615, takes 32, kills 3; discarded unplayed 159; most common: \"@could Neonate's Rush\" 28 / \"casts Neonate's Rush free\" 26. Against a blank card in the same hand: W +2.4 (se 0.4), cards drawn +0.79, copies +0.18. Counts only, no game read by hand."
+  },
+  "Experimental Augury": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 396 (mean turn 4.3; 412 plays: combat 195, their turns 217); copied by her trigger 193; lines after it: takes 635, bounces 34, draws 20, removes 13, kills 4; discarded unplayed 118; most common: \"casts Experimental Augury free\" 23 / \"@could Experimental Augury\" 16. Against a blank card in the same hand: W +5.4 (se 0.4), cards drawn -0.33, copies -0.04. Counts only, no game read by hand."
+  },
+  "Mirrodin Avenged": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 102 (mean turn 5.2; 102 plays: their turns 102); lines after it: draws 102, removes 21; discarded unplayed 186; most common: \"@could Mirrodin Avenged\" 291 / \"COMBO Narset's Reversal + Storm-Kiln Artist with Mirrodin Av\" 7. Against a blank card in the same hand: W +0.1 (se 0.4), cards drawn -0.18, copies -0.54. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 14; of the other 226 it is cast in 50, discarded later in 51, still held in 125. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Coming In Hot": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 81 (mean turn 7.1; 101 plays: combat 79, their turns 5, answer 17); copied by her trigger 95; lines after it: draws 79, removes 26, kills 11, takes 4; discarded unplayed 238; most common: \"@could Coming In Hot\" 352 / \"Gearhulk casts Coming In Hot\" 4. Against a blank card in the same hand: W -0.4 (se 0.3), cards drawn -0.04, copies -0.21. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 26; of the other 214 it is cast in 37, discarded later in 57, still held in 120. Playing it sooner, later or keeping it longer was tried twice in the calibration; the best setting is in tune.txt."
+  },
+  "Solstice Revelations": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 328 (mean turn 5.7; 410 plays: combat 311, their turns 99); copied by her trigger 304; lines after it: draws 56, kills 5, removes 16, takes 18; discarded unplayed 164; most common: \"@could Solstice Revelations\" 34 / \"casts Solstice Revelations free\" 23. Against a blank card in the same hand: W +5.1 (se 0.4), cards drawn +0.19, copies +0.37. Counts only, no game read by hand."
+  },
+  "Escape Detection": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 339 (mean turn 5.7; 363 plays: combat 245, their turns 117, answer 1); copied by her trigger 242; lines after it: bounces 606, draws 635, removes 17, takes 37, kills 2; discarded unplayed 159; most common: \"casts Escape Detection free\" 31 / \"Gearhulk casts Escape Detection\" 28. Against a blank card in the same hand: W +3.7 (se 0.4), cards drawn +0.86, copies +0.03. Counts only, no game read by hand."
+  },
+  "Fire Nation Attacks": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 140 (mean turn 6.8; 167 plays: combat 150, their turns 17); copied by her trigger 149; lines after it: removes 17, kills 5, takes 5, draws 11; discarded unplayed 457; most common: \"@could Fire Nation Attacks\" 18 / \"Gearhulk casts Fire Nation Attacks\" 14. Against a blank card in the same hand: W -0.9 (se 0.2), cards drawn +0.02, copies +0.20. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 134; of the other 106 it is cast in 34, discarded later in 41, still held in 31. Playing it sooner, later or keeping it longer was tried twice in the calibration; the best setting is in tune.txt."
+  },
+  "The Last Agni Kai": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 95 (mean turn 5.9; 102 plays: combat 96, their turns 6); copied by her trigger 91; lines after it: removes 159, takes 13, draws 10; discarded unplayed 494; most common: \"Gearhulk casts The Last Agni Kai\" 26 / \"@could The Last Agni Kai\" 11. Against a blank card in the same hand: W -0.4 (se 0.2), cards drawn -0.07, copies +0.13. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 162; of the other 78 it is cast in 32, discarded later in 34, still held in 12. Playing it sooner, later or keeping it longer was tried twice in the calibration; the best setting is in tune.txt."
+  },
+  "Unleash Fury": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 148 (mean turn 6.8; 148 plays: combat 148); copied by her trigger 148; lines after it: draws 18, kills 108, removes 3; discarded unplayed 200; most common: \"@could Unleash Fury\" 204 / \"opponent # counters Unleash Fury\" 5. Against a blank card in the same hand: W -1.7 (se 0.3), cards drawn -0.35, copies -0.06. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 26; of the other 214 it is cast in 59, discarded later in 47, still held in 108. 59 casts in 240 games, 28 of them take out an opponent at once; the rest of the time it waits for an attack that kills. Playing it more or less eagerly does not help the pilot. Playing it sooner, later or keeping it longer was tried twice in the calibration; the best setting is in tune.txt."
+  },
+  "Run Amok": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 85 (mean turn 7.8; 132 plays: answer 47, combat 85); copied by her trigger 132; lines after it: removes 78, kills 37, draws 8; discarded unplayed 241; most common: \"@could Run Amok\" 318 / \"DEATH kind graveyard mana # hand: Run Amok; Narset's Reversa\" 3. Against a blank card in the same hand: W -1.3 (se 0.3), cards drawn -0.27, copies -0.17. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 26; of the other 214 it is cast in 34, discarded later in 62, still held in 118. Playing it sooner, later or keeping it longer was tried twice in the calibration; the best setting is in tune.txt."
+  },
+  "Turn Inside Out": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 11 (mean turn 8.4; 11 plays: combat 11); copied by her trigger 11; lines after it: kills 9, removes 1; discarded unplayed 444; most common: \"@could Turn Inside Out\" 160 / \"DEATH kind spell mana # hand: Abandon Attachments; Consider;\" 1. Against a blank card in the same hand: W -0.6 (se 0.3), cards drawn -0.23, copies -0.24. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 70; of the other 170 it is cast in 6, discarded later in 103, still held in 61. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Undying Malice": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 151 (mean turn 6.4; 151 plays: answer 151); copied by her trigger 54; lines after it: removes 51, kills 12, draws 82, bounces 8; discarded unplayed 211; most common: \"@could Undying Malice\" 178 / \"Undying Malice returns her\" 31. Against a blank card in the same hand: W +0.7 (se 0.4), cards drawn -0.03, copies -0.08. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 23; of the other 217 it is cast in 63, discarded later in 55, still held in 99. answer to a removal or a wipe; held for it. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Octopus Form": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 258 (mean turn 6.5; 332 plays: answer 273, combat 59); copied by her trigger 228; lines after it: removes 149, kills 46, draws 117, bounces 51; discarded unplayed 84; most common: \"@could Octopus Form\" 291 / \"takes Octopus Form\" 9. Against a blank card in the same hand: W +0.3 (se 0.4), cards drawn -0.40, copies -0.09. Counts only, no game read by hand."
+  },
+  "Swan Song": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 398 (mean turn 5.7; 462 plays: answer 462); copied by her trigger 120; lines after it: removes 156, kills 28, draws 140, takes 21, bounces 72; discarded unplayed 73; most common: \"@could Swan Song\" 221 / \"takes Swan Song\" 10. Against a blank card in the same hand: W +0.4 (se 0.4), cards drawn -0.36, copies -0.16. Counts only, no game read by hand."
+  },
+  "Negate": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 259 (mean turn 7.4; 282 plays: answer 282); copied by her trigger 99; lines after it: kills 44, removes 85, draws 25, bounces 74; discarded unplayed 14; most common: \"@could Negate\" 386 / \"takes Negate\" 9. Against a blank card in the same hand: W +0.0 (se 0.4), cards drawn -0.51, copies -0.30. Counts only, no game read by hand."
+  },
+  "Mana Leak": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 292 (mean turn 6.0; 323 plays: answer 323); copied by her trigger 65; lines after it: kills 18, removes 166, draws 46, bounces 11; discarded unplayed 147; most common: \"@could Mana Leak\" 247 / \"Gleam of Death takes Mana Leak\" 9. Against a blank card in the same hand: W -1.2 (se 0.4), cards drawn -0.51, copies -0.20. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 1; of the other 239 it is cast in 118, discarded later in 47, still held in 74. Playing it sooner, later or keeping it longer was tried twice in the calibration; the best setting is in tune.txt."
+  },
+  "It'll Quench Ya!": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 224 (mean turn 5.9; 224 plays: answer 224); copied by her trigger 38; lines after it: removes 108, kills 7, draws 20, bounces 11; discarded unplayed 184; most common: \"@could It'll Quench Ya!\" 176 / \"DEATH kind creature mana # hand: Turnabout; It'll Quench Ya!\" 2. Against a blank card in the same hand: W -1.3 (se 0.4), cards drawn -0.46, copies -0.18. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 10; of the other 230 it is cast in 96, discarded later in 58, still held in 76. Playing it sooner, later or keeping it longer was tried twice in the calibration; the best setting is in tune.txt."
+  },
+  "Spell Pierce": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 190 (mean turn 6.4; 190 plays: answer 190); copied by her trigger 61; lines after it: removes 124, kills 6, draws 33, bounces 12; discarded unplayed 199; most common: \"@could Spell Pierce\" 230 / \"DEATH kind graveyard mana # hand: Spell Pierce; Narset's Rev\" 2. Against a blank card in the same hand: W -1.2 (se 0.4), cards drawn -0.35, copies -0.25. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 10; of the other 230 it is cast in 72, discarded later in 70, still held in 88. Playing it sooner, later or keeping it longer was tried twice in the calibration; the best setting is in tune.txt."
+  },
+  "Get Out": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 226 (mean turn 5.0; 226 plays: answer 226); copied by her trigger 13; lines after it: removes 57, kills 4, draws 19, bounces 12; discarded unplayed 285; most common: \"@could Get Out\" 51 / \"DEATH kind spell mana # hand: Abandon Attachments; Consider;\" 1. Against a blank card in the same hand: W -0.6 (se 0.3), cards drawn -0.21, copies -0.14. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 41; of the other 199 it is cast in 97, discarded later in 62, still held in 40. Playing it sooner, later or keeping it longer was tried twice in the calibration; the best setting is in tune.txt."
+  },
+  "Deny Entry": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 280 (mean turn 5.5; 280 plays: answer 280); lines after it: draws 288, removes 102; discarded unplayed 164; most common: \"@could Deny Entry\" 154 / \"DEATH kind graveyard mana # hand: Deny Entry; Narset's Rever\" 2. Against a blank card in the same hand: W +0.1 (se 0.4), cards drawn +0.31, copies -0.31. Counts only, no game read by hand."
+  },
+  "Redirect": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 146 (mean turn 6.5; 158 plays: answer 158); copied by her trigger 68; lines after it: removes 88, kills 18, takes 11, draws 26, bounces 28; discarded unplayed 391; most common: \"@could Redirect\" 140 / \"@could Redirect Lightning\" 71. Against a blank card in the same hand: W +0.2 (se 0.3), cards drawn -0.23, copies -0.20. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 36; of the other 204 it is cast in 51, discarded later in 89, still held in 64. answer; held for a removal aimed at us. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Redirect Lightning": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 250 (mean turn 6.7; 274 plays: answer 274); copied by her trigger 132; lines after it: kills 40, removes 265, takes 3, draws 110, bounces 79; discarded unplayed 92; most common: \"@could Redirect Lightning\" 384 / \"Gleam of Death takes Redirect Lightning\" 9. Against a blank card in the same hand: W +0.4 (se 0.4), cards drawn -0.56, copies -0.24. Counts only, no game read by hand."
+  },
+  "Deflecting Swat": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 387 (mean turn 5.9; 387 plays: answer 387); copied by her trigger 116; lines after it: kills 31, removes 420, draws 35, bounces 48; discarded unplayed 6; most common: \"@could Deflecting Swat\" 264 / \"DEATH kind spell mana # hand: Redirect Lightning; Deflecting\" 2. Against a blank card in the same hand: W +5.3 (se 0.4), cards drawn +0.04, copies -0.05. Counts only, no game read by hand."
+  },
+  "Imp's Mischief": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 217 (mean turn 6.5; 217 plays: answer 217); copied by her trigger 86; lines after it: removes 129, kills 21, draws 95, takes 15, bounces 34; discarded unplayed 203; most common: \"@could Imp's Mischief\" 176 / \"DEATH kind creature mana # hand: Negate; Imp's Mischief; God\" 1. Against a blank card in the same hand: W +0.3 (se 0.3), cards drawn -0.20, copies -0.21. Counts only, no game read by hand."
+  },
+  "Terminate": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 267 (mean turn 5.1; 317 plays: combat 201, their turns 116); copied by her trigger 200; lines after it: removes 551, draws 28, takes 23, kills 1; discarded unplayed 372; most common: \"Gearhulk casts Terminate\" 35 / \"@could Terminate\" 27. Against a blank card in the same hand: W -0.5 (se 0.3), cards drawn -0.17, copies +0.00. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 73; of the other 167 it is cast in 92, discarded later in 50, still held in 25. Playing it sooner, later or keeping it longer was tried twice in the calibration; the best setting is in tune.txt."
+  },
+  "Bitter Triumph": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 235 (mean turn 5.3; 255 plays: combat 159, their turns 95, answer 1); copied by her trigger 159; lines after it: removes 461, draws 20, takes 15; discarded unplayed 425; most common: \"@could Bitter Triumph\" 42 / \"Gearhulk casts Bitter Triumph\" 25. Against a blank card in the same hand: W -0.3 (se 0.3), cards drawn -0.23, copies -0.04. Counts only, no game read by hand."
+  },
+  "Heartless Act": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 249 (mean turn 4.7; 267 plays: combat 139, their turns 128); copied by her trigger 137; lines after it: removes 426, takes 17, draws 16; discarded unplayed 304; most common: \"Gearhulk casts Heartless Act\" 33 / \"@could Heartless Act\" 18. Against a blank card in the same hand: W -0.2 (se 0.3), cards drawn -0.06, copies -0.01. Counts only, no game read by hand."
+  },
+  "Infernal Grasp": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 228 (mean turn 4.6; 242 plays: combat 126, their turns 116); copied by her trigger 125; lines after it: removes 386, draws 16, takes 14; discarded unplayed 314; most common: \"Gearhulk casts Infernal Grasp\" 25 / \"@could Infernal Grasp\" 19. Against a blank card in the same hand: W -0.8 (se 0.3), cards drawn -0.25, copies -0.06. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 70; of the other 170 it is cast in 93, discarded later in 51, still held in 26. Playing it sooner, later or keeping it longer was tried twice in the calibration; the best setting is in tune.txt."
+  },
+  "Go for the Throat": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 249 (mean turn 4.6; 266 plays: combat 136, their turns 130); copied by her trigger 134; lines after it: removes 423, takes 17, draws 16; discarded unplayed 303; most common: \"Gearhulk casts Go for the Throat\" 32 / \"@could Go for the Throat\" 16. Against a blank card in the same hand: W -0.2 (se 0.3), cards drawn -0.09, copies -0.03. Counts only, no game read by hand."
+  },
+  "Ultimate Price": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 127 (mean turn 4.9; 132 plays: combat 70, their turns 62); copied by her trigger 69; lines after it: removes 204, draws 7, takes 5; discarded unplayed 445; most common: \"@could Ultimate Price\" 25 / \"Gearhulk casts Ultimate Price\" 18. Against a blank card in the same hand: W -0.3 (se 0.2), cards drawn +0.00, copies +0.04. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 134; of the other 106 it is cast in 47, discarded later in 42, still held in 17. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Fatal Push": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 80 (mean turn 3.8; 83 plays: combat 35, their turns 47, answer 1); copied by her trigger 36; lines after it: removes 116, takes 2, draws 6; discarded unplayed 471; most common: \"@could Fatal Push\" 42 / \"Gearhulk casts Fatal Push\" 12. Against a blank card in the same hand: W -0.0 (se 0.2), cards drawn -0.06, copies -0.08. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 134; of the other 106 it is cast in 29, discarded later in 50, still held in 27. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Hero's Downfall": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 143 (mean turn 5.7; 156 plays: combat 118, their turns 38); copied by her trigger 117; lines after it: removes 288, takes 19, draws 14, kills 1; discarded unplayed 401; most common: \"Gearhulk casts Hero's Downfall\" 35 / \"@could Hero's Downfall\" 17. Against a blank card in the same hand: W -0.4 (se 0.2), cards drawn -0.17, copies +0.04. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 97; of the other 143 it is cast in 45, discarded later in 65, still held in 33. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Murder": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 143 (mean turn 5.7; 155 plays: combat 117, their turns 38); copied by her trigger 116; lines after it: removes 289, takes 19, draws 13, kills 1; discarded unplayed 401; most common: \"Gearhulk casts Murder\" 34 / \"@could Murder\" 17. Against a blank card in the same hand: W -0.4 (se 0.2), cards drawn -0.14, copies +0.04. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 97; of the other 143 it is cast in 45, discarded later in 65, still held in 33. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Deadly Derision": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 134 (mean turn 6.1; 144 plays: combat 126, their turns 17, answer 1); copied by her trigger 126; lines after it: removes 277, takes 31, draws 14, kills 1; discarded unplayed 449; most common: \"Gearhulk casts Deadly Derision\" 44 / \"casts Deadly Derision free\" 7. Against a blank card in the same hand: W +0.2 (se 0.2), cards drawn -0.04, copies +0.12. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 135; of the other 105 it is cast in 39, discarded later in 41, still held in 25. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Murderous Cut": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 89 (mean turn 6.3; 92 plays: combat 69, their turns 23); copied by her trigger 67; lines after it: removes 170, takes 13, draws 12; discarded unplayed 511; most common: \"Gearhulk casts Murderous Cut\" 31 / \"@could Murderous Cut\" 12. Against a blank card in the same hand: W -0.7 (se 0.2), cards drawn -0.02, copies +0.05. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 178; of the other 62 it is cast in 33, discarded later in 19, still held in 10. Playing it sooner, later or keeping it longer was tried twice in the calibration; the best setting is in tune.txt."
+  },
+  "Sold Out": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 82 (mean turn 6.2; 86 plays: combat 73, their turns 13); copied by her trigger 71; lines after it: removes 165, takes 14, draws 8; discarded unplayed 506; most common: \"Gearhulk casts Sold Out\" 30 / \"@could Sold Out\" 16. Against a blank card in the same hand: W -0.4 (se 0.2), cards drawn -0.08, copies +0.05. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 162; of the other 78 it is cast in 23, discarded later in 37, still held in 18. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Abrade": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 224 (mean turn 4.6; 232 plays: combat 112, their turns 119, answer 1); copied by her trigger 111; lines after it: removes 401, takes 11, draws 13, kills 1; discarded unplayed 320; most common: \"Gearhulk casts Abrade\" 19 / \"@could Abrade\" 18. Against a blank card in the same hand: W -0.2 (se 0.3), cards drawn -0.14, copies -0.02. Counts only, no game read by hand."
+  },
+  "Kolaghan's Command": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 358 (mean turn 5.9; 427 plays: combat 315, their turns 108, answer 4); copied by her trigger 314; lines after it: removes 693, draws 57, kills 4, takes 143, bounces 7; discarded unplayed 108; most common: \"@could Kolaghan's Command\" 104 / \"casts Kolaghan's Command free\" 34. Against a blank card in the same hand: W -0.4 (se 0.4), cards drawn -0.56, copies +0.01. Counts only, no game read by hand."
+  },
+  "Chaos Warp": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 196 (mean turn 5.6; 250 plays: combat 183, their turns 66, answer 1); copied by her trigger 178; lines after it: removes 523, draws 31, takes 37, kills 3; discarded unplayed 463; most common: \"Gearhulk casts Chaos Warp\" 26 / \"@could Chaos Warp\" 23. Against a blank card in the same hand: W -0.5 (se 0.2), cards drawn -0.11, copies +0.04. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 113; of the other 127 it is cast in 60, discarded later in 48, still held in 19. Playing it sooner, later or keeping it longer was tried twice in the calibration; the best setting is in tune.txt."
+  },
+  "Lightning Strike": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 142 (mean turn 4.3; 146 plays: combat 73, their turns 73); copied by her trigger 72; lines after it: removes 225, takes 10, draws 5, kills 1; discarded unplayed 427; most common: \"@could Lightning Strike\" 19 / \"Gearhulk casts Lightning Strike\" 16. Against a blank card in the same hand: W -0.2 (se 0.2), cards drawn -0.07, copies +0.02. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 134; of the other 106 it is cast in 59, discarded later in 31, still held in 16. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Lightning Axe": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 154 (mean turn 4.6; 158 plays: their turns 71, combat 86, answer 1); copied by her trigger 85; lines after it: removes 253, draws 9, takes 6; discarded unplayed 426; most common: \"@could Lightning Axe\" 20 / \"Gearhulk casts Lightning Axe\" 18. Against a blank card in the same hand: W -1.1 (se 0.3), cards drawn -0.19, copies -0.06. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 134; of the other 106 it is cast in 59, discarded later in 32, still held in 15. Playing it sooner, later or keeping it longer was tried twice in the calibration; the best setting is in tune.txt."
+  },
+  "Firebending Lesson": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 240 (mean turn 4.8; 241 plays: combat 115, their turns 126); copied by her trigger 113; lines after it: removes 361, draws 22; discarded unplayed 265; most common: \"@could Firebending Lesson\" 55 / \"Firebending Lesson stops an attacker\" 5. Against a blank card in the same hand: W -0.5 (se 0.3), cards drawn -0.22, copies -0.11. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 43; of the other 197 it is cast in 107, discarded later in 42, still held in 48. Playing it sooner, later or keeping it longer was tried twice in the calibration; the best setting is in tune.txt."
+  },
+  "Misthios's Fury": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 137 (mean turn 4.2; 141 plays: combat 72, their turns 69); copied by her trigger 71; lines after it: removes 219, takes 8, draws 5; discarded unplayed 434; most common: \"@could Misthios's Fury\" 20 / \"Gearhulk casts Misthios's Fury\" 15. Against a blank card in the same hand: W -0.2 (se 0.2), cards drawn -0.05, copies +0.02. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 134; of the other 106 it is cast in 57, discarded later in 35, still held in 14. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Volt Charge": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 88 (mean turn 4.8; 93 plays: combat 59, their turns 34); copied by her trigger 59; lines after it: removes 158, takes 9, draws 5, kills 1; discarded unplayed 474; most common: \"@could Volt Charge\" 20 / \"Gearhulk casts Volt Charge\" 18. Against a blank card in the same hand: W -0.2 (se 0.2), cards drawn -0.05, copies +0.04. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 150; of the other 90 it is cast in 34, discarded later in 32, still held in 24. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Failed Fording": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 72 (mean turn 5.4; 77 plays: combat 57, their turns 17, answer 3); copied by her trigger 57; lines after it: bounces 133, removes 15, takes 2, kills 2, draws 2; discarded unplayed 482; most common: \"@could Failed Fording\" 32 / \"Gearhulk casts Failed Fording\" 12. Against a blank card in the same hand: W -0.3 (se 0.2), cards drawn -0.02, copies +0.00. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 134; of the other 106 it is cast in 27, discarded later in 54, still held in 25. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Unexplained Disappearance": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 90 (mean turn 5.2; 95 plays: combat 64, their turns 29, answer 2); copied by her trigger 64; lines after it: bounces 160, draws 5, removes 5, kills 2, takes 4; discarded unplayed 472; most common: \"@could Unexplained Disappearance\" 29 / \"Gearhulk casts Unexplained Disappearance\" 14. Against a blank card in the same hand: W -0.3 (se 0.2), cards drawn -0.09, copies +0.06. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 134; of the other 106 it is cast in 31, discarded later in 53, still held in 22. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Artful Takedown": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 67 (mean turn 6.2; 71 plays: combat 65, their turns 6); copied by her trigger 64; lines after it: removes 138, takes 11, draws 5; discarded unplayed 513; most common: \"Gearhulk casts Artful Takedown\" 22 / \"@could Artful Takedown\" 13. Against a blank card in the same hand: W -0.5 (se 0.2), cards drawn -0.05, copies +0.06. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 162; of the other 78 it is cast in 20, discarded later in 39, still held in 19. Playing it sooner, later or keeping it longer was tried twice in the calibration; the best setting is in tune.txt."
+  },
+  "Azula Always Lies": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 17 (mean turn 6.6; 17 plays: combat 14, answer 3); copied by her trigger 17; lines after it: removes 37, draws 3; discarded unplayed 445; most common: \"@could Azula Always Lies\" 117 / \"casts Azula Always Lies free\" 4. Against a blank card in the same hand: W -0.2 (se 0.2), cards drawn -0.20, copies -0.18. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 70; of the other 170 it is cast in 7, discarded later in 106, still held in 57. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Lost Days": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 96 (mean turn 6.5; 100 plays: combat 87, their turns 13); copied by her trigger 86; lines after it: removes 207, draws 33, takes 28, kills 1; discarded unplayed 517; most common: \"Gearhulk casts Lost Days\" 44 / \"@could Lost Days\" 4. Against a blank card in the same hand: W +0.0 (se 0.2), cards drawn +0.28, copies +0.14. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 178; of the other 62 it is cast in 24, discarded later in 27, still held in 11. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Zuko's Exile": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 74 (mean turn 6.5; 80 plays: combat 68, their turns 12); copied by her trigger 66; lines after it: removes 167, takes 17, kills 1, draws 6; discarded unplayed 524; most common: \"Gearhulk casts Zuko's Exile\" 35 / \"@could Zuko's Exile\" 12. Against a blank card in the same hand: W -0.5 (se 0.2), cards drawn -0.01, copies +0.07. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 178; of the other 62 it is cast in 20, discarded later in 28, still held in 14. Playing it sooner, later or keeping it longer was tried twice in the calibration; the best setting is in tune.txt."
+  },
+  "Decree of Pain": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 11 (mean turn 6.3; 11 plays: before 10, after 1); lines after it: removes 62, draws 66; discarded unplayed 549; most common: \"ability Decree of Pain\" 31 / \"opponent # counters Decree of Pain\" 2. Against a blank card in the same hand: W +0.3 (se 0.1), cards drawn +0.30, copies +0.04. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 201; of the other 39 it is cast in 8, discarded later in 12, still held in 19. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Solve the Equation": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 589 (mean turn 3.8; 707 plays: before 659, after 37, combat 11); copied by her trigger 11; lines after it: takes 672, draws 25, removes 7, kills 2; discarded unplayed 4; most common: \"opponent # counters Solve the Equation\" 52 / \"casts Solve the Equation free\" 11. Against a blank card in the same hand: W +7.8 (se 0.5), cards drawn -3.85, copies -1.45. Counts only, no game read by hand."
+  },
+  "Diabolic Tutor": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 560 (mean turn 5.0; 560 plays: before 520, after 24, combat 16); copied by her trigger 16; lines after it: takes 538, draws 13, removes 9, kills 1; discarded unplayed 4; most common: \"opponent # counters Diabolic Tutor\" 50 / \"casts Diabolic Tutor free\" 16. Against a blank card in the same hand: W +6.6 (se 0.5), cards drawn -3.61, copies -1.36. Counts only, no game read by hand."
+  },
+  "Reckless Handling": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 154 (mean turn 3.3; 154 plays: before 148, after 4, combat 2); copied by her trigger 2; lines after it: takes 150, draws 3, removes 1; discarded unplayed 433; most common: \"opponent # counters Reckless Handling\" 7 / \"casts Reckless Handling free\" 2. Against a blank card in the same hand: W -0.6 (se 0.3), cards drawn +0.21, copies +0.05. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 160; of the other 80 it is cast in 63, discarded later in 13, still held in 4. Playing it sooner, later or keeping it longer was tried twice in the calibration; the best setting is in tune.txt."
+  },
+  "Ponder": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 559 (mean turn 2.0; 559 plays: before 546, after 11, combat 2); copied by her trigger 2; lines after it: draws 549, removes 1, takes 1; discarded unplayed 31; most common: \"Ponder shuffles\" 223 / \"opponent # counters Ponder\" 18. Against a blank card in the same hand: W +4.7 (se 0.5), cards drawn +0.92, copies -0.15. Counts only, no game read by hand."
+  },
+  "Waterbending Lesson": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 591 (mean turn 3.9; 591 plays: before 591); lines after it: draws 1611; discarded unplayed 4; most common: \"opponent # counters Waterbending Lesson\" 55 / \"DEATH kind permanent mana # hand: Pull from Tomorrow; Turnab\" 1. Against a blank card in the same hand: W +6.4 (se 0.5), cards drawn +2.50, copies -0.35. Counts only, no game read by hand."
+  },
+  "Eagle Vision": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 383 (mean turn 6.2; 383 plays: after 362, combat 21); copied by her trigger 21; lines after it: draws 1178, kills 3, takes 18, removes 13; discarded unplayed 31; most common: \"casts Eagle Vision free\" 21 / \"opponent # counters Eagle Vision\" 16. Against a blank card in the same hand: W +3.9 (se 0.4), cards drawn +1.81, copies -0.12. Counts only, no game read by hand."
+  },
+  "Cathartic Reunion": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 476 (mean turn 3.1; 476 plays: before 457, after 15, combat 4); copied by her trigger 4; lines after it: draws 1395, removes 1; discarded unplayed 98; most common: \"opponent # counters Cathartic Reunion\" 17 / \"casts Cathartic Reunion free\" 4. Against a blank card in the same hand: W +4.8 (se 0.5), cards drawn +2.16, copies -0.14. Counts only, no game read by hand."
+  },
+  "Faithless Looting": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 568 (mean turn 2.4; 960 plays: before 924, after 34, combat 2); copied by her trigger 2; lines after it: draws 1892; discarded unplayed 43; most common: \"opponent # counters Faithless Looting\" 29 / \"casts Faithless Looting free\" 2. Against a blank card in the same hand: W +5.3 (se 0.5), cards drawn +2.64, copies -0.42. Counts only, no game read by hand."
+  },
+  "Wrenn's Resolve": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 569 (mean turn 3.3; 569 plays: before 531, after 32, combat 6); copied by her trigger 6; lines after it: draws 14, removes 2, takes 1; discarded unplayed 4; most common: \"opponent # counters Wrenn's Resolve\" 23 / \"casts Wrenn's Resolve free\" 6. Against a blank card in the same hand: W +1.3 (se 0.5), cards drawn +0.00, copies -0.12. Counts only, no game read by hand."
+  },
+  "Notion Rain": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 527 (mean turn 4.5; 527 plays: before 481, after 32, combat 14); copied by her trigger 14; lines after it: draws 1021, removes 5, takes 6, kills 1; discarded unplayed 23; most common: \"opponent # counters Notion Rain\" 40 / \"casts Notion Rain free\" 14. Against a blank card in the same hand: W +5.1 (se 0.4), cards drawn +1.36, copies -0.27. Counts only, no game read by hand."
+  },
+  "Enter the Enigma": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 565 (mean turn 2.0; 565 plays: before 555, after 8, combat 2); copied by her trigger 2; lines after it: draws 549; discarded unplayed 26; most common: \"opponent # counters Enter the Enigma\" 22 / \"casts Enter the Enigma free\" 2. Against a blank card in the same hand: W +3.5 (se 0.4), cards drawn +0.64, copies -0.25. Counts only, no game read by hand."
+  },
+  "Ember Island Production": {
+   "ok": false,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 30 (mean turn 7.3; 30 plays: before 13, combat 15, their turns 2); copied by her trigger 15; lines after it: takes 53, removes 8, kills 1, draws 3; discarded unplayed 383; most common: \"COMBO Ember Island Production + Dualcaster Mage\" 29 / \"casts Ember Island Production free\" 17. Against a blank card in the same hand: W +0.5 (se 0.3), cards drawn -0.16, copies -0.15. NOT PLAYED WELL: played in 5 % of the games; the pilot does better leaving it in hand, so the number shows only that the pilot finds no good moment for it. Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 62; of the other 178 it is cast in 12, discarded later in 73, still held in 93. Starting on the board: W -0.6. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Overpowering Attack": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 24 (mean turn 6.8; 24 plays: after 24); lines after it: draws 2; discarded unplayed 475; most common: \"opponent # counters Overpowering Attack\" 2 / \"DEATH kind spell mana # hand: Abandon Attachments; Consider;\" 1. Against a blank card in the same hand: W -0.8 (se 0.2), cards drawn -0.09, copies -0.13. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 134; of the other 106 it is cast in 5, discarded later in 51, still held in 50. since the last repair it waits for an attack worth more than its mana; casting it freely cost 2 points more. Rarely cast (5 %). Playing it sooner, later or keeping it longer was tried twice in the calibration; the best setting is in tune.txt."
+  },
+  "Aether Gale": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 147 (mean turn 6.2; 159 plays: after 19, before 135, combat 5); copied by her trigger 5; lines after it: removes 71, bounces 738, draws 6, takes 4; discarded unplayed 542; most common: \"opponent # counters Aether Gale\" 10 / \"Gleam of Death takes Aether Gale\" 9. Against a blank card in the same hand: W -0.4 (se 0.2), cards drawn +0.07, copies +0.00. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 162; of the other 78 it is cast in 46, discarded later in 25, still held in 7. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Ritual of Soot": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 157 (mean turn 6.1; 166 plays: after 19, before 142, combat 5); copied by her trigger 5; lines after it: removes 1208, takes 5, draws 3; discarded unplayed 516; most common: \"Gleam of Death takes Ritual of Soot\" 8 / \"opponent # counters Ritual of Soot\" 7. Against a blank card in the same hand: W -0.4 (se 0.2), cards drawn +0.04, copies -0.04. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 150; of the other 90 it is cast in 48, discarded later in 27, still held in 15. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Day of Black Sun": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 210 (mean turn 5.5; 210 plays: before 197, after 13); lines after it: removes 1407, draws 5; discarded unplayed 332; most common: \"opponent # counters Day of Black Sun\" 13 / \"DEATH kind spell mana # hand: Helm of the Host; Day of Black\" 1. Against a blank card in the same hand: W -0.4 (se 0.3), cards drawn +0.11, copies -0.12. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 70; of the other 170 it is cast in 92, discarded later in 53, still held in 25. Playing it sooner, later or keeping it longer was tried twice in the calibration; the best setting is in tune.txt."
+  },
+  "Blasphemous Act": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 95 (mean turn 5.1; 95 plays: before 89, after 6); lines after it: removes 702, draws 2; discarded unplayed 489; most common: \"opponent # counters Blasphemous Act\" 3 / \"DEATH kind spell mana # hand: Blasphemous Act; Comet Storm;\" 1. Against a blank card in the same hand: W -0.1 (se 0.2), cards drawn +0.12, copies -0.08. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 178; of the other 62 it is cast in 47, discarded later in 9, still held in 6. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Inundate": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 62 (mean turn 6.5; 62 plays: before 54, after 6, combat 2); copied by her trigger 2; lines after it: bounces 460, takes 1; discarded unplayed 504; most common: \"opponent # counters Inundate\" 3 / \"casts Inundate free\" 2. Against a blank card in the same hand: W -0.6 (se 0.2), cards drawn +0.13, copies -0.04. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 162; of the other 78 it is cast in 29, discarded later in 35, still held in 14. Playing it sooner, later or keeping it longer was tried twice in the calibration; the best setting is in tune.txt."
+  },
+  "Rags // Riches": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 49 (mean turn 5.4; 49 plays: before 43, after 5, combat 1); copied by her trigger 1; lines after it: removes 391, draws 1, takes 1; discarded unplayed 521; most common: \"opponent # counters Rags\" 2 / \"DEATH kind spell mana # hand: Helm of the Host; Rags; Propag\" 1. Against a blank card in the same hand: W -0.3 (se 0.2), cards drawn +0.11, copies -0.01. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 178; of the other 62 it is cast in 23, discarded later in 25, still held in 14. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Mephitic Vapors": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 45 (mean turn 4.9; 45 plays: after 8, before 36, combat 1); copied by her trigger 1; lines after it: removes 358, draws 4, takes 1; discarded unplayed 510; most common: \"opponent # counters Mephitic Vapors\" 2 / \"DEATH kind spell mana # hand: Helm of the Host; Mephitic Vap\" 1. Against a blank card in the same hand: W -0.4 (se 0.2), cards drawn +0.05, copies -0.07. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 162; of the other 78 it is cast in 22, discarded later in 39, still held in 17. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Feed the Swarm": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 171 (mean turn 4.4; 171 plays: before 148, after 22, combat 1); copied by her trigger 1; lines after it: removes 167, draws 3; discarded unplayed 403; most common: \"opponent # counters Feed the Swarm\" 6 / \"DEATH kind graveyard mana # hand: Theater of Horrors; Feed t\" 1. Against a blank card in the same hand: W -0.9 (se 0.2), cards drawn -0.15, copies -0.08. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 134; of the other 106 it is cast in 69, discarded later in 28, still held in 9. Playing it sooner, later or keeping it longer was tried twice in the calibration; the best setting is in tune.txt."
+  },
+  "Command Tower": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 600 (mean turn 1.1; 747 plays: land 747); most common: \"takes Command Tower\" 5 / \"bottoms Command Tower\" 1. Against a blank card in the same hand: W +5.7 (se 0.4), cards drawn -0.01, copies +0.01. Counts only, no game read by hand."
+  },
+  "Exotic Orchard": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 599 (mean turn 1.5; 721 plays: land 721); lines after it: draws 2; discarded unplayed 1; most common: \"takes Exotic Orchard\" 10 / \"Theater exiles Exotic Orchard\" 4. Against a blank card in the same hand: W +5.6 (se 0.4), cards drawn -0.05, copies +0.02. Counts only, no game read by hand."
+  },
+  "Spire of Industry": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 600 (mean turn 1.2; 600 plays: land 600). Against a blank card in the same hand: W +4.2 (se 0.5), cards drawn -0.01, copies -0.08. Counts only, no game read by hand."
+  },
+  "Shivan Reef": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 599 (mean turn 2.1; 720 plays: land 720); lines after it: draws 5; discarded unplayed 2; most common: \"takes Shivan Reef\" 7 / \"Theater exiles Shivan Reef\" 2. Against a blank card in the same hand: W +4.5 (se 0.4), cards drawn -0.10, copies -0.09. Counts only, no game read by hand."
+  },
+  "Underground River": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 598 (mean turn 2.3; 598 plays: land 598); lines after it: draws 2; discarded unplayed 2. Against a blank card in the same hand: W +4.5 (se 0.4), cards drawn -0.22, copies -0.07. Counts only, no game read by hand."
+  },
+  "Sulfurous Springs": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 597 (mean turn 2.3; 597 plays: land 597); lines after it: draws 2; discarded unplayed 2. Against a blank card in the same hand: W +3.1 (se 0.4), cards drawn -0.22, copies -0.10. Counts only, no game read by hand."
+  },
+  "Choked Estuary": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 592 (mean turn 2.4; 709 plays: land 709); lines after it: draws 5; discarded unplayed 5; most common: \"Theater exiles Choked Estuary\" 5 / \"@thxplay Choked Estuary\" 2. Against a blank card in the same hand: W +4.8 (se 0.4), cards drawn +0.04, copies -0.05. Counts only, no game read by hand."
+  },
+  "Foreboding Ruins": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 586 (mean turn 2.6; 723 plays: land 723); lines after it: draws 5; discarded unplayed 17; most common: \"takes Foreboding Ruins\" 5 / \"Theater exiles Foreboding Ruins\" 2. Against a blank card in the same hand: W +3.4 (se 0.4), cards drawn -0.02, copies -0.08. Counts only, no game read by hand."
+  },
+  "Frostboil Snarl": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 588 (mean turn 2.5; 735 plays: land 735); lines after it: draws 4; discarded unplayed 11; most common: \"takes Frostboil Snarl\" 3 / \"surveils away Frostboil Snarl\" 1. Against a blank card in the same hand: W +4.7 (se 0.4), cards drawn +0.05, copies -0.07. Counts only, no game read by hand."
+  },
+  "Cascade Bluffs": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 597 (mean turn 3.0; 717 plays: land 717); lines after it: draws 4; discarded unplayed 4; most common: \"takes Cascade Bluffs\" 4 / \"Theater exiles Cascade Bluffs\" 1. Against a blank card in the same hand: W +5.1 (se 0.4), cards drawn -0.15, copies -0.02. Counts only, no game read by hand."
+  },
+  "Sunken Ruins": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 595 (mean turn 2.9; 710 plays: land 710); lines after it: draws 4; discarded unplayed 7; most common: \"takes Sunken Ruins\" 4 / \"Theater exiles Sunken Ruins\" 2. Against a blank card in the same hand: W +5.1 (se 0.4), cards drawn -0.18, copies -0.14. Counts only, no game read by hand."
+  },
+  "Sulfur Falls": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 585 (mean turn 3.3; 707 plays: land 707); lines after it: draws 9; discarded unplayed 10; most common: \"DEATH kind graveyard mana # hand: Consider; Shred Memory; Re\" 1 / \"takes Sulfur Falls\" 1. Against a blank card in the same hand: W +4.7 (se 0.4), cards drawn +0.17, copies -0.04. Counts only, no game read by hand."
+  },
+  "Drowned Catacomb": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 580 (mean turn 3.3; 689 plays: land 689); lines after it: draws 7; discarded unplayed 21; most common: \"takes Drowned Catacomb\" 5 / \"Theater exiles Drowned Catacomb\" 3. Against a blank card in the same hand: W +4.9 (se 0.4), cards drawn +0.07, copies -0.03. Counts only, no game read by hand."
+  },
+  "Dragonskull Summit": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 583 (mean turn 3.4; 701 plays: land 701); lines after it: draws 2; discarded unplayed 20; most common: \"bottoms Dragonskull Summit\" 5 / \"takes Dragonskull Summit\" 5. Against a blank card in the same hand: W +3.1 (se 0.4), cards drawn +0.08, copies -0.08. Counts only, no game read by hand."
+  },
+  "Sunken Hollow": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 564 (mean turn 3.9; 667 plays: land 667); lines after it: draws 6; discarded unplayed 33; most common: \"takes Sunken Hollow\" 4 / \"Theater exiles Sunken Hollow\" 3. Against a blank card in the same hand: W +5.0 (se 0.4), cards drawn +0.07, copies -0.06. Counts only, no game read by hand."
+  },
+  "Smoldering Marsh": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 566 (mean turn 3.9; 696 plays: land 696); lines after it: draws 6; discarded unplayed 37; most common: \"takes Smoldering Marsh\" 4 / \"Theater exiles Smoldering Marsh\" 2. Against a blank card in the same hand: W +3.5 (se 0.4), cards drawn +0.14, copies -0.08. Counts only, no game read by hand."
+  },
+  "Path of Ancestry": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 556 (mean turn 1.9; 657 plays: land 657); lines after it: draws 4; discarded unplayed 26; most common: \"takes Path of Ancestry\" 7 / \"Theater exiles Path of Ancestry\" 2. Against a blank card in the same hand: W +5.0 (se 0.4), cards drawn +0.10, copies +0.01. Counts only, no game read by hand."
+  },
+  "Canyon Slough": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 378 (mean turn 4.0; 425 plays: land 425); lines after it: draws 1; discarded unplayed 19; most common: \"ability Canyon Slough\" 250 / \"takes Canyon Slough\" 6. Against a blank card in the same hand: W +4.1 (se 0.4), cards drawn +0.47, copies -0.11. Counts only, no game read by hand."
+  },
+  "Darkwater Catacombs": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 505 (mean turn 3.9; 586 plays: land 586); lines after it: draws 4; discarded unplayed 68; most common: \"takes Darkwater Catacombs\" 6 / \"bottoms Darkwater Catacombs\" 2. Against a blank card in the same hand: W +4.4 (se 0.4), cards drawn +0.01, copies -0.02. Counts only, no game read by hand."
+  },
+  "Shadowblood Ridge": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 508 (mean turn 3.8; 587 plays: land 587); lines after it: draws 3; discarded unplayed 72; most common: \"takes Shadowblood Ridge\" 6 / \"bottoms Shadowblood Ridge\" 3. Against a blank card in the same hand: W +2.9 (se 0.4), cards drawn +0.07, copies -0.11. Counts only, no game read by hand."
+  },
+  "Fire Nation Palace": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 559 (mean turn 4.2; 653 plays: land 653); lines after it: draws 10; discarded unplayed 40; most common: \"Fire Nation Palace: firebending #\" 453 / \"takes Fire Nation Palace\" 6. Against a blank card in the same hand: W +2.2 (se 0.4), cards drawn +0.01, copies -0.11. Counts only, no game read by hand."
+  },
+  "Rogue's Passage": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 421 (mean turn 5.2; 491 plays: land 491); lines after it: draws 6; discarded unplayed 124; most common: \"Rogue's Passage\" 183 / \"DEATH kind creature mana # hand: Rogue's Passage; Narset's R\" 2. Against a blank card in the same hand: W +1.7 (se 0.4), cards drawn -0.16, copies -0.22. Counts only, no game read by hand."
+  },
+  "Evolving Wilds": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 534 (mean turn 2.1; 534 plays: land 534); lines after it: draws 1; discarded unplayed 34; most common: \"DEATH kind spell mana # hand: Turnabout; Evolving Wilds; Neg\" 1 / \"DEATH kind creature mana # hand: Evolving Wilds; Narset's Re\" 1. Against a blank card in the same hand: W +2.9 (se 0.5), cards drawn +0.31, copies -0.15. Counts only, no game read by hand."
+  },
+  "Terramorphic Expanse": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 534 (mean turn 2.1; 534 plays: land 534); lines after it: draws 1; discarded unplayed 34; most common: \"DEATH kind spell mana # hand: Turnabout; Terramorphic Expans\" 1 / \"DEATH kind creature mana # hand: Terramorphic Expanse; Narse\" 1. Against a blank card in the same hand: W +2.9 (se 0.5), cards drawn +0.31, copies -0.15. Counts only, no game read by hand."
+  },
+  "Vibrant Cityscape": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 534 (mean turn 2.1; 534 plays: land 534); lines after it: draws 1; discarded unplayed 34; most common: \"DEATH kind spell mana # hand: Turnabout; Vibrant Cityscape; \" 1 / \"DEATH kind creature mana # hand: Vibrant Cityscape; Narset's\" 1. Against a blank card in the same hand: W +2.9 (se 0.5), cards drawn +0.31, copies -0.15. Counts only, no game read by hand."
+  },
+  "Temple of Deceit": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 443 (mean turn 4.5; 443 plays: land 443); lines after it: draws 2; discarded unplayed 87; most common: \"DEATH kind spell mana # hand: Frantic Search; Temple of Dece\" 1 / \"DEATH kind spell mana # hand: Turnabout; Temple of Deceit; N\" 1. Against a blank card in the same hand: W +4.5 (se 0.4), cards drawn +0.14, copies -0.07. Counts only, no game read by hand."
+  },
+  "Temple of Epiphany": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 440 (mean turn 4.5; 440 plays: land 440); lines after it: draws 1; discarded unplayed 88; most common: \"DEATH kind spell mana # hand: Frantic Search; Temple of Epip\" 1 / \"DEATH kind spell mana # hand: Turnabout; Temple of Epiphany;\" 1. Against a blank card in the same hand: W +4.2 (se 0.4), cards drawn +0.11, copies -0.25. Counts only, no game read by hand."
+  },
+  "Temple of Malice": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 443 (mean turn 4.5; 443 plays: land 443); lines after it: draws 1; discarded unplayed 86; most common: \"DEATH kind spell mana # hand: Frantic Search; Temple of Mali\" 1 / \"DEATH kind spell mana # hand: Turnabout; Temple of Malice; N\" 1. Against a blank card in the same hand: W +3.4 (se 0.4), cards drawn +0.16, copies -0.16. Counts only, no game read by hand."
+  },
+  "Thriving Bluff": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 440 (mean turn 4.5; 440 plays: land 440); lines after it: draws 1; discarded unplayed 88; most common: \"DEATH kind spell mana # hand: Frantic Search; Thriving Bluff\" 1 / \"DEATH kind spell mana # hand: Turnabout; Thriving Bluff; Neg\" 1. Against a blank card in the same hand: W +4.0 (se 0.4), cards drawn +0.15, copies -0.14. Counts only, no game read by hand."
+  },
+  "Thriving Isle": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 442 (mean turn 4.5; 442 plays: land 442); lines after it: draws 2; discarded unplayed 87; most common: \"DEATH kind spell mana # hand: Frantic Search; Thriving Isle;\" 1 / \"DEATH kind spell mana # hand: Turnabout; Thriving Isle; Nega\" 1. Against a blank card in the same hand: W +4.1 (se 0.4), cards drawn +0.12, copies -0.09. Counts only, no game read by hand."
+  },
+  "Thriving Moor": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 442 (mean turn 4.5; 442 plays: land 442); lines after it: draws 1; discarded unplayed 87; most common: \"DEATH kind spell mana # hand: Frantic Search; Thriving Moor;\" 1 / \"DEATH kind spell mana # hand: Turnabout; Thriving Moor; Nega\" 1. Against a blank card in the same hand: W +4.2 (se 0.4), cards drawn +0.17, copies -0.11. Counts only, no game read by hand."
+  },
+  "Dismal Backwater": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 443 (mean turn 4.5; 443 plays: land 443); lines after it: draws 2; discarded unplayed 87; most common: \"DEATH kind spell mana # hand: Frantic Search; Dismal Backwat\" 1 / \"DEATH kind spell mana # hand: Turnabout; Dismal Backwater; N\" 1. Against a blank card in the same hand: W +4.3 (se 0.4), cards drawn +0.14, copies -0.10. Counts only, no game read by hand."
+  },
+  "Airship Engine Room": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 440 (mean turn 4.5; 440 plays: land 440); lines after it: draws 1; discarded unplayed 88; most common: \"ability Airship Engine Room\" 40 / \"DEATH kind spell mana # hand: Frantic Search; Airship Engine\" 1. Against a blank card in the same hand: W +3.8 (se 0.4), cards drawn +0.14, copies -0.16. Counts only, no game read by hand."
+  },
+  "Serpent's Pass": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 443 (mean turn 4.5; 443 plays: land 443); lines after it: draws 2; discarded unplayed 87; most common: \"DEATH kind spell mana # hand: Frantic Search; Serpent's Pass\" 1 / \"DEATH kind spell mana # hand: Turnabout; Serpent's Pass; Neg\" 1. Against a blank card in the same hand: W +4.0 (se 0.4), cards drawn +0.12, copies -0.12. Counts only, no game read by hand."
+  },
+  "Ice Tunnel": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 433 (mean turn 4.6; 433 plays: land 433); lines after it: draws 2; discarded unplayed 94; most common: \"DEATH kind spell mana # hand: Frantic Search; Ice Tunnel;\" 1 / \"DEATH kind spell mana # hand: Turnabout; Ice Tunnel; Negate;\" 1. Against a blank card in the same hand: W +4.1 (se 0.4), cards drawn +0.14, copies -0.12. Counts only, no game read by hand."
+  },
+  "Rumble Arena": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 594 (mean turn 1.6; 594 plays: land 594); lines after it: draws 1; discarded unplayed 6. Against a blank card in the same hand: W +3.9 (se 0.5), cards drawn -0.16, copies -0.20. Counts only, no game read by hand."
+  },
+  "Abstergo Entertainment": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 594 (mean turn 1.6; 594 plays: land 594); lines after it: draws 1; discarded unplayed 6; most common: \"ability Abstergo Entertainment\" 14. Against a blank card in the same hand: W +3.5 (se 0.5), cards drawn -0.06, copies -0.19. Counts only, no game read by hand."
+  },
+  "Lonely Sandbar": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 264 (mean turn 4.4; 264 plays: land 264); lines after it: draws 1; discarded unplayed 16; most common: \"ability Lonely Sandbar\" 281. Against a blank card in the same hand: W +4.1 (se 0.4), cards drawn +0.59, copies -0.19. Counts only, no game read by hand."
+  },
+  "Command Bridge": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 408 (mean turn 5.3; 408 plays: land 408); lines after it: draws 2; discarded unplayed 108; most common: \"DEATH kind spell mana # hand: Frantic Search; Command Bridge\" 1 / \"DEATH kind spell mana # hand: Turnabout; Command Bridge; Neg\" 1. Against a blank card in the same hand: W +3.1 (se 0.4), cards drawn -0.07, copies -0.15. Counts only, no game read by hand."
+  },
+  "White Lotus Hideout": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 594 (mean turn 1.6; 594 plays: land 594); lines after it: draws 1; discarded unplayed 6. Against a blank card in the same hand: W +3.5 (se 0.5), cards drawn -0.04, copies -0.18. Counts only, no game read by hand."
+  },
+  "Survivors' Encampment": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 407 (mean turn 5.2; 407 plays: land 407); lines after it: draws 6; discarded unplayed 107; most common: \"DEATH kind spell mana # hand: Frantic Search; Survivors' Enc\" 1 / \"DEATH kind spell mana # hand: Turnabout; Survivors' Encampme\" 1. Against a blank card in the same hand: W +3.4 (se 0.4), cards drawn +0.17, copies -0.03. Counts only, no game read by hand."
+  },
+  "Island": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 594 (mean turn 2.6; 1322 plays: land 1322); lines after it: draws 19; discarded unplayed 17; most common: \"takes Island\" 33 / \"Theater exiles Island\" 11. Against a blank card in the same hand: W +4.6 (se 0.4), cards drawn +0.01, copies +0.00. Counts only, no game read by hand."
+  },
+  "Swamp": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 588 (mean turn 2.7; 1177 plays: land 1177); lines after it: draws 13; discarded unplayed 28; most common: \"takes Swamp\" 24 / \"Theater exiles Swamp\" 8. Against a blank card in the same hand: W +3.2 (se 0.4), cards drawn +0.06, copies -0.09. Counts only, no game read by hand."
+  },
+  "Mountain": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 589 (mean turn 2.9; 1091 plays: land 1091); lines after it: draws 13; discarded unplayed 20; most common: \"takes Mountain\" 24 / \"surveils away Mountain\" 11. Against a blank card in the same hand: W +3.3 (se 0.4), cards drawn +0.02, copies -0.04. Counts only, no game read by hand."
+  },
+  "Raven Eagle": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 314 (mean turn 4.6; 315 plays: before 299, combat 3, after 13); copied by her trigger 3; lines after it: draws 33, removes 3, takes 1; discarded unplayed 231; most common: \">> Raven Eagle attacks opponent #\" 618 / \"Raven Eagle deals # \" 545. Against a blank card in the same hand: W +0.8 (se 0.3), cards drawn +0.46, copies -0.17. Counts only, no game read by hand."
+  },
+  "Chrome Host Seedshark": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 323 (mean turn 4.2; 324 plays: combat 7, before 277, after 40); copied by her trigger 7; lines after it: removes 2, takes 3, draws 7; discarded unplayed 221; most common: \">> Chrome Host Seedshark attacks opponent #\" 807 / \"Chrome Host Seedshark deals # \" 734. Against a blank card in the same hand: W -1.2 (se 0.3), cards drawn -0.14, copies -0.21. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 42; of the other 198 it is cast in 138, discarded later in 33, still held in 27. Starting on the board: W +0.8. Playing it sooner, later or keeping it longer was tried twice in the calibration; the best setting is in tune.txt."
+  },
+  "Wayfarer's Bauble": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 590 (mean turn 1.2; 590 plays: before 587, combat 2, after 1); copied by her trigger 2; lines after it: removes 1; discarded unplayed 10; most common: \"ability Wayfarer's Bauble\" 537 / \"opponent # counters Wayfarer's Bauble\" 25. Against a blank card in the same hand: W +8.1 (se 0.5), cards drawn +0.83, copies +0.37. Counts only, no game read by hand."
+  },
+  "Chain Reaction": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 134 (mean turn 5.4; 134 plays: before 119, combat 4, after 11); copied by her trigger 4; lines after it: removes 1139, takes 3, draws 3; discarded unplayed 432; most common: \"opponent # counters Chain Reaction\" 4 / \"casts Chain Reaction free\" 4. Against a blank card in the same hand: W -0.3 (se 0.2), cards drawn +0.17, copies +0.03. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 135; of the other 105 it is cast in 59, discarded later in 31, still held in 15. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Reckless Fireweaver": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 376 (mean turn 3.4; 380 plays: before 342, after 31, combat 7); copied by her trigger 7; lines after it: draws 7, removes 4, takes 4; discarded unplayed 178; most common: \"we lose Reckless Fireweaver\" 252 / \"opponent # aims removal at Reckless Fireweaver\" 97. Against a blank card in the same hand: W +0.0 (se 0.3), cards drawn -0.28, copies -0.30. Counts only, no game read by hand."
+  },
+  "Zhao, Ruthless Admiral": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 88 (mean turn 5.4; 88 plays: combat 2, before 70, after 16); copied by her trigger 2; lines after it: draws 1; discarded unplayed 476; most common: \">> Zhao, Ruthless Admiral attacks opponent #\" 124 / \"Zhao, Ruthless Admiral deals # \" 101. Against a blank card in the same hand: W -0.5 (se 0.2), cards drawn -0.10, copies -0.08. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 160; of the other 80 it is cast in 38, discarded later in 27, still held in 15. Starting on the board: W +2.5. Playing it sooner, later or keeping it longer was tried twice in the calibration; the best setting is in tune.txt."
+  },
+  "The Mycosynth Gardens": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 594 (mean turn 1.6; 594 plays: land 594); lines after it: draws 1; discarded unplayed 6; most common: \"ability The Mycosynth Gardens\" 61. Against a blank card in the same hand: W +3.5 (se 0.5), cards drawn -0.03, copies -0.20. Counts only, no game read by hand."
+  },
+  "Barrier of Bones": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 358 (mean turn 1.9; 358 plays: before 351, after 7); discarded unplayed 230; most common: \"we lose Barrier of Bones\" 202 / \"opponent # counters Barrier of Bones\" 8. Against a blank card in the same hand: W +1.4 (se 0.3), cards drawn +0.04, copies +0.00. Counts only, no game read by hand."
+  },
+  "Dimir Spybug": {
+   "ok": false,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 13 (mean turn 6.8; 13 plays: combat 12, before 1); copied by her trigger 12; lines after it: removes 7, draws 1, takes 1; discarded unplayed 423; most common: \">> Dimir Spybug attacks opponent #\" 47 / \"Dimir Spybug deals # \" 44. Against a blank card in the same hand: W -0.6 (se 0.2), cards drawn -0.25, copies -0.18. NOT PLAYED WELL: menace and its growth in the attack are not used; the pilot leaves it in hand in 97 % of the games. Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 61; of the other 179 it is cast in 5, discarded later in 104, still held in 70. Starting on the board: W -0.7. Playing it sooner, later or keeping it longer was tried twice in the calibration; the best setting is in tune.txt."
+  },
+  "Coretapper": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 161 (mean turn 2.6; 161 plays: before 156, after 3, combat 2); copied by her trigger 2; lines after it: draws 1, removes 1; discarded unplayed 424; most common: \"we lose Coretapper\" 94 / \"opponent # counters Coretapper\" 5. Against a blank card in the same hand: W +0.2 (se 0.2), cards drawn +0.06, copies -0.03. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 159; of the other 81 it is cast in 64, discarded later in 12, still held in 5. Starting on the board: W +3.2. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Steel Overseer": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 191 (mean turn 2.6; 191 plays: before 179, after 11, combat 1); copied by her trigger 1; lines after it: removes 1; discarded unplayed 393; most common: \"we lose Steel Overseer\" 116 / \"opponent # counters Steel Overseer\" 7. Against a blank card in the same hand: W +0.1 (se 0.2), cards drawn +0.17, copies -0.07. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 146; of the other 94 it is cast in 77, discarded later in 11, still held in 6. Starting on the board: W +4.1. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Deepglow Skate": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 36 (mean turn 5.4; 36 plays: before 29, after 7); discarded unplayed 548; most common: \">> Deepglow Skate attacks opponent #\" 21 / \"Deepglow Skate deals # \" 19. Against a blank card in the same hand: W -0.1 (se 0.1), cards drawn +0.02, copies +0.00. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 201; of the other 39 it is cast in 19, discarded later in 13, still held in 7. Starting on the board: W +1.7. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Halo-Charged Skaab": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 42 (mean turn 5.4; 43 plays: before 33, after 10); lines after it: takes 30; discarded unplayed 544; most common: \"we lose Halo-Charged Skaab\" 20 / \">> Halo-Charged Skaab attacks opponent #\" 20. Against a blank card in the same hand: W -0.0 (se 0.1), cards drawn +0.01, copies -0.02. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 201; of the other 39 it is cast in 22, discarded later in 12, still held in 5. Starting on the board: W +2.5. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Hired Blade": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 28 (mean turn 5.7; 28 plays: combat 26, after 2); copied by her trigger 26; lines after it: removes 1, draws 1; discarded unplayed 533; most common: \"we lose Hired Blade (token)\" 18 / \"we lose Hired Blade\" 16. Against a blank card in the same hand: W -0.4 (se 0.1), cards drawn +0.01, copies +0.02. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 177; of the other 63 it is cast in 13, discarded later in 32, still held in 18. Starting on the board: W +1.5. Playing it sooner, later or keeping it longer was tried twice in the calibration; the best setting is in tune.txt."
+  },
+  "Karsus Depthguard": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 87 (mean turn 4.2; 87 plays: before 77, after 9, combat 1); copied by her trigger 1; discarded unplayed 487; most common: \"we lose Karsus Depthguard\" 58 / \"opponent # counters Karsus Depthguard\" 6. Against a blank card in the same hand: W -0.1 (se 0.1), cards drawn -0.02, copies -0.04. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 176; of the other 64 it is cast in 37, discarded later in 16, still held in 11. Starting on the board: W +2.2. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Orvar, the All-Form": {
+   "ok": false,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 76 (mean turn 5.0; 76 plays: before 65, after 11); lines after it: draws 1; discarded unplayed 496; most common: \"we lose Orvar, the All-Form\" 44 / \">> Orvar, the All-Form attacks opponent #\" 44. Against a blank card in the same hand: W -0.4 (se 0.2), cards drawn -0.02, copies -0.03. NOT PLAYED WELL: the copies of our own permanents are modelled only in part (a spell on Azula gives the legendary copy no use), so the number is a floor. Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 176; of the other 64 it is cast in 35, discarded later in 19, still held in 10. Starting on the board: W +1.8. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Sabotender": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 322 (mean turn 3.4; 322 plays: before 292, combat 5, after 25); copied by her trigger 5; lines after it: removes 4, draws 4, takes 1; discarded unplayed 237; most common: \">> Sabotender attacks opponent #\" 334 / \"Sabotender deals # \" 324. Against a blank card in the same hand: W -0.2 (se 0.3), cards drawn -0.23, copies -0.24. Counts only, no game read by hand."
+  },
+  "Turtle-Seals": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 42 (mean turn 4.5; 42 plays: before 35, after 7); discarded unplayed 546; most common: \">> Turtle-Seals attacks opponent #\" 120 / \"Turtle-Seals deals # \" 83. Against a blank card in the same hand: W +0.1 (se 0.1), cards drawn +0.01, copies +0.00. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 200; of the other 40 it is cast in 22, discarded later in 14, still held in 4. Starting on the board: W +1.6. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Yuyan Archers": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 312 (mean turn 3.4; 312 plays: before 285, combat 5, after 22); copied by her trigger 5; lines after it: draws 233, removes 4; discarded unplayed 247; most common: \">> Yuyan Archers attacks opponent #\" 319 / \"Yuyan Archers deals # \" 312. Against a blank card in the same hand: W +1.3 (se 0.3), cards drawn +0.36, copies -0.17. Counts only, no game read by hand."
+  },
+  "The Terror of Serpent's Pass": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 33 (mean turn 8.9; 33 plays: before 19, after 14); lines after it: draws 1; discarded unplayed 556; most common: \"returns The Terror of Serpent's Pass\" 39 / \">> The Terror of Serpent's Pass attacks opponent #\" 15. Against a blank card in the same hand: W -0.2 (se 0.1), cards drawn +0.08, copies +0.01. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 201; of the other 39 it is cast in 14, discarded later in 10, still held in 15. Starting on the board: W +4.9. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Brainstone": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 580 (mean turn 1.2; 580 plays: before 578, after 2); lines after it: draws 36; discarded unplayed 19; most common: \"ability Brainstone\" 432 / \"we lose Brainstone\" 105. Against a blank card in the same hand: W +3.7 (se 0.4), cards drawn +2.14, copies +0.01. Counts only, no game read by hand."
+  },
+  "Chromatic Star": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 580 (mean turn 1.2; 580 plays: before 578, after 2); lines after it: draws 58; discarded unplayed 19; most common: \"ability Chromatic Star\" 481 / \"we lose Chromatic Star\" 78. Against a blank card in the same hand: W +4.7 (se 0.4), cards drawn +0.99, copies +0.00. Counts only, no game read by hand."
+  },
+  "Liquimetal Coating": {
+   "ok": false,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 0; discarded unplayed 539; most common: \"DEATH kind spell mana # hand: Abandon Attachments; Consider;\" 1 / \"DEATH kind spell mana # hand: Turnabout; Liquimetal Coating;\" 1. Against a blank card in the same hand: W -0.4 (se 0.1), cards drawn -0.02, copies -0.03. NOT PLAYED WELL: a blank artifact in the engine: turning a permanent into an artifact is not modelled. Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 178; of the other 62 it is cast in 0, discarded later in 36, still held in 26. Starting on the board: W -0.1. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Zuran Orb": {
+   "ok": false,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 0; discarded unplayed 539; most common: \"DEATH kind spell mana # hand: Abandon Attachments; Consider;\" 1 / \"DEATH kind spell mana # hand: Turnabout; Zuran Orb; Frantic \" 1. Against a blank card in the same hand: W -0.4 (se 0.1), cards drawn -0.02, copies -0.08. NOT PLAYED WELL: a blank artifact in the engine: the life for lands is not modelled. Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 178; of the other 62 it is cast in 0, discarded later in 36, still held in 26. Starting on the board: W -0.1. Playing it more or less eagerly was tried in the calibration; the best setting is in tune.txt."
+  },
+  "Meteor Sword": {
+   "ok": false,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 49 (mean turn 8.2; 49 plays: after 18, before 31); lines after it: removes 44, draws 2; discarded unplayed 461; most common: \"opponent # counters Meteor Sword\" 5 / \"DEATH kind spell mana # hand: Abandon Attachments; Consider;\" 1. Against a blank card in the same hand: W -0.4 (se 0.2), cards drawn -0.03, copies -0.09. NOT PLAYED WELL: only the destruction on entering is modelled, not the +3/+3 on the equipped creature, so the number is a little low. Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 134; of the other 106 it is cast in 24, discarded later in 44, still held in 38. Starting on the board: W -0.1. Playing it sooner, later or keeping it longer was tried twice in the calibration; the best setting is in tune.txt."
+  },
+  "Swampsnare Trap": {
+   "ok": false,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 103 (mean turn 5.2; 103 plays: before 83, after 18, combat 2); copied by her trigger 2; lines after it: removes 95, draws 2, takes 1; discarded unplayed 463; most common: \"opponent # counters Swampsnare Trap\" 11 / \"casts Swampsnare Trap free\" 2. Against a blank card in the same hand: W -0.5 (se 0.2), cards drawn -0.10, copies -0.06. NOT PLAYED WELL: only creatures of toughness 3 or less are targets; the -5 on the power of a larger one is not used, so the number is a floor. Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 150; of the other 90 it is cast in 44, discarded later in 33, still held in 13. Playing it sooner, later or keeping it longer was tried twice in the calibration; the best setting is in tune.txt."
+  },
+  "Drill Too Deep": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 80 (mean turn 5.6; 84 plays: combat 39, their turns 44, answer 1); copied by her trigger 39; lines after it: removes 127, draws 9, takes 2; discarded unplayed 472; most common: \"@could Drill Too Deep\" 72 / \"Gearhulk casts Drill Too Deep\" 11. Against a blank card in the same hand: W -0.5 (se 0.2), cards drawn -0.03, copies -0.01. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 134; of the other 106 it is cast in 30, discarded later in 50, still held in 26. Playing it sooner, later or keeping it longer was tried twice in the calibration; the best setting is in tune.txt."
+  },
+  "Spy Network": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 28 (mean turn 7.0; 335 plays: combat 331, their turns 4); copied by her trigger 331; lines after it: removes 3, draws 25, takes 308; discarded unplayed 333; most common: \"Spy Network and the Reversal return to hand\" 308 / \"@could Spy Network\" 220. Against a blank card in the same hand: W -0.5 (se 0.3), cards drawn -0.33, copies +0.30. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 33; of the other 207 it is cast in 15, discarded later in 88, still held in 104. Playing it sooner, later or keeping it longer was tried twice in the calibration; the best setting is in tune.txt."
+  },
+  "Glimpse the Cosmos": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 485 (mean turn 3.3; 485 plays: before 453, after 26, combat 6); copied by her trigger 6; lines after it: takes 481, draws 25, removes 1; discarded unplayed 76; most common: \"opponent # counters Glimpse the Cosmos\" 11 / \"casts Glimpse the Cosmos free\" 6. Against a blank card in the same hand: W +3.8 (se 0.4), cards drawn -0.09, copies -0.05. Counts only, no game read by hand."
+  },
+  "Restart Sequence": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 149 (mean turn 7.2; 149 plays: combat 7, before 80, after 62); copied by her trigger 7; lines after it: takes 175, draws 17; discarded unplayed 207; most common: \"casts Restart Sequence free\" 7 / \"opponent # counters Restart Sequence\" 6. Against a blank card in the same hand: W -0.7 (se 0.3), cards drawn -0.03, copies -0.21. Read (digest of the logs, first plays and effect lines by hand): Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 26; of the other 214 it is cast in 55, discarded later in 50, still held in 109. Playing it sooner, later or keeping it longer was tried twice in the calibration; the best setting is in tune.txt."
+  },
+  "Tranquilize": {
+   "ok": false,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 138 (mean turn 4.8; 138 plays: before 111, after 24, combat 3); copied by her trigger 3; lines after it: bounces 138, draws 10, removes 1; discarded unplayed 435; most common: \"casts Tranquilize free\" 3 / \"opponent # counters Tranquilize\" 3. Against a blank card in the same hand: W -0.5 (se 0.2), cards drawn -0.02, copies -0.05. NOT PLAYED WELL: modelled as returning the creature to the hand; the three stun counters hold it longer, so the number is a floor. Reading of 240 games: with eight cards on turn 1 it is discarded in turns 1 and 2 in 134; of the other 106 it is cast in 61, discarded later in 36, still held in 9. Playing it sooner, later or keeping it longer was tried twice in the calibration; the best setting is in tune.txt."
+  },
+  "Universal Surveillance": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 239 (mean turn 6.1; 239 plays: before 208, after 31); lines after it: draws 909; discarded unplayed 261; most common: \"opponent # counters Universal Surveillance\" 21 / \"DEATH kind creature mana # hand: Negate; Universal Surveilla\" 1. Against a blank card in the same hand: W +2.5 (se 0.3), cards drawn +1.27, copies -0.24. Counts only, no game read by hand."
+  },
+  "Great Furnace": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 558 (mean turn 4.0; 558 plays: land 558); lines after it: draws 7; discarded unplayed 22. Against a blank card in the same hand: W +3.1 (se 0.4), cards drawn -0.03, copies -0.04. Counts only, no game read by hand."
+  },
+  "Seat of the Synod": {
+   "ok": true,
+   "note": "600 logged games with it as an extra card of the opening hand: played in 555 (mean turn 3.9; 555 plays: land 555); lines after it: draws 8; discarded unplayed 23. Against a blank card in the same hand: W +4.3 (se 0.4), cards drawn +0.09, copies -0.08. Counts only, no game read by hand."
+  }
+ }
+}

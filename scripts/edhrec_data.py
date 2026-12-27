@@ -28,7 +28,7 @@ CONFIG_PATH = ROOT / "decks" / "phase2.json"
 LEGENDS_PATH = ROOT / "data" / "model" / "phase2" / "legends.json"
 CACHE_DIR = ROOT / "data" / "cache" / "edhrec"
 URL = "https://json.edhrec.com/pages/commanders/{slug}.json"
-HEADERS = {"User-Agent": "mazos-magic-personal/1.0 (camiloy.94@gmail.com)", "Accept": "application/json"}
+HEADERS = {"User-Agent": "mazos-magic-deck-tools/1.0", "Accept": "application/json"}
 PAUSE = 1.0  # seconds between requests
 
 
