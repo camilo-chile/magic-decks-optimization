@@ -1,0 +1,576 @@
+{
+ "measure": "points of W, whole deck against whole deck",
+ "cards_other_decks_play_today": {
+  "Godo, Bandit Warlord + Helm of the Host": {
+   "held_by": "Azula",
+   "seat": "Cycle of Renewal and Stocking the Pantry",
+   "delta_W": 3.76,
+   "ci99": [
+    3.61,
+    3.91
+   ],
+   "pods": {
+    "wide": 4.39,
+    "mid": 4.33,
+    "control": 3.2,
+    "friends": 3.44,
+    "krenko seated": 3.46
+   },
+   "pilots": "12/12",
+   "stress": {
+    "threats x1.5": 3.83,
+    "one turn faster": 3.56,
+    "both": 3.37
+   },
+   "fails": []
+  },
+  "Deflecting Swat": {
+   "held_by": "Ezio",
+   "seat": "Make a Stand",
+   "gain_W": 1.1,
+   "ci99": [
+    1.03,
+    1.16
+   ],
+   "pilots": "12/12",
+   "evidence": "illegal"
+  },
+  "Fellwar Stone": {
+   "held_by": "Ezio",
+   "seat": "Cycle of Renewal",
+   "gain_W": 0.26,
+   "ci99": [
+    0.08,
+    0.44
+   ],
+   "pilots": null,
+   "evidence": "measured"
+  },
+  "Commander's Sphere": {
+   "held_by": "the Spanish deck and Ezio",
+   "seat": "Rampant Growth",
+   "gain_W": 0.24,
+   "ci99": [
+    0.16,
+    0.32
+   ],
+   "pilots": "12/12",
+   "evidence": "measured"
+  },
+  "Relic of Legends": {
+   "held_by": "Ezio",
+   "seat": "Rampant Growth",
+   "gain_W": 0.15,
+   "ci99": [
+    -0.02,
+    0.33
+   ],
+   "pilots": null,
+   "evidence": "measured"
+  },
+  "Spire of Industry": {
+   "held_by": "the Spanish deck",
+   "seat": "Rugged Prairie",
+   "gain_W": 0.11,
+   "ci99": [
+    -0.02,
+    0.23
+   ],
+   "pilots": null,
+   "evidence": "measured"
+  },
+  "Chromatic Lantern": {
+   "held_by": "Azula and Ezio",
+   "seat": "Rampant Growth",
+   "gain_W": 0.09,
+   "ci99": [
+    -0.09,
+    0.27
+   ],
+   "pilots": null,
+   "evidence": "measured"
+  },
+  "The Mycosynth Gardens": {
+   "held_by": "the Spanish deck",
+   "seat": "Furycalm Snarl",
+   "gain_W": 0.09,
+   "ci99": [
+    -0.04,
+    0.22
+   ],
+   "pilots": null,
+   "evidence": "measured"
+  },
+  "Great Furnace": {
+   "held_by": "the Spanish deck",
+   "seat": "Rugged Prairie",
+   "gain_W": 0.02,
+   "ci99": [
+    -0.11,
+    0.16
+   ],
+   "pilots": null,
+   "evidence": "measured"
+  }
+ },
+ "cards_of_this_deck": {
+  "Sol Ring": {
+   "loss_W": -1.31,
+   "ci99": [
+    -1.62,
+    -1.0
+   ],
+   "replacement": "Solemn Simulacrum"
+  },
+  "Talisman of Impulse": {
+   "loss_W": 0.17,
+   "ci99": [
+    -0.1,
+    0.44
+   ],
+   "replacement": "Solemn Simulacrum"
+  },
+  "Talisman of Conviction": {
+   "loss_W": 0.23,
+   "ci99": [
+    -0.02,
+    0.47
+   ],
+   "replacement": "Solemn Simulacrum"
+  },
+  "Lotus Cobra": {
+   "loss_W": -0.01,
+   "ci99": [
+    -0.28,
+    0.25
+   ],
+   "replacement": "Solemn Simulacrum"
+  },
+  "Great Divide Guide": {
+   "loss_W": 0.0,
+   "ci99": [
+    -0.26,
+    0.26
+   ],
+   "replacement": "Explore"
+  },
+  "Sakura-Tribe Elder": {
+   "loss_W": 0.11,
+   "ci99": [
+    -0.14,
+    0.35
+   ],
+   "replacement": "Explore"
+  },
+  "Shared Roots": {
+   "loss_W": 0.18,
+   "ci99": [
+    -0.07,
+    0.43
+   ],
+   "replacement": "Explore"
+  },
+  "Wayfarer's Bauble": {
+   "loss_W": 0.38,
+   "ci99": [
+    0.1,
+    0.66
+   ],
+   "replacement": "Solemn Simulacrum"
+  },
+  "Harrow": {
+   "loss_W": 0.01,
+   "ci99": [
+    -0.22,
+    0.25
+   ],
+   "replacement": "Solemn Simulacrum"
+  },
+  "Tireless Provisioner": {
+   "loss_W": -0.47,
+   "ci99": [
+    -0.75,
+    -0.2
+   ],
+   "replacement": "Explore"
+  },
+  "Wrenn and Realmbreaker": {
+   "loss_W": -0.36,
+   "ci99": [
+    -0.59,
+    -0.14
+   ],
+   "replacement": "Solemn Simulacrum"
+  },
+  "Earthbender Ascension": {
+   "loss_W": -1.08,
+   "ci99": [
+    -1.34,
+    -0.81
+   ],
+   "replacement": "Solemn Simulacrum"
+  },
+  "The Earth King": {
+   "loss_W": -0.2,
+   "ci99": [
+    -0.46,
+    0.07
+   ],
+   "replacement": "Solemn Simulacrum"
+  },
+  "Crop Rotation": {
+   "loss_W": 0.2,
+   "ci99": [
+    -0.08,
+    0.47
+   ],
+   "replacement": "Explore"
+  },
+  "Blossoming Tortoise": {
+   "loss_W": 0.12,
+   "ci99": [
+    -0.14,
+    0.38
+   ],
+   "replacement": "Solemn Simulacrum"
+  },
+  "Terrasymbiosis": {
+   "loss_W": -0.58,
+   "ci99": [
+    -0.86,
+    -0.31
+   ],
+   "replacement": "Garruk's Uprising"
+  },
+  "Tireless Tracker": {
+   "loss_W": 0.25,
+   "ci99": [
+    0.12,
+    0.38
+   ],
+   "replacement": "Garruk's Uprising"
+  },
+  "Valakut Exploration": {
+   "loss_W": -1.63,
+   "ci99": [
+    -1.91,
+    -1.35
+   ],
+   "replacement": "Garruk's Uprising"
+  },
+  "Tannuk, Memorial Ensign": {
+   "loss_W": -0.95,
+   "ci99": [
+    -1.24,
+    -0.67
+   ],
+   "replacement": "Garruk's Uprising"
+  },
+  "Ichor Wellspring": {
+   "loss_W": -0.65,
+   "ci99": [
+    -0.9,
+    -0.4
+   ],
+   "replacement": "Garruk's Uprising"
+  },
+  "Mishra's Bauble": {
+   "loss_W": -0.05,
+   "ci99": [
+    -0.34,
+    0.24
+   ],
+   "replacement": "Garruk's Uprising"
+  },
+  "Stocking the Pantry": {
+   "loss_W": 0.2,
+   "ci99": [
+    -0.09,
+    0.48
+   ],
+   "replacement": "Garruk's Uprising"
+  },
+  "Soul-Guide Lantern": {
+   "loss_W": 0.47,
+   "ci99": [
+    0.2,
+    0.73
+   ],
+   "replacement": "Garruk's Uprising"
+  },
+  "Sabotender": {
+   "loss_W": 0.4,
+   "ci99": [
+    0.14,
+    0.67
+   ],
+   "replacement": "Garruk's Uprising"
+  },
+  "Reckless Fireweaver": {
+   "loss_W": 0.79,
+   "ci99": [
+    0.71,
+    0.87
+   ],
+   "replacement": "Garruk's Uprising"
+  },
+  "Springheart Nantuko": {
+   "loss_W": 0.16,
+   "ci99": [
+    -0.13,
+    0.44
+   ],
+   "replacement": "Garruk's Uprising"
+  },
+  "Elsewhere Flask": {
+   "loss_W": -0.66,
+   "ci99": [
+    -0.92,
+    -0.4
+   ],
+   "replacement": "Garruk's Uprising"
+  },
+  "Justice Strike": {
+   "loss_W": 0.27,
+   "ci99": [
+    0.06,
+    0.48
+   ],
+   "replacement": "Barrels of Blasting Jelly"
+  },
+  "Rampaging Baloths": {
+   "loss_W": -0.14,
+   "ci99": [
+    -0.41,
+    0.12
+   ],
+   "replacement": "Garruk's Uprising"
+  },
+  "Liquimetal Coating": {
+   "loss_W": 0.86,
+   "ci99": [
+    0.79,
+    0.94
+   ],
+   "replacement": "Garruk's Uprising"
+  },
+  "Ashaya, Soul of the Wild": {
+   "loss_W": -0.94,
+   "ci99": [
+    -1.21,
+    -0.67
+   ],
+   "replacement": "Garruk's Uprising"
+  },
+  "Toph, Hardheaded Teacher": {
+   "loss_W": 0.13,
+   "ci99": [
+    -0.11,
+    0.36
+   ],
+   "replacement": "Garruk's Uprising"
+  },
+  "Annie Joins Up": {
+   "loss_W": -0.42,
+   "ci99": [
+    -0.67,
+    -0.16
+   ],
+   "replacement": "Barrels of Blasting Jelly"
+  },
+  "Seismic Tutelage": {
+   "loss_W": 0.4,
+   "ci99": [
+    0.15,
+    0.65
+   ],
+   "replacement": "Garruk's Uprising"
+  },
+  "Hardened Scales": {
+   "loss_W": 1.13,
+   "ci99": [
+    1.05,
+    1.21
+   ],
+   "replacement": "Garruk's Uprising"
+  },
+  "Zuran Orb": {
+   "loss_W": -0.69,
+   "ci99": [
+    -0.95,
+    -0.43
+   ],
+   "replacement": "Garruk's Uprising"
+  },
+  "Brightglass Gearhulk": {
+   "loss_W": -0.24,
+   "ci99": [
+    -0.47,
+    -0.0
+   ],
+   "replacement": "Garruk's Uprising"
+  },
+  "Chord of Calling": {
+   "loss_W": 0.15,
+   "ci99": [
+    -0.11,
+    0.41
+   ],
+   "replacement": "Garruk's Uprising"
+  },
+  "Swords to Plowshares": {
+   "loss_W": 0.13,
+   "ci99": [
+    -0.09,
+    0.35
+   ],
+   "replacement": "Barrels of Blasting Jelly"
+  },
+  "Fateful Absence": {
+   "loss_W": 0.18,
+   "ci99": [
+    -0.04,
+    0.4
+   ],
+   "replacement": "Barrels of Blasting Jelly"
+  },
+  "Beast Within": {
+   "loss_W": 0.11,
+   "ci99": [
+    -0.01,
+    0.22
+   ],
+   "replacement": "Aang's Iceberg"
+  },
+  "Haywire Mite": {
+   "loss_W": -0.04,
+   "ci99": [
+    -0.28,
+    0.21
+   ],
+   "replacement": "Aang's Iceberg"
+  },
+  "Collective Resistance": {
+   "loss_W": -0.1,
+   "ci99": [
+    -0.23,
+    0.03
+   ],
+   "replacement": "Aang's Iceberg"
+  },
+  "Planar Outburst": {
+   "loss_W": 0.37,
+   "ci99": [
+    0.14,
+    0.6
+   ],
+   "replacement": "Fall of the First Civilization"
+  },
+  "Drannith Magistrate": {
+   "loss_W": -0.53,
+   "ci99": [
+    -0.8,
+    -0.26
+   ],
+   "replacement": "Earth Kingdom Protectors"
+  },
+  "Make a Stand": {
+   "loss_W": 0.13,
+   "ci99": [
+    -0.07,
+    0.33
+   ],
+   "replacement": "Earth Kingdom Protectors"
+  },
+  "Redirect Lightning": {
+   "loss_W": -0.17,
+   "ci99": [
+    -0.38,
+    0.05
+   ],
+   "replacement": "Earth Kingdom Protectors"
+  },
+  "The Stasis Coffin": {
+   "loss_W": -0.38,
+   "ci99": [
+    -0.61,
+    -0.15
+   ],
+   "replacement": "Earth Kingdom Protectors"
+  },
+  "Rootbound Crag": {
+   "loss_W": -0.04,
+   "ci99": [
+    -0.24,
+    0.16
+   ],
+   "replacement": "Forest"
+  },
+  "Sunpetal Grove": {
+   "loss_W": -0.09,
+   "ci99": [
+    -0.3,
+    0.12
+   ],
+   "replacement": "Forest"
+  },
+  "Furycalm Snarl": {
+   "loss_W": 0.25,
+   "ci99": [
+    0.02,
+    0.48
+   ],
+   "replacement": "Forest"
+  },
+  "Rugged Prairie": {
+   "loss_W": 0.16,
+   "ci99": [
+    -0.06,
+    0.39
+   ],
+   "replacement": "Forest"
+  },
+  "Battlefield Forge": {
+   "loss_W": 0.22,
+   "ci99": [
+    -0.0,
+    0.45
+   ],
+   "replacement": "Forest"
+  },
+  "Ba Sing Se": {
+   "loss_W": -0.36,
+   "ci99": [
+    -0.59,
+    -0.13
+   ],
+   "replacement": "Forest"
+  },
+  "Urza's Cave": {
+   "loss_W": 0.48,
+   "ci99": [
+    0.23,
+    0.74
+   ],
+   "replacement": "Forest"
+  },
+  "Gruul Turf": {
+   "loss_W": -0.15,
+   "ci99": [
+    -0.42,
+    0.12
+   ],
+   "replacement": "Forest"
+  },
+  "Moraug, Fury of Akoum": {
+   "loss_W": -1.37,
+   "ci99": [
+    -1.46,
+    -1.28
+   ],
+   "replacement": "Garruk's Uprising",
+   "wanted_by": "Ezio",
+   "note": "the only copy; toph-the-first-metalbender.no-moraug.txt is the list without him"
+  }
+ }
+}

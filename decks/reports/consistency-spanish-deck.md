@@ -1,7 +1,7 @@
 # Consistency gate: spanish-deck (PASS)
 
-Plan: Kilo is tapped once or twice a round (a haste attack when a lane is open, otherwise at home: Relic of Legends at instant speed, station on Inspirit or Uthros, waterbend and improvise; North Pole Patrol is his only untapper) and Strionic Resonator and Lithoform Engine copy the trigger, so he proliferates the charge, +1/+1 and stun counters that about 20 rocks, engines and creatures place; Solar Array and Lux Artillery make artifacts enter with three or four more counters (any-color mana pays a fourth and fifth color). Surge Conductor, Tekuthal, Thrummingbird and the proliferate spells multiply the same counters into mana, cards and removal, and the deck closes against the whole table with the first noncombat finisher it reaches: Darksteel Reactor (20 charge counters, funnelled by Moxite Refinery, Resourceful Defense and Deepglow Skate), Lux Artillery (10 to each opponent every end step, 20 when the trigger is copied or The Mycosynth Gardens copies it) or the three-card loop Lux Artillery + Crystalline Crawler + Meticulous Excavation.
-Backup: The same artifact board attacks: Steel Overseer and proliferate grow the artifact creatures, Cyberdrive Awakener turns every noncreature artifact into a 4/4 flyer for one alpha strike, Kappa Cannoneer is unblockable, and Alibou shoots X at any target each time an artifact creature attacks (X = my tapped artifacts).
+Plan: Kilo is tapped once a round (at home through a station, waterbend or improvise; by an attack when a lane is open) and proliferates the counters that rocks, engines and creatures place; other proliferate sources repeat it. The counters become mana and cards, Planetarium of Wan Shi Tong casts a free spell each turn from turn 6 on, and Arbaaz Mir takes a life from each opponent for every artifact that enters. The deck closes with the first closer it reaches: Darksteel Reactor at 20 charge counters, Lux Artillery's 10 damage to each opponent, an artifact attack, or a Gavel of the Righteous that every proliferate makes bigger, on the unblockable Kappa Cannoneer or a creature that Cyberdrive Awakener makes fly.
+Backup: The same artifacts attack: Depthshaker Titan (trample, haste and melee for every artifact creature, the spare artifacts as 3/3 bodies) or Cyberdrive Awakener (every noncreature artifact a 4/4 for the turn, all other artifact creatures flying), with Alibou shooting on each attack and Kappa Cannoneer unblockable.
 Archetype: plus_one_counters + artifacts (plan)
 
 ## Failures
@@ -10,7 +10,8 @@ Archetype: plus_one_counters + artifacts (plan)
 
 ## Warnings
 
-- none
+- win route 'Lux Artillery' rests on a single card: one removal spell turns the route off
+- 15 cards are bad when drawn at some point (maximum 12): cut some or add what they need
 
 ## Functions
 
@@ -18,14 +19,15 @@ Pieces count the commander (guaranteed) and the tutors that can fetch for the fu
 
 | Function | Needed by | Required | Pieces | Without commander | P(1+ in 7 cards) | P(1+ in 12 cards) | P(1+ in 16 cards) | P(1+ in 20 cards) |
 |---|---|---|---|---|---|---|---|---|
-| counter_sources | early (judged at 12 cards) | 12 | 23 | 23 | 85% | 97% | 99% | 100% |
-| counter_payoffs | late (judged at 20 cards) | 6 | 16 | 16 | 72% | 90% | 95% | 98% |
-| counter_doublers | early (judged at 12 cards) | 10 | 13 | 12 (commander guaranteed) | 61% | 81% | 90% | 94% |
-| kilo_tap_outlets | late (judged at 20 cards) | 6 | 10 | 9 (commander guaranteed) | 50% | 70% | 81% | 88% |
-| artifact_density | early (judged at 12 cards) | 20 | 41 | 40 (commander guaranteed) | 98% | 100% | 100% | 100% |
-| artifact_payoffs | early (judged at 12 cards) | 10 | 21 | 21 | 82% | 95% | 98% | 100% |
-| through_wide_board | early (judged at 12 cards) | 10 | 13 | 13 | 64% | 83% | 91% | 96% |
-| through_big_creatures | early (judged at 12 cards) | 10 | 16 | 16 | 72% | 90% | 95% | 98% |
+| counter_sources | early (judged at 12 cards) | 12 | 26 | 26 | 89% | 98% | 100% | 100% |
+| counter_payoffs | late (judged at 20 cards) | 6 | 20 | 20 | 81% | 94% | 98% | 99% |
+| counter_doublers | early (judged at 12 cards) | 10 | 11 | 10 (commander guaranteed) | 54% | 74% | 84% | 91% |
+| kilo_tap_outlets | late (judged at 20 cards) | 6 | 8 | 7 (commander guaranteed) | 41% | 61% | 72% | 81% |
+| artifact_density | early (judged at 12 cards) | 20 | 43 | 42 (commander guaranteed) | 98% | 100% | 100% | 100% |
+| artifact_payoffs | early (judged at 12 cards) | 10 | 22 | 22 | 84% | 96% | 99% | 100% |
+| closers | late (judged at 20 cards) | 6 | 8 | 8 | 46% | 66% | 77% | 85% |
+| through_wide_board | early (judged at 12 cards) | 10 | 11 | 11 | 57% | 78% | 87% | 93% |
+| through_big_creatures | early (judged at 12 cards) | 10 | 15 | 15 | 70% | 88% | 94% | 97% |
 
 ## Support lines
 
@@ -36,26 +38,26 @@ Pieces count the commander (guaranteed) and the tutors that can fetch for the fu
 
 ## Tags
 
-Plan cards (engine, payoff, backup): 30 of 62 non-land cards (48%). Plan cards in no function and no route: 0.
+Plan cards (engine, payoff, backup): 26 of 62 non-land cards (42%). Plan cards in no function and no route: 0.
 
 | Tag | Cards (primary tag) |
 |---|---|
-| draw | 6 |
-| engine | 19 |
+| draw | 11 |
+| engine | 15 |
 | land | 37 |
 | payoff | 11 |
-| protection | 1 |
-| ramp | 12 |
-| removal | 10 |
+| protection | 3 |
+| ramp | 10 |
+| removal | 9 |
 | tutor | 1 |
 | wipe | 2 |
 
-Base functions, counting second tags too: ramp 13, draw 10, removal 13, wipe 2, protection 4.
+Base functions, counting second tags too: ramp 10, draw 12, removal 9, wipe 2, protection 6.
 
 ## Win routes
 
-- Darksteel Reactor funnel (alternate): darksteel reactor, deepglow skate, moxite refinery, resourceful defense. Against three opponents: At 20 charge counters the Reactor wins the game against all three opponents at once. It gains one each upkeep and one per proliferate (two with Tekuthal), enters with three or four through Solar Array, and takes two per combat from Inspirit and one per turn from Coretapper. The funnels finish it: Moxite Refinery turns X counters of any kind on one artifact or creature into X charge counters (Inspirit after Kilo has stationed it, Crystalline Crawler, Everflowing Chalice), Resourceful Defense moves the charge counters of one permanent at instant speed and catches the counters of any permanent that leaves, Deepglow Skate doubles it (10 becomes 20; 5 becomes 20 with Strionic Resonator copying the trigger). It is indestructible.
-- Lux Artillery burn and the Crawler loop (noncombat): lux artillery, meticulous excavation, reckless fireweaver. Against three opponents: With 30 counters among my artifacts and creatures Lux Artillery deals 10 to EACH opponent at every one of my end steps; Strionic Resonator or Lithoform Engine copies the trigger, and Phyrexian Metamorph or The Mycosynth Gardens becomes a second Artillery, so a 40-life table dies in two end steps. Reckless Fireweaver deals 1 to each opponent for every artifact that enters (about 15 to 20 over a game). The loop: with Lux Artillery out, Crystalline Crawler cast with four colors of mana enters with eight counters (converge plus sunburst); remove them for eight mana of any color, pay {2}{W} to Meticulous Excavation to return Crawler, recast it with four colors: one mana gained per loop, unlimited artifact casts and entries on my turn. Fireweaver then kills the table, Surge Conductor proliferates the Reactor to 20, and Jhoira, Uthros, Thought Monitor or Etched Oracle draw the deck to find them.
-- Artifact alpha strike and Alibou (combat): alibou, ancient witness, cyberdrive awakener, kappa cannoneer. Against three opponents: Cast from land mana, Cyberdrive Awakener makes every untapped noncreature artifact (8 to 14 late, artifact lands included) a 4/4 and gives every artifact creature flying for the turn: 30 to 50 flying damage split over the table after Lux Artillery, Fireweaver and Alibou have softened it. Kappa Cannoneer is unblockable every turn an artifact enters. Alibou deals X to any target and scries X whenever an artifact creature attacks (X is 4 to 8 with the rocks tapped): it kills the best blocker of each opponent in turn, or finishes a player.
+- Darksteel Reactor (alternate): darksteel reactor, deepglow skate, moxite refinery. Against three opponents: At twenty charge counters I win against all three at once. One counter each upkeep and one per proliferate; Inspirit adds two a combat, Coretapper one a turn, Solar Array lets it enter with three to five. Moxite Refinery moves every counter of one permanent onto it and Deepglow Skate doubles it. About six turns from cast on a normal board; a funnel (Skate, Moxite) saves up to one.
+- Artifact alpha strike (combat): alibou, ancient witness, cyberdrive awakener, depthshaker titan, gavel of the righteous, kappa cannoneer, threefold thunderhulk. Against three opponents: On turn 8 of a normal board Depthshaker Titan represents about 48 trample damage and Cyberdrive Awakener about 25 flying damage, divided among the opponents; the Awakener and the Titan keep giving flying or trample and melee on later turns, Alibou shoots 3 to 5 at any target on each attack and Cannoneer is unblockable every turn an artifact enters. Gavel of the Righteous gains a charge counter each combat and one per proliferate; from four counters its bearer has double strike. Threefold Thunderhulk brings three Gnomes, and more with each attack.
+- Lux Artillery (combat): lux artillery. Against three opponents: With thirty counters among my artifacts and creatures each of my end steps deals 10 to EACH opponent; the counters of Gavel count too.
 
-Cards bad when drawn (early and late only): {'early': 10, 'late': 1}
+Cards bad when drawn (early and late only): {'early': 14, 'late': 1}

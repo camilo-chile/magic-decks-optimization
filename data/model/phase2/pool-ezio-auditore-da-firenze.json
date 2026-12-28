@@ -252,10 +252,11 @@
     "en": 3
    },
    "held_by": {
-    "free": 3
+    "fire-lord-azula": 1,
+    "free": 2
    },
    "free_by_language": {
-    "en": 3
+    "en": 2
    },
    "printings": [
     {
@@ -516,17 +517,18 @@
    ],
    "game_changer": false,
    "basic": false,
-   "copies": 3,
+   "copies": 4,
    "by_language": {
     "en": 2,
-    "es": 1
+    "es": 2
    },
    "held_by": {
+    "ezio-auditore-da-firenze": 1,
     "free": 3
    },
    "free_by_language": {
-    "en": 2,
-    "es": 1
+    "en": 1,
+    "es": 2
    },
    "printings": [
     {
@@ -543,6 +545,15 @@
      "number": "136",
      "finish": "normal",
      "language": "en",
+     "condition": "near_mint",
+     "quantity": 1,
+     "deck": "free"
+    },
+    {
+     "set": "ACR",
+     "number": "44",
+     "finish": "normal",
+     "language": "es",
      "condition": "near_mint",
      "quantity": 1,
      "deck": "free"
@@ -1429,9 +1440,9 @@
    ],
    "game_changer": false,
    "basic": false,
-   "copies": 1,
+   "copies": 2,
    "by_language": {
-    "es": 1
+    "es": 2
    },
    "held_by": {
     "toph-the-first-metalbender": 1,
@@ -1441,6 +1452,15 @@
     "es": 0
    },
    "printings": [
+    {
+     "set": "ACR",
+     "number": "138",
+     "finish": "foil",
+     "language": "es",
+     "condition": "near_mint",
+     "quantity": 1,
+     "deck": "free"
+    },
     {
      "set": "ACR",
      "number": "46",
@@ -2406,15 +2426,15 @@
    ],
    "game_changer": false,
    "basic": false,
-   "copies": 4,
+   "copies": 5,
    "by_language": {
-    "en": 4
+    "en": 5
    },
    "held_by": {
-    "free": 4
+    "free": 5
    },
    "free_by_language": {
-    "en": 4
+    "en": 5
    },
    "printings": [
     {
@@ -2424,6 +2444,15 @@
      "language": "en",
      "condition": "near_mint",
      "quantity": 4,
+     "deck": "free"
+    },
+    {
+     "set": "TLA",
+     "number": "166",
+     "finish": "normal",
+     "language": "en",
+     "condition": "near_mint",
+     "quantity": 1,
      "deck": "free"
     }
    ]
@@ -2478,12 +2507,11 @@
     "es": 1
    },
    "held_by": {
-    "spanish-deck": 1,
-    "free": 3
+    "free": 4
    },
    "free_by_language": {
     "en": 3,
-    "es": 0
+    "es": 1
    },
    "printings": [
     {
@@ -2861,12 +2889,10 @@
     "en": 3
    },
    "held_by": {
-    "fire-lord-azula": 1,
-    "ezio-auditore-da-firenze": 1,
-    "free": 1
+    "free": 3
    },
    "free_by_language": {
-    "en": 1
+    "en": 3
    },
    "printings": [
     {
@@ -3262,10 +3288,10 @@
     "en": 1
    },
    "held_by": {
-    "free": 1
+    "toph-the-first-metalbender": 1
    },
    "free_by_language": {
-    "en": 1
+    "en": 0
    },
    "printings": [
     {
@@ -4355,10 +4381,10 @@
     "es": 1
    },
    "held_by": {
-    "free": 1
+    "fire-lord-azula": 1
    },
    "free_by_language": {
-    "es": 1
+    "es": 0
    },
    "printings": [
     {
@@ -4556,15 +4582,17 @@
    ],
    "game_changer": false,
    "basic": false,
-   "copies": 1,
+   "copies": 2,
    "by_language": {
-    "en": 1
+    "en": 1,
+    "es": 1
    },
    "held_by": {
-    "free": 1
+    "free": 2
    },
    "free_by_language": {
-    "en": 1
+    "en": 1,
+    "es": 1
    },
    "printings": [
     {
@@ -4572,6 +4600,15 @@
      "number": "94",
      "finish": "normal",
      "language": "en",
+     "condition": "near_mint",
+     "quantity": 1,
+     "deck": "free"
+    },
+    {
+     "set": "ACR",
+     "number": "94",
+     "finish": "normal",
+     "language": "es",
      "condition": "near_mint",
      "quantity": 1,
      "deck": "free"
@@ -5646,10 +5683,10 @@
     "es": 1
    },
    "held_by": {
-    "free": 1
+    "fire-lord-azula": 1
    },
    "free_by_language": {
-    "es": 1
+    "es": 0
    },
    "printings": [
     {
@@ -5714,10 +5751,10 @@
     "es": 1
    },
    "held_by": {
-    "free": 1
+    "spanish-deck": 1
    },
    "free_by_language": {
-    "es": 1
+    "es": 0
    },
    "printings": [
     {
@@ -5885,6 +5922,46 @@
      "deck": "free"
     }
    ]
+  },
+  {
+   "name": "Cover of Darkness",
+   "oracle_id": "d78654fc-7d90-40ce-9c36-a211424d1a88",
+   "type": "Enchantment",
+   "cmc": 2.0,
+   "mana_cost": "{1}{B}",
+   "oracle_text": "As this enchantment enters, choose a creature type.\nCreatures of the chosen type have fear. (They can't be blocked except by artifact creatures and/or black creatures.)",
+   "color_identity": [
+    "B"
+   ],
+   "game_changer": false,
+   "basic": false,
+   "copies": 1,
+   "by_language": {
+    "es": 1
+   },
+   "held_by": {
+    "ezio-auditore-da-firenze": 1
+   },
+   "free_by_language": {
+    "es": 0
+   },
+   "printings": [
+    {
+     "set": "ACR",
+     "number": "89",
+     "finish": "normal",
+     "language": "es",
+     "condition": "near_mint",
+     "quantity": 1,
+     "deck": "free"
+    }
+   ],
+   "edhrec": {
+    "list": "Top Cards",
+    "synergy": 0.7275411045996141,
+    "inclusion": 0.7521,
+    "num_decks": 13290
+   }
   },
   {
    "name": "Cramped Vents // Access Maze",
@@ -6375,6 +6452,41 @@
    ]
   },
   {
+   "name": "Dai Li Agents",
+   "oracle_id": "8c05e716-b6eb-4f95-866b-7e43a898ebe2",
+   "type": "Creature — Human Soldier",
+   "cmc": 5.0,
+   "mana_cost": "{3}{B}{G}",
+   "oracle_text": "When this creature enters, earthbend 1, then earthbend 1. (To earthbend 1, target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.)\nWhenever this creature attacks, each opponent loses X life and you gain X life, where X is the number of creatures you control with +1/+1 counters on them.",
+   "color_identity": [
+    "B",
+    "G"
+   ],
+   "game_changer": false,
+   "basic": false,
+   "copies": 1,
+   "by_language": {
+    "en": 1
+   },
+   "held_by": {
+    "free": 1
+   },
+   "free_by_language": {
+    "en": 1
+   },
+   "printings": [
+    {
+     "set": "TLA",
+     "number": "306",
+     "finish": "normal",
+     "language": "en",
+     "condition": "near_mint",
+     "quantity": 1,
+     "deck": "free"
+    }
+   ]
+  },
+  {
    "name": "Dai Li Indoctrination",
    "oracle_id": "5591efbc-1b2c-489a-b4f3-935c9b6bd71a",
    "type": "Sorcery — Lesson",
@@ -6559,7 +6671,7 @@
     "en": 1
    },
    "held_by": {
-    "fire-lord-azula": 1
+    "ezio-auditore-da-firenze": 1
    },
    "free_by_language": {
     "en": 0
@@ -6725,15 +6837,15 @@
    ],
    "game_changer": false,
    "basic": false,
-   "copies": 2,
+   "copies": 3,
    "by_language": {
-    "en": 2
+    "en": 3
    },
    "held_by": {
-    "free": 2
+    "free": 3
    },
    "free_by_language": {
-    "en": 2
+    "en": 3
    },
    "printings": [
     {
@@ -6743,6 +6855,15 @@
      "language": "en",
      "condition": "near_mint",
      "quantity": 2,
+     "deck": "free"
+    },
+    {
+     "set": "TLA",
+     "number": "95",
+     "finish": "normal",
+     "language": "en",
+     "condition": "near_mint",
+     "quantity": 1,
      "deck": "free"
     }
    ]
@@ -6910,7 +7031,7 @@
     "en": 1
    },
    "held_by": {
-    "fire-lord-azula": 1
+    "ezio-auditore-da-firenze": 1
    },
    "free_by_language": {
     "en": 0
@@ -6984,10 +7105,10 @@
     "es": 1
    },
    "held_by": {
-    "free": 1
+    "spanish-deck": 1
    },
    "free_by_language": {
-    "es": 1
+    "es": 0
    },
    "printings": [
     {
@@ -7047,16 +7168,16 @@
    ],
    "game_changer": false,
    "basic": false,
-   "copies": 4,
+   "copies": 5,
    "by_language": {
-    "en": 3,
+    "en": 4,
     "es": 1
    },
    "held_by": {
-    "free": 4
+    "free": 5
    },
    "free_by_language": {
-    "en": 3,
+    "en": 4,
     "es": 1
    },
    "printings": [
@@ -7067,6 +7188,15 @@
      "language": "en",
      "condition": "near_mint",
      "quantity": 3,
+     "deck": "free"
+    },
+    {
+     "set": "TLA",
+     "number": "131",
+     "finish": "normal",
+     "language": "en",
+     "condition": "near_mint",
+     "quantity": 1,
      "deck": "free"
     },
     {
@@ -7914,10 +8044,10 @@
     "en": 1
    },
    "held_by": {
-    "toph-the-first-metalbender": 1
+    "free": 1
    },
    "free_by_language": {
-    "en": 0
+    "en": 1
    },
    "printings": [
     {
@@ -8195,6 +8325,40 @@
      "number": "216",
      "finish": "normal",
      "language": "es",
+     "condition": "near_mint",
+     "quantity": 1,
+     "deck": "free"
+    }
+   ]
+  },
+  {
+   "name": "Earth Rumble",
+   "oracle_id": "f04a7763-5fba-42e5-a45a-b3dc2daba902",
+   "type": "Sorcery",
+   "cmc": 4.0,
+   "mana_cost": "{3}{G}",
+   "oracle_text": "Earthbend 2. When you do, up to one target creature you control fights target creature an opponent controls. (To earthbend 2, target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped. Creatures that fight each deal damage equal to their power to the other.)",
+   "color_identity": [
+    "G"
+   ],
+   "game_changer": false,
+   "basic": false,
+   "copies": 1,
+   "by_language": {
+    "en": 1
+   },
+   "held_by": {
+    "free": 1
+   },
+   "free_by_language": {
+    "en": 1
+   },
+   "printings": [
+    {
+     "set": "TLA",
+     "number": "174",
+     "finish": "normal",
+     "language": "en",
      "condition": "near_mint",
      "quantity": 1,
      "deck": "free"
@@ -8584,10 +8748,10 @@
     "es": 1
    },
    "held_by": {
-    "free": 1
+    "toph-the-first-metalbender": 1
    },
    "free_by_language": {
-    "es": 1
+    "es": 0
    },
    "printings": [
     {
@@ -8966,18 +9130,18 @@
    "color_identity": [
     "B"
    ],
-   "game_changer": false,
+   "game_changer": true,
    "basic": false,
    "copies": 2,
    "by_language": {
     "en": 2
    },
    "held_by": {
-    "ezio-auditore-da-firenze": 1,
-    "free": 1
+    "fire-lord-azula": 1,
+    "ezio-auditore-da-firenze": 1
    },
    "free_by_language": {
-    "en": 1
+    "en": 0
    },
    "printings": [
     {
@@ -9157,10 +9321,10 @@
     "es": 1
    },
    "held_by": {
-    "free": 1
+    "spanish-deck": 1
    },
    "free_by_language": {
-    "es": 1
+    "es": 0
    },
    "printings": [
     {
@@ -9965,6 +10129,46 @@
    ]
   },
   {
+   "name": "Fall of the First Civilization",
+   "oracle_id": "dd0494f5-58bf-46ae-ad69-90b063f6f660",
+   "type": "Enchantment — Saga",
+   "cmc": 3.0,
+   "mana_cost": "{2}{W}",
+   "oracle_text": "(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)\nI — You and target opponent each draw two cards.\nII — Exile target artifact an opponent controls.\nIII — Each player chooses three nonland permanents they control. Destroy all other nonland permanents.",
+   "color_identity": [
+    "W"
+   ],
+   "game_changer": false,
+   "basic": false,
+   "copies": 1,
+   "by_language": {
+    "es": 1
+   },
+   "held_by": {
+    "free": 1
+   },
+   "free_by_language": {
+    "es": 1
+   },
+   "printings": [
+    {
+     "set": "ACR",
+     "number": "4",
+     "finish": "normal",
+     "language": "es",
+     "condition": "near_mint",
+     "quantity": 1,
+     "deck": "free"
+    }
+   ],
+   "edhrec": {
+    "list": "Enchantments",
+    "synergy": 0.08639718977626484,
+    "inclusion": 0.0916,
+    "num_decks": 1619
+   }
+  },
+  {
    "name": "Fancy Footwork",
    "oracle_id": "c5648a32-98b0-4625-aae1-ae56e0ef0197",
    "type": "Instant — Lesson",
@@ -10450,10 +10654,10 @@
     "en": 1
    },
    "held_by": {
-    "toph-the-first-metalbender": 1
+    "free": 1
    },
    "free_by_language": {
-    "en": 0
+    "en": 1
    },
    "printings": [
     {
@@ -10959,15 +11163,15 @@
    ],
    "game_changer": false,
    "basic": false,
-   "copies": 3,
+   "copies": 4,
    "by_language": {
-    "en": 3
+    "en": 4
    },
    "held_by": {
-    "free": 3
+    "free": 4
    },
    "free_by_language": {
-    "en": 3
+    "en": 4
    },
    "printings": [
     {
@@ -10977,6 +11181,15 @@
      "language": "en",
      "condition": "near_mint",
      "quantity": 3,
+     "deck": "free"
+    },
+    {
+     "set": "TLA",
+     "number": "49",
+     "finish": "normal",
+     "language": "en",
+     "condition": "near_mint",
+     "quantity": 1,
      "deck": "free"
     }
    ]
@@ -10998,10 +11211,10 @@
     "en": 1
    },
    "held_by": {
-    "free": 1
+    "fire-lord-azula": 1
    },
    "free_by_language": {
-    "en": 1
+    "en": 0
    },
    "printings": [
     {
@@ -11455,18 +11668,18 @@
    ],
    "game_changer": false,
    "basic": true,
-   "copies": 48,
+   "copies": 47,
    "by_language": {
-    "en": 47,
+    "en": 46,
     "es": 1
    },
    "held_by": {
     "toph-the-first-metalbender": 10,
     "ezio-auditore-da-firenze": 1,
-    "free": 37
+    "free": 36
    },
    "free_by_language": {
-    "en": 36,
+    "en": 35,
     "es": 1
    },
    "printings": [
@@ -11530,7 +11743,7 @@
      "finish": "foil",
      "language": "en",
      "condition": "near_mint",
-     "quantity": 4,
+     "quantity": 3,
      "deck": "free"
     },
     {
@@ -11829,7 +12042,7 @@
     "en": 1
    },
    "held_by": {
-    "fire-lord-azula": 1
+    "ezio-auditore-da-firenze": 1
    },
    "free_by_language": {
     "en": 0
@@ -12179,10 +12392,10 @@
     "en": 1
    },
    "held_by": {
-    "ezio-auditore-da-firenze": 1
+    "free": 1
    },
    "free_by_language": {
-    "en": 0
+    "en": 1
    },
    "printings": [
     {
@@ -12848,10 +13061,10 @@
     "en": 1
    },
    "held_by": {
-    "free": 1
+    "ezio-auditore-da-firenze": 1
    },
    "free_by_language": {
-    "en": 1
+    "en": 0
    },
    "printings": [
     {
@@ -12935,10 +13148,10 @@
     "en": 1
    },
    "held_by": {
-    "fire-lord-azula": 1
+    "free": 1
    },
    "free_by_language": {
-    "en": 0
+    "en": 1
    },
    "printings": [
     {
@@ -13623,7 +13836,7 @@
     "en": 2
    },
    "held_by": {
-    "ezio-auditore-da-firenze": 1,
+    "fire-lord-azula": 1,
     "free": 1
    },
    "free_by_language": {
@@ -13700,11 +13913,10 @@
     "en": 2
    },
    "held_by": {
-    "ezio-auditore-da-firenze": 1,
-    "free": 1
+    "free": 2
    },
    "free_by_language": {
-    "en": 1
+    "en": 2
    },
    "printings": [
     {
@@ -13965,10 +14177,10 @@
     "en": 1
    },
    "held_by": {
-    "fire-lord-azula": 1
+    "free": 1
    },
    "free_by_language": {
-    "en": 0
+    "en": 1
    },
    "printings": [
     {
@@ -14173,10 +14385,10 @@
    },
    "held_by": {
     "fire-lord-azula": 1,
-    "ezio-auditore-da-firenze": 1
+    "free": 1
    },
    "free_by_language": {
-    "en": 0
+    "en": 1
    },
    "printings": [
     {
@@ -14223,10 +14435,10 @@
     "es": 1
    },
    "held_by": {
-    "ezio-auditore-da-firenze": 1
+    "free": 1
    },
    "free_by_language": {
-    "es": 0
+    "es": 1
    },
    "printings": [
     {
@@ -14443,15 +14655,15 @@
    ],
    "game_changer": false,
    "basic": false,
-   "copies": 2,
+   "copies": 3,
    "by_language": {
-    "es": 2
+    "es": 3
    },
    "held_by": {
-    "free": 2
+    "free": 3
    },
    "free_by_language": {
-    "es": 2
+    "es": 3
    },
    "printings": [
     {
@@ -14461,6 +14673,15 @@
      "language": "es",
      "condition": "near_mint",
      "quantity": 2,
+     "deck": "free"
+    },
+    {
+     "set": "ACR",
+     "number": "6",
+     "finish": "normal",
+     "language": "es",
+     "condition": "near_mint",
+     "quantity": 1,
      "deck": "free"
     }
    ],
@@ -14959,10 +15180,10 @@
     "en": 1
    },
    "held_by": {
-    "ezio-auditore-da-firenze": 1
+    "free": 1
    },
    "free_by_language": {
-    "en": 0
+    "en": 1
    },
    "printings": [
     {
@@ -15441,17 +15662,26 @@
    ],
    "game_changer": false,
    "basic": false,
-   "copies": 1,
+   "copies": 2,
    "by_language": {
-    "en": 1
+    "en": 2
    },
    "held_by": {
-    "free": 1
+    "free": 2
    },
    "free_by_language": {
-    "en": 1
+    "en": 2
    },
    "printings": [
+    {
+     "set": "TLA",
+     "number": "57",
+     "finish": "normal",
+     "language": "en",
+     "condition": "near_mint",
+     "quantity": 1,
+     "deck": "free"
+    },
     {
      "set": "TLA",
      "number": "57",
@@ -15651,8 +15881,8 @@
    "basic": true,
    "copies": 53,
    "by_language": {
-    "en": 42,
-    "es": 11
+    "en": 41,
+    "es": 12
    },
    "held_by": {
     "spanish-deck": 8,
@@ -15661,8 +15891,8 @@
     "free": 35
    },
    "free_by_language": {
-    "en": 32,
-    "es": 3
+    "en": 31,
+    "es": 4
    },
    "printings": [
     {
@@ -15708,6 +15938,15 @@
      "language": "en",
      "condition": "near_mint",
      "quantity": 3,
+     "deck": "free"
+    },
+    {
+     "set": "ACR",
+     "number": "104",
+     "finish": "normal",
+     "language": "es",
+     "condition": "near_mint",
+     "quantity": 1,
      "deck": "free"
     },
     {
@@ -15761,7 +16000,7 @@
      "finish": "foil",
      "language": "en",
      "condition": "near_mint",
-     "quantity": 2,
+     "quantity": 1,
      "deck": "free"
     },
     {
@@ -16323,10 +16562,10 @@
     "en": 1
    },
    "held_by": {
-    "free": 1
+    "toph-the-first-metalbender": 1
    },
    "free_by_language": {
-    "en": 1
+    "en": 0
    },
    "printings": [
     {
@@ -17139,19 +17378,28 @@
    ],
    "game_changer": false,
    "basic": false,
-   "copies": 3,
+   "copies": 4,
    "by_language": {
-    "en": 2,
+    "en": 3,
     "es": 1
    },
    "held_by": {
-    "free": 3
+    "free": 4
    },
    "free_by_language": {
-    "en": 2,
+    "en": 3,
     "es": 1
    },
    "printings": [
+    {
+     "set": "TLA",
+     "number": "26",
+     "finish": "foil",
+     "language": "en",
+     "condition": "near_mint",
+     "quantity": 1,
+     "deck": "free"
+    },
     {
      "set": "TLA",
      "number": "26",
@@ -17341,10 +17589,10 @@
     "en": 1
    },
    "held_by": {
-    "toph-the-first-metalbender": 1
+    "free": 1
    },
    "free_by_language": {
-    "en": 0
+    "en": 1
    },
    "printings": [
     {
@@ -17553,10 +17801,10 @@
     "en": 1
    },
    "held_by": {
-    "free": 1
+    "toph-the-first-metalbender": 1
    },
    "free_by_language": {
-    "en": 1
+    "en": 0
    },
    "printings": [
     {
@@ -17907,15 +18155,18 @@
    ],
    "game_changer": false,
    "basic": false,
-   "copies": 2,
+   "copies": 3,
    "by_language": {
-    "en": 2
+    "en": 2,
+    "es": 1
    },
    "held_by": {
+    "spanish-deck": 1,
     "free": 2
    },
    "free_by_language": {
-    "en": 2
+    "en": 2,
+    "es": 0
    },
    "printings": [
     {
@@ -17935,6 +18186,15 @@
      "condition": "near_mint",
      "quantity": 1,
      "deck": "ezio-auditore-da-firenze"
+    },
+    {
+     "set": "ACR",
+     "number": "21",
+     "finish": "normal",
+     "language": "es",
+     "condition": "near_mint",
+     "quantity": 1,
+     "deck": "free"
     }
    ],
    "edhrec": {
@@ -18540,10 +18800,10 @@
     "en": 1
    },
    "held_by": {
-    "ezio-auditore-da-firenze": 1
+    "free": 1
    },
    "free_by_language": {
-    "en": 0
+    "en": 1
    },
    "printings": [
     {
@@ -18720,10 +18980,10 @@
     "es": 1
    },
    "held_by": {
-    "spanish-deck": 1
+    "free": 1
    },
    "free_by_language": {
-    "es": 0
+    "es": 1
    },
    "printings": [
     {
@@ -19225,16 +19485,18 @@
    ],
    "game_changer": false,
    "basic": false,
-   "copies": 4,
+   "copies": 5,
    "by_language": {
-    "en": 4
+    "en": 4,
+    "es": 1
    },
    "held_by": {
     "ezio-auditore-da-firenze": 1,
-    "free": 3
+    "free": 4
    },
    "free_by_language": {
-    "en": 3
+    "en": 3,
+    "es": 1
    },
    "printings": [
     {
@@ -19262,6 +19524,15 @@
      "language": "en",
      "condition": "near_mint",
      "quantity": 2,
+     "deck": "free"
+    },
+    {
+     "set": "ACR",
+     "number": "96",
+     "finish": "normal",
+     "language": "es",
+     "condition": "near_mint",
+     "quantity": 1,
      "deck": "free"
     }
    ],
@@ -19353,21 +19624,21 @@
    ],
    "game_changer": false,
    "basic": true,
-   "copies": 60,
+   "copies": 61,
    "by_language": {
     "en": 44,
-    "es": 16
+    "es": 17
    },
    "held_by": {
     "spanish-deck": 4,
     "toph-the-first-metalbender": 5,
-    "fire-lord-azula": 6,
+    "fire-lord-azula": 5,
     "ezio-auditore-da-firenze": 1,
-    "free": 44
+    "free": 46
    },
    "free_by_language": {
-    "en": 32,
-    "es": 12
+    "en": 33,
+    "es": 13
    },
    "printings": [
     {
@@ -19395,6 +19666,15 @@
      "language": "en",
      "condition": "near_mint",
      "quantity": 2,
+     "deck": "free"
+    },
+    {
+     "set": "ACR",
+     "number": "107",
+     "finish": "normal",
+     "language": "es",
+     "condition": "near_mint",
+     "quantity": 1,
      "deck": "free"
     },
     {
@@ -20295,12 +20575,11 @@
     "es": 1
    },
    "held_by": {
-    "spanish-deck": 1,
-    "free": 2
+    "free": 3
    },
    "free_by_language": {
     "en": 2,
-    "es": 0
+    "es": 1
    },
    "printings": [
     {
@@ -20564,10 +20843,10 @@
     "en": 1
    },
    "held_by": {
-    "free": 1
+    "fire-lord-azula": 1
    },
    "free_by_language": {
-    "en": 1
+    "en": 0
    },
    "printings": [
     {
@@ -20830,10 +21109,10 @@
     "es": 1
    },
    "held_by": {
-    "ezio-auditore-da-firenze": 1
+    "free": 1
    },
    "free_by_language": {
-    "es": 0
+    "es": 1
    },
    "printings": [
     {
@@ -20964,6 +21243,46 @@
      "deck": "free"
     }
    ]
+  },
+  {
+   "name": "Overpowering Attack",
+   "oracle_id": "e31235f0-1f25-4158-b46e-cacde2f58b7e",
+   "type": "Sorcery",
+   "cmc": 5.0,
+   "mana_cost": "{3}{R}{R}",
+   "oracle_text": "Freerunning {2}{R} (You may cast this spell for its freerunning cost if you dealt combat damage to a player this turn with an Assassin or commander.)\nUntap all creatures you control that attacked this turn. If it's your main phase, there is an additional combat phase after this phase, followed by an additional main phase.",
+   "color_identity": [
+    "R"
+   ],
+   "game_changer": false,
+   "basic": false,
+   "copies": 1,
+   "by_language": {
+    "es": 1
+   },
+   "held_by": {
+    "ezio-auditore-da-firenze": 1
+   },
+   "free_by_language": {
+    "es": 0
+   },
+   "printings": [
+    {
+     "set": "ACR",
+     "number": "37",
+     "finish": "normal",
+     "language": "es",
+     "condition": "near_mint",
+     "quantity": 1,
+     "deck": "free"
+    }
+   ],
+   "edhrec": {
+    "list": "Sorceries",
+    "synergy": 0.4493424143215513,
+    "inclusion": 0.4621,
+    "num_decks": 8166
+   }
   },
   {
    "name": "Overwhelming Remorse",
@@ -21153,11 +21472,11 @@
    },
    "held_by": {
     "spanish-deck": 1,
-    "ezio-auditore-da-firenze": 1,
-    "free": 1
+    "fire-lord-azula": 1,
+    "ezio-auditore-da-firenze": 1
    },
    "free_by_language": {
-    "en": 1,
+    "en": 0,
     "es": 0
    },
    "printings": [
@@ -21204,7 +21523,7 @@
     "es": 1
    },
    "held_by": {
-    "toph-the-first-metalbender": 1
+    "ezio-auditore-da-firenze": 1
    },
    "free_by_language": {
     "es": 0
@@ -21541,19 +21860,19 @@
    ],
    "game_changer": false,
    "basic": true,
-   "copies": 62,
+   "copies": 61,
    "by_language": {
-    "en": 48,
+    "en": 47,
     "es": 14
    },
    "held_by": {
     "spanish-deck": 6,
     "toph-the-first-metalbender": 6,
     "ezio-auditore-da-firenze": 3,
-    "free": 47
+    "free": 46
    },
    "free_by_language": {
-    "en": 39,
+    "en": 38,
     "es": 8
    },
    "printings": [
@@ -21635,7 +21954,7 @@
      "finish": "foil",
      "language": "en",
      "condition": "near_mint",
-     "quantity": 4,
+     "quantity": 3,
      "deck": "free"
     },
     {
@@ -22454,7 +22773,7 @@
     "en": 1
    },
    "held_by": {
-    "ezio-auditore-da-firenze": 1
+    "fire-lord-azula": 1
    },
    "free_by_language": {
     "en": 0
@@ -22524,10 +22843,10 @@
     "en": 1
    },
    "held_by": {
-    "ezio-auditore-da-firenze": 1
+    "free": 1
    },
    "free_by_language": {
-    "en": 0
+    "en": 1
    },
    "printings": [
     {
@@ -22558,10 +22877,10 @@
     "en": 1
    },
    "held_by": {
-    "free": 1
+    "toph-the-first-metalbender": 1
    },
    "free_by_language": {
-    "en": 1
+    "en": 0
    },
    "printings": [
     {
@@ -22725,15 +23044,18 @@
    ],
    "game_changer": false,
    "basic": false,
-   "copies": 1,
+   "copies": 2,
    "by_language": {
-    "en": 1
+    "en": 1,
+    "es": 1
    },
    "held_by": {
-    "ezio-auditore-da-firenze": 1
+    "ezio-auditore-da-firenze": 1,
+    "free": 1
    },
    "free_by_language": {
-    "en": 0
+    "en": 0,
+    "es": 1
    },
    "printings": [
     {
@@ -22741,6 +23063,15 @@
      "number": "62",
      "finish": "normal",
      "language": "en",
+     "condition": "near_mint",
+     "quantity": 1,
+     "deck": "free"
+    },
+    {
+     "set": "ACR",
+     "number": "62",
+     "finish": "normal",
+     "language": "es",
      "condition": "near_mint",
      "quantity": 1,
      "deck": "free"
@@ -22918,6 +23249,40 @@
    }
   },
   {
+   "name": "Raven Eagle",
+   "oracle_id": "f75ac0a3-8795-48b4-91fd-4717900ef5b7",
+   "type": "Creature — Bird Assassin",
+   "cmc": 3.0,
+   "mana_cost": "{2}{B}",
+   "oracle_text": "Flying\nWhenever this creature enters or attacks, exile up to one target card from a graveyard. If a creature card is exiled this way, create a Clue token. (It's an artifact with \"{2}, Sacrifice this token: Draw a card.\")\nWhenever you draw your second card each turn, each opponent loses 1 life and you gain 1 life.",
+   "color_identity": [
+    "B"
+   ],
+   "game_changer": false,
+   "basic": false,
+   "copies": 1,
+   "by_language": {
+    "en": 1
+   },
+   "held_by": {
+    "free": 1
+   },
+   "free_by_language": {
+    "en": 1
+   },
+   "printings": [
+    {
+     "set": "TLA",
+     "number": "116",
+     "finish": "normal",
+     "language": "en",
+     "condition": "near_mint",
+     "quantity": 1,
+     "deck": "free"
+    }
+   ]
+  },
+  {
    "name": "Ravenloft Adventurer",
    "oracle_id": "1822f924-51ba-4f81-92cc-6c5d741a33f9",
    "type": "Creature — Human Rogue Assassin",
@@ -23071,7 +23436,7 @@
     "es": 1
    },
    "held_by": {
-    "spanish-deck": 1
+    "toph-the-first-metalbender": 1
    },
    "free_by_language": {
     "es": 0
@@ -23207,10 +23572,10 @@
     "en": 1
    },
    "held_by": {
-    "free": 1
+    "fire-lord-azula": 1
    },
    "free_by_language": {
-    "en": 1
+    "en": 0
    },
    "printings": [
     {
@@ -23283,7 +23648,7 @@
     "es": 1
    },
    "held_by": {
-    "spanish-deck": 1
+    "ezio-auditore-da-firenze": 1
    },
    "free_by_language": {
     "es": 0
@@ -23323,10 +23688,10 @@
     "es": 1
    },
    "held_by": {
-    "spanish-deck": 1
+    "free": 1
    },
    "free_by_language": {
-    "es": 0
+    "es": 1
    },
    "printings": [
     {
@@ -23601,10 +23966,10 @@
     "en": 1
    },
    "held_by": {
-    "free": 1
+    "fire-lord-azula": 1
    },
    "free_by_language": {
-    "en": 1
+    "en": 0
    },
    "printings": [
     {
@@ -24434,19 +24799,28 @@
    ],
    "game_changer": false,
    "basic": false,
-   "copies": 2,
+   "copies": 3,
    "by_language": {
-    "en": 1,
+    "en": 2,
     "es": 1
    },
    "held_by": {
-    "free": 2
+    "free": 3
    },
    "free_by_language": {
-    "en": 1,
+    "en": 2,
     "es": 1
    },
    "printings": [
+    {
+     "set": "TLA",
+     "number": "239",
+     "finish": "normal",
+     "language": "en",
+     "condition": "near_mint",
+     "quantity": 1,
+     "deck": "free"
+    },
     {
      "set": "TLA",
      "number": "239",
@@ -25196,15 +25570,17 @@
    ],
    "game_changer": false,
    "basic": false,
-   "copies": 4,
+   "copies": 5,
    "by_language": {
-    "en": 4
+    "en": 4,
+    "es": 1
    },
    "held_by": {
-    "free": 4
+    "free": 5
    },
    "free_by_language": {
-    "en": 4
+    "en": 4,
+    "es": 1
    },
    "printings": [
     {
@@ -25214,6 +25590,15 @@
      "language": "en",
      "condition": "near_mint",
      "quantity": 2,
+     "deck": "free"
+    },
+    {
+     "set": "ACR",
+     "number": "153",
+     "finish": "normal",
+     "language": "es",
+     "condition": "near_mint",
+     "quantity": 1,
      "deck": "free"
     },
     {
@@ -25939,15 +26324,17 @@
    ],
    "game_changer": false,
    "basic": false,
-   "copies": 1,
+   "copies": 2,
    "by_language": {
-    "en": 1
+    "en": 1,
+    "es": 1
    },
    "held_by": {
-    "free": 1
+    "free": 2
    },
    "free_by_language": {
-    "en": 1
+    "en": 1,
+    "es": 1
    },
    "printings": [
     {
@@ -25955,6 +26342,15 @@
      "number": "67",
      "finish": "foil",
      "language": "en",
+     "condition": "near_mint",
+     "quantity": 1,
+     "deck": "free"
+    },
+    {
+     "set": "ACR",
+     "number": "67",
+     "finish": "foil",
+     "language": "es",
      "condition": "near_mint",
      "quantity": 1,
      "deck": "free"
@@ -26112,10 +26508,10 @@
     "en": 1
    },
    "held_by": {
-    "toph-the-first-metalbender": 1
+    "free": 1
    },
    "free_by_language": {
-    "en": 0
+    "en": 1
    },
    "printings": [
     {
@@ -26762,10 +27158,10 @@
     "en": 1
    },
    "held_by": {
-    "fire-lord-azula": 1
+    "free": 1
    },
    "free_by_language": {
-    "en": 0
+    "en": 1
    },
    "printings": [
     {
@@ -27000,7 +27396,7 @@
     "es": 1
    },
    "held_by": {
-    "fire-lord-azula": 1
+    "ezio-auditore-da-firenze": 1
    },
    "free_by_language": {
     "es": 0
@@ -27293,18 +27689,18 @@
    ],
    "game_changer": false,
    "basic": true,
-   "copies": 45,
+   "copies": 44,
    "by_language": {
-    "en": 35,
+    "en": 34,
     "es": 10
    },
    "held_by": {
-    "fire-lord-azula": 4,
+    "fire-lord-azula": 5,
     "ezio-auditore-da-firenze": 9,
-    "free": 32
+    "free": 30
    },
    "free_by_language": {
-    "en": 22,
+    "en": 20,
     "es": 10
    },
    "printings": [
@@ -27386,7 +27782,7 @@
      "finish": "foil",
      "language": "en",
      "condition": "near_mint",
-     "quantity": 2,
+     "quantity": 1,
      "deck": "free"
     },
     {
@@ -27730,10 +28126,10 @@
     "en": 1
    },
    "held_by": {
-    "ezio-auditore-da-firenze": 1
+    "free": 1
    },
    "free_by_language": {
-    "en": 0
+    "en": 1
    },
    "printings": [
     {
@@ -28842,10 +29238,10 @@
     "en": 1
    },
    "held_by": {
-    "fire-lord-azula": 1
+    "free": 1
    },
    "free_by_language": {
-    "en": 0
+    "en": 1
    },
    "printings": [
     {
@@ -28920,10 +29316,10 @@
     "en": 1
    },
    "held_by": {
-    "free": 1
+    "ezio-auditore-da-firenze": 1
    },
    "free_by_language": {
-    "en": 1
+    "en": 0
    },
    "printings": [
     {
@@ -29614,11 +30010,10 @@
     "en": 2
    },
    "held_by": {
-    "toph-the-first-metalbender": 1,
-    "free": 1
+    "free": 2
    },
    "free_by_language": {
-    "en": 1
+    "en": 2
    },
    "printings": [
     {
@@ -30532,7 +30927,7 @@
     "en": 1
    },
    "held_by": {
-    "fire-lord-azula": 1
+    "ezio-auditore-da-firenze": 1
    },
    "free_by_language": {
     "en": 0
@@ -30998,10 +31393,10 @@
     "en": 1
    },
    "held_by": {
-    "fire-lord-azula": 1
+    "free": 1
    },
    "free_by_language": {
-    "en": 0
+    "en": 1
    },
    "printings": [
     {
@@ -31133,10 +31528,11 @@
     "en": 2
    },
    "held_by": {
-    "free": 2
+    "ezio-auditore-da-firenze": 1,
+    "free": 1
    },
    "free_by_language": {
-    "en": 2
+    "en": 1
    },
    "printings": [
     {
@@ -31169,15 +31565,15 @@
    ],
    "game_changer": false,
    "basic": false,
-   "copies": 2,
+   "copies": 3,
    "by_language": {
-    "en": 2
+    "en": 3
    },
    "held_by": {
-    "free": 2
+    "free": 3
    },
    "free_by_language": {
-    "en": 2
+    "en": 3
    },
    "printings": [
     {
@@ -31187,6 +31583,15 @@
      "language": "en",
      "condition": "near_mint",
      "quantity": 2,
+     "deck": "free"
+    },
+    {
+     "set": "TLA",
+     "number": "249",
+     "finish": "normal",
+     "language": "en",
+     "condition": "near_mint",
+     "quantity": 1,
      "deck": "free"
     }
    ]
@@ -31277,10 +31682,10 @@
     "es": 1
    },
    "held_by": {
-    "free": 1
+    "spanish-deck": 1
    },
    "free_by_language": {
-    "es": 1
+    "es": 0
    },
    "printings": [
     {
@@ -31463,17 +31868,26 @@
    ],
    "game_changer": false,
    "basic": false,
-   "copies": 1,
+   "copies": 2,
    "by_language": {
-    "en": 1
+    "en": 2
    },
    "held_by": {
-    "free": 1
+    "free": 2
    },
    "free_by_language": {
-    "en": 1
+    "en": 2
    },
    "printings": [
+    {
+     "set": "TLA",
+     "number": "41",
+     "finish": "normal",
+     "language": "en",
+     "condition": "near_mint",
+     "quantity": 1,
+     "deck": "free"
+    },
     {
      "set": "TLA",
      "number": "41",
@@ -31497,17 +31911,26 @@
    ],
    "game_changer": false,
    "basic": false,
-   "copies": 1,
+   "copies": 2,
    "by_language": {
-    "en": 1
+    "en": 2
    },
    "held_by": {
-    "free": 1
+    "free": 2
    },
    "free_by_language": {
-    "en": 1
+    "en": 2
    },
    "printings": [
+    {
+     "set": "TLA",
+     "number": "42",
+     "finish": "normal",
+     "language": "en",
+     "condition": "near_mint",
+     "quantity": 1,
+     "deck": "free"
+    },
     {
      "set": "TLA",
      "number": "42",
@@ -32171,10 +32594,10 @@
     "en": 1
    },
    "held_by": {
-    "ezio-auditore-da-firenze": 1
+    "free": 1
    },
    "free_by_language": {
-    "en": 0
+    "en": 1
    },
    "printings": [
     {
@@ -32555,17 +32978,26 @@
    "color_identity": [],
    "game_changer": false,
    "basic": false,
-   "copies": 1,
+   "copies": 2,
    "by_language": {
-    "en": 1
+    "en": 2
    },
    "held_by": {
-    "free": 1
+    "free": 2
    },
    "free_by_language": {
-    "en": 1
+    "en": 2
    },
    "printings": [
+    {
+     "set": "TLA",
+     "number": "3",
+     "finish": "normal",
+     "language": "en",
+     "condition": "near_mint",
+     "quantity": 1,
+     "deck": "free"
+    },
     {
      "set": "TLA",
      "number": "3",
@@ -32698,11 +33130,12 @@
     "es": 1
    },
    "held_by": {
-    "free": 2
+    "spanish-deck": 1,
+    "free": 1
    },
    "free_by_language": {
     "en": 1,
-    "es": 1
+    "es": 0
    },
    "printings": [
     {

@@ -1,0 +1,353 @@
+{
+ "plan": "Landfall with Toph: ramp that puts real lands onto the battlefield, fetch lands and self-sacrificing artifacts that earthbend returns every turn, and cheap artifacts that enter as lands make two or more land entries a turn from turn 4; each entry drains every opponent (Sabotender, Tannuk, Valakut Exploration, Reckless Fireweaver) or makes mana, cards and bodies (Baloths, Omnath), and the table dies to the drain, to a loop, or to extra combats (unlimited with Bumi as a land).",
+ "backup": "The same lands and counters attack: Bumi, The Earth King, Baloths, Omnath and Seismic Tutelage turn the entries into big attackers when the drain pieces are gone; after a wipe the earthbent lands come back, and Valakut Exploration and Wrenn refill.",
+ "archetype": "landfall_lands",
+ "commander_dependence": "enabler",
+ "commander_mv": 4,
+ "win_routes": {
+  "landfall and artifact drain": {
+   "cards": [
+    "Sabotender",
+    "Tannuk, Memorial Ensign",
+    "Valakut Exploration",
+    "Reckless Fireweaver"
+   ],
+   "axis": "noncombat",
+   "vs_three": "every trigger hits each opponent at once, so blockers and the number of players do not matter"
+  },
+  "Bumi and the land army": {
+   "cards": [
+    "Ashaya, Soul of the Wild",
+    "Blossoming Tortoise",
+    "Bumi, Unleashed",
+    "Liquimetal Coating",
+    "Rampaging Baloths",
+    "Seismic Tutelage",
+    "The Earth King",
+    "Moraug, Fury of Akoum",
+    "Omnath, Locus of Rage"
+   ],
+   "axis": "combat",
+   "vs_three": "Moraug gives an extra combat for each land that enters in the main phase, Omnath leaves a 5/5 for each entry and 3 damage when one dies; one body per land entry (Baloths) splits the damage over the three; trample and the extra combats of Bumi do the rest; with Toph out, Liquimetal Coating (or Ashaya without her) turns Bumi into a land, so he attacks in his own extra combats without end while he connects; and with Ashaya and Goblin Bombardment on the table he earthbends himself, is sacrificed for one damage and returns without end, which needs no attack and is the best answer to a wall of blockers"
+  },
+  "Gruul Turf loop": {
+   "cards": [
+    "Toph, Hardheaded Teacher",
+    "Gruul Turf",
+    "Goblin Bombardment",
+    "Zuran Orb",
+    "Mishra's Bauble"
+   ],
+   "axis": "noncombat",
+   "vs_three": "with the commander out, each 0-mana artifact cast earthbends Gruul Turf, a free outlet sacrifices it, and the Turf comes back and returns the artifact to hand: unlimited Bombardment damage, or unlimited land entries, artifact entries and life with Zuran Orb"
+  },
+  "Springheart Nantuko loop": {
+   "cards": [
+    "Springheart Nantuko",
+    "Lotus Cobra",
+    "Tireless Provisioner"
+   ],
+   "axis": "noncombat",
+   "vs_three": "Nantuko on an earthbent basic plus Cobra or Provisioner makes unlimited land entries, which any landfall payoff turns into the whole table"
+  }
+ },
+ "functions": {
+  "land_entries": {
+   "cards": [
+    "Sakura-Tribe Elder",
+    "Rampant Growth",
+    "Shared Roots",
+    "Wayfarer's Bauble",
+    "Harrow",
+    "Heaped Harvest",
+    "Earthbender Ascension",
+    "The Earth King",
+    "Crop Rotation",
+    "Blossoming Tortoise",
+    "Evolving Wilds",
+    "Terramorphic Expanse",
+    "Vibrant Cityscape",
+    "Urza's Cave",
+    "Gruul Turf",
+    "Toph, the First Metalbender",
+    "Elsewhere Flask",
+    "Cycle of Renewal"
+   ],
+   "needed_by": "early"
+  },
+  "landfall_payoffs": {
+   "cards": [
+    "Lotus Cobra",
+    "Tireless Provisioner",
+    "Tireless Tracker",
+    "Tannuk, Memorial Ensign",
+    "Sabotender",
+    "Valakut Exploration",
+    "Springheart Nantuko",
+    "Earthbender Ascension",
+    "Rampaging Baloths",
+    "Omnath, Locus of Rage",
+    "Moraug, Fury of Akoum"
+   ],
+   "needed_by": "early"
+  },
+  "through_wide_board": {
+   "cards": [
+    "Sabotender",
+    "Tannuk, Memorial Ensign",
+    "Valakut Exploration",
+    "Reckless Fireweaver",
+    "Goblin Bombardment",
+    "Planar Outburst",
+    "Bumi, Unleashed",
+    "Brightglass Gearhulk",
+    "Earthbender Ascension",
+    "Secret Tunnel",
+    "Rampaging Baloths",
+    "Omnath, Locus of Rage",
+    "Moraug, Fury of Akoum",
+    "Garruk's Uprising"
+   ],
+   "needed_by": "early"
+  },
+  "through_big_creatures": {
+   "cards": [
+    "Swords to Plowshares",
+    "Beast Within",
+    "Fateful Absence",
+    "Annie Joins Up",
+    "Planar Outburst",
+    "Secret Tunnel",
+    "Rampaging Baloths",
+    "Stroke of Midnight",
+    "Chaos Warp",
+    "Omnath, Locus of Rage"
+   ],
+   "needed_by": "early"
+  },
+  "earthbend_and_counters": {
+   "cards": [
+    "Toph, Hardheaded Teacher",
+    "Bumi, Unleashed",
+    "Earthbender Ascension",
+    "Annie Joins Up",
+    "Hardened Scales",
+    "Terrasymbiosis",
+    "Seismic Tutelage",
+    "Origin of Metalbending",
+    "Ba Sing Se",
+    "Toph, the First Metalbender",
+    "Stocking the Pantry"
+   ],
+   "needed_by": "early"
+  },
+  "artifact_lands": {
+   "cards": [
+    "Sol Ring",
+    "Arcane Signet",
+    "Talisman of Impulse",
+    "Wayfarer's Bauble",
+    "Heaped Harvest",
+    "Ichor Wellspring",
+    "Mishra's Bauble",
+    "Zuran Orb",
+    "Haywire Mite",
+    "Soul-Guide Lantern",
+    "Talisman of Conviction",
+    "The Stasis Coffin",
+    "Brightglass Gearhulk",
+    "Liquimetal Coating",
+    "Elsewhere Flask",
+    "Commander's Sphere"
+   ],
+   "needed_by": "early"
+  }
+ },
+ "support": {
+  "extra_land_drops": [
+   "The Earth King",
+   "Blossoming Tortoise",
+   "Heaped Harvest",
+   "Wayfarer's Bauble",
+   "Evolving Wilds",
+   "Terramorphic Expanse",
+   "Vibrant Cityscape"
+  ],
+  "land_recursion": [
+   "Blossoming Tortoise",
+   "Toph, the First Metalbender"
+  ],
+  "mana_sinks": [
+   "Tireless Tracker",
+   "Urza's Cave",
+   "Springheart Nantuko",
+   "Ba Sing Se",
+   "Chord of Calling",
+   "Secret Tunnel"
+  ],
+  "wipe_insurance": []
+ },
+ "tutors": {
+  "Chord of Calling": [
+   "landfall_payoffs",
+   "through_wide_board",
+   "earthbend_and_counters"
+  ],
+  "Brightglass Gearhulk": [
+   "artifact_lands",
+   "earthbend_and_counters"
+  ],
+  "Seismic Sense": [
+   "landfall_payoffs",
+   "land_entries"
+  ],
+  "Crop Rotation": [
+   "land_entries"
+  ]
+ },
+ "tags": {
+  "Command Tower": "land",
+  "Exotic Orchard": "land",
+  "Rootbound Crag": "land",
+  "Sunpetal Grove": "land",
+  "Clifftop Retreat": "land",
+  "Game Trail": "land",
+  "Fortified Village": "land",
+  "Furycalm Snarl": "land",
+  "Battlefield Forge": "land",
+  "Evolving Wilds": "land",
+  "Terramorphic Expanse": "land",
+  "Vibrant Cityscape": "land",
+  "Ba Sing Se": "land",
+  "Secret Tunnel": "land",
+  "Urza's Cave": "land",
+  "Gruul Turf": "land",
+  "Sol Ring": "ramp",
+  "Arcane Signet": "ramp",
+  "Talisman of Impulse": "ramp",
+  "Talisman of Conviction": "ramp",
+  "Great Divide Guide": "ramp",
+  "Sakura-Tribe Elder": "ramp",
+  "Rampant Growth": "ramp",
+  "Shared Roots": "ramp",
+  "Wayfarer's Bauble": "ramp",
+  "Harrow": "ramp",
+  "Heaped Harvest": "ramp",
+  "The Earth King": "ramp",
+  "Wrenn and Realmbreaker": [
+   "ramp",
+   "draw"
+  ],
+  "Lotus Cobra": [
+   "ramp",
+   "payoff"
+  ],
+  "Tireless Provisioner": [
+   "ramp",
+   "payoff"
+  ],
+  "Earthbender Ascension": [
+   "ramp",
+   "engine"
+  ],
+  "Blossoming Tortoise": [
+   "ramp",
+   "engine"
+  ],
+  "Crop Rotation": [
+   "ramp",
+   "tutor"
+  ],
+  "Terrasymbiosis": "draw",
+  "Ichor Wellspring": "draw",
+  "Mishra's Bauble": "draw",
+  "Soul-Guide Lantern": "draw",
+  "Liquimetal Coating": "engine",
+  "Tireless Tracker": [
+   "draw",
+   "payoff"
+  ],
+  "Valakut Exploration": [
+   "draw",
+   "payoff"
+  ],
+  "Tannuk, Memorial Ensign": [
+   "draw",
+   "payoff"
+  ],
+  "Sabotender": "payoff",
+  "Springheart Nantuko": "payoff",
+  "Bumi, Unleashed": "payoff",
+  "Seismic Tutelage": "payoff",
+  "Reckless Fireweaver": "payoff",
+  "Goblin Bombardment": "engine",
+  "Ashaya, Soul of the Wild": "engine",
+  "Toph, Hardheaded Teacher": "engine",
+  "Hardened Scales": "engine",
+  "Zuran Orb": "engine",
+  "Annie Joins Up": [
+   "engine",
+   "removal"
+  ],
+  "Brightglass Gearhulk": [
+   "tutor",
+   "draw"
+  ],
+  "Chord of Calling": "tutor",
+  "Seismic Sense": [
+   "tutor",
+   "draw"
+  ],
+  "Swords to Plowshares": "removal",
+  "Beast Within": "removal",
+  "Haywire Mite": "removal",
+  "Fateful Absence": "removal",
+  "Drannith Magistrate": "protection",
+  "Origin of Metalbending": [
+   "removal",
+   "protection"
+  ],
+  "Collective Resistance": [
+   "removal",
+   "protection"
+  ],
+  "Planar Outburst": "wipe",
+  "The Stasis Coffin": "protection",
+  "Redirect Lightning": "protection",
+  "Rampaging Baloths": "payoff",
+  "Stroke of Midnight": "removal",
+  "Chaos Warp": "removal",
+  "Rugged Prairie": "land",
+  "Elsewhere Flask": "draw",
+  "Glorious Sunrise": [
+   "ramp",
+   "draw"
+  ],
+  "Omnath, Locus of Rage": "payoff",
+  "Moraug, Fury of Akoum": [
+   "payoff",
+   "engine"
+  ],
+  "Cycle of Renewal": "ramp",
+  "Stocking the Pantry": "draw",
+  "Garruk's Uprising": [
+   "draw",
+   "payoff"
+  ],
+  "Commander's Sphere": [
+   "ramp",
+   "draw"
+  ]
+ },
+ "bad_when_drawn": {
+  "Rampant Growth": "late",
+  "Shared Roots": "late",
+  "Talisman of Impulse": "late",
+  "Talisman of Conviction": "late",
+  "Ashaya, Soul of the Wild": "early",
+  "Chord of Calling": "early",
+  "Rampaging Baloths": "early",
+  "Moraug, Fury of Akoum": "early",
+  "Omnath, Locus of Rage": "early"
+ }
+}

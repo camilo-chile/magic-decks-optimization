@@ -1,29 +1,29 @@
 {
- "plan": "Assassin tempo that ends the table: Ezio lands on turn 2 and cheap evasive Assassins (Hookblade Veteran, Basim, Brotherhood Spy, Ratonhnhaketon, Shao Jun, a flying or unblockable Ezio) connect from turn 3, so every Assassin costs {B}{B} for the rest of the turn and the hits draw cards (Ezio Blade of Vengeance, Coastal Piracy, Basim, Etrata, Waterbender Ascension, Eagle Vision); lords, double strike, Magister Sphinx (any player to 10) and the initiative (Ravenloft Adventurer) push one player after another to 10 or less, where Ezio's {W}{U}{B}{R}{G} trigger removes them, and with Ramses on the battlefield the FIRST elimination wins the whole game, while Arbaaz Mir and Shao Jun damage every opponent without combat and Propaganda, Royal Assassin, deathtouch and vigilance hold the crack-back.",
- "backup": "Without Ezio or Ramses the same Assassins keep connecting (freerunning works from any Assassin hit) under Arno, Bayek and Rally the Peasants and kill by plain damage, with Arbaaz Mir and Shao Jun adding damage that ignores blockers, and Ghostly Prison and Propaganda holding the counterattack; Restart Sequence, Layla, Jacob, Altair and The Revelations of Ezio rebuild after a wipe.",
+ "plan": "Assassin tempo that ends the table: Ezio lands on turn 2, Ezio and cheap evasive Assassins connect from turn 3, every Assassin then costs {B}{B} for the rest of the turn and every hit draws or makes a body; Cover of Darkness, Assassin Gauntlet, Frostcliff Siege and the unblockable or flying Assassins carry the team past any wall of blockers onto ONE player until he has 10 or less life, where Ezio's {W}{U}{B}{R}{G} trigger (or plain damage) removes him, and with Ramses on the battlefield that first elimination wins the whole game.",
+ "backup": "Without Ezio or Ramses the same Assassins keep connecting (any Assassin's hit turns the printed freerunning cards on) and kill by damage under Arno, Bayek and Overpowering Attack, Arbaaz Mir and Shao Jun lower all three opponents without combat, the taxes and Royal Assassin hold the counterattack, and Restart Sequence, Layla, Jacob, Altaïr and The Revelations of Ezio rebuild after a wipe.",
  "archetype": "combat_attackers",
  "secondary": "alternate_kill",
  "secondary_role": "plan",
  "commander_dependence": "attack_engine",
  "commander_mv": 2,
  "win_routes": {
-  "Ezio's elimination, made a table win by Ramses": {
+  "One elimination, made a table win by Ramses": {
    "cards": [
     "Ramses, Assassin Lord",
     "Unstoppable Slasher",
     "Magister Sphinx"
    ],
    "axis": "combat",
-   "vs_three": "With Ramses on the battlefield, any opponent who loses the game after an Assassin attacked them that turn makes me win at once (ruling 2022-09-09: any cause of loss counts), so ONE elimination beats all three: Ezio connects with a player at 10 or less and {W}{U}{B}{R}{G} removes them, or plain combat damage does. Magister Sphinx sets a player's life to 10 when it enters (a 5/5 flier that then connects), Unstoppable Slasher halves a player's life on a hit, and with Ezio in the same combat a player at 26 or less is removed (Slasher's trigger resolves first). On the kill turn every opponent is attacked by at least one Assassin. Without Ramses the route repeats once per opponent. Ramses is found by Diabolic Tutor, by Entomb plus Restart Sequence, Layla, Jacob, Altair or The Revelations of Ezio."
+   "vs_three": "With Ramses out, any opponent who loses the game in a turn in which an Assassin of mine attacked him makes me win at once, so ONE elimination beats all three. The elimination: Ezio connects with a player at 10 or less and I pay {W}{U}{B}{R}{G}, or damage does it. Magister Sphinx sets a life total to 10, Unstoppable Slasher halves one. Without Ramses the route repeats once per opponent. Ramses is found by Diabolic Tutor, or by Entomb with Restart Sequence, Layla, Jacob, Altaïr or The Revelations of Ezio."
   },
   "Assassin team beatdown": {
    "cards": [
     "Arno Dorian",
     "Bayek of Siwa",
-    "Rally the Peasants"
+    "Overpowering Attack"
    ],
    "axis": "combat",
-   "vs_three": "Five or six Assassins split their attacks over the three opponents each turn: Arno gives every other Assassin +2/+0, Bayek gives the legendary attackers double strike on my turn, Rally the Peasants adds +2/+0 to the whole team at instant speed and again with flashback. Each of these raises the damage on all three players at once, and each kill by damage is also a Ramses win."
+   "vs_three": "The whole team hits every combat: Arno gives each other Assassin +2/+0, Bayek gives the historic attackers double strike, Overpowering Attack untaps the attackers for a second combat with every trigger again. The damage can be split over three opponents or put on one after another; each kill by damage also counts for Ramses."
   },
   "Noncombat damage to each opponent": {
    "cards": [
@@ -31,7 +31,15 @@
     "Shao Jun"
    ],
    "axis": "noncombat",
-   "vs_three": "Both hit EACH opponent without passing a blocker: Arbaaz Mir deals 1 to each opponent whenever a nontoken historic permanent enters under my control (40 of the 99 cards are legendary, artifacts or the Saga, and each recast of Ezio counts), and Shao Jun deals 1 to each opponent for every two untapped artifacts I tap (17 artifacts; tapped Equipment keeps working). Together they bring all three players toward 10 at the same time, where Ezio's trigger or one attack finishes each of them."
+   "vs_three": "Both hit EACH opponent and no blocker matters: Arbaaz Mir deals 1 to each opponent for every nontoken legend, artifact or Saga that enters, Shao Jun deals 1 to each opponent for every two untapped artifacts I tap. They bring all three opponents toward 10 at the same time."
+  },
+  "Godo and Helm of the Host": {
+   "cards": [
+    "Godo, Bandit Warlord",
+    "Helm of the Host"
+   ],
+   "axis": "combat",
+   "vs_three": "Godo puts Helm of the Host onto the battlefield; once equipped (five mana) every combat makes a new hasty Godo whose first attack untaps the Godos (Samurai) and adds another combat: attacks without end against the three players. It needs neither Ezio nor Ramses."
   }
  },
  "functions": {
@@ -55,30 +63,36 @@
     "Etrata, the Silencer",
     "Aya of Alexandria",
     "Layla Hassan",
+    "Ravenloft Adventurer",
     "Ezio, Blade of Vengeance",
     "Bayek of Siwa",
     "Magister Sphinx",
-    "Ravenloft Adventurer"
+    "Adéwalé, Breaker of Chains",
+    "Thorn of the Black Rose",
+    "Eivor, Wolf-Kissed",
+    "Raven Eagle",
+    "Adrestia"
    ]
   },
   "through_wide_board": {
    "needed_by": "early",
    "cards": [
+    "Cover of Darkness",
+    "Assassin Gauntlet",
+    "Day of Black Sun",
+    "Frostcliff Siege",
     "Hookblade Veteran",
     "Basim Ibn Ishaq",
     "Brotherhood Spy",
     "Shao Jun",
     "Ratonhnhaké꞉ton",
     "Etrata, the Silencer",
-    "Mechanical Glider",
     "Enter the Avatar State",
-    "Assassin Gauntlet",
-    "Mephitic Vapors",
     "Waterbender Ascension",
     "Evie Frye",
     "Arbaaz Mir",
     "Magister Sphinx",
-    "Haunted Cloak"
+    "Raven Eagle"
    ]
   },
   "through_big_creatures": {
@@ -86,18 +100,20 @@
    "cards": [
     "Swords to Plowshares",
     "Infernal Grasp",
-    "Assassin's Trophy",
     "Terminate",
+    "Assassin's Trophy",
     "Mortify",
-    "Utter End",
+    "Thorn of the Black Rose",
     "Royal Assassin",
     "Etrata, the Silencer",
+    "The Revelations of Ezio",
     "Ramses, Assassin Lord",
     "Arno Dorian",
     "Queen Marchesa",
     "Unstoppable Slasher",
     "Ezio, Blade of Vengeance",
-    "The Revelations of Ezio"
+    "Go for the Throat",
+    "Path to Exile"
    ]
   },
   "condition_enablers": {
@@ -109,16 +125,20 @@
     "Arno Dorian",
     "Bayek of Siwa",
     "Ramses, Assassin Lord",
-    "Rally the Peasants",
+    "Overpowering Attack",
+    "Frostcliff Siege",
     "Aya of Alexandria",
     "Altaïr Ibn-La'Ahad",
     "Queen Marchesa",
+    "Ravenloft Adventurer",
     "Unstoppable Slasher",
     "Magister Sphinx",
     "Basim Ibn Ishaq",
     "Desmond Miles",
     "Brotherhood Spy",
-    "Ratonhnhaké꞉ton"
+    "Ratonhnhaké꞉ton",
+    "Eivor, Wolf-Kissed",
+    "Raven Eagle"
    ]
   },
   "team_finishers": {
@@ -127,48 +147,47 @@
     "Ramses, Assassin Lord",
     "Arno Dorian",
     "Bayek of Siwa",
-    "Rally the Peasants",
+    "Overpowering Attack",
     "Shao Jun",
-    "Arbaaz Mir"
+    "Arbaaz Mir",
+    "Godo, Bandit Warlord",
+    "Helm of the Host"
    ]
   }
  },
  "support": {
   "haste": [
    "Swiftfoot Boots",
-   "Hidden Footblade",
-   "Haunted Cloak",
-   "Queen Marchesa"
+   "Frostcliff Siege",
+   "Queen Marchesa",
+   "Eivor, Wolf-Kissed"
   ],
   "team_evasion": [
+   "Cover of Darkness",
    "Assassin Gauntlet",
-   "Mephitic Vapors",
-   "Waterbender Ascension",
+   "Frostcliff Siege",
+   "Day of Black Sun",
    "Secret Tunnel"
   ],
   "defense_while_tapped": [
    "Propaganda",
+   "Ghostly Prison",
    "Royal Assassin",
    "Etrata, Deadly Fugitive",
-   "Hakoda, Selfless Commander",
-   "Haunted Cloak",
-   "Gold-Forged Thopteryx",
-   "Ghostly Prison"
+   "Thorn of the Black Rose"
   ],
   "combat_draw": [
    "Ezio, Blade of Vengeance",
    "Coastal Piracy",
-   "Etrata, Deadly Fugitive",
    "Waterbender Ascension",
+   "Etrata, Deadly Fugitive",
    "Eagle Vision",
    "Jacob Frye",
-   "Assassin Gauntlet"
+   "Layla Hassan",
+   "Raven Eagle",
+   "Adrestia"
   ],
   "wipe_insurance": [
-   "Hakoda, Selfless Commander",
-   "Haystack",
-   "Get Out",
-   "Mana Leak",
    "Restart Sequence",
    "Layla Hassan",
    "Jacob Frye",
@@ -180,13 +199,15 @@
    "Command Tower",
    "Exotic Orchard",
    "Path of Ancestry",
+   "Abstergo Entertainment",
    "Arcane Signet",
    "Fellwar Stone",
    "Chromatic Lantern",
-   "Bender's Waterskin",
    "Commander's Sphere",
+   "Viewpoint Synchronization",
+   "Golgari Signet",
    "Black Market Connections",
-   "Abstergo Entertainment"
+   "Relic of Legends"
   ]
  },
  "tutors": {
@@ -199,189 +220,144 @@
   ],
   "Entomb": [
    "condition_enablers"
-  ]
+  ],
+  "Godo, Bandit Warlord": []
  },
  "tags": {
-  "Sol Ring": "ramp",
-  "Arcane Signet": "ramp",
-  "Fellwar Stone": "ramp",
-  "Talisman of Progress": "ramp",
-  "Golgari Signet": "ramp",
-  "Rakdos Signet": "ramp",
-  "Orzhov Signet": "ramp",
-  "Chromatic Lantern": "ramp",
-  "Bender's Waterskin": "ramp",
-  "Commander's Sphere": "ramp",
-  "Black Market Connections": [
-   "draw",
-   "ramp"
-  ],
   "Hookblade Veteran": "engine",
+  "Desmond Miles": "engine",
+  "Brotherhood Spy": "engine",
+  "Jacob Frye": "engine",
+  "Ratonhnhaké꞉ton": "engine",
+  "Altaïr Ibn-La'Ahad": "engine",
+  "Aya of Alexandria": "engine",
+  "Layla Hassan": "engine",
+  "Cover of Darkness": "engine",
+  "Assassin Gauntlet": "engine",
+  "Propaganda": "engine",
+  "Ghostly Prison": "engine",
+  "Ravenloft Adventurer": "engine",
   "Basim Ibn Ishaq": [
    "engine",
    "draw"
   ],
-  "Desmond Miles": "engine",
-  "Brotherhood Spy": "engine",
   "Evie Frye": [
    "engine",
    "draw"
   ],
-  "Arbaaz Mir": "payoff",
-  "Gold-Forged Thopteryx": "protection",
-  "Jacob Frye": "engine",
-  "Unstoppable Slasher": "payoff",
-  "Royal Assassin": "removal",
-  "Ratonhnhaké꞉ton": "engine",
-  "Shao Jun": "payoff",
-  "Altaïr Ibn-La'Ahad": "engine",
-  "Etrata, Deadly Fugitive": [
-   "engine",
-   "draw"
-  ],
-  "Ramses, Assassin Lord": "payoff",
-  "Arno Dorian": "payoff",
   "Queen Marchesa": [
    "engine",
    "draw"
   ],
-  "Etrata, the Silencer": [
+  "Etrata, Deadly Fugitive": [
    "engine",
-   "removal"
+   "draw"
   ],
-  "Aya of Alexandria": "engine",
-  "Layla Hassan": "engine",
-  "Hakoda, Selfless Commander": "protection",
   "Ezio, Blade of Vengeance": [
    "draw",
    "engine"
   ],
-  "Bayek of Siwa": "payoff",
-  "Coastal Piracy": "draw",
-  "Propaganda": "engine",
   "Waterbender Ascension": [
    "draw",
    "engine"
   ],
+  "Frostcliff Siege": "engine",
+  "Coastal Piracy": "draw",
+  "Eagle Vision": "draw",
+  "Arbaaz Mir": "payoff",
+  "Shao Jun": "payoff",
+  "Unstoppable Slasher": "payoff",
+  "Ramses, Assassin Lord": "payoff",
+  "Arno Dorian": "payoff",
+  "Bayek of Siwa": "payoff",
+  "Magister Sphinx": "payoff",
+  "Overpowering Attack": "payoff",
+  "Royal Assassin": "removal",
+  "Etrata, the Silencer": [
+   "engine",
+   "removal"
+  ],
+  "Swiftfoot Boots": "protection",
+  "Enter the Avatar State": "protection",
+  "Swords to Plowshares": "removal",
+  "Infernal Grasp": "removal",
+  "Terminate": "removal",
+  "Assassin's Trophy": "removal",
+  "Mortify": "removal",
+  "Day of Black Sun": "wipe",
+  "Entomb": "tutor",
+  "Diabolic Tutor": "tutor",
+  "Restart Sequence": "backup",
   "The Revelations of Ezio": [
    "backup",
    "removal"
   ],
-  "Swiftfoot Boots": "protection",
-  "Hidden Footblade": "engine",
-  "Haunted Cloak": "engine",
-  "Assassin Gauntlet": "engine",
-  "Mechanical Glider": "engine",
-  "Haystack": "protection",
-  "Swords to Plowshares": "removal",
-  "Infernal Grasp": "removal",
-  "Assassin's Trophy": "removal",
-  "Terminate": "removal",
-  "Mortify": "removal",
-  "Utter End": "removal",
-  "Mana Leak": [
-   "removal",
-   "protection"
-  ],
-  "Get Out": [
-   "protection",
-   "removal"
-  ],
-  "Enter the Avatar State": "protection",
-  "Imp's Mischief": "protection",
-  "Rally the Peasants": "payoff",
-  "Entomb": "tutor",
-  "Restart Sequence": "backup",
-  "Eagle Vision": "draw",
-  "Diabolic Tutor": "tutor",
-  "Mephitic Vapors": "wipe",
+  "Sol Ring": "ramp",
+  "Arcane Signet": "ramp",
+  "Fellwar Stone": "ramp",
+  "Chromatic Lantern": "ramp",
+  "Commander's Sphere": "ramp",
+  "Viewpoint Synchronization": "ramp",
   "Command Tower": "land",
   "Exotic Orchard": "land",
   "Path of Ancestry": "land",
   "Brotherhood Headquarters": "land",
   "Abstergo Entertainment": "land",
-  "Concealed Courtyard": "land",
-  "Isolated Chapel": "land",
-  "Drowned Catacomb": "land",
-  "Sunken Hollow": "land",
-  "Dragonskull Summit": "land",
-  "Smoldering Marsh": "land",
-  "Woodland Cemetery": "land",
-  "Battlefield Forge": "land",
-  "Sulfur Falls": "land",
-  "Hinterland Harbor": "land",
-  "Prairie Stream": "land",
-  "Glacial Fortress": "land",
-  "Woodland Chasm": "land",
-  "Ravenloft Adventurer": "engine",
-  "Ghostly Prison": "protection",
   "Secret Tunnel": "land",
-  "Magister Sphinx": "payoff"
+  "Drowned Catacomb": "land",
+  "Dragonskull Summit": "land",
+  "Isolated Chapel": "land",
+  "Woodland Cemetery": "land",
+  "Sunken Hollow": "land",
+  "Smoldering Marsh": "land",
+  "Concealed Courtyard": "land",
+  "Battlefield Forge": "land",
+  "Golgari Signet": "ramp",
+  "Go for the Throat": "removal",
+  "Black Market Connections": [
+   "draw",
+   "ramp"
+  ],
+  "Deflecting Swat": "protection",
+  "Path to Exile": "removal",
+  "Relic of Legends": "ramp",
+  "Underground River": "land",
+  "Sulfurous Springs": "land",
+  "Adéwalé, Breaker of Chains": [
+   "draw",
+   "engine"
+  ],
+  "Thorn of the Black Rose": [
+   "draw",
+   "engine"
+  ],
+  "Eivor, Wolf-Kissed": "payoff",
+  "Raven Eagle": [
+   "engine",
+   "draw"
+  ],
+  "Adrestia": [
+   "engine",
+   "draw"
+  ],
+  "Godo, Bandit Warlord": [
+   "payoff",
+   "tutor"
+  ],
+  "Helm of the Host": "payoff"
  },
  "bad_when_drawn": {
-  "Sol Ring": "never",
-  "Arcane Signet": "never",
-  "Fellwar Stone": "never",
-  "Talisman of Progress": "never",
-  "Golgari Signet": "never",
-  "Rakdos Signet": "never",
-  "Orzhov Signet": "never",
-  "Chromatic Lantern": "never",
-  "Bender's Waterskin": "never",
-  "Commander's Sphere": "never",
-  "Black Market Connections": "never",
-  "Hookblade Veteran": "late",
-  "Basim Ibn Ishaq": "never",
-  "Desmond Miles": "never",
-  "Brotherhood Spy": "never",
-  "Evie Frye": "never",
-  "Arbaaz Mir": "never",
-  "Gold-Forged Thopteryx": "never",
-  "Jacob Frye": "never",
-  "Unstoppable Slasher": "never",
-  "Royal Assassin": "never",
-  "Ratonhnhaké꞉ton": "never",
-  "Shao Jun": "never",
-  "Altaïr Ibn-La'Ahad": "early",
-  "Etrata, Deadly Fugitive": "never",
-  "Ramses, Assassin Lord": "never",
-  "Arno Dorian": "never",
-  "Queen Marchesa": "never",
-  "Etrata, the Silencer": "never",
-  "Aya of Alexandria": "never",
-  "Layla Hassan": "never",
-  "Hakoda, Selfless Commander": "never",
-  "Ezio, Blade of Vengeance": "early",
-  "Bayek of Siwa": "early",
-  "Coastal Piracy": "never",
-  "Propaganda": "never",
-  "Waterbender Ascension": "never",
-  "The Revelations of Ezio": "never",
-  "Swiftfoot Boots": "never",
-  "Hidden Footblade": "never",
-  "Haunted Cloak": "never",
-  "Assassin Gauntlet": "never",
-  "Mechanical Glider": "never",
-  "Haystack": "never",
-  "Swords to Plowshares": "never",
-  "Infernal Grasp": "never",
-  "Assassin's Trophy": "never",
-  "Terminate": "never",
-  "Mortify": "never",
-  "Utter End": "never",
-  "Mana Leak": "late",
-  "Get Out": "never",
-  "Enter the Avatar State": "never",
-  "Imp's Mischief": "never",
-  "Rally the Peasants": "early",
-  "Entomb": "early",
+  "Magister Sphinx": "early",
+  "Overpowering Attack": "early",
   "Restart Sequence": "early",
-  "Eagle Vision": "early",
-  "Diabolic Tutor": "never",
-  "Mephitic Vapors": "late",
-  "Ravenloft Adventurer": "never",
-  "Ghostly Prison": "never",
-  "Secret Tunnel": "never",
-  "Magister Sphinx": "early"
+  "Entomb": "early",
+  "Diabolic Tutor": "early",
+  "Altaïr Ibn-La'Ahad": "early",
+  "Hookblade Veteran": "late",
+  "Viewpoint Synchronization": "late",
+  "Waterbender Ascension": "late",
+  "Eivor, Wolf-Kissed": "early",
+  "Godo, Bandit Warlord": "early",
+  "Helm of the Host": "early"
  }
 }

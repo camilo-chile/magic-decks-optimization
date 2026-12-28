@@ -1,13 +1,13 @@
 # Bracket check: spanish-deck (PASS)
 
-Target Bracket 3; floor found 1; 100 cards, 100 recognized.
+Target Bracket 4; floor found 1; 100 cards, 100 recognized.
 
 - Game Changers (0): none
 - Extra-turn cards (0): none
 - Mass land denial: none
 - Reversible cards (never allowed): none
 
-## Spellbook: 1 variants inside the list, 0 flagged, 119 one card away
+## Spellbook: 0 variants inside the list, 0 flagged, 92 one card away
 
 
 ## Rejections

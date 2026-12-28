@@ -1,5 +1,5 @@
 {
- "note": "The 14 decks kept on Moxfield (owner, 2026-11-15): base list, iteration 1 (first purchase), iteration 2 (decks bought 2026-11-09) and iteration 3 (collection-only optimization), each with its Commander Salt reading of 2026-11-15 (deck pages, not the leaderboard). Iter 3 Ezio includes Magister Sphinx for Eivor; Iter 3 Azula includes Kolaghan's Command and Chromatic Lantern (2026-11-15) and the fix round of 2026-11-21 (Octopus Form, Bitter Triumph, Theater of Horrors). Pillars only where they were read (decks/reports/salt-diagnosis-20261115.md). Floors: decks/phase2.json salt_floors.",
+ "note": "The 18 decks kept on Moxfield: base list, iteration 1 (first purchase), iteration 2 (decks bought 2026-11-09), iteration 3 (collection-only optimization) and iteration 3.5 (iter35, whole collection with the verdict rule, 2026-12-26), each with its Commander Salt reading (2026-11-15; iter35 2026-12-26: bracket is the one Salt gives, its WotC estimate was 4, 4, 4 and 2 for Azula, Toph, Ezio and Kilo) (deck pages, not the leaderboard). Iter 3 Ezio includes Magister Sphinx for Eivor; Iter 3 Azula includes Kolaghan's Command and Chromatic Lantern (2026-11-15) and the fix round of 2026-11-21 (Octopus Form, Bitter Triumph, Theater of Horrors). Pillars only where they were read (decks/reports/salt-diagnosis-20261115.md). Floors: decks/phase2.json salt_floors.",
  "decks": [
   {
    "deck": "azula",
@@ -52,6 +52,23 @@
    }
   },
   {
+   "deck": "azula",
+   "stage": "iter35",
+   "list": "decks/history/azula-iter35.txt",
+   "moxfield": "https://moxfield.com/decks/Ff-jufA7IU6G7jUIKw6kTQ",
+   "salt_url": "https://www.commandersalt.com/details/deck/ffdcdc6e519beb808e1fef2b1411d532",
+   "power": 7.1,
+   "bracket": "3",
+   "salt": 71.2,
+   "measured": "2026-12-27",
+   "pillars": {
+    "consistency": 317,
+    "efficiency": 376,
+    "interaction": 234,
+    "wincons": 160
+   }
+  },
+  {
    "deck": "toph",
    "stage": "base",
    "list": "decks/history/toph-base.txt",
@@ -96,6 +113,23 @@
    "measured": "2026-11-15"
   },
   {
+   "deck": "toph",
+   "stage": "iter35",
+   "list": "decks/history/toph-iter35.txt",
+   "moxfield": "https://moxfield.com/decks/SIq93HhvskCLqGf5aZknog",
+   "salt_url": "https://www.commandersalt.com/details/deck/d58b5303b8ba643025dace25a7132404",
+   "power": 7.2,
+   "bracket": "4",
+   "salt": 97.0,
+   "measured": "2026-12-27",
+   "pillars": {
+    "consistency": 333,
+    "efficiency": 282,
+    "interaction": 165,
+    "wincons": 1744
+   }
+  },
+  {
    "deck": "ezio",
    "stage": "iter1",
    "list": "decks/history/ezio-iter1.txt",
@@ -138,6 +172,23 @@
     "efficiency": 193,
     "interaction": 173,
     "wincons": 366
+   }
+  },
+  {
+   "deck": "ezio",
+   "stage": "iter35",
+   "list": "decks/history/ezio-iter35.txt",
+   "moxfield": "https://moxfield.com/decks/0H8fbbJiDUq7SO0LLwTYww",
+   "salt_url": "https://www.commandersalt.com/details/deck/eee1ba45762bdd79518943ff2e205933",
+   "power": 6.1,
+   "bracket": "4",
+   "salt": 58.1,
+   "measured": "2026-12-27",
+   "pillars": {
+    "consistency": 215,
+    "efficiency": 162,
+    "interaction": 184,
+    "wincons": 550
    }
   },
   {
@@ -189,6 +240,23 @@
     "efficiency": 137,
     "interaction": 108,
     "wincons": 125
+   }
+  },
+  {
+   "deck": "kilo",
+   "stage": "iter35",
+   "list": "decks/history/kilo-iter35.txt",
+   "moxfield": "https://moxfield.com/decks/T3GaKlqrlEayd8RHd9yTOQ",
+   "salt_url": "https://www.commandersalt.com/details/deck/1b92be54ee2f2b845f2e63e35b2e1d86",
+   "power": 4.0,
+   "bracket": "2",
+   "salt": 52.4,
+   "measured": "2026-12-27",
+   "pillars": {
+    "consistency": 233,
+    "efficiency": 144,
+    "interaction": 107,
+    "wincons": 106
    }
   }
  ]

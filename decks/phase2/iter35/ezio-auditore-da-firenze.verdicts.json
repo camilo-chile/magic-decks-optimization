@@ -233,27 +233,6 @@
    "beats": "Lion Vulture",
    "why": "A 3/4 body with the initiative: a land at once, then a dungeon room each upkeep and on each new claim, which an evasive team takes back by hitting; creatures that die are exiled. The Vulture never costs {B}{B} and gives nothing the turn no opponent lost life."
   },
-  "Hakoda, Selfless Commander": {
-   "functions": [
-    "protection",
-    "wipe_insurance",
-    "defense_while_tapped",
-    "creature_body"
-   ],
-   "beats": "Make a Stand",
-   "why": "Waits on the battlefield as a vigilant 3/5 blocker, and when a destroy or damage wipe comes he costs nothing: +0/+5 and indestructible for the team. Make a Stand does the same job with three mana held up through each opponent's turn."
-  },
-  "Gold-Forged Thopteryx": {
-   "functions": [
-    "protection",
-    "evasion",
-    "lifegain",
-    "defense_while_tapped",
-    "creature_body"
-   ],
-   "beats": "Champion's Helm",
-   "why": "For two mana Ezio and each of the other nineteen legends of the list get ward {2}, on a flying lifelink body that also blocks. Champion's Helm protects one legend for four mana in total."
-  },
   "Ezio, Blade of Vengeance": {
    "functions": [
     "draw",
@@ -296,14 +275,6 @@
    ],
    "beats": "Bleeding Effect",
    "why": "Two mana, permanent, and works the moment it lands: each Assassin can be blocked only by artifact or black creatures, so most walls of small tokens stop nobody. Bleeding Effect costs four and waits for a flying creature card in my graveyard."
-  },
-  "Mechanical Glider": {
-   "functions": [
-    "evasion",
-    "through_wide_board"
-   ],
-   "beats": "Cobbled Wings",
-   "why": "One mana in total and it is already attached: Ezio flies on turn 3 and the freerunning turn begins over any ground wall; later {2} moves it. Cobbled Wings costs three before the first flight."
   },
   "Assassin Gauntlet": {
    "functions": [
@@ -433,15 +404,6 @@
    "beats": "Angelic Intervention",
    "why": "One white mana gives flying AND hexproof, first strike and lifelink: it makes Ezio connect or saves him, whichever the turn needs. Angelic Intervention costs two and gets past only blockers of one color."
   },
-  "Mana Leak": {
-   "functions": [
-    "counterspell",
-    "protection",
-    "wipe_insurance"
-   ],
-   "beats": "Negate",
-   "why": "Stops creatures too, so the big blocker, the commander and the wipe are all targets, and three extra mana are rarely open in the turns 3 to 7 where I win. Negate never answers a creature."
-  },
   "Swords to Plowshares": {
    "functions": [
     "removal",
@@ -482,14 +444,6 @@
    "beats": "Stroke of Midnight",
    "why": "Creature or enchantment at instant speed with two colors, so it reaches a commander protected from monocolored spells. Stroke of Midnight cannot, and leaves a chump blocker. The owner's defended card."
   },
-  "Utter End": {
-   "functions": [
-    "removal",
-    "through_big_creatures"
-   ],
-   "beats": "Chaos Warp",
-   "why": "Exiles any nonland permanent and is multicolored: the last answer to an indestructible, recurring or protected thing. Chaos Warp may hand its owner something better. The owner's defended card."
-  },
   "Day of Black Sun": {
    "functions": [
     "wipe",
@@ -529,7 +483,7 @@
     "payment_enablers"
    ],
    "beats": "Great Divide Guide",
-   "why": "Every land makes all five colors, so five lands are the {W}{U}{B}{R}{G} payment. Great Divide Guide does it for one mana less on a 2/3 body that any removal or small sweeper takes away."
+   "why": "Every land makes all five colors, so five lands are the {W}{U}{B}{R}{G} payment and no hand is stuck without black; as an artifact it stays when creatures are swept, which is when the deck needs its colors to rebuild."
   },
   "Commander's Sphere": {
    "functions": [
@@ -641,13 +595,6 @@
    "beats": "Shadowblood Ridge",
    "why": "A Swamp and Mountain by type that switches on the check lands and taps alone. Shadowblood Ridge needs another mana source to work."
   },
-  "Prairie Stream": {
-   "functions": [
-    "land"
-   ],
-   "beats": "Adarkar Wastes",
-   "why": "A Plains and Island by type: it switches on Catacomb, Chapel, Fortress and Falls, and never costs life. Adarkar Wastes is untapped sooner but charges 1 life each time and supports no other land."
-  },
   "Concealed Courtyard": {
    "functions": [
     "land"
@@ -712,20 +659,6 @@
    "beats": "Bender's Waterskin",
    "why": "Any color itself, and each untapped legend adds one more of any color: after a hit the Assassins cast with freerunning pay for the next one even while summoning sick. Bender's Waterskin gives its extra mana in the turns of others, where this deck holds few instants."
   },
-  "Sulfur Falls": {
-   "functions": [
-    "land"
-   ],
-   "beats": "Hinterland Harbor",
-   "why": "Blue and red, two colors of the payment, untapped beside any of the Islands or Mountains of the list. Hinterland Harbor looks for a single Forest besides the Islands and brings no red."
-  },
-  "Glacial Fortress": {
-   "functions": [
-    "land"
-   ],
-   "beats": "Radiant Summit",
-   "why": "White and blue, untapped beside any Plains or Island, eight cards of the list. Radiant Summit enters tapped until two basics are out, often on the turn when Ezio attacks for the first time."
-  },
   "Underground River": {
    "functions": [
     "land"
@@ -759,6 +692,45 @@
    ],
    "beats": "Lion Vulture",
    "why": "{B}{B} after a hit for the crown, one card in every end step, and a deathtouch blocker that guards it. The Vulture is no Assassin, always costs four and draws only when an opponent lost life."
+  },
+  "Adrestia": {
+   "functions": [
+    "draw",
+    "attackers",
+    "evasion"
+   ],
+   "why": "A Vehicle that any one-power Assassin crews and that draws a card each time it attacks; it is an artifact, so sorcery-speed sweepers miss it, and it gives the deck an attacker and card flow in the turns after a wipe."
+  },
+  "Eivor, Wolf-Kissed": {
+   "functions": [
+    "attackers",
+    "haste",
+    "condition_enablers"
+   ],
+   "why": "Seven power with trample and haste the turn it lands, an Assassin that turns on freerunning by itself; the deck has few threats that force through big blockers, and each hit can put a land and a Saga onto the battlefield."
+  },
+  "Godo, Bandit Warlord": {
+   "functions": [
+    "win_line",
+    "tutor",
+    "creature_body"
+   ],
+   "why": "Brings Helm of the Host straight onto the battlefield; the next copy of Godo makes combats without end, a win that does not need Ezio alive. Without the pair the list loses 3.33 W, and 3.14 at the hardest table."
+  },
+  "Helm of the Host": {
+   "functions": [
+    "win_line",
+    "payoff"
+   ],
+   "why": "With Godo it is a win in one card drawn; alone each combat adds a hasty copy of Ramses, Eivor or Ezio that is not legendary, so the attackers keep their triggers. Without the pair the list loses 3.33 W."
+  },
+  "Raven Eagle": {
+   "functions": [
+    "evasion",
+    "creature_body",
+    "draw"
+   ],
+   "why": "A flying Assassin: it connects over a ground wall, which starts freerunning, and each attack takes a card out of a graveyard, with a Clue when it was a creature. The attacker sweep still pays for more bodies of this kind."
   }
  },
  "out": {
@@ -793,7 +765,10 @@
     "removal"
    ],
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "Utter End costs one more, exiles for good and is multicolored; the Iceberg gives the creature back when an enchantment removal hits it, and it cannot reach a commander protected from monocolored.",
    "for_it": "Flash, three mana, any nonland permanent, and only one white in the cost."
@@ -822,19 +797,6 @@
    ],
    "why": "Arcane Signet makes any color AND adds a mana. Abundant Growth fixes one land, adds no mana, and asks for green on turn 1 or 2, the least available color of the list.",
    "for_it": "It replaces itself, so it costs one mana and no card for a five color land."
-  },
-  "Adrestia": {
-   "class": "serious",
-   "functions": [
-    "draw",
-    "attackers",
-    "evasion"
-   ],
-   "better": [
-    "Mechanical Glider"
-   ],
-   "why": "Mechanical Glider lets Ezio himself connect for one mana, which starts freerunning. Adrestia needs an Assassin tapped to crew it, so that Assassin does not attack, and islandwalk works only against blue players.",
-   "for_it": "Four power for crew 1, a card at each attack when an Assassin crews it, and it becomes an Assassin whose hit counts."
   },
   "Aether Gale": {
    "class": "serious",
@@ -924,7 +886,10 @@
     "protection"
    ],
    "better": [
-    "Hakoda, Selfless Commander"
+    "Layla Hassan",
+    "Restart Sequence",
+    "The Revelations of Ezio",
+    "Swiftfoot Boots"
    ],
    "why": "Hakoda costs nothing on the turn of the wipe, since he already sits on the battlefield. Appa needs four mana open with {W}{W} and then two mana for each creature to be cast again.",
    "for_it": "Flash and any number of permanents saved, even from exile wipes, and each recast leaves a 1/1 Ally."
@@ -1081,8 +1046,7 @@
     "combat_trick"
    ],
    "better": [
-    "Swiftfoot Boots",
-    "Gold-Forged Thopteryx"
+    "Swiftfoot Boots"
    ],
    "why": "Swiftfoot Boots give hexproof with haste for two plus one mana. The Helm costs three plus one and adds +2/+2, which gets through nothing. Gold-Forged Thopteryx covers all the legends at once.",
    "for_it": "Ezio becomes a 5/4 hexproof menace attacker, and each hit counts more toward 10 life."
@@ -1094,7 +1058,6 @@
     "through_big_creatures"
    ],
    "better": [
-    "Utter End",
     "Assassin's Trophy"
    ],
    "why": "Utter End exiles without giving anything back, Assassin's Trophy costs one mana less. Chaos Warp turns up another permanent for its owner more than half of the time.",
@@ -1118,9 +1081,12 @@
     "through_wide_board"
    ],
    "better": [
-    "Mechanical Glider"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Brotherhood Spy",
+    "Evie Frye"
    ],
-   "why": "Mechanical Glider costs one mana and is attached on entry, so Ezio flies on turn 3 with two mana left. The Wings cost three before the first flight; their cheaper later moves come after the turns that matter.",
+   "why": "Three mana before the first flight, spent in the turn when the deck should add an attacker; the list already passes its count of ways through blockers, and most of them are also bodies or answers.",
    "for_it": "Moving it costs {1}, half of the Glider's, over a long game."
   },
   "Collective Resistance": {
@@ -1243,7 +1209,6 @@
     "creature_body"
    ],
    "better": [
-    "Mana Leak",
     "Royal Assassin"
    ],
    "why": "Mana Leak stops what really breaks this plan, the wipe. The Magistrate only prevents commander recasts and graveyard or exile casting; on turn 2 I want Ezio himself on the battlefield, and a 1/3 that is no Assassin turns nothing on. Royal Assassin is the utility body that changes combat each turn.",
@@ -1262,20 +1227,6 @@
    ],
    "why": "Assassin's Trophy destroys any permanent for two mana. The Jailer takes one permanent of value 3 or greater and gives it back when a 3/3 body dies. Mortify is final.",
    "for_it": "Removal and a 3/3 body in one three mana card, artifacts and enchantments included."
-  },
-  "Eivor, Wolf-Kissed": {
-   "class": "serious",
-   "functions": [
-    "attackers",
-    "haste",
-    "condition_enablers"
-   ],
-   "better": [
-    "Magister Sphinx",
-    "Bayek of Siwa"
-   ],
-   "why": "Magister Sphinx takes a player from any total to 10 as it enters, which one trampling hit of 7 does not. Bayek of Siwa costs one less and doubles the whole team. Eivor lifts nobody else, and the mill gives one land or the one Saga of the list.",
-   "for_it": "Seven trample haste damage by itself for {B}{B} after a hit: through any wall, on the turn it is cast."
   },
   "Embodiment of Fury": {
    "class": "serious",
@@ -1299,8 +1250,7 @@
     "attackers"
    ],
    "better": [
-    "Aya of Alexandria",
-    "Hakoda, Selfless Commander"
+    "Aya of Alexandria"
    ],
    "why": "Aya of Alexandria makes a new permanent attacker for each historic hit. The Embodiment costs five, is no Assassin and exposes my lands to every removal. As a vigilant body Hakoda costs less and saves the team.",
    "for_it": "A 4/4 vigilant body that adds a 3/3 vigilant haste attacker for each land drop."
@@ -1326,7 +1276,6 @@
     "through_wide_board"
    ],
    "better": [
-    "Mechanical Glider",
     "Waterbender Ascension"
    ],
    "why": "Mechanical Glider gives a permanent flight for the same one mana, so it works turn after turn and on any creature. The Enigma needs blue on turn 3 for one hit; Waterbender Ascension repeats the unblockable every turn.",
@@ -1339,8 +1288,7 @@
     "through_big_creatures"
    ],
    "better": [
-    "Swords to Plowshares",
-    "Utter End"
+    "Swords to Plowshares"
    ],
    "why": "Swords to Plowshares costs one mana, at instant speed, and has no size limit. Exorcise is a sorcery that ignores creatures of power 3 or less. Utter End covers artifacts and enchantments too, and is multicolored.",
    "for_it": "Exile for two mana over three permanent types, and the big creatures are exactly its targets."
@@ -1461,7 +1409,6 @@
     "through_big_creatures"
    ],
    "better": [
-    "Mechanical Glider",
     "Infernal Grasp"
    ],
    "why": "Mechanical Glider does the flying for one mana, attached at once. The Staff costs five mana before the first flight, and the airbent creature comes back for {2}. Infernal Grasp destroys any creature for two.",
@@ -1645,7 +1592,6 @@
     "evasion"
    ],
    "better": [
-    "Mechanical Glider",
     "Waterbender Ascension"
    ],
    "why": "Mechanical Glider gives flying for one mana of any kind on turn 3 with Ezio, which leaves {B}{B} open with three lands. Hookblade costs two with a white, so that turn has one mana left; the +1/+0 does not pay for the lost freerunning. Waterbender Ascension moves the evasion to any creature without an equip.",
@@ -1700,7 +1646,6 @@
     "protection"
    ],
    "better": [
-    "Gold-Forged Thopteryx",
     "Swords to Plowshares"
    ],
    "why": "Gold-Forged Thopteryx gives ward {2} to every legend, not one. The Bow's bite equals my power, 2 or 3 in the early turns, so it kills small bodies only; Swords to Plowshares kills any for one mana.",
@@ -1713,8 +1658,7 @@
     "through_big_creatures"
    ],
    "better": [
-    "Terminate",
-    "Utter End"
+    "Terminate"
    ],
    "why": "Terminate kills the blocker for one mana less, at instant speed; commanders that return cost their owner two more mana each time. Utter End for one more mana hits any permanent. The Moon also gives its controller a land.",
    "for_it": "The one clean way to shut down a commander for the whole game, and lands or planeswalkers fall to it too."
@@ -1837,8 +1781,10 @@
     "wipe_insurance"
    ],
    "better": [
-    "Hakoda, Selfless Commander",
-    "Mana Leak"
+    "Layla Hassan",
+    "Restart Sequence",
+    "The Revelations of Ezio",
+    "Swiftfoot Boots"
    ],
    "why": "Hakoda waits on the battlefield and answers at no mana. Make a Stand asks me to leave three mana open every turn cycle, on turns where I want to spend it all after combat. Mana Leak stops the same sorcery for two.",
    "for_it": "The whole team survives a destroy wipe, or attacks with +1/+0 and loses nothing in the blocks."
@@ -1903,7 +1849,6 @@
     "protection"
    ],
    "better": [
-    "Mana Leak",
     "Deflecting Swat"
    ],
    "why": "Mana Leak costs the same and answers creatures too, the blocker or the body that beats this deck. Deflecting Swat saves Ezio for no mana on the turn everything is spent. Close: Negate is the best answer to a wipe left out.",
@@ -2119,8 +2064,7 @@
     "combat_trick"
    ],
    "better": [
-    "Deflecting Swat",
-    "Mana Leak"
+    "Deflecting Swat"
    ],
    "why": "Deflecting Swat redirects for no mana where the Favor needs three with {R}{R}. Its copy mode wants big spells or triggers on the stack while I hold mana, and this deck spends it all after combat. Mana Leak answers a creature or a wipe for two.",
    "for_it": "Two jobs on one instant: turn a removal spell around, or copy an opponent's best spell, or my own payment trigger."
@@ -2244,7 +2188,6 @@
     "creature_body"
    ],
    "better": [
-    "Gold-Forged Thopteryx",
     "Hookblade Veteran"
    ],
    "why": "Gold-Forged Thopteryx flies for the same two mana and protects the legends. Senu is no Assassin, so her 2 flying damage turns nothing on, and her exile loop saves only herself. Hookblade Veteran flies and starts freerunning.",
@@ -2270,8 +2213,7 @@
     "protection"
    ],
    "better": [
-    "Royal Assassin",
-    "Utter End"
+    "Royal Assassin"
    ],
    "why": "Royal Assassin destroys a creature every turn. Shay needs one mana and then a real removal spell to do anything: he takes away hexproof or indestructible, seldom the reason an attack fails. He is a Knight and no Assassin. Utter End already ignores indestructible.",
    "for_it": "For {1} he strips ward, protection and indestructible from the whole table, commanders included, and grows with each bounty."
@@ -2354,7 +2296,6 @@
     "protection"
    ],
    "better": [
-    "Mana Leak",
     "Deflecting Swat"
    ],
    "why": "Mana Leak taxes one more and hits creatures; Spell Pierce fails against a wipe on turn 6 or 8, when two more mana are easy to pay. Deflecting Swat never asks what they can pay and costs less still.",
@@ -2367,8 +2308,7 @@
     "through_big_creatures"
    ],
    "better": [
-    "Mortify",
-    "Utter End"
+    "Mortify"
    ],
    "why": "Mortify also costs three, hits creature or enchantment and is multicolored. The Stroke's Human is a blocker for the player I attack. Utter End exiles with nothing in return for one mana more.",
    "for_it": "Any nonland permanent for three mana at instant speed in one color."
@@ -2433,8 +2373,7 @@
     "attackers"
    ],
    "better": [
-    "Viewpoint Synchronization",
-    "Hakoda, Selfless Commander"
+    "Viewpoint Synchronization"
    ],
    "why": "Viewpoint Synchronization brings three basics at once for three mana. The Bear is his one sure attacker of power 4, and a 4/4 without evasion runs into the wall each turn to fetch one land. As a four mana body Hakoda saves the team.",
    "for_it": "The owner's proven card: a 4/4 and a 2/2 for four mana, and a tapped basic for every attacker of power 4 or more, blocked or not."
@@ -2485,8 +2424,7 @@
     "through_big_creatures"
    ],
    "better": [
-    "Mortify",
-    "Utter End"
+    "Mortify"
    ],
    "why": "Mortify is an instant for the same three mana and the creature does not come back. The Screen returns it when an opponent pays through ward. Utter End also takes planeswalkers and is multicolored.",
    "for_it": "Exile of an artifact, creature or enchantment for three mana with ward {2} to guard it."
@@ -2593,7 +2531,6 @@
     "land"
    ],
    "better": [
-    "Prairie Stream",
     "Battlefield Forge"
    ],
    "why": "Prairie Stream gives the same white and blue without damage and turns on the check and reveal lands as a Plains and Island. The Wastes make no black and hurt each time. Battlefield Forge brings red, which Stream does not.",
@@ -2605,7 +2542,6 @@
     "land"
    ],
    "better": [
-    "Sulfur Falls",
     "Battlefield Forge"
    ],
    "why": "Sulfur Falls taps for blue or red alone. The Bluffs need a first colored mana and make blue and red pairs, and the list has only Coastal Piracy and Overpowering Attack at full price that ask for a pair of them. Battlefield Forge needs no first mana.",
@@ -2668,8 +2604,7 @@
     "land"
    ],
    "better": [
-    "Concealed Courtyard",
-    "Glacial Fortress"
+    "Concealed Courtyard"
    ],
    "why": "Concealed Courtyard is untapped early with white and black. The Village offers green and white untapped only with one of the few Forest or Plains cards in hand, and never black. Glacial Fortress looks for twice as many cards and only on the table.",
    "for_it": "Green and white, the scarcest payment colors, on one possible untapped land."
@@ -2680,7 +2615,6 @@
     "land"
    ],
    "better": [
-    "Sulfur Falls",
     "Smoldering Marsh"
    ],
    "why": "Sulfur Falls gives the same blue and red and stays untapped once an Island or a Mountain is out. The Snarl needs the card in hand, gets worse as the hand empties and gives no {B}{B}. Smoldering Marsh gives red with black.",
@@ -2692,8 +2626,7 @@
     "land"
    ],
    "better": [
-    "Battlefield Forge",
-    "Glacial Fortress"
+    "Battlefield Forge"
    ],
    "why": "Battlefield Forge gives red and white and is always untapped. The Snarl depends on one of my few Mountains or Plains being in hand. Glacial Fortress gives white beside an Island as well.",
    "for_it": "Red and white untapped on turn 1 when the reveal is there."
@@ -2740,8 +2673,7 @@
     "land"
    ],
    "better": [
-    "Battlefield Forge",
-    "Glacial Fortress"
+    "Battlefield Forge"
    ],
    "why": "Battlefield Forge gives red or white alone. The Prairie needs a red or white mana first and makes pairs of colors that the list asks for once, in Overpowering Attack at full price. Glacial Fortress brings white with blue and needs no other mana.",
    "for_it": "It changes a red into a white or a white into a red, always untapped."
@@ -2789,8 +2721,7 @@
     "land"
    ],
    "better": [
-    "Woodland Cemetery",
-    "Glacial Fortress"
+    "Woodland Cemetery"
    ],
    "why": "Woodland Cemetery pairs green with black. The Grove needs a Forest or Plains on the table and does not cast one early play of the list except Swords and Path. Glacial Fortress gives the white with blue and looks for more cards.",
    "for_it": "The two scarcest payment colors on one land that is untapped later on."
@@ -2801,7 +2732,6 @@
     "land"
    ],
    "better": [
-    "Prairie Stream",
     "Path of Ancestry"
    ],
    "why": "Prairie Stream gives two colors and counts as two basic types; the Expanse gives a single basic a turn late. Path of Ancestry has the same tapped turn and then every color.",
@@ -2868,8 +2798,7 @@
     "lifegain"
    ],
    "better": [
-    "Swiftfoot Boots",
-    "Gold-Forged Thopteryx"
+    "Swiftfoot Boots"
    ],
    "why": "Swiftfoot Boots protect at any life total. The Staff's indestructible +5/+5 needs 30 or more life, and three opponents take me below that; then it is lifelink with an equip of {W}{W} in five colors. Gold-Forged Thopteryx gives lifelink with ward for all legends.",
    "for_it": "Early in the game Ezio becomes an 8/7 lifelinker that cannot be damaged or destroyed, and lifelink helps to stay above 30."
@@ -2961,7 +2890,10 @@
    ],
    "compared_as": "evasion",
    "better": [
-    "Mechanical Glider"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Brotherhood Spy",
+    "Evie Frye"
    ],
    "why": "Two mana and {2} to equip before the first flight, four in all, so Ezio flies a turn later than with an Equipment that attaches itself for one; the +1/+0 does not repay that turn."
   },
@@ -2995,7 +2927,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Four mana for a copy of the best creature or artifact on the table, but copying one of my legends sends one of the two to the graveyard, and what it copies elsewhere is seldom an Assassin."
   },
@@ -3017,7 +2952,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Seven mana less the noncreature cards of my graveyard, for a large body with no evasion that is no Assassin, and flash only with three Lessons there."
   },
@@ -3028,7 +2966,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "Two mana to detain one creature or tax spells for one turn cycle, on a small body that is no Assassin: a single blocker leaves for one attack and comes back."
   },
@@ -3040,7 +2981,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "An Assassin whose deathtouch and draw wait for a surveil in the same turn; here only Desmond's hit surveils, so it is a three mana 2/3 with no way past a blocker."
   },
@@ -3052,7 +2996,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Basim Ibn Ishaq",
+    "Evie Frye",
+    "Royal Assassin",
+    "Etrata, Deadly Fugitive"
    ],
    "why": "After a hit it is free for returning a blue creature of mine, but by then combat is over, so the bounced blocker is back before my next attack and I pay {B}{B} again for my own; before combat it costs three with {U}{U}."
   },
@@ -3095,7 +3042,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Four mana non-Assassin flyer whose airbend only delays a permanent that the owner recasts for two."
   },
@@ -3107,7 +3057,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A four mana lifelink body with no evasion, no Assassin type and no interaction, stopped by any chump blocker."
   },
@@ -3140,7 +3093,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "Three damage or an artifact only, so the big blockers that stop this attack survive it."
   },
@@ -3164,7 +3120,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A four mana flyer that only grows when it sits back, which is the opposite of what the attack wants."
   },
@@ -3185,7 +3144,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Basim Ibn Ishaq",
+    "Evie Frye",
+    "Royal Assassin",
+    "Etrata, Deadly Fugitive"
    ],
    "why": "Three mana only delays a permanent, which its controller recasts for two, so the blocker is back next turn."
   },
@@ -3207,7 +3169,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Changes controller at every upkeep and attacks for whoever holds it, so it arms the opponents as much as me."
   },
@@ -3219,7 +3184,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Its anthem counts Allies and the deck attacks with Assassins, so it is three mana for a single 1/1 token."
   },
@@ -3230,7 +3198,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "Its cost reduction needs Allies the deck lacks, leaving an expensive bite spell that depends on my creatures living."
   },
@@ -3241,7 +3212,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A seven mana Insect with trample and a land recursion rider, with nothing for the Assassin attack or freerunning."
   },
@@ -3252,7 +3226,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "Without a long chain of earlier spells the storm copies nothing, so it shrinks just one creature into a 1/1 blocker."
   },
@@ -3275,7 +3252,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Seven mana is beyond this deck's curve and the angel only removes artifacts and enchantments when it arrives."
   },
@@ -3287,7 +3267,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Four mana to lend flying to just one other attacker, which leaves the rest of the team stuck on the ground."
   },
@@ -3299,7 +3282,10 @@
    ],
    "compared_as": "evasion",
    "better": [
-    "Mechanical Glider"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Six mana flyer is far above the curve and grants flight to only one creature per attack."
   },
@@ -3341,7 +3327,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "Three mana that only hits a creature already attacking or blocking, leaving utility creatures untouched."
   },
@@ -3353,7 +3342,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "Four mana to tap and give -2/-4 is slow and expensive for what a single cheap removal spell does."
   },
@@ -3365,7 +3357,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A five mana elemental that turns my creatures into lands, so a land sweeper would take them and no attack gets better."
   },
@@ -3376,7 +3371,10 @@
    ],
    "compared_as": "evasion",
    "better": [
-    "Mechanical Glider"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Brotherhood Spy",
+    "Evie Frye"
    ],
    "why": "A defender wall that pays four mana at sorcery speed to make one creature unblockable, far too costly per turn."
   },
@@ -3399,7 +3397,10 @@
    ],
    "compared_as": "evasion",
    "better": [
-    "Mechanical Glider"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Brotherhood Spy",
+    "Evie Frye"
    ],
    "why": "Five mana aura on one creature that a single removal spell undoes, offering flying to nobody else."
   },
@@ -3422,7 +3423,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Grows only when other Allies enter and the team is built from Assassins."
   },
@@ -3453,7 +3457,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Four mana non-Assassin whose firebending mana is red only and drains my own life for a Clue."
   },
@@ -3475,7 +3482,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Five mana to earthbend and grant trample only to creatures carrying counters, which my Assassins rarely have."
   },
@@ -3487,7 +3497,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Ramses, Assassin Lord",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer"
    ],
    "why": "Needs a very large X to matter and hits one target, using the same mana that the five color payment wants."
   },
@@ -3498,7 +3511,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A one drop defender that surveils once and never attacks or triggers anything for the team."
   },
@@ -3556,7 +3572,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Costs waterbend five on top of two blue for a small flyer that does nothing for the Assassins."
   },
@@ -3601,7 +3620,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Grows only on noncreature spells and has no evasion, so it chump-blocks into nothing for the plan."
   },
@@ -3613,7 +3635,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Its exile and extra casting work only with Allies, leaving a plain three mana body with red mana in combat."
   },
@@ -3625,7 +3650,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Four mana non-Assassin whose tap on attack removes a single blocker for a turn."
   },
@@ -3636,7 +3664,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Menace only and grows by sacrificing my own creatures, which the attack plan wants to keep."
   },
@@ -3715,7 +3746,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A small reach creature whose Insects need a six mana sacrifice and a full graveyard to matter."
   },
@@ -3727,7 +3761,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A vigilant vehicle with no Assassin type or evasion, which takes my attackers to crew it."
   },
@@ -3749,7 +3786,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "Sorcery removal that depends on land count or only hits land creatures and nonbasics."
   },
@@ -3760,7 +3800,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Five mana legend that pumps only land creatures, a subtheme the Assassin deck does not have."
   },
@@ -3771,7 +3814,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Six mana and its modes count Lessons in my graveyard, which the deck does not fill."
   },
@@ -3782,7 +3828,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Extra combat for land creatures only, after a five mana earthbender; no Assassin benefits."
   },
@@ -3816,7 +3865,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A four mana flying insect that draws only by sacrificing and collects counters my creatures do not get."
   },
@@ -3838,7 +3890,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A one drop menace Human whose death damages me and gives only a Clue, with no Assassin type."
   },
@@ -3849,7 +3904,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Six mana deathtouch Spider; its swampcycling finds only a basic-typed Swamp while the body stays too dear."
   },
@@ -3871,7 +3929,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A two mana Human Soldier with no rules text at all."
   },
@@ -3883,7 +3944,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Seven mana for a body and damage by Swamps, two turns after this deck has to be winning; the removal of the list costs one to four."
   },
@@ -3895,7 +3959,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A four mana flyer that only untaps one permanent when it attacks, a small effect for the deck."
   },
@@ -3928,7 +3995,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A flyer that makes Incubators only from noncreature spells, which this creature deck casts rarely."
   },
@@ -3951,7 +4021,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A five mana flying trampler whose recursion needs another Angel or Berserker entering that turn."
   },
@@ -3974,7 +4047,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "Removal that depends on my creature's power and survival, with small Assassins failing to kill big blockers."
   },
@@ -4018,7 +4094,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "Five mana for 5 damage to one creature, far too expensive next to the other instant removal."
   },
@@ -4051,7 +4130,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A four mana lifelink body with a one turn backup counter, no evasion or Assassin type."
   },
@@ -4074,7 +4156,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "Five mana sorcery to destroy up to one of three types, too slow for an attacking curve."
   },
@@ -4097,7 +4182,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Ramses, Assassin Lord",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer"
    ],
    "why": "Six mana at sorcery speed for damage by Swamps, about three or four on that turn; the instants of the list kill any creature for two."
   },
@@ -4108,7 +4196,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A two drop that makes one opponent discard once, no evasion, no Assassin type and no pressure."
   },
@@ -4119,7 +4210,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "Six damage at four mana at sorcery speed; its other door pays life for spells, and Ezio's kill is a trigger that asks for mana, so it does not help there."
   },
@@ -4130,7 +4224,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Creates Monks only for Shrines, and this deck holds no Shrine package to count."
   },
@@ -4141,7 +4238,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A five mana Human that adds firebending red mana and Soldier tokens, none of them Assassins."
   },
@@ -4174,7 +4274,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Six mana whose counters boost colorless creatures, and the face down bodies are not Assassins."
   },
@@ -4185,7 +4288,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A one drop that dies for life or removes an artifact only when sacrificed for two, too weak."
   },
@@ -4205,7 +4311,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Six mana flyer that animates my artifacts; the deck runs few artifacts and they are not attackers."
   },
@@ -4280,7 +4389,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "Four mana for a single creature removal and a Treasure, dearer than the other instant answers."
   },
@@ -4291,7 +4403,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "Needs four extra mana or a sacrificed creature to destroy one creature at sorcery speed."
   },
@@ -4302,7 +4417,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "Five mana sorcery for one creature, a slow rate compared with the two mana removal available."
   },
@@ -4334,7 +4452,7 @@
    ],
    "compared_as": "counterspell",
    "better": [
-    "Mana Leak"
+    "Deflecting Swat"
    ],
    "why": "Three mana counter for creature spells only, with a loot, held up while the deck wants to tap out to attack."
   },
@@ -4357,7 +4475,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "A -2/-2 instant that only grows with Deserts, which the pool mana base does not offer."
   },
@@ -4380,7 +4501,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "An aura that leaves the creature's abilities working and only stops it attacking or blocking."
   },
@@ -4391,7 +4515,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Buffs only non-Human creatures, and nearly all the Assassins in this deck are Humans."
   },
@@ -4423,7 +4550,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A small flying menace insect that grows only when I surveil, which this deck seldom does."
   },
@@ -4456,7 +4586,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "Taps one creature without three artifacts, so it only delays a blocker for one turn."
   },
@@ -4467,7 +4600,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Three 1/1 Human Rogues are not Assassins, and three mana or a freerunning condition is needed."
   },
@@ -4502,7 +4638,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A flying creature whose power counts noncreature cards in my graveyard, which stays small here."
   },
@@ -4525,7 +4664,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "Only destroys artifacts when not fed a Spacecraft, far narrower than the other artifact answers."
   },
@@ -4557,7 +4699,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Four mana Soldier earthbender that gains life only from counters, which the deck barely makes."
   },
@@ -4579,7 +4724,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A five mana vigilant body giving two counters, with no Assassin type or evasion."
   },
@@ -4590,7 +4738,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A four mana reach body that needs land creatures or landfall to gain trample."
   },
@@ -4601,7 +4752,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A three mana body whose death earthbends a land, rewarding losing creatures rather than attacking."
   },
@@ -4623,7 +4777,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Four mana at sorcery speed to turn a land into a 4/4 that a wipe would take with it."
   },
@@ -4634,7 +4791,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A four mana attacker pumping one other creature with trample, not an Assassin and no team evasion."
   },
@@ -4646,7 +4806,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "Red mana only and damage X on leaving, a spellslinger engine the creature deck does not feed."
   },
@@ -4658,7 +4821,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Ramses, Assassin Lord",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer"
    ],
    "why": "X damage for XRR to one target that competes with the mana the kill itself needs."
   },
@@ -4680,7 +4846,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A plain two drop menace body with no type or text that supports the attack."
   },
@@ -4759,7 +4928,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A five mana defender whose draw needs two attackers, expensive and never attacking itself."
   },
@@ -4825,7 +4997,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "Sorcery four damage to one creature, weaker than the instant removal that hits any creature."
   },
@@ -4858,7 +5033,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "A two mana bounce that only delays a permanent, and the Desert surveil never happens here."
   },
@@ -4914,7 +5092,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "Five mana body that keeps one creature tapped, too slow to open a lethal attack."
   },
@@ -4936,7 +5117,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A four mana non-Assassin that copies spells while attacking, but the deck has few spells."
   },
@@ -4958,7 +5142,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A three mana flash Human with no other text, a plain body with no Assassin type."
   },
@@ -4981,7 +5168,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Five mana for two Soldier tokens that are not Assassins and do not get through blockers."
   },
@@ -4992,7 +5182,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A one drop whose firebending needs a Lesson in the graveyard and is only red."
   },
@@ -5025,7 +5218,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A four mana Human that only makes a Clue after attacking, no type or evasion."
   },
@@ -5059,7 +5255,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Reach vehicle that needs two power of crew and only gives a Clue when it dies."
   },
@@ -5093,7 +5292,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A two drop that adds red mana in combat only and grows for three each time."
   },
@@ -5115,7 +5317,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "Two damage for one red or five for five, weak next to the unconditional removal."
   },
@@ -5127,7 +5332,10 @@
    ],
    "compared_as": "evasion",
    "better": [
-    "Mechanical Glider"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A two drop flyer whose pump requires a Lesson in the graveyard."
   },
@@ -5149,7 +5357,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A four mana body that pays waterbend three to become 5/2, no evasion or type."
   },
@@ -5161,7 +5372,10 @@
    ],
    "compared_as": "evasion",
    "better": [
-    "Mechanical Glider"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Six mana and the block restriction only covers creatures with power four or more."
   },
@@ -5173,7 +5387,10 @@
    ],
    "compared_as": "evasion",
    "better": [
-    "Mechanical Glider"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A two drop flyer with no type, no text beyond flying and no Assassin payoffs."
   },
@@ -5196,7 +5413,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "Only hits creatures already in combat and its damage shrinks when my board has been wiped."
   },
@@ -5218,7 +5438,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Lifelink and menace only after drawing two cards in a turn, a condition I rarely meet."
   },
@@ -5230,7 +5453,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Three mana Druid that makes Spirit tokens only on a second draw each turn."
   },
@@ -5242,7 +5468,10 @@
    ],
    "compared_as": "evasion",
    "better": [
-    "Mechanical Glider"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Unblockable only by small creatures and needs five mana per counter."
   },
@@ -5287,7 +5516,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A two mana Soldier with first strike on my turn and nothing else to do with Assassins."
   },
@@ -5298,7 +5530,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A green reach body with no other ability, no Assassin type and no attack value."
   },
@@ -5321,7 +5556,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Six mana vanilla haste body whose mountaincycling finds only a Mountain-typed card."
   },
@@ -5333,7 +5571,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "Three mana to borrow one creature for a turn only, which removes no threat permanently."
   },
@@ -5356,7 +5597,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Five mana for a number of Ally tokens that depends on Plains in a five color base."
   },
@@ -5379,7 +5623,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A five mana flyer whose loot needs waterbend four each time."
   },
@@ -5390,7 +5637,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Seven mana legend that arrives far too late to shape a freerunning attack."
   },
@@ -5401,7 +5651,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Seven mana Insect that copies itself only when it connects, much too slow."
   },
@@ -5412,7 +5665,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A mount that needs saddle 3 at sorcery speed to add one counter, slowing the attack."
   },
@@ -5423,7 +5679,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Six mana fish that pays three each turn to be unblockable, with a land cycling fallback."
   },
@@ -5443,7 +5702,10 @@
    ],
    "compared_as": "defense_while_tapped",
    "better": [
-    "Hakoda, Selfless Commander"
+    "Royal Assassin",
+    "Etrata, Deadly Fugitive",
+    "Propaganda",
+    "Ghostly Prison"
    ],
    "why": "A one mana deathtouch Lizard that only blocks and has no attack role or type."
   },
@@ -5454,7 +5716,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Four mana sorcery for two Zombies without a discard outlet to use its madness."
   },
@@ -5478,7 +5743,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Arbaaz Mir",
+    "Unstoppable Slasher",
+    "Royal Assassin",
+    "Shao Jun"
    ],
    "why": "Sorcery speed four damage, and the drain door costs five more mana for one point per turn."
   },
@@ -5490,7 +5758,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A three mana flyer with a single scry and no Assassin type, so it enables no freerunning."
   },
@@ -5538,20 +5809,6 @@
    ],
    "why": "Discounts only instants and sorceries, which are a small share of the creature list."
   },
-  "Godo, Bandit Warlord": {
-   "class": "serious",
-   "functions": [
-    "win_line",
-    "tutor",
-    "creature_body"
-   ],
-   "better": [
-    "Ramses, Assassin Lord",
-    "Diabolic Tutor"
-   ],
-   "why": "Eleven mana, six and then five, in a five-color deck of two and three drops. Entomb with Restart Sequence can cheat him in, but that is two cards and the Helm still costs five. Ramses costs four, makes every Assassin bigger and turns the first elimination, which the deck works for anyway, into the win. Diabolic Tutor finds that card for four; Godo needs a dead second card in the deck.",
-   "for_it": "One card wins from an empty board: he brings Helm of the Host, and equipped each combat makes another hasty Godo and another combat, against all three players and with Ezio gone."
-  },
   "Golem Foundry": {
    "class": "no",
    "functions": [
@@ -5559,7 +5816,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Charges only with artifact spells, too rare in this deck to make Golems."
   },
@@ -5581,7 +5841,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A three mana reach body that gains a little life on death, no attack value."
   },
@@ -5592,7 +5855,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Needs an artifact out to gain deathtouch, a four mana body with no Assassin type."
   },
@@ -5614,7 +5880,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A two drop non-Assassin that needs delirium to be bigger and surveils only when it connects."
   },
@@ -5636,7 +5905,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Five mana zombie that mills to reuse instants or sorceries I rarely carry."
   },
@@ -5647,7 +5919,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "Five mana legend stealing a noncreature spell from a graveyard with waterbend costs."
   },
@@ -5658,7 +5933,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Growing construct that only leaves Thopters after dying, with a mana sink per counter."
   },
@@ -5692,7 +5970,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A one drop flying lifelink Bird that is not an Assassin and never enables freerunning."
   },
@@ -5725,22 +6006,12 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Four mana Bear that grows only by sacrificing my own creatures or artifacts."
-  },
-  "Helm of the Host": {
-   "class": "serious",
-   "functions": [
-    "win_line",
-    "payoff"
-   ],
-   "better": [
-    "Overpowering Attack",
-    "Ramses, Assassin Lord"
-   ],
-   "why": "Nine mana before the first copy when it is drawn without Godo, and it wants a creature that survives until combat. Overpowering Attack repeats the connect triggers of the whole team for three after a hit, and Ramses wins the game at the first elimination for four.",
-   "for_it": "It copies the best Assassin every combat without the legend rule, hasty: a second Ezio, Arno or Etrata each turn, and with Godo it is an unlimited number of combats."
   },
   "Hemlock Vial": {
    "class": "no",
@@ -5760,7 +6031,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A five mana trampler with no text for the Assassin plan."
   },
@@ -5771,7 +6045,10 @@
    ],
    "compared_as": "evasion",
    "better": [
-    "Mechanical Glider"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Brotherhood Spy",
+    "Evie Frye"
    ],
    "why": "Menace only for creatures with +1/+1 counters, and menace fails against many small blockers."
   },
@@ -5782,7 +6059,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "A fight trick where my creature takes damage back, losing small Assassins."
   },
@@ -5824,7 +6104,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A one drop that leaves a lifelink Soldier only when it dies, no attack value."
   },
@@ -5835,7 +6118,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "An eight mana Insect whose discount needs a full graveyard the deck does not build."
   },
@@ -5868,7 +6154,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A flying vigilant three drop Pirate that grows only with noncreature spells."
   },
@@ -5879,7 +6168,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Four mana wizard that only scries and draws if three creatures died."
   },
@@ -5890,7 +6182,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "Two mana and a sacrifice for an effect that the two mana instants already give with more modes."
   },
@@ -5936,7 +6231,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A two drop that pays three mana at sorcery speed for each counter."
   },
@@ -5957,7 +6255,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Five mana body that taps two blockers for a turn only."
   },
@@ -5979,7 +6280,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Flash 1/1 bodies of the Ally type with no connection to Assassins."
   },
@@ -5990,7 +6294,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "A one time bounce on a three mana vehicle whose later body needs waterbend."
   },
@@ -6035,7 +6342,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Gives away my own permanents to grow Ally tokens, a gimmick with no attack role."
   },
@@ -6057,7 +6367,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Eight or emerge seven mana Eldrazi Insect, far above the curve."
   },
@@ -6068,7 +6381,7 @@
    ],
    "compared_as": "counterspell",
    "better": [
-    "Mana Leak"
+    "Deflecting Swat"
    ],
    "why": "A soft counter that opponents pay off easily once the game goes long."
   },
@@ -6090,7 +6403,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A two drop that puts one counter on a creature when it enters."
   },
@@ -6101,7 +6417,10 @@
    ],
    "compared_as": "evasion",
    "better": [
-    "Mechanical Glider"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Brotherhood Spy",
+    "Evie Frye"
    ],
    "why": "One blocker stopped for one turn or a temporary steal at four mana."
   },
@@ -6112,7 +6431,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "Five mana legend whose damage needs a wide team and whose deaths only add counters."
   },
@@ -6123,7 +6445,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A two drop that copies itself only by sacrificing my own creatures or artifacts."
   },
@@ -6147,7 +6472,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Unblockable only after drawing two cards in a turn and draws by sacrificing my own creatures."
   },
@@ -6158,7 +6486,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "Damage equals the target's own power, so a high toughness or zero power blocker survives."
   },
@@ -6170,7 +6501,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Six mana Turtle that needs many artifacts to improvise and to trigger its counters."
   },
@@ -6203,7 +6537,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A defender that needs five power to attack, which this deck never gives it."
   },
@@ -6227,7 +6564,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Five mana lifelink body whose counters matter little to an evasion based attack."
   },
@@ -6238,7 +6578,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A one drop robot that pays two mana per attack for a temporary artifact token."
   },
@@ -6250,7 +6593,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A three mana flying Bird with one counter, not an Assassin so it enables nothing."
   },
@@ -6284,7 +6630,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A vigilant two drop that grows only on second draws each turn."
   },
@@ -6307,7 +6656,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Six mana legend that exiles one creature and borrows abilities by paying life."
   },
@@ -6319,7 +6671,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A three mana lifelink Elf that mills everyone when it dies, no role in the attack."
   },
@@ -6330,7 +6685,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A four mana vanilla trampler with no type or keyword that helps the plan."
   },
@@ -6341,7 +6699,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A two mana equipment making a 1/1 Ally token with only a plus one power boost."
   },
@@ -6374,7 +6735,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A two mana Ally warrior with no rules text at all."
   },
@@ -6385,7 +6749,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Four mana for two small Ally bodies that are not Assassins."
   },
@@ -6396,7 +6763,10 @@
    ],
    "compared_as": "evasion",
    "better": [
-    "Mechanical Glider"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Brotherhood Spy",
+    "Evie Frye"
    ],
    "why": "Pays two per attack to stop only one blocker, useless against a board of tokens."
   },
@@ -6407,7 +6777,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "Sorcery four damage exile, weaker and slower than the instant removal that hits any creature."
   },
@@ -6441,7 +6814,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Thopter engine needing many cards in hand and artifacts the deck does not have."
   },
@@ -6452,7 +6828,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "Needs a discarded card or five extra mana to kill a creature for one red."
   },
@@ -6463,7 +6842,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "Three damage instant, weaker than conditional-free removal and small as a finisher."
   },
@@ -6474,7 +6856,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A three mana Rogue that replays multicolored instants and sorceries, few in this deck."
   },
@@ -6505,7 +6890,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A five mana Advisor that tutors only Lessons or Nobles, not Assassins."
   },
@@ -6549,7 +6937,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "Five mana instant for one creature or enchantment, far too dear."
   },
@@ -6561,7 +6952,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A sorcery bounce and a Spirit token that cannot block real creatures."
   },
@@ -6572,7 +6966,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A three drop with red firebending mana and a five mana token maker."
   },
@@ -6592,7 +6989,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "A slow artifact needing three charge turns for each destroyed permanent."
   },
@@ -6603,7 +7003,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Small Human Noble needing noncreature spells or an exhaust cost for double strike."
   },
@@ -6615,7 +7018,10 @@
    ],
    "compared_as": "evasion",
    "better": [
-    "Mechanical Glider"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A two drop flying haste Pirate whose clues need two spells a turn, not an Assassin."
   },
@@ -6627,7 +7033,10 @@
    ],
    "compared_as": "evasion",
    "better": [
-    "Mechanical Glider"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Brotherhood Spy",
+    "Evie Frye"
    ],
    "why": "Equip three is steep for flying and lifelink, with a draw only on death."
   },
@@ -6638,7 +7047,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Mills scale with Lesson cards in my graveyard, which the deck does not fill."
   },
@@ -6650,7 +7062,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Five mana Ally that only digs for Allies, Equipment or Lessons when it attacks."
   },
@@ -6661,7 +7076,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "A bite that needs my own creature to be big and to survive, weak with small Assassins."
   },
@@ -6672,7 +7090,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A single Ally token sized by opposing creatures, with no evasion or Assassin type."
   },
@@ -6683,7 +7104,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Five mana Robot that needs a steady stream of artifacts to make Robot tokens."
   },
@@ -6695,7 +7119,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A two drop Ally with expensive self recursion and nothing else."
   },
@@ -6707,7 +7134,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A three mana flyer with a Clue whose pump needs two draws in a turn."
   },
@@ -6718,7 +7148,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "Seven mana to cast and three more to equip, far beyond the curve of the deck."
   },
@@ -6775,7 +7208,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "Only kills a creature already damaged this turn, which is rarely the case."
   },
@@ -6797,7 +7233,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "Three damage to one creature, with the face damage gated on an Equipment."
   },
@@ -6831,7 +7270,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A one drop flyer that only discounts other flyers, not an Assassin."
   },
@@ -6843,7 +7285,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A one drop flying vigilant Ally whose leaves trigger is trivial."
   },
@@ -6854,7 +7299,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "Three mana flyer that damages only a creature already tapped."
   },
@@ -6865,7 +7313,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Six mana menace body with one point of damage, mountaincycling finds only Mountains."
   },
@@ -6922,7 +7373,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "Delve needs a full graveyard this deck does not fill before it gets cheap."
   },
@@ -6967,7 +7421,7 @@
    ],
    "compared_as": "counterspell",
    "better": [
-    "Mana Leak"
+    "Deflecting Swat"
    ],
    "why": "Copies and bounces an instant or sorcery, useful only against rare opposing spells."
   },
@@ -6978,7 +7432,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A three mana Spirit flyer whose tap trigger needs other Spirits."
   },
@@ -7000,7 +7457,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "One damage each to creature and controller with a card, too small to matter."
   },
@@ -7033,7 +7493,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "Three mana kill that either costs two life or gives an opponent a Food."
   },
@@ -7120,7 +7583,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Six mana Treefolk with Food tokens; its basic landcycling is a slow fixing option."
   },
@@ -7131,7 +7597,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A small Robot that gains counters only when I add artifacts and pay."
   },
@@ -7162,7 +7631,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A three drop that mills three for a land or a counter, with no Assassin type."
   },
@@ -7174,7 +7646,10 @@
    ],
    "compared_as": "evasion",
    "better": [
-    "Mechanical Glider"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Unblockable only on turns with a second draw, which this deck rarely produces."
   },
@@ -7186,7 +7661,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A four mana vehicle that uses my attackers to crew and adds no Assassin damage trigger."
   },
@@ -7197,7 +7675,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "Five mana exile that only gets cheaper with a graveyard the deck does not fill."
   },
@@ -7209,7 +7690,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Arbaaz Mir",
+    "Unstoppable Slasher",
+    "Royal Assassin",
+    "Shao Jun"
    ],
    "why": "Sorcery two damage and discard for one player only."
   },
@@ -7220,7 +7704,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Six mana Phoenix King needing six unspent mana to gain flying and indestructible."
   },
@@ -7231,7 +7718,10 @@
    ],
    "compared_as": "defense_while_tapped",
    "better": [
-    "Hakoda, Selfless Commander"
+    "Royal Assassin",
+    "Etrata, Deadly Fugitive",
+    "Propaganda",
+    "Ghostly Prison"
    ],
    "why": "A three mana reach defender that only punishes flyers attacking me."
   },
@@ -7243,7 +7733,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Four mana flying vigilant Knight that mentors, not an Assassin so it enables nothing."
   },
@@ -7254,7 +7747,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Proliferates only when opponents commit crimes, unreliable and counter less."
   },
@@ -7276,7 +7772,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A deathtouch Pirate that grows only when I sacrifice my own permanents."
   },
@@ -7309,7 +7808,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A defender that needs a Lesson in the graveyard before it can attack."
   },
@@ -7331,7 +7833,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A two drop that leaves a single Ally token when it dies."
   },
@@ -7387,7 +7892,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A one drop that returns tapped by paying three mana and tapping another creature."
   },
@@ -7410,7 +7918,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Five mana beast that flies only after a landfall, with a plainscycling fallback."
   },
@@ -7443,7 +7954,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Five mana Demon that needs sacrifice fodder to steal cards from libraries."
   },
@@ -7454,7 +7968,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Six mana Beast that needs land drops to produce more bodies."
   },
@@ -7466,7 +7983,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Five mana Dragon copying itself only with three Dragon or Lesson cards in the graveyard."
   },
@@ -7499,7 +8019,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A two drop that adds counters only to creatures that entered this turn."
   },
@@ -7522,7 +8045,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "Only hits a creature that is attacking or blocking, and four damage misses the largest ones."
   },
@@ -7599,7 +8125,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "Two damage only to attacking or blocking creatures, too little against big blockers."
   },
@@ -7621,7 +8150,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Six mana sorcery counting instants and sorceries in my graveyard, which stays low."
   },
@@ -7632,7 +8164,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Zombie tokens only for creatures that died this turn, a situational non-Assassin swarm."
   },
@@ -7654,7 +8189,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Turns a Forest count into an earthbend, with few Forests in a five color base."
   },
@@ -7665,7 +8203,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "A bite that needs my creature to be bigger, poor with small Assassins."
   },
@@ -7687,7 +8228,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "Damage X to one creature for XRR, mana hungry and slow."
   },
@@ -7698,7 +8242,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A five mana Mercenary whose trample needs an eight mana exhaust."
   },
@@ -7710,7 +8257,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A three mana Ally that keeps one blocker tapped for a turn with a stun counter."
   },
@@ -7754,7 +8304,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Six mana reach body with forestcycling, no attack role."
   },
@@ -7776,7 +8329,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A four mana legend making one Robot per turn only with two tapped creatures."
   },
@@ -7798,7 +8354,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "Four mana removal that only hits creatures with power four or more."
   },
@@ -7919,7 +8478,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A three mana Knight that adds one counter and shares vigilance for one turn."
   },
@@ -7930,7 +8492,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Vigilant trampler whose boast and counters only matter with Sagas on board."
   },
@@ -7952,7 +8517,10 @@
    ],
    "compared_as": "evasion",
    "better": [
-    "Mechanical Glider"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Brotherhood Spy",
+    "Evie Frye"
    ],
    "why": "Equip three is expensive and only stops flyers from blocking one creature."
   },
@@ -7986,7 +8554,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Seven mana Elemental with affinity that needs artifacts the deck mostly uses for mana."
   },
@@ -8008,7 +8579,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A three mana body that pays three mana for each counter."
   },
@@ -8030,7 +8604,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A three mana vigilant Ally with no further ability for this attack."
   },
@@ -8052,7 +8629,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "Four mana exile of one creature, dear compared with the two mana removal."
   },
@@ -8085,7 +8665,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Counters only scale with Shrines, so a four mana one time +1/+1."
   },
@@ -8097,7 +8680,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A two drop defender that mills for lands, never attacking."
   },
@@ -8108,7 +8694,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A one drop Soldier with first strike on my turn and no Assassin text."
   },
@@ -8119,7 +8708,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Six mana Spirit with ward or a swampcycling fallback, far too dear."
   },
@@ -8130,7 +8722,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Landfall copies or insects need repeated land drops, not the Assassin plan."
   },
@@ -8151,7 +8746,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A flying Angel that needs creature cards in my graveyard to be cheap, not an Assassin."
   },
@@ -8162,7 +8760,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Counters only for artifact creatures, which the Assassins are not."
   },
@@ -8173,7 +8774,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A three mana artifact creature that surveils two and adds nothing to the attack."
   },
@@ -8218,7 +8822,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A haste Otter whose value needs noncreature spells."
   },
@@ -8251,7 +8858,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A four mana Ally that adds Ally tokens while attacking, not Assassins."
   },
@@ -8262,7 +8872,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Four mana Warrior whose red mana only scales with creature count."
   },
@@ -8306,7 +8919,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "A three mana aura giving -5/-3 that does not stop an attacker with high toughness."
   },
@@ -8318,7 +8934,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Draws only by sacrificing my own creatures or artifacts when it taps."
   },
@@ -8340,7 +8959,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Doubles proliferate, which this deck does not use."
   },
@@ -8351,7 +8973,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Needs five Templar Knights, which this deck cannot have with owned copies."
   },
@@ -8495,7 +9120,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Earthbends lands only when I have power four creatures, which Assassins lack."
   },
@@ -8506,7 +9134,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Ten mana legend that needs thirty mana value of historic cards in my graveyard."
   },
@@ -8518,7 +9149,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A four mana saga of Ally tokens and an earthbend with no Assassin use."
   },
@@ -8529,7 +9163,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "A fight that needs my creature to survive and only refunds red mana."
   },
@@ -8551,7 +9188,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A seven mana hexproof serpent with no other text."
   },
@@ -8607,7 +9247,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Seven mana Gnome army that needs artifacts to feed its counters."
   },
@@ -8696,7 +9339,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A face down body and a double strike door that costs six mana."
   },
@@ -8707,7 +9353,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Cannot attack or block without another creature of power four or greater."
   },
@@ -8740,7 +9389,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Three mana and three per charge for a Golem after several turns."
   },
@@ -8751,7 +9403,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Six mana Titania that needs Forests in the graveyard, a second plan."
   },
@@ -8762,7 +9417,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Five mana Titania whose Elementals need lands going to the graveyard."
   },
@@ -8773,7 +9431,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A four mana earthbender on spells, a different plan from Assassins."
   },
@@ -8784,7 +9445,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Power counts counters on lands, which the deck does not build up."
   },
@@ -8806,7 +9470,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A three mana flying Bird with a one turn pump."
   },
@@ -8817,7 +9484,10 @@
    ],
    "compared_as": "evasion",
    "better": [
-    "Mechanical Glider"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Brotherhood Spy",
+    "Evie Frye"
    ],
    "why": "A two mana wall that pays three to give one creature flying each time."
   },
@@ -8839,7 +9509,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "A sorcery that only freezes one creature, not removing it."
   },
@@ -8862,7 +9535,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A three mana haste Rebel with a 1/1 Ally, neither an Assassin."
   },
@@ -8895,7 +9571,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Four mana RRWW that is very hard to cast in five colors and mentors smaller attackers."
   },
@@ -8906,7 +9585,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "A boomerang that costs a tap and mana to tap one creature, very slow."
   },
@@ -8918,7 +9600,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A two drop wall with no other text."
   },
@@ -8940,7 +9625,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A one drop that pays three mana for one turn of size and trample."
   },
@@ -8951,7 +9639,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A four mana vigilant body with no Assassin or evasion text."
   },
@@ -8962,7 +9653,10 @@
    ],
    "compared_as": "evasion",
    "better": [
-    "Mechanical Glider"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Brotherhood Spy",
+    "Evie Frye"
    ],
    "why": "Pays one per attack to stop one blocker, a single target that wide boards shrug off."
   },
@@ -8974,7 +9668,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Three mana tap down of one creature as long as Ty Lee survives."
   },
@@ -8996,7 +9693,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "The enchanted creature stays on the battlefield as a 0/2 that can still block a small Assassin."
   },
@@ -9007,7 +9707,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Only discounts Lesson spells and adds red combat mana."
   },
@@ -9018,7 +9721,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "A two mana bounce that only delays a creature."
   },
@@ -9029,7 +9735,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Needs a large X for Ally tokens and counters, none of them Assassins."
   },
@@ -9096,7 +9805,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Four mana Human that taps a blocker and stuns it only by sacrificing my own pieces."
   },
@@ -9108,7 +9820,10 @@
    ],
    "compared_as": "counterspell",
    "better": [
-    "Mana Leak"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "Four mana with UU for a one time bounce, held up instead of adding attackers."
   },
@@ -9165,7 +9880,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "Three mana for three damage with a proliferate that has nothing to grow."
   },
@@ -9187,7 +9905,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A four mana Bard giving +1/+0, not an Assassin."
   },
@@ -9198,7 +9919,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A four mana menace body whose power doubles only against battles."
   },
@@ -9209,7 +9933,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A one drop Scout with no rules text."
   },
@@ -9220,7 +9947,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A two drop that only surveils one card on entry and death."
   },
@@ -9231,7 +9961,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A three mana Ally whose team pump costs five mana."
   },
@@ -9253,7 +9986,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "Waterbend five plus two blue to bounce two creatures and draw, too expensive."
   },
@@ -9275,7 +10011,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "Only stops an untap, so a blocker already standing keeps blocking."
   },
@@ -9286,7 +10025,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A flash Rogue with surveil one, not an Assassin and no attack text."
   },
@@ -9319,7 +10061,10 @@
    ],
    "compared_as": "evasion",
    "better": [
-    "Mechanical Glider"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Brotherhood Spy",
+    "Evie Frye"
    ],
    "why": "Four mana instant that only delays two blockers while needing convoke."
   },
@@ -9341,7 +10086,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A one drop that enters tapped and has no text."
   },
@@ -9353,7 +10101,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Returns only on second draws paid with black, an unreliable trigger here."
   },
@@ -9397,7 +10148,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A three mana flyer whose tokens need two spells in a turn."
   },
@@ -9419,7 +10173,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A four mana Spirit that casts noncreature spells for waterbend five."
   },
@@ -9430,7 +10187,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A two drop Archer that loots once on entry."
   },
@@ -9441,7 +10201,10 @@
    ],
    "compared_as": "evasion",
    "better": [
-    "Mechanical Glider"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Brotherhood Spy",
+    "Evie Frye"
    ],
    "why": "Pays two mana for each temporary flying grant to a single creature."
   },
@@ -9452,7 +10215,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A four mana Soldier with red firebending mana and a pump on sacrifices."
   },
@@ -9463,7 +10229,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A five mana vanilla menace creature with no Assassin type."
   },
@@ -9474,7 +10243,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "Five mana exile, far too expensive next to the other removal."
   },
@@ -9485,7 +10257,10 @@
    ],
    "compared_as": "removal",
    "better": [
-    "Utter End"
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "Ravenloft Adventurer",
+    "The Revelations of Ezio"
    ],
    "why": "One red mana sorcery for two damage, marginal as removal and as a finisher."
   },
@@ -9496,7 +10271,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "A five mana Noble that makes Soldiers only on red spells."
   },
@@ -9519,7 +10297,10 @@
    ],
    "compared_as": "creature_body",
    "better": [
-    "Gold-Forged Thopteryx"
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
    ],
    "why": "Four mana Noble whose firebending mana is red only and whose draw costs three."
   },
@@ -9555,7 +10336,6 @@
     "wipe_insurance"
    ],
    "better": [
-    "Mana Leak",
     "Deflecting Swat"
    ],
    "why": "Mana Leak stops creatures too, and at the turn-4 wipe three more mana are seldom there. Deflecting Swat saves Ezio with no blue mana held up. Swan Song leaves a 2/2 flyer that blocks my flyers.",
@@ -9594,8 +10374,7 @@
     "counterspell"
    ],
    "better": [
-    "Deflecting Swat",
-    "Mana Leak"
+    "Deflecting Swat"
    ],
    "why": "Two black mana held back on the attack turn are one Assassin less, and it moves only spells with one target, for life equal to their cost. Deflecting Swat does it for nothing with Ezio out and moves abilities; Mana Leak also answers the wipe and the big blocker.",
    "for_it": "It works with Ezio in the command zone and can take a draw spell or an extra turn from an opponent."
@@ -9607,7 +10386,6 @@
     "protection"
    ],
    "better": [
-    "Mana Leak",
     "Deflecting Swat"
    ],
    "why": "Double blue in a black deck: castable on turn 4 in 58 games of a hundred, and only with every land untapped, which this deck never leaves. Mana Leak needs one blue for nearly the same job, and Deflecting Swat needs nothing.",
@@ -9644,8 +10422,7 @@
     "land"
    ],
    "better": [
-    "Battlefield Forge",
-    "Glacial Fortress"
+    "Battlefield Forge"
    ],
    "why": "Tapped unless two basics are already out, so in the first turns it costs tempo. Battlefield Forge gives red and white untapped from turn 1, and Glacial Fortress brings white with blue beside any Plains or Island.",
    "for_it": "It is a Mountain and a Plains by type, so it switches on the check lands."
@@ -9719,21 +10496,169 @@
     "wipe_insurance"
    ],
    "better": [
-    "Swiftfoot Boots",
-    "Mana Leak"
+    "Swiftfoot Boots"
    ],
    "why": "Swiftfoot Boots stop targeted removal without holding mana and give haste. Mana Leak stops the whole wipe where Haystack saves one creature and asks for two mana open every turn. Its slot goes to Thorn of the Black Rose: 2.0 more games of a hundred won by turn 15 and 1.2 fewer first deaths.",
    "for_it": "Repeatable: one creature each turn cycle phases out of removal, a wipe or a bad block."
+  },
+  "Glacial Fortress": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "better": [
+    "Command Tower",
+    "Exotic Orchard",
+    "Path of Ancestry",
+    "Brotherhood Headquarters"
+   ],
+   "why": "White or blue, and neither pays the {B}{B} of the cheap freerunning turns; it is tapped when no Plains or Island is out, and the final list has few of them.",
+   "for_it": "Two colors untapped in the middle of the game."
+  },
+  "Prairie Stream": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "better": [
+    "Command Tower",
+    "Exotic Orchard",
+    "Path of Ancestry",
+    "Brotherhood Headquarters"
+   ],
+   "why": "White or blue without black, and tapped until two basic lands are out; the deck decides its games in the turns when a tapped land costs the attack.",
+   "for_it": "Two basic types help other lands of the deck."
+  },
+  "Sulfur Falls": {
+   "class": "serious",
+   "functions": [
+    "land"
+   ],
+   "better": [
+    "Command Tower",
+    "Exotic Orchard",
+    "Path of Ancestry",
+    "Brotherhood Headquarters"
+   ],
+   "why": "Blue or red without black, and tapped without an Island or a Mountain, of which the final list has few; black is the color that the cheap turns are short of.",
+   "for_it": "Two colors untapped once an Island is out."
+  },
+  "Mechanical Glider": {
+   "class": "serious",
+   "functions": [
+    "evasion",
+    "through_wide_board"
+   ],
+   "better": [
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Brotherhood Spy",
+    "Evie Frye"
+   ],
+   "why": "It gives flight to one creature and nothing else; the deck keeps its count of ways past blockers with cards that are attackers, answers or card flow at the same time.",
+   "for_it": "Ezio flies on turn 3 for one mana."
+  },
+  "Gold-Forged Thopteryx": {
+   "class": "serious",
+   "functions": [
+    "protection",
+    "evasion",
+    "lifegain",
+    "defense_while_tapped",
+    "creature_body"
+   ],
+   "better": [
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
+   ],
+   "why": "A 1/3 that is not an Assassin: it does not start freerunning and hits for one, and ward {2} is a tax that the players with the removal pay in the late turns. The deck gains more from an attacker in that seat.",
+   "for_it": "Ward {2} for Ezio and every other legend for two mana."
+  },
+  "Hakoda, Selfless Commander": {
+   "class": "serious",
+   "functions": [
+    "protection",
+    "wipe_insurance",
+    "defense_while_tapped",
+    "creature_body"
+   ],
+   "better": [
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
+   ],
+   "why": "Four mana for a body that is not an Assassin and does not get through; he must wait untouched on the battlefield until the wipe comes, and he does nothing against exile or bounce.",
+   "for_it": "The whole team survives a wipe for no mana."
+  },
+  "Mana Leak": {
+   "class": "serious",
+   "functions": [
+    "counterspell",
+    "protection",
+    "wipe_insurance"
+   ],
+   "better": [
+    "Layla Hassan",
+    "Restart Sequence",
+    "The Revelations of Ezio",
+    "Swiftfoot Boots"
+   ],
+   "why": "The deck spends its mana in its own turn to attack and pay freerunning costs, so two open mana in other turns are rare, and late in the game three mana are easy to pay. Real decks of this commander do not play it.",
+   "for_it": "It stops a wipe or a commander for two mana."
+  },
+  "Utter End": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "through_big_creatures"
+   ],
+   "better": [
+    "Unstoppable Slasher",
+    "Royal Assassin",
+    "Ramses, Assassin Lord",
+    "Arno Dorian"
+   ],
+   "why": "Four mana for one answer, in a deck where the turn of four mana is the freerunning turn; the list keeps cheaper removal for the blockers that matter. It gives its seat to the Godo and Helm of the Host win.",
+   "for_it": "It exiles anything, indestructible or not, at instant speed."
+  },
+  "Dai Li Agents": {
+   "class": "serious",
+   "functions": [
+    "creature_body",
+    "payoff"
+   ],
+   "better": [
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy"
+   ],
+   "why": "Five mana for a 3/4 whose drain counts creatures with +1/+1 counters, and this deck puts counters on almost nothing; it has no evasion and is not an Assassin.",
+   "for_it": "A drain on every attack for a deck with counters."
+  },
+  "Earth Rumble": {
+   "class": "no",
+   "functions": [
+    "removal"
+   ],
+   "compared_as": "removal",
+   "better": [
+    "Mortify"
+   ],
+   "why": "Four mana for one fight, and the attackers of this deck are small: they lose the fight against the blockers that matter."
   }
  },
  "floors": {
   "creature_body": {
-   "card": "Gold-Forged Thopteryx",
-   "why": "The least body of the list at 1/3, but it flies, gains life on both sides of the table and gives ward {2} to Ezio and nineteen other legends for two mana."
+   "card": "Hookblade Veteran",
+   "why": "The smallest attacker kept: it gets past blockers alone from the first turns, so it starts freerunning. A body has to connect as early as this."
   },
   "removal": {
-   "card": "Utter End",
-   "why": "The dearest single removal at four mana; it earns the slot because it exiles any nonland permanent and is multicolored, so protection from monocolored and indestructible do not stop it."
+   "card": "Mortify",
+   "why": "Three mana at instant speed for a creature or an enchantment, the dearest single removal kept. An answer has to cost less or hit more."
   },
   "draw": {
    "card": "Waterbender Ascension",
@@ -9748,8 +10673,8 @@
    "why": "Three mana for one mana a turn is the weakest rate here, yet it makes all five colors and turns into a card when a wipe comes or the mana is not needed."
   },
   "evasion": {
-   "card": "Mechanical Glider",
-   "why": "A plain Equipment with equip {2}; it earns the slot because it costs one mana, attaches itself and makes Ezio connect on turn 3 over ground blockers."
+   "card": "Enter the Avatar State",
+   "why": "One mana for flight and protection for one turn; a card of evasion has to do more than this small effect to take a seat."
   },
   "payoff": {
    "card": "Aya of Alexandria",
@@ -9792,8 +10717,8 @@
    "why": "She has haste only for herself, yet that makes her attack, connect and draw as the monarch on the turn she is cast, before any opponent can take the crown."
   },
   "defense_while_tapped": {
-   "card": "Hakoda, Selfless Commander",
-   "why": "One vigilant 3/5 stops one attacker; he earns it because the sacrifice also saves the whole team from a destroy wipe for no mana."
+   "card": "Ghostly Prison",
+   "why": "Three mana and every attack on us is taxed while our team is tapped; a defender has to stop more than one attacker."
   },
   "lifegain": {
    "card": "Arbaaz Mir",
@@ -9804,8 +10729,8 @@
    "why": "Four mana at sorcery speed is a high price; it still finds Ramses for the kill, Cover of Darkness for a wall or an answer, whatever the game lacks."
   },
   "counterspell": {
-   "card": "Mana Leak",
-   "why": "Two mana and useless against a player with three lands open late; in the turns that decide this deck it stops a wipe, a commander or a blocker."
+   "card": "Deflecting Swat",
+   "why": "Free with Ezio on the table, so it needs no open mana; a counterspell has to work while the deck is tapped out."
   },
   "engine": {
    "card": "Altaïr Ibn-La'Ahad",
@@ -9926,6 +10851,54 @@
    "in": "Thorn of the Black Rose",
    "margin": "clear",
    "why": "The crown gives a card in every end step from an Assassin that costs {B}{B} after a hit and guards it with deathtouch. Haystack holds two mana open every turn to save one creature. 2.0 more games of a hundred won by turn 15, 1.2 fewer first deaths."
+  },
+  {
+   "out": "Glacial Fortress",
+   "in": "Adrestia",
+   "margin": "clear",
+   "why": "In: A Vehicle that any one-power Assassin crews and that draws a card each time it attacks; it is an artifact, so sorcery-speed sweepers miss it, and it gives the deck an attacker and card flow in the turns after a wipe. Out: White or blue, and neither pays the {B}{B} of the cheap freerunning turns; it is tapped when no Plains or Island is out, and the final list has few of them."
+  },
+  {
+   "out": "Gold-Forged Thopteryx",
+   "in": "Eivor, Wolf-Kissed",
+   "margin": "clear",
+   "why": "In: Seven power with trample and haste the turn it lands, an Assassin that turns on freerunning by itself; the deck has few threats that force through big blockers, and each hit can put a land and a Saga onto the battlefield. Out: A 1/3 that is not an Assassin: it does not start freerunning and hits for one, and ward {2} is a tax that the players with the removal pay in the late turns. The deck gains more from an attacker in that seat."
+  },
+  {
+   "out": "Hakoda, Selfless Commander",
+   "in": "Godo, Bandit Warlord",
+   "margin": "clear",
+   "why": "In: Brings Helm of the Host straight onto the battlefield; the next copy of Godo makes combats without end, a win that does not need Ezio alive. Without the pair the list loses 3.33 W, and 3.14 at the hardest table. Out: Four mana for a body that is not an Assassin and does not get through; he must wait untouched on the battlefield until the wipe comes, and he does nothing against exile or bounce."
+  },
+  {
+   "out": "Mana Leak",
+   "in": "Helm of the Host",
+   "margin": "clear",
+   "why": "In: With Godo it is a win in one card drawn; alone each combat adds a hasty copy of Ramses, Eivor or Ezio that is not legendary, so the attackers keep their triggers. Without the pair the list loses 3.33 W. Out: The deck spends its mana in its own turn to attack and pay freerunning costs, so two open mana in other turns are rare, and late in the game three mana are easy to pay. Real decks of this commander do not play it."
+  },
+  {
+   "out": "Mechanical Glider",
+   "in": "Raven Eagle",
+   "margin": "clear",
+   "why": "In: A flying Assassin: it connects over a ground wall, which starts freerunning, and each attack takes a card out of a graveyard, with a Clue when it was a creature. The attacker sweep still pays for more bodies of this kind. Out: It gives flight to one creature and nothing else; the deck keeps its count of ways past blockers with cards that are attackers, answers or card flow at the same time."
+  },
+  {
+   "out": "Prairie Stream",
+   "in": null,
+   "margin": "clear",
+   "why": "Out: White or blue without black, and tapped until two basic lands are out; the deck decides its games in the turns when a tapped land costs the attack."
+  },
+  {
+   "out": "Sulfur Falls",
+   "in": null,
+   "margin": "clear",
+   "why": "Out: Blue or red without black, and tapped without an Island or a Mountain, of which the final list has few; black is the color that the cheap turns are short of."
+  },
+  {
+   "out": "Utter End",
+   "in": null,
+   "margin": "clear",
+   "why": "Out: Four mana for one answer, in a deck where the turn of four mana is the freerunning turn; the list keeps cheaper removal for the blockers that matter. It gives its seat to the Godo and Helm of the Host win."
   }
  ]
 }

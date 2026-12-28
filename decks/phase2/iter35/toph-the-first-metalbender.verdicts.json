@@ -35,7 +35,7 @@
     "ramp"
    ],
    "beats": "Fellwar Stone",
-   "why": "Makes red or white, the two colors with the fewest sources here (17 each against 20 green), whatever the opponents play. Fellwar measured 0.4 points better at casting Toph by turn 4, inside the noise, and it depends on their lands."
+   "why": "Makes red or white, the two colors with the fewest sources of the deck, and it is a land entry with Toph; without it she is cast by turn 4 in 82.2 % of the games instead of 83.7 %."
   },
   "Lotus Cobra": {
    "functions": [
@@ -75,7 +75,7 @@
     "ramp"
    ],
    "beats": "Roiling Regrowth",
-   "why": "Same turn-2 jump, and as a Lesson it adds a counter with the Hardheaded Teacher. Regrowth gives more entries but costs three; without Roots Toph lands by turn 4 in 82.4 % of the games instead of 83.7 %."
+   "why": "A land on turn 2 is the jump that puts Toph on turn 3 or 4, and as a Lesson it adds a counter with the Hardheaded Teacher; without it the deck casts Toph by turn 4 in 82.4 % of the games instead of 83.7 %."
   },
   "Wayfarer's Bauble": {
    "functions": [
@@ -123,7 +123,7 @@
     "recursion"
    ],
    "beats": "Relic of Legends",
-   "why": "Survives creature and artifact removal, gives mana to every artifact-land, makes a land hexproof and digs a permanent when needed. The Relic measured one point faster (58 % against 57 % by turn 10), a tie, and it stops with Toph."
+   "why": "Survives creature and artifact removal, gives mana to every artifact that is a land, makes a land hexproof and digs a permanent when the deck needs one: the engine that keeps working in the turns without Toph."
   },
   "Earthbender Ascension": {
    "functions": [
@@ -241,23 +241,6 @@
    ],
    "beats": "Thermo-Alchemist",
    "why": "Two mana; artifacts cast, returned by earthbend, and every Treasure, Food and Clue hit each opponent. In its slot the Alchemist wins about 4 points less often by turn 10."
-  },
-  "Arbaaz Mir": {
-   "functions": [
-    "payoff",
-    "through_wide_board"
-   ],
-   "beats": "Fire Nation Archers",
-   "why": "Two mana; each nontoken artifact and legendary, and each earthbent artifact that comes back, hits all opponents and gains life, which also untaps Ragost. The Archers need five mana per 2 damage."
-  },
-  "Ragost, Deft Gastronaut": {
-   "functions": [
-    "win_line",
-    "payoff",
-    "mana_sinks"
-   ],
-   "beats": "Alibou, Ancient Witness",
-   "why": "Two mana, then {1} for 3 damage to every opponent, with an earthbent artifact that returns as the Food; any life gained untaps it. Alibou costs five and hits one target after attacking."
   },
   "Goblin Bombardment": {
    "functions": [
@@ -434,7 +417,8 @@
   "Redirect Lightning": {
    "functions": [
     "protection",
-    "removal"
+    "removal",
+    "combat_trick"
    ],
    "beats": "Return the Favor",
    "why": "One red mana, plus {2} or 5 life, turns a removal spell on its owner's side; it can be cast on the winning turn. The Favor costs three for the same mode."
@@ -532,7 +516,7 @@
     "land"
    ],
    "beats": "Jungle Shrine",
-   "why": "The third fetch; it also fixes, and it is the engine that turns the commander's trigger into land each turn. The Shrine fixes better on one turn and then does nothing with Toph."
+   "why": "A fetch is two land entries for one land drop, and earthbent it comes back to do it again each turn: the engine that turns the commander's trigger into lands for the whole deck."
   },
   "Ba Sing Se": {
    "functions": [
@@ -587,29 +571,12 @@
    "beats": "Path to Exile",
    "why": "Any nonland permanent at instant speed for three mana, a combo piece or a lock included; what it leaves is a 1/1. Path answers creatures only."
   },
-  "Make a Stand": {
-   "functions": [
-    "protection",
-    "combat_trick"
-   ],
-   "beats": "Deflecting Swat",
-   "why": "Three mana and the whole team survives a destroy wipe or a bad block, the earthbent lands and the artifact creatures with their counters. Swat saves one target and does nothing against a wipe."
-  },
   "Chaos Warp": {
    "functions": [
     "removal"
    ],
    "beats": "Hardlight Containment",
    "why": "Any permanent at instant speed, indestructible or recurring commanders included, shuffled away for three mana. The Containment is a sorcery for creatures that goes when its artifact goes."
-  },
-  "Wood Elves": {
-   "functions": [
-    "land_entries",
-    "ramp",
-    "creature_body"
-   ],
-   "beats": "Chromatic Lantern",
-   "why": "Three mana for a Forest that enters untapped, so two in truth, a land entry with every payoff out, and a body that blocks or feeds Bombardment. The Lantern fixes colors and enters as one land too, but only with Toph out."
   },
   "Rugged Prairie": {
    "functions": [
@@ -627,12 +594,44 @@
    "beats": "Commander's Sphere",
    "why": "Two mana for a card and, with Toph, a land entry; it is its own free outlet, so earthbent it gives a card and an entry every turn for no mana, and each entry pings with Arbaaz and Fireweaver. The Sphere does the same for three mana. Sacrifice it at the end step: the lands lose their other abilities that turn."
   },
-  "Justice Strike": {
+  "Commander's Sphere": {
    "functions": [
-    "removal"
+    "ramp",
+    "draw"
    ],
-   "beats": "Path to Exile",
-   "why": "Two mana at instant speed, from an empty board, for every creature whose power is at least its toughness, which is nearly every fast attacker; 89 draws of a hundred have both colors by turn 4. Path costs one and hits walls too, but gives the opponent a land in a deck that wins around turn 10 to 12."
+   "why": "As an artifact it is a land entry with Toph, makes any of the three colors and turns into a card at no mana when the deck needs one; sacrificed while earthbent it comes back as another entry. The land-entry count is what the plan lives on."
+  },
+  "Garruk's Uprising": {
+   "functions": [
+    "evasion",
+    "through_wide_board",
+    "draw"
+   ],
+   "why": "Gives trample to the earthbent lands and to every Baloth and Elemental token, which the deck lacked against wide boards, and draws for each 4/4 or 5/5 that enters. Draw and a way through are the two jobs the deck was short of."
+  },
+  "Glorious Sunrise": {
+   "functions": [
+    "evasion",
+    "draw",
+    "ramp"
+   ],
+   "why": "Every combat it is a card, trample for the whole team or three extra green mana, whichever the turn asks for; the deck had few ways past a wide board that are not creatures and survive a wipe."
+  },
+  "Moraug, Fury of Akoum": {
+   "functions": [
+    "win_line",
+    "payoff",
+    "creature_body"
+   ],
+   "why": "Every land that enters in the main phase is one more combat, and the deck makes two to four entries a turn: the earthbent lands attack again and again. It is the strongest finisher for a board of lands, worth 1.42 W in its seat."
+  },
+  "Omnath, Locus of Rage": {
+   "functions": [
+    "payoff",
+    "win_line",
+    "creature_body"
+   ],
+   "why": "Each land entry is a 5/5 and each one that dies is 3 damage, so the entries the deck already makes become a board that a wipe punishes the table for. Without it the final deck loses 0.42 W."
   }
  },
  "out": {
@@ -657,7 +656,6 @@
     "win_line"
    ],
    "better": [
-    "Ragost, Deft Gastronaut",
     "Tannuk, Memorial Ensign"
    ],
    "why": "Six mana and a tap for 3 damage to each opponent, once a turn on a 2/2. Ragost does the same 3 damage for {1} and an artifact that comes back, and Tannuk pings all three for each land with no mana.",
@@ -688,22 +686,8 @@
    "better": [
     "Blossoming Tortoise"
    ],
-   "why": "Five mana in two payments before the first extra land drop, and by then the hand seldom holds two lands. Blossoming Tortoise is four mana, returns a land at once and again every time it attacks, and makes the artifact abilities cheaper.",
+   "why": "Five mana in two payments before the first extra land drop, and by then the hand seldom holds two lands: the deck needs entries that come from the library or the battlefield, not from the hand.",
    "for_it": "It is an enchantment, so it survives creature wipes, costs only two on an early turn and gains life on every entry."
-  },
-  "Omnath, Locus of Rage": {
-   "class": "serious",
-   "functions": [
-    "payoff",
-    "win_line",
-    "creature_body"
-   ],
-   "better": [
-    "Rampaging Baloths",
-    "Sabotender"
-   ],
-   "why": "Seven mana with two red and two green, and the 5/5s wait a turn. Rampaging Baloths does the same with 4/4s a turn earlier and in one color; Sabotender turns the same entries into damage to all opponents from turn 2.",
-   "for_it": "Each entry is a 5/5 and each Elemental that dies is 3 damage, so a wipe with four of them kills a player."
   },
   "Titania, Nature's Force": {
    "class": "serious",
@@ -756,7 +740,6 @@
     "creature_body"
    ],
    "better": [
-    "Ragost, Deft Gastronaut",
     "Bumi, Unleashed"
    ],
    "why": "Five mana, needs an artifact creature attacking, and hits one target for the number of tapped artifacts, three or four here. Ragost costs two and does 3 to each of three opponents for {1} without attacking.",
@@ -769,8 +752,7 @@
     "through_wide_board"
    ],
    "better": [
-    "Reckless Fireweaver",
-    "Arbaaz Mir"
+    "Reckless Fireweaver"
    ],
    "why": "One damage to each opponent a turn plus one for each instant and sorcery we cast. Reckless Fireweaver counts every artifact that enters, returns included, and every token of Provisioner and Tracker: about 4 points more by turn 10. Arbaaz Mir also gains life.",
    "for_it": "Two mana, works on turn 3 without the commander or any other card, and blocks as a 0/3. The first card to take if the Fireweaver is missing."
@@ -889,8 +871,7 @@
     "combat_trick"
    ],
    "better": [
-    "Seismic Tutelage",
-    "Make a Stand"
+    "Seismic Tutelage"
    ],
    "why": "Five mana for nine counters on one land, which a single chump blocker stops. Seismic Tutelage costs four, stays, and on Secret Tunnel its counters connect every turn; Make a Stand protects the counters already there for three.",
    "for_it": "Instant and hasty: at the end of an opponent's turn, or on an unblockable Tunnel, it is 9 damage from nowhere and nine cards with Terrasymbiosis."
@@ -903,7 +884,6 @@
     "mana_sinks"
    ],
    "better": [
-    "Ragost, Deft Gastronaut",
     "Bumi, Unleashed"
    ],
    "why": "All our mana hits one of three players. Ragost gives 3 to each for {1} every turn, and Bumi turns the lands into attackers and attacks again after each hit.",
@@ -917,7 +897,6 @@
     "mana_sinks"
    ],
    "better": [
-    "Ragost, Deft Gastronaut",
     "Goblin Bombardment"
    ],
    "why": "Three targets for 5 each cost nine mana. Ragost does 9 damage around the table for {1} each turn, and Goblin Bombardment is the free outlet of two endless loops.",
@@ -954,8 +933,7 @@
     "win_line"
    ],
    "better": [
-    "Seismic Tutelage",
-    "Make a Stand"
+    "Seismic Tutelage"
    ],
    "why": "It doubles the power of one creature for one combat, and does nothing if it is blocked. Seismic Tutelage doubles the counters for good at every attack, and Make a Stand works for the whole team, also in defense.",
    "for_it": "Two mana at instant speed: on an unblocked Secret Tunnel with 10 counters it is 20 damage by surprise."
@@ -986,34 +964,6 @@
    ],
    "why": "One card per attack with power 4, and one earthbend 4 a game for four mana. Terrasymbiosis draws two or three each turn without attacking.",
    "for_it": "It sees each player attacked, so a spread attack can draw three, and the earthbend 4 is a real body late."
-  },
-  "Garruk's Uprising": {
-   "class": "serious",
-   "functions": [
-    "evasion",
-    "through_wide_board",
-    "draw"
-   ],
-   "better": [
-    "Terrasymbiosis",
-    "Secret Tunnel"
-   ],
-   "why": "Trample is good and the draw small: few cards here bring a creature of power 4. Terrasymbiosis draws each turn from the commander's trigger; Secret Tunnel connects without trample.",
-   "for_it": "It gives trample to the entire land army, the Beasts of Baloths draw a card each, and it replaces itself with one big creature out."
-  },
-  "Glorious Sunrise": {
-   "class": "serious",
-   "functions": [
-    "evasion",
-    "draw",
-    "ramp"
-   ],
-   "better": [
-    "Terrasymbiosis",
-    "Valakut Exploration"
-   ],
-   "why": "Five mana for a card or trample each turn from the next combat on. Terrasymbiosis gives two or three cards a turn for three mana.",
-   "for_it": "Always has a useful mode: trample to finish, three green mana, or a card with a creature of power 3."
   },
   "Aang's Iceberg": {
    "class": "serious",
@@ -1135,7 +1085,7 @@
     "Fateful Absence",
     "Annie Joins Up"
    ],
-   "why": "One bite at sorcery speed that depends on the power we have. Fateful Absence kills at instant speed from an empty board for the same mana, and Annie deals 5 on entry and stays as an engine.",
+   "why": "One bite at sorcery speed that depends on the power we have on the table, so it does nothing after a wipe; the deck keeps answers that work from an empty board.",
    "for_it": "It is an artifact: with Toph an entry, a one-sided bite and ward for {2} on her, all for two mana."
   },
   "Insidious Fungus": {
@@ -1300,7 +1250,7 @@
    "better": [
     "Planar Outburst"
    ],
-   "why": "Six mana with three white, and it destroys our enchantments and Wrenn. Planar Outburst is a mana cheaper and leaves both.",
+   "why": "Six mana with three white, and it destroys the enchantments and the planeswalker that carry this deck; the plan wants one sweeper that spares its own engine.",
    "for_it": "It takes artifacts, enchantments and planeswalkers of three opponents while Toph keeps our artifacts as lands."
   },
   "Fall of the First Civilization": {
@@ -1350,7 +1300,6 @@
     "creature_body"
    ],
    "better": [
-    "Make a Stand",
     "The Stasis Coffin"
    ],
    "why": "Four mana held up, then {2} more for every creature we want back, and with Toph it cannot save artifacts because they are lands. Make a Stand saves all of them for three and the Coffin works each turn for {2}.",
@@ -1387,10 +1336,9 @@
     "protection"
    ],
    "better": [
-    "Make a Stand",
     "Redirect Lightning"
    ],
-   "why": "One mana to counter one removal spell on one creature of ours. Redirect Lightning does it for one mana and life and points the spell at them; Make a Stand saves the whole team.",
+   "why": "Protects one creature for one turn, and the plan spreads its value over many lands that come back by themselves; the deck keeps the protection that also draws, kills or turns the spell around.",
    "for_it": "One white mana, and lifelink with flying on a creature full of counters can swing a race."
   },
   "Haystack": {
@@ -1414,7 +1362,7 @@
    "better": [
     "Origin of Metalbending"
    ],
-   "why": "Two mana to save one creature from destruction, no help against exile. Origin of Metalbending does that for the same two mana with a counter that stays and draws, and otherwise destroys an artifact or enchantment.",
+   "why": "Saves one creature from destruction and does nothing against exile or bounce; the deck wants protection that is still a card when no removal comes.",
    "for_it": "Deathtouch turns any blocker or trampling attacker into a kill: with Bumi it is nearly unblockable damage. A card of the owner."
   },
   "Resourceful Defense": {
@@ -1437,8 +1385,7 @@
     "combat_trick"
    ],
    "better": [
-    "Redirect Lightning",
-    "Make a Stand"
+    "Redirect Lightning"
    ],
    "why": "Three mana for one mode. Redirect Lightning does the same change of target for one red mana and life, and for the same three mana Make a Stand answers the wipe that no redirect touches.",
    "for_it": "Copying is real here: Toph's trigger, Harrow, or an opponent's best spell. A card of the owner, never dead."
@@ -1561,19 +1508,6 @@
    "why": "{2} each time and no card gained: three drawn, two put back. Mishra's Bauble gains one for free.",
    "for_it": "With a fetch or Harrow the two bad cards are shuffled away, which is real selection toward a combo piece."
   },
-  "Commander's Sphere": {
-   "class": "serious",
-   "functions": [
-    "ramp",
-    "draw"
-   ],
-   "better": [
-    "Great Divide Guide",
-    "Mishra's Bauble"
-   ],
-   "why": "Three mana for one mana of any color and a card later. Great Divide Guide costs two and gives a color to every land; the Bauble is the free card each turn without the three mana.",
-   "for_it": "Free sacrifice at any moment: a card, an entry and the rock back each turn with Toph. A card of the owner."
-  },
   "Boros Locket": {
    "class": "serious",
    "functions": [
@@ -1642,8 +1576,7 @@
     "ramp"
    ],
    "better": [
-    "Great Divide Guide",
-    "Wood Elves"
+    "Great Divide Guide"
    ],
    "why": "Three mana for one mana, though in every turn. Great Divide Guide gives a color to all lands for two, and Wood Elves for the same three is a land entry and a body.",
    "for_it": "It untaps in each opponent's turn, so it pays Swords, the Mite and part of the Coffin without touching our lands."
@@ -1836,7 +1769,7 @@
     "Toph, Hardheaded Teacher",
     "Wrenn and Realmbreaker"
    ],
-   "why": "Four mana at sorcery speed, and only late does the graveyard hold two or three types. Toph, Hardheaded Teacher is one spell back and a body for the same mana.",
+   "why": "Four mana at sorcery speed, and only late does the graveyard of this deck hold two or three card types; the lands, which are what it wants back, are not among them.",
    "for_it": "From turn 7 on it is often three cards for one, the best rate of recursion in the pool after a wipe."
   },
   "Ulvenwald Mysteries": {
@@ -1847,7 +1780,7 @@
    "better": [
     "Tireless Tracker"
    ],
-   "why": "A Clue for each nontoken creature that dies: with us one earthbent land a turn. Tireless Tracker gives one for each entry, almost three a turn, for the same mana.",
+   "why": "A Clue for each nontoken creature that dies, which here is about one earthbent land a turn, and each card still costs two mana; the deck draws from entries, of which it has almost three a turn.",
    "for_it": "It turns a wipe into a handful of Clues, leaves a 1/1 for each spent, and as an enchantment it stays."
   },
   "Patrolling Peacemaker": {
@@ -1875,7 +1808,7 @@
     "Hardened Scales",
     "Annie Joins Up"
    ],
-   "why": "Proliferate adds one counter to the two or three earthbent lands we usually keep, and only when an artifact enters. Hardened Scales costs one instead of three; Annie doubles the earthbend itself.",
+   "why": "Proliferate adds one counter to the two or three earthbent lands we usually keep, and only when an artifact enters; the deck wins by the number of entries and not by the size of its lands.",
    "for_it": "It pushes the Ascension over four counters, feeds the Pantry and Terrasymbiosis, and the Bauble cycle triggers it every turn."
   },
   "Karn's Bastion": {
@@ -2417,7 +2350,7 @@
    ],
    "compared_as": "combat_trick",
    "better": [
-    "Make a Stand"
+    "Redirect Lightning"
    ],
    "why": "With Toph each recast is a land entry, but the round trip of cast, equip and use costs three mana to tap one creature."
   },
@@ -2487,7 +2420,10 @@
    ],
    "compared_as": "combat_trick",
    "better": [
-    "Make a Stand"
+    "Terrasymbiosis",
+    "Tireless Tracker",
+    "Valakut Exploration",
+    "Tannuk, Memorial Ensign"
    ],
    "why": "Only pumps a creature of ours that is already blocking; this deck wants to block little and gets no value from the trick beyond a cantrip."
   },
@@ -2520,7 +2456,7 @@
    ],
    "compared_as": "combat_trick",
    "better": [
-    "Make a Stand"
+    "Secret Tunnel"
    ],
    "why": "One-turn +2/+2 and flying on one creature; a single-use trick does not close a three-opponent game for this deck."
   },
@@ -2692,7 +2628,7 @@
    ],
    "compared_as": "combat_trick",
    "better": [
-    "Make a Stand"
+    "Redirect Lightning"
    ],
    "why": "A +2/+2 trick that moves Equipment; the deck does not rely on Equipment or on winning single combats."
   },
@@ -2727,7 +2663,10 @@
    ],
    "compared_as": "combat_trick",
    "better": [
-    "Make a Stand"
+    "Terrasymbiosis",
+    "Tireless Tracker",
+    "Valakut Exploration",
+    "Tannuk, Memorial Ensign"
    ],
    "why": "A small pump plus one temporary card; it does not advance lands, counters or the finish."
   },
@@ -2872,7 +2811,7 @@
    ],
    "compared_as": "combat_trick",
    "better": [
-    "Make a Stand"
+    "Redirect Lightning"
    ],
    "why": "A one-mana first-strike trick; nothing for lands, counters, removal or closing."
   },
@@ -2939,7 +2878,10 @@
    ],
    "compared_as": "combat_trick",
    "better": [
-    "Make a Stand"
+    "Terrasymbiosis",
+    "Tireless Tracker",
+    "Valakut Exploration",
+    "Tannuk, Memorial Ensign"
    ],
    "why": "A +3/+1 pump with a Clue; the Clue is a token, so it is not even a land with Toph."
   },
@@ -3209,7 +3151,7 @@
    ],
    "compared_as": "combat_trick",
    "better": [
-    "Make a Stand"
+    "Redirect Lightning"
    ],
    "why": "Untaps and pumps two creatures for a turn; a combat trick that adds nothing to the plan."
   },
@@ -3341,7 +3283,10 @@
    ],
    "compared_as": "combat_trick",
    "better": [
-    "Make a Stand"
+    "Terrasymbiosis",
+    "Tireless Tracker",
+    "Valakut Exploration",
+    "Tannuk, Memorial Ensign"
    ],
    "why": "One-turn pump and trample on a single creature; the power bonus is small without heavy draw."
   },
@@ -3453,7 +3398,7 @@
    ],
    "compared_as": "combat_trick",
    "better": [
-    "Make a Stand"
+    "Redirect Lightning"
    ],
    "why": "A flash Equipment giving +1/+2 and reach; no lands or counter value beyond being an artifact."
   },
@@ -3475,7 +3420,7 @@
    ],
    "compared_as": "combat_trick",
    "better": [
-    "Make a Stand"
+    "Redirect Lightning"
    ],
    "why": "A slowly charging Equipment that needs several turns before it matters."
   },
@@ -3633,7 +3578,7 @@
    ],
    "compared_as": "combat_trick",
    "better": [
-    "Make a Stand"
+    "Redirect Lightning"
    ],
    "why": "Flash first strike Equipment whose deathtouch needs an Assassin; we have almost none."
   },
@@ -3677,7 +3622,7 @@
    ],
    "compared_as": "combat_trick",
    "better": [
-    "Make a Stand"
+    "Redirect Lightning"
    ],
    "why": "Menace for one creature plus a small pump; menace fails against many chump blockers."
   },
@@ -3810,7 +3755,7 @@
    ],
    "compared_as": "combat_trick",
    "better": [
-    "Make a Stand"
+    "Redirect Lightning"
    ],
    "why": "Removes one blocker or borrows one creature for a turn."
   },
@@ -4198,7 +4143,7 @@
    ],
    "compared_as": "combat_trick",
    "better": [
-    "Make a Stand"
+    "Redirect Lightning"
    ],
    "why": "One-turn +1/+0 and first strike for one attacker."
   },
@@ -4347,7 +4292,7 @@
    ],
    "compared_as": "combat_trick",
    "better": [
-    "Make a Stand"
+    "Redirect Lightning"
    ],
    "why": "A one-turn +2/+2, reach and untap; nothing for lands or closing."
   },
@@ -4381,7 +4326,7 @@
    ],
    "compared_as": "combat_trick",
    "better": [
-    "Make a Stand"
+    "Redirect Lightning"
    ],
    "why": "Gives +2/+0 and first strike to one creature on our turn only."
   },
@@ -4404,7 +4349,7 @@
    ],
    "compared_as": "combat_trick",
    "better": [
-    "Make a Stand"
+    "Redirect Lightning"
    ],
    "why": "Team +2/+0 for a turn; it does not get attackers past blockers."
   },
@@ -4515,7 +4460,7 @@
    ],
    "compared_as": "combat_trick",
    "better": [
-    "Make a Stand"
+    "Redirect Lightning"
    ],
    "why": "A +3/+3 and trample trick for one attacker."
   },
@@ -5019,7 +4964,7 @@
    ],
    "compared_as": "combat_trick",
    "better": [
-    "Make a Stand"
+    "Redirect Lightning"
    ],
    "why": "A +3/+0 trick that only leaves a face-down 2/2 if the creature dies."
   },
@@ -5222,7 +5167,7 @@
    ],
    "compared_as": "combat_trick",
    "better": [
-    "Make a Stand"
+    "Redirect Lightning"
    ],
    "why": "A one-turn +2/+2 and flying for Allies."
   },
@@ -5317,7 +5262,6 @@
     "protection"
    ],
    "better": [
-    "Make a Stand",
     "Redirect Lightning"
    ],
    "why": "It covers one target, and the earthbent army dies to wipes, which aim at nothing. Make a Stand saves the whole team from those, and Redirect Lightning turns the removal spell around for one red mana and life.",
@@ -5365,20 +5309,6 @@
    "why": "Five mana with a double green for one 5/3 at a time, and only when a land of ours dies. Rampaging Baloths makes a body for each entry, two or three a turn, without losing anything, and Blossoming Tortoise returns a land now and at each attack. Level in the simulator (40 against 41).",
    "for_it": "A wipe or our own sacrifices leave 5/3s behind, the best insurance for an army of earthbent lands."
   },
-  "Moraug, Fury of Akoum": {
-   "class": "serious",
-   "functions": [
-    "win_line",
-    "payoff",
-    "creature_body"
-   ],
-   "better": [
-    "Rampaging Baloths",
-    "Bumi, Unleashed"
-   ],
-   "why": "Without haste he adds little the turn he lands: 0.7 land entries in the main phase, measured, and 1.8 a turn while he lives, with utility creatures and 2/2 lands as the army. An empty slot in his place costs half a point. Rampaging Baloths leaves a 4/4 for the same entries, end-step ones included, and Bumi, Unleashed gives the extra combat for one mana less.",
-   "for_it": "With the Nantuko loop the combats never end, and he untaps the earthbent lands each time."
-  },
   "Solemn Simulacrum": {
    "class": "serious",
    "functions": [
@@ -5388,11 +5318,101 @@
     "creature_body"
    ],
    "better": [
-    "Heaped Harvest",
-    "Wood Elves"
+    "Heaped Harvest"
    ],
    "why": "Four mana on the turn of Toph, the slowest of 21 ramp cards: with an empty card in his place the deck wins as often (18.8 against 18.7 of a hundred by turn 10). Heaped Harvest repeats for {2} and Wood Elves bring a dual or a Forest untapped for three.",
    "for_it": "Two entries, a card when it dies and a body that blocks; earthbent it fetches again each time."
+  },
+  "Arbaaz Mir": {
+   "class": "serious",
+   "functions": [
+    "payoff",
+    "through_wide_board"
+   ],
+   "better": [
+    "Lotus Cobra",
+    "Tireless Provisioner",
+    "Earthbender Ascension",
+    "The Earth King"
+   ],
+   "why": "He counts nontoken artifacts and legends and not lands, so he misses about half of the entries that this deck makes in a turn; the payoffs that stay see every land.",
+   "for_it": "Damage to the whole table without attacking, for two mana."
+  },
+  "Ragost, Deft Gastronaut": {
+   "class": "serious",
+   "functions": [
+    "win_line",
+    "payoff",
+    "mana_sinks"
+   ],
+   "better": [
+    "Lotus Cobra",
+    "Tireless Provisioner",
+    "Earthbender Ascension",
+    "The Earth King"
+   ],
+   "why": "He eats the artifacts that the deck wants to keep as lands and needs life gained every turn to untap, which few cards of the list give; he turns resources into damage at a loss.",
+   "for_it": "Three damage to each opponent for one mana and an artifact that can come back."
+  },
+  "Wood Elves": {
+   "class": "serious",
+   "functions": [
+    "land_entries",
+    "ramp",
+    "creature_body"
+   ],
+   "better": [
+    "Sol Ring",
+    "Arcane Signet",
+    "Talisman of Impulse",
+    "Talisman of Conviction"
+   ],
+   "why": "One entry and a 1/1 for three mana on the turn when Toph or an engine should land; the deck keeps the count of land entries that its sweep supports with cards that repeat or cost less.",
+   "for_it": "The Forest comes untapped, so it costs two in truth."
+  },
+  "Justice Strike": {
+   "class": "serious",
+   "functions": [
+    "removal"
+   ],
+   "better": [
+    "Liquimetal Coating",
+    "Annie Joins Up",
+    "Swords to Plowshares",
+    "Fateful Absence"
+   ],
+   "why": "It fails against creatures with more toughness than power, which are the blockers that stop a land army, and it never touches an artifact or an enchantment; the deck keeps nine answers that work in more games.",
+   "for_it": "Two mana at instant speed against almost every attacker."
+  },
+  "Make a Stand": {
+   "class": "serious",
+   "functions": [
+    "protection",
+    "combat_trick"
+   ],
+   "better": [
+    "Wrenn and Realmbreaker",
+    "Origin of Metalbending",
+    "Collective Resistance",
+    "Redirect Lightning"
+   ],
+   "why": "Three mana that must stay open through the turns of three opponents, in a deck that spends its mana on land entries; earthbent lands already come back when they die, so the wipe it stops costs this deck less than others.",
+   "for_it": "The whole team survives a destroy wipe."
+  },
+  "Earth Rumble": {
+   "class": "serious",
+   "functions": [
+    "removal",
+    "land_entries"
+   ],
+   "better": [
+    "Sakura-Tribe Elder",
+    "Rampant Growth",
+    "Shared Roots",
+    "Wayfarer's Bauble"
+   ],
+   "why": "Four mana for one fight that needs a creature of ours already on the table, so it does nothing after a wipe; the deck keeps answers that work from an empty board.",
+   "for_it": "It adds an earthbent land and removes a creature with the same card."
   }
  },
  "floors": {
@@ -5453,8 +5473,8 @@
    "why": "One mana, found by the Gearhulk, exiles all opposing graveyards and draws otherwise."
   },
   "combat_trick": {
-   "card": "Make a Stand",
-   "why": "The whole team indestructible at instant speed for three mana; a trick for one creature has to beat that."
+   "card": "Redirect Lightning",
+   "why": "The deck plays no trick that only pumps: the nearest one turns a removal spell around for one mana. A trick has to be worth a card on an empty board."
   },
   "creature_body": {
    "card": "Sakura-Tribe Elder",
@@ -5489,8 +5509,8 @@
    "why": "The cheapest body per land entry, and the loop piece with Cobra or Provisioner."
   },
   "through_wide_board": {
-   "card": "Arbaaz Mir",
-   "why": "Hits each opponent for every artifact and legend that enters, whatever they have to block."
+   "card": "Reckless Fireweaver",
+   "why": "Two mana and one damage to each opponent for every artifact that enters, whatever they have to block."
   },
   "through_big_creatures": {
    "card": "Annie Joins Up",
@@ -5533,10 +5553,34 @@
    "why": "One answer less, eight instant or repeatable ones remain, against a two-mana entry that ends the game with Bumi and lets the Origin and the Resistance destroy any permanent: 41 % against 38 % by turn 10 with another card in its slot. Stroke of Midnight and Chaos Warp stay, so the answers to any permanent are as many as today."
   },
   {
+   "out": "Arbaaz Mir",
+   "in": "Commander's Sphere",
+   "margin": "clear",
+   "why": "In: As an artifact it is a land entry with Toph, makes any of the three colors and turns into a card at no mana when the deck needs one; sacrificed while earthbent it comes back as another entry. The land-entry count is what the plan lives on. Out: He counts nontoken artifacts and legends and not lands, so he misses about half of the entries that this deck makes in a turn; the payoffs that stay see every land."
+  },
+  {
+   "out": "Make a Stand",
+   "in": "Garruk's Uprising",
+   "margin": "clear",
+   "why": "In: Gives trample to the earthbent lands and to every Baloth and Elemental token, which the deck lacked against wide boards, and draws for each 4/4 or 5/5 that enters. Draw and a way through are the two jobs the deck was short of. Out: Three mana that must stay open through the turns of three opponents, in a deck that spends its mana on land entries; earthbent lands already come back when they die, so the wipe it stops costs this deck less than others."
+  },
+  {
+   "out": "Ragost, Deft Gastronaut",
+   "in": "Glorious Sunrise",
+   "margin": "clear",
+   "why": "In: Every combat it is a card, trample for the whole team or three extra green mana, whichever the turn asks for; the deck had few ways past a wide board that are not creatures and survive a wipe. Out: He eats the artifacts that the deck wants to keep as lands and needs life gained every turn to untap, which few cards of the list give; he turns resources into damage at a loss."
+  },
+  {
    "out": "Solemn Simulacrum",
-   "in": "Justice Strike",
-   "margin": "slight",
-   "why": "The slowest of 21 ramp cards gives way to a two-mana instant answer, back to three with Swords and Fateful Absence. Pace does not change, and the odds of holding a cheap answer by turn 4 go from 21 to 30 %."
+   "in": "Moraug, Fury of Akoum",
+   "margin": "clear",
+   "why": "In: Every land that enters in the main phase is one more combat, and the deck makes two to four entries a turn: the earthbent lands attack again and again. It is the strongest finisher for a board of lands, worth 1.42 W in its seat. Out: Four mana on the turn of Toph, the slowest of 21 ramp cards: with an empty card in his place the deck wins as often (18.8 against 18.7 of a hundred by turn 10). Heaped Harvest repeats for {2} and Wood Elves bring a dual or a Forest untapped for three."
+  },
+  {
+   "out": "Wood Elves",
+   "in": "Omnath, Locus of Rage",
+   "margin": "clear",
+   "why": "In: Each land entry is a 5/5 and each one that dies is 3 damage, so the entries the deck already makes become a board that a wipe punishes the table for. Without it the final deck loses 0.42 W. Out: One entry and a 1/1 for three mana on the turn when Toph or an engine should land; the deck keeps the count of land entries that its sweep supports with cards that repeat or cost less."
   }
  ]
 }

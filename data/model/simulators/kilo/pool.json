@@ -1,0 +1,3539 @@
+{
+"Aang's Journey": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Sorcery — Lesson",
+"cost": "{2}",
+"cmc": 2.0,
+"pt": [
+null,
+null
+],
+"kw": [
+"Kicker"
+],
+"text": "Kicker {2} (You may pay an additional {2} as you cast this spell.)\nSearch your library for a basic land card. If this spell was kicked, instead search your library for a basic land card and a Shrine card. Reveal those cards, put them into your hand, then shuffle.\nYou gain 2 life.",
+"gc": false
+},
+"Aang, the Last Airbender": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Legendary Creature — Human Avatar Ally",
+"cost": "{3}{W}",
+"cmc": 4.0,
+"pt": [
+"3",
+"2"
+],
+"kw": [
+"Flying",
+"Airbend"
+],
+"text": "Flying\nWhen Aang enters, airbend up to one other target nonland permanent. (Exile it. While it's exiled, its owner may cast it for {2} rather than its mana cost.)\nWhenever you cast a Lesson spell, Aang gains lifelink until end of turn.",
+"gc": false
+},
+"Adarkar Wastes": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Land",
+"cost": "",
+"cmc": 0.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "{T}: Add {C}.\n{T}: Add {W} or {U}. This land deals 1 damage to you.",
+"gc": false
+},
+"Adrestia": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Legendary Artifact — Vehicle",
+"cost": "{3}",
+"cmc": 3.0,
+"pt": [
+"4",
+"3"
+],
+"kw": [
+"Landwalk",
+"Crew",
+"Islandwalk"
+],
+"text": "Islandwalk (This creature can't be blocked as long as defending player controls an Island.)\nWhenever Adrestia attacks, if an Assassin crewed it this turn, draw a card. Adrestia becomes an Assassin in addition to its other types until end of turn.\nCrew 1",
+"gc": false
+},
+"Aether Gale": {
+"es": 1,
+"kilo": 0,
+"others": {
+"fire-lord-azula": 1
+},
+"avail": 0,
+"type": "Sorcery",
+"cost": "{3}{U}{U}",
+"cmc": 5.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "Return six target nonland permanents to their owners' hands.",
+"gc": false
+},
+"Airbending Lesson": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Instant — Lesson",
+"cost": "{2}{W}",
+"cmc": 3.0,
+"pt": [
+null,
+null
+],
+"kw": [
+"Airbend"
+],
+"text": "Airbend target nonland permanent. (Exile it. While it's exiled, its owner may cast it for {2} rather than its mana cost.)\nDraw a card.",
+"gc": false
+},
+"Airship Engine Room": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Land",
+"cost": "",
+"cmc": 0.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "This land enters tapped.\n{T}: Add {U} or {R}.\n{4}, {T}, Sacrifice this land: Draw a card.",
+"gc": false
+},
+"Alibou, Ancient Witness": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Legendary Artifact Creature — Golem",
+"cost": "{3}{R}{W}",
+"cmc": 5.0,
+"pt": [
+"4",
+"5"
+],
+"kw": [
+"Scry"
+],
+"text": "Other artifact creatures you control have haste.\nWhenever one or more artifact creatures you control attack, Alibou deals X damage to any target and you scry X, where X is the number of tapped artifacts you control.",
+"gc": false
+},
+"Ancient Den": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Artifact Land",
+"cost": "",
+"cmc": 0.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "{T}: Add {W}.",
+"gc": false
+},
+"Angel of the Ruins": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Artifact Creature — Angel",
+"cost": "{5}{W}{W}",
+"cmc": 7.0,
+"pt": [
+"5",
+"7"
+],
+"kw": [
+"Flying",
+"Plainscycling",
+"Landcycling",
+"Typecycling",
+"Cycling"
+],
+"text": "Flying\nWhen this creature enters, exile up to two target artifacts and/or enchantments.\nPlainscycling {2} ({2}, Discard this card: Search your library for a Plains card, reveal it, put it into your hand, then shuffle.)",
+"gc": false
+},
+"Arbaaz Mir": {
+"es": 2,
+"kilo": 0,
+"others": {
+"toph-the-first-metalbender": 1,
+"ezio-auditore-da-firenze": 1
+},
+"avail": 0,
+"type": "Legendary Creature — Human Assassin",
+"cost": "{R}{W}",
+"cmc": 2.0,
+"pt": [
+"2",
+"2"
+],
+"kw": [],
+"text": "Whenever Arbaaz Mir or another nontoken historic permanent you control enters, Arbaaz Mir deals 1 damage to each opponent and you gain 1 life. (Artifacts, legendaries, and Sagas are historic.)",
+"gc": false
+},
+"Arcane Signet": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Artifact",
+"cost": "{2}",
+"cmc": 2.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "{T}: Add one mana of any color in your commander's color identity.",
+"gc": false
+},
+"Assassin Den": {
+"es": 2,
+"kilo": 0,
+"others": {},
+"avail": 2,
+"type": "Creature — Wall",
+"cost": "{3}{U}",
+"cmc": 4.0,
+"pt": [
+"2",
+"4"
+],
+"kw": [
+"Defender"
+],
+"text": "Defender (This creature can't attack.)\n{3}{U}: Put a +1/+1 counter on target creature you control. It can't be blocked this turn. Activate only as a sorcery.",
+"gc": false
+},
+"Assassin Gauntlet": {
+"es": 2,
+"kilo": 0,
+"others": {
+"ezio-auditore-da-firenze": 1
+},
+"avail": 1,
+"type": "Artifact — Equipment",
+"cost": "{2}{U}",
+"cmc": 3.0,
+"pt": [
+null,
+null
+],
+"kw": [
+"Equip"
+],
+"text": "When this Equipment enters, attach it to up to one target creature you control. Tap all creatures target opponent controls.\nEquipped creature gets +1/+1 and has \"Whenever this creature deals combat damage to a player, draw a card, then discard a card.\"\nEquip {2}",
+"gc": false
+},
+"Astral Cornucopia": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Artifact",
+"cost": "{X}{X}{X}",
+"cmc": 0.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "This artifact enters with X charge counters on it.\n{T}: Choose a color. Add one mana of that color for each charge counter on this artifact.",
+"gc": false
+},
+"Astral Wingspan": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Enchantment — Aura",
+"cost": "{4}{U}",
+"cmc": 5.0,
+"pt": [
+null,
+null
+],
+"kw": [
+"Enchant",
+"Convoke"
+],
+"text": "Convoke (Your creatures can help cast this spell. Each creature you tap while casting this spell pays for {1} or one mana of that creature's color.)\nEnchant creature\nWhen this Aura enters, draw a card.\nEnchanted creature gets +2/+2 and has flying.",
+"gc": false
+},
+"Barrels of Blasting Jelly": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Artifact",
+"cost": "{1}",
+"cmc": 1.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "{1}: Add one mana of any color. Activate only once each turn.\n{5}, {T}, Sacrifice this artifact: It deals 5 damage to target creature.",
+"gc": false
+},
+"Battlefield Forge": {
+"es": 1,
+"kilo": 0,
+"others": {
+"toph-the-first-metalbender": 1
+},
+"avail": 0,
+"type": "Land",
+"cost": "",
+"cmc": 0.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "{T}: Add {C}.\n{T}: Add {R} or {W}. This land deals 1 damage to you.",
+"gc": false
+},
+"Battlefield Improvisation": {
+"es": 2,
+"kilo": 0,
+"others": {},
+"avail": 2,
+"type": "Instant",
+"cost": "{1}{W}",
+"cmc": 2.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "Target creature gets +2/+2 until end of turn. If that creature is attacking, you may attach any number of Equipment you control to it.",
+"gc": false
+},
+"Boar-q-pine": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Creature — Boar Porcupine",
+"cost": "{2}{R}",
+"cmc": 3.0,
+"pt": [
+"2",
+"2"
+],
+"kw": [],
+"text": "Whenever you cast a noncreature spell, put a +1/+1 counter on this creature.",
+"gc": false
+},
+"Brotherhood Headquarters": {
+"es": 4,
+"kilo": 0,
+"others": {
+"ezio-auditore-da-firenze": 1
+},
+"avail": 3,
+"type": "Land",
+"cost": "",
+"cmc": 0.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "{T}: Add {C}.\n{T}: Add one mana of any color. Spend this mana only to cast an Assassin spell or a spell that has freerunning, or to activate an ability of an Assassin source.",
+"gc": false
+},
+"Brotherhood Spy": {
+"es": 3,
+"kilo": 0,
+"others": {
+"ezio-auditore-da-firenze": 1
+},
+"avail": 2,
+"type": "Creature — Human Assassin",
+"cost": "{1}{U}",
+"cmc": 2.0,
+"pt": [
+"1",
+"3"
+],
+"kw": [],
+"text": "At the beginning of combat on your turn, if you control a legendary Assassin, this creature gets +1/+0 until end of turn and can't be blocked this turn.",
+"gc": false
+},
+"Brute Suit": {
+"es": 2,
+"kilo": 0,
+"others": {},
+"avail": 2,
+"type": "Artifact — Vehicle",
+"cost": "{3}",
+"cmc": 3.0,
+"pt": [
+"4",
+"3"
+],
+"kw": [
+"Vigilance",
+"Crew"
+],
+"text": "Vigilance\nCrew 1 (Tap any number of creatures you control with total power 1 or more: This Vehicle becomes an artifact creature until end of turn.)",
+"gc": false
+},
+"Bumi Bash": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Sorcery",
+"cost": "{3}{R}",
+"cmc": 4.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "Choose one —\n• Bumi Bash deals damage equal to the number of lands you control to target creature.\n• Destroy target land creature or nonbasic land.",
+"gc": false
+},
+"Buried Ruin": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Land",
+"cost": "",
+"cmc": 0.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "{T}: Add {C}.\n{2}, {T}, Sacrifice this land: Return target artifact card from your graveyard to your hand.",
+"gc": false
+},
+"Burnished Hart": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Artifact Creature — Elk",
+"cost": "{3}",
+"cmc": 3.0,
+"pt": [
+"2",
+"2"
+],
+"kw": [],
+"text": "{3}, Sacrifice this creature: Search your library for up to two basic land cards, put them onto the battlefield tapped, then shuffle.",
+"gc": false
+},
+"Cascade Bluffs": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Land",
+"cost": "",
+"cmc": 0.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "{T}: Add {C}.\n{U/R}, {T}: Add {U}{U}, {U}{R}, or {R}{R}.",
+"gc": false
+},
+"Cat-Owl": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Creature — Cat Bird",
+"cost": "{3}{W/U}",
+"cmc": 4.0,
+"pt": [
+"3",
+"3"
+],
+"kw": [
+"Flying"
+],
+"text": "Flying\nWhenever this creature attacks, untap target artifact or creature.",
+"gc": false
+},
+"Cathartic Reunion": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Sorcery",
+"cost": "{1}{R}",
+"cmc": 2.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "As an additional cost to cast this spell, discard two cards.\nDraw three cards.",
+"gc": false
+},
+"Chain Reaction": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Sorcery",
+"cost": "{2}{R}{R}",
+"cmc": 4.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "Chain Reaction deals X damage to each creature, where X is the number of creatures on the battlefield.",
+"gc": false
+},
+"Chaos Warp": {
+"es": 2,
+"kilo": 1,
+"others": {},
+"avail": 2,
+"type": "Instant",
+"cost": "{2}{R}",
+"cmc": 3.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "The owner of target permanent shuffles it into their library, then reveals the top card of their library. If it's a permanent card, they put it onto the battlefield.",
+"gc": false
+},
+"Chromatic Star": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Artifact",
+"cost": "{1}",
+"cmc": 1.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "{1}, {T}, Sacrifice this artifact: Add one mana of any color.\nWhen this artifact is put into a graveyard from the battlefield, draw a card.",
+"gc": false
+},
+"Chrome Host Seedshark": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Creature — Phyrexian Shark",
+"cost": "{2}{U}",
+"cmc": 3.0,
+"pt": [
+"2",
+"4"
+],
+"kw": [
+"Flying",
+"Incubate",
+"Transform"
+],
+"text": "Flying\nWhenever you cast a noncreature spell, incubate X, where X is that spell's mana value. (Create an Incubator token with X +1/+1 counters on it and \"{2}: Transform this token.\" It transforms into a 0/0 Phyrexian artifact creature.)",
+"gc": false
+},
+"Clifftop Retreat": {
+"es": 3,
+"kilo": 1,
+"others": {
+"toph-the-first-metalbender": 1
+},
+"avail": 2,
+"type": "Land",
+"cost": "",
+"cmc": 0.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "This land enters tapped unless you control a Mountain or a Plains.\n{T}: Add {R} or {W}.",
+"gc": false
+},
+"Cloud Key": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Artifact",
+"cost": "{3}",
+"cmc": 3.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "As this artifact enters, choose artifact, creature, enchantment, instant, or sorcery.\nSpells you cast of the chosen type cost {1} less to cast.",
+"gc": false
+},
+"Coastal Piracy": {
+"es": 2,
+"kilo": 0,
+"others": {},
+"avail": 2,
+"type": "Enchantment",
+"cost": "{2}{U}{U}",
+"cmc": 4.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "Whenever a creature you control deals combat damage to an opponent, you may draw a card.",
+"gc": false
+},
+"Cobbled Wings": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Artifact — Equipment",
+"cost": "{2}",
+"cmc": 2.0,
+"pt": [
+null,
+null
+],
+"kw": [
+"Equip"
+],
+"text": "Equipped creature has flying.\nEquip {1} ({1}: Attach to target creature you control. Equip only as a sorcery.)",
+"gc": false
+},
+"Coming In Hot": {
+"es": 2,
+"kilo": 0,
+"others": {},
+"avail": 2,
+"type": "Instant",
+"cost": "{R}",
+"cmc": 1.0,
+"pt": [
+null,
+null
+],
+"kw": [
+"Scry"
+],
+"text": "Target creature gets +1/+0 and gains first strike until end of turn. Scry 1. (Look at the top card of your library. You may put that card on the bottom.)",
+"gc": false
+},
+"Command Tower": {
+"es": 3,
+"kilo": 1,
+"others": {
+"fire-lord-azula": 1
+},
+"avail": 2,
+"type": "Land",
+"cost": "",
+"cmc": 0.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "{T}: Add one mana of any color in your commander's color identity.",
+"gc": false
+},
+"Commander's Sphere": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Artifact",
+"cost": "{3}",
+"cmc": 3.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "{T}: Add one mana of any color in your commander's color identity.\nSacrifice this artifact: Draw a card.",
+"gc": false
+},
+"Consider": {
+"es": 1,
+"kilo": 0,
+"others": {
+"fire-lord-azula": 1
+},
+"avail": 0,
+"type": "Instant",
+"cost": "{U}",
+"cmc": 1.0,
+"pt": [
+null,
+null
+],
+"kw": [
+"Surveil"
+],
+"text": "Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)\nDraw a card.",
+"gc": false
+},
+"Contentious Plan": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Sorcery",
+"cost": "{1}{U}",
+"cmc": 2.0,
+"pt": [
+null,
+null
+],
+"kw": [
+"Proliferate"
+],
+"text": "Proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)\nDraw a card.",
+"gc": false
+},
+"Coretapper": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Artifact Creature — Myr",
+"cost": "{2}",
+"cmc": 2.0,
+"pt": [
+"1",
+"1"
+],
+"kw": [],
+"text": "{T}: Put a charge counter on target artifact.\nSacrifice this creature: Put two charge counters on target artifact.",
+"gc": false
+},
+"Crescent Island Temple": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Legendary Enchantment — Shrine",
+"cost": "{3}{R}",
+"cmc": 4.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "When Crescent Island Temple enters, for each Shrine you control, create a 1/1 red Monk creature token with prowess. (Whenever you cast a noncreature spell, it gets +1/+1 until end of turn.)\nWhenever another Shrine you control enters, create a 1/1 red Monk creature token with prowess.",
+"gc": false
+},
+"Crystalline Crawler": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Artifact Creature — Construct",
+"cost": "{4}",
+"cmc": 4.0,
+"pt": [
+"1",
+"1"
+],
+"kw": [
+"Converge"
+],
+"text": "Converge — This creature enters with a +1/+1 counter on it for each color of mana spent to cast it.\nRemove a +1/+1 counter from this creature: Add one mana of any color.\n{T}: Put a +1/+1 counter on this creature.",
+"gc": false
+},
+"Cunning Maneuver": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Instant",
+"cost": "{1}{R}",
+"cmc": 2.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "Target creature gets +3/+1 until end of turn.\nCreate a Clue token. (It's an artifact with \"{2}, Sacrifice this token: Draw a card.\")",
+"gc": false
+},
+"Cyberdrive Awakener": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Artifact Creature — Construct",
+"cost": "{5}{U}",
+"cmc": 6.0,
+"pt": [
+"4",
+"4"
+],
+"kw": [
+"Flying"
+],
+"text": "Flying\nOther artifact creatures you control have flying.\nWhen this creature enters, each noncreature artifact you control becomes a 4/4 artifact creature until end of turn.",
+"gc": false
+},
+"Darksteel Reactor": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Artifact",
+"cost": "{4}",
+"cmc": 4.0,
+"pt": [
+null,
+null
+],
+"kw": [
+"Indestructible"
+],
+"text": "Indestructible (Effects that say \"destroy\" don't destroy this artifact.)\nAt the beginning of your upkeep, you may put a charge counter on this artifact.\nWhen this artifact has twenty or more charge counters on it, you win the game.",
+"gc": false
+},
+"Deepglow Skate": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Creature — Fish",
+"cost": "{4}{U}",
+"cmc": 5.0,
+"pt": [
+"3",
+"3"
+],
+"kw": [
+"Double"
+],
+"text": "When this creature enters, double the number of each kind of counter on any number of target permanents.",
+"gc": false
+},
+"Depthshaker Titan": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Artifact Creature — Robot",
+"cost": "{5}{R}{R}",
+"cmc": 7.0,
+"pt": [
+"5",
+"5"
+],
+"kw": [],
+"text": "When this creature enters, any number of target noncreature artifacts you control become 3/3 artifact creatures. Sacrifice them at the beginning of the next end step.\nEach artifact creature you control has melee, trample, and haste. (Whenever a creature with melee attacks, it gets +1/+1 until end of turn for each opponent you attacked this combat.)",
+"gc": false
+},
+"Deserter's Disciple": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Creature — Human Rebel Ally",
+"cost": "{1}{R}",
+"cmc": 2.0,
+"pt": [
+"2",
+"2"
+],
+"kw": [],
+"text": "{T}: Another target creature you control with power 2 or less can't be blocked this turn.",
+"gc": false
+},
+"Detained by Legionnaires": {
+"es": 3,
+"kilo": 0,
+"others": {},
+"avail": 3,
+"type": "Enchantment — Aura",
+"cost": "{1}{W}",
+"cmc": 2.0,
+"pt": [
+null,
+null
+],
+"kw": [
+"Enchant"
+],
+"text": "Enchant creature\nEnchanted creature can't attack or block.",
+"gc": false
+},
+"Dispatch": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Instant",
+"cost": "{W}",
+"cmc": 1.0,
+"pt": [
+null,
+null
+],
+"kw": [
+"Metalcraft"
+],
+"text": "Tap target creature.\nMetalcraft — If you control three or more artifacts, exile that creature.",
+"gc": false
+},
+"Divination": {
+"es": 2,
+"kilo": 0,
+"others": {},
+"avail": 2,
+"type": "Sorcery",
+"cost": "{2}{U}",
+"cmc": 3.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "Draw two cards.",
+"gc": false
+},
+"Dragonfly Swarm": {
+"es": 2,
+"kilo": 0,
+"others": {},
+"avail": 2,
+"type": "Creature — Dragon Insect",
+"cost": "{1}{U}{R}",
+"cmc": 3.0,
+"pt": [
+"*",
+"3"
+],
+"kw": [
+"Flying",
+"Ward"
+],
+"text": "Flying, ward {1} (Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {1}.)\nThis creature's power is equal to the number of noncreature, nonland cards in your graveyard.\nWhen this creature dies, if there's a Lesson card in your graveyard, draw a card.",
+"gc": false
+},
+"Elsewhere Flask": {
+"es": 1,
+"kilo": 0,
+"others": {
+"toph-the-first-metalbender": 1
+},
+"avail": 0,
+"type": "Artifact",
+"cost": "{2}",
+"cmc": 2.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "When this artifact enters, draw a card.\nSacrifice this artifact: Choose a basic land type. Each land you control becomes that type until end of turn.",
+"gc": false
+},
+"Embodiment of Fury": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Creature — Elemental",
+"cost": "{3}{R}",
+"cmc": 4.0,
+"pt": [
+"4",
+"3"
+],
+"kw": [
+"Trample",
+"Landfall"
+],
+"text": "Trample\nLand creatures you control have trample.\nLandfall — Whenever a land you control enters, you may have target land you control become a 3/3 Elemental creature with haste until end of turn. It's still a land.",
+"gc": false
+},
+"Empowered Autogenerator": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Artifact",
+"cost": "{4}",
+"cmc": 4.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "This artifact enters tapped.\n{T}: Put a charge counter on this artifact. Add X mana of any one color, where X is the number of charge counters on this artifact.",
+"gc": false
+},
+"Emry, Lurker of the Loch": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Legendary Creature — Merfolk Wizard",
+"cost": "{2}{U}",
+"cmc": 3.0,
+"pt": [
+"1",
+"2"
+],
+"kw": [
+"Affinity",
+"Mill"
+],
+"text": "Affinity for artifacts (This spell costs {1} less to cast for each artifact you control.)\nWhen Emry enters, mill four cards.\n{T}: Choose target artifact card in your graveyard. You may cast that card this turn. (You still pay its costs. Timing rules still apply.)",
+"gc": false
+},
+"Enter the Enigma": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Sorcery",
+"cost": "{U}",
+"cmc": 1.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "Target creature can't be blocked this turn.\nDraw a card.",
+"gc": false
+},
+"Enthusiastic Mechanaut": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Artifact Creature — Goblin Artificer",
+"cost": "{U}{R}",
+"cmc": 2.0,
+"pt": [
+"2",
+"2"
+],
+"kw": [
+"Flying"
+],
+"text": "Flying\nArtifact spells you cast cost {1} less to cast.",
+"gc": false
+},
+"Escarpment Fortress": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Creature — Wall",
+"cost": "{4}{W}",
+"cmc": 5.0,
+"pt": [
+"3",
+"5"
+],
+"kw": [
+"Reach",
+"Defender"
+],
+"text": "Defender (This creature can't attack.)\nReach (This creature can block creatures with flying.)\nOther creatures you control get +1/+0.\nWhenever you attack with two or more creatures, draw a card.",
+"gc": false
+},
+"Etched Oracle": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Artifact Creature — Wizard",
+"cost": "{4}",
+"cmc": 4.0,
+"pt": [
+"0",
+"0"
+],
+"kw": [
+"Sunburst"
+],
+"text": "Sunburst (This creature enters with a +1/+1 counter on it for each color of mana spent to cast it.)\n{1}, Remove four +1/+1 counters from this creature: Target player draws three cards.",
+"gc": false
+},
+"Etherium Sculptor": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Artifact Creature — Vedalken Artificer",
+"cost": "{1}{U}",
+"cmc": 2.0,
+"pt": [
+"1",
+"2"
+],
+"kw": [],
+"text": "Artifact spells you cast cost {1} less to cast.",
+"gc": false
+},
+"Everflowing Chalice": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Artifact",
+"cost": "{0}",
+"cmc": 0.0,
+"pt": [
+null,
+null
+],
+"kw": [
+"Multikicker"
+],
+"text": "Multikicker {2} (You may pay an additional {2} any number of times as you cast this spell.)\nThis artifact enters with a charge counter on it for each time it was kicked.\n{T}: Add {C} for each charge counter on this artifact.",
+"gc": false
+},
+"Evie Frye": {
+"es": 1,
+"kilo": 0,
+"others": {
+"ezio-auditore-da-firenze": 1
+},
+"avail": 0,
+"type": "Legendary Creature — Human Assassin",
+"cost": "{1}{U}",
+"cmc": 2.0,
+"pt": [
+"2",
+"1"
+],
+"kw": [
+"Partner with",
+"Partner"
+],
+"text": "Partner with Jacob Frye (When this creature enters, target player may put Jacob into their hand from their library, then shuffle.)\n{1}, {T}: Draw a card, then discard a card. When you discard a creature card this way, target creature you control can't be blocked this turn.",
+"gc": false
+},
+"Evolving Wilds": {
+"es": 2,
+"kilo": 0,
+"others": {},
+"avail": 2,
+"type": "Land",
+"cost": "",
+"cmc": 0.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "{T}, Sacrifice this land: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.",
+"gc": false
+},
+"Exotic Orchard": {
+"es": 6,
+"kilo": 1,
+"others": {
+"toph-the-first-metalbender": 1,
+"fire-lord-azula": 1,
+"ezio-auditore-da-firenze": 1
+},
+"avail": 3,
+"type": "Land",
+"cost": "",
+"cmc": 0.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "{T}: Add one mana of any color that a land an opponent controls could produce.",
+"gc": false
+},
+"Experimental Augury": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Instant",
+"cost": "{1}{U}",
+"cmc": 2.0,
+"pt": [
+null,
+null
+],
+"kw": [
+"Proliferate"
+],
+"text": "Look at the top three cards of your library. Put one of them into your hand and the rest on the bottom of your library in any order. Proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",
+"gc": false
+},
+"Ezio, Brash Novice": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Legendary Creature — Human",
+"cost": "{1}{R/W}",
+"cmc": 2.0,
+"pt": [
+"1",
+"1"
+],
+"kw": [],
+"text": "Whenever Ezio attacks, put a +1/+1 counter on it.\nAs long as Ezio has two or more counters on it, it has first strike and is an Assassin in addition to its other types.",
+"gc": false
+},
+"Fall of the First Civilization": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Enchantment — Saga",
+"cost": "{2}{W}",
+"cmc": 3.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)\nI — You and target opponent each draw two cards.\nII — Exile target artifact an opponent controls.\nIII — Each player chooses three nonland permanents they control. Destroy all other nonland permanents.",
+"gc": false
+},
+"Fateful Absence": {
+"es": 2,
+"kilo": 1,
+"others": {
+"toph-the-first-metalbender": 1
+},
+"avail": 1,
+"type": "Instant",
+"cost": "{1}{W}",
+"cmc": 2.0,
+"pt": [
+null,
+null
+],
+"kw": [
+"Investigate"
+],
+"text": "Destroy target creature or planeswalker. Its controller investigates. (They create a Clue token. It's an artifact with \"{2}, Sacrifice this token: Draw a card.\")",
+"gc": false
+},
+"Firebender Ascension": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Enchantment",
+"cost": "{1}{R}",
+"cmc": 2.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "When this enchantment enters, create a 2/2 red Soldier creature token with firebending 1.\nWhenever a creature you control attacking causes a triggered ability of that creature to trigger, put a quest counter on this enchantment. Then if it has four or more quest counters on it, you may copy that ability. You may choose new targets for the copy.",
+"gc": false
+},
+"Firebending Lesson": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Instant — Lesson",
+"cost": "{R}",
+"cmc": 1.0,
+"pt": [
+null,
+null
+],
+"kw": [
+"Kicker"
+],
+"text": "Kicker {4} (You may pay an additional {4} as you cast this spell.)\nFirebending Lesson deals 2 damage to target creature. If this spell was kicked, it deals 5 damage to that creature instead.",
+"gc": false
+},
+"Flexible Waterbender": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Creature — Human Warrior Ally",
+"cost": "{3}{U}",
+"cmc": 4.0,
+"pt": [
+"2",
+"5"
+],
+"kw": [
+"Vigilance",
+"Waterbend"
+],
+"text": "Vigilance\nWaterbend {3}: This creature has base power and toughness 5/2 until end of turn. (While paying a waterbend cost, you can tap your artifacts and creatures to help. Each one pays for {1}.)",
+"gc": false
+},
+"Forecasting Fortune Teller": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Creature — Human Advisor Ally",
+"cost": "{1}{U}",
+"cmc": 2.0,
+"pt": [
+"1",
+"3"
+],
+"kw": [],
+"text": "When this creature enters, create a Clue token. (It's an artifact with \"{2}, Sacrifice this token: Draw a card.\")",
+"gc": false
+},
+"Fumigate": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Sorcery",
+"cost": "{3}{W}{W}",
+"cmc": 5.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "Destroy all creatures. You gain 1 life for each creature destroyed this way.",
+"gc": false
+},
+"Gavel of the Righteous": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Artifact — Equipment",
+"cost": "{2}",
+"cmc": 2.0,
+"pt": [
+null,
+null
+],
+"kw": [
+"Equip"
+],
+"text": "At the beginning of combat on your turn, put a charge counter on this Equipment.\nEquipped creature gets +1/+1 for each counter on this Equipment.\nAs long as this Equipment has four or more counters on it, equipped creature has double strike.\nEquip—Pay {3} or remove a counter from this Equipment.",
+"gc": false
+},
+"Geyser Leaper": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Creature — Human Warrior Ally",
+"cost": "{4}{U}",
+"cmc": 5.0,
+"pt": [
+"4",
+"3"
+],
+"kw": [
+"Flying",
+"Waterbend"
+],
+"text": "Flying\nWaterbend {4}: Draw a card, then discard a card. (While paying a waterbend cost, you can tap your artifacts and creatures to help. Each one pays for {1}.)",
+"gc": false
+},
+"Glacial Fortress": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Land",
+"cost": "",
+"cmc": 0.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "This land enters tapped unless you control a Plains or an Island.\n{T}: Add {W} or {U}.",
+"gc": false
+},
+"Glider Kids": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Creature — Human Pilot Ally",
+"cost": "{2}{W}",
+"cmc": 3.0,
+"pt": [
+"2",
+"3"
+],
+"kw": [
+"Scry",
+"Flying"
+],
+"text": "Flying\nWhen this creature enters, scry 1. (Look at the top card of your library. You may put it on the bottom.)",
+"gc": false
+},
+"Glider Staff": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Artifact — Equipment",
+"cost": "{2}{W}",
+"cmc": 3.0,
+"pt": [
+null,
+null
+],
+"kw": [
+"Airbend",
+"Equip"
+],
+"text": "When this Equipment enters, airbend up to one target creature. (Exile it. While it's exiled, its owner may cast it for {2} rather than its mana cost.)\nEquipped creature gets +1/+1 and has flying.\nEquip {2}",
+"gc": false
+},
+"Glittering Massif": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Land — Mountain Plains",
+"cost": "",
+"cmc": 0.0,
+"pt": [
+null,
+null
+],
+"kw": [
+"Cycling"
+],
+"text": "({T}: Add {R} or {W}.)\nThis land enters tapped.\nCycling {2} ({2}, Discard this card: Draw a card.)",
+"gc": false
+},
+"Goblin Bombardment": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Enchantment",
+"cost": "{1}{R}",
+"cmc": 2.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "Sacrifice a creature: This enchantment deals 1 damage to any target.",
+"gc": false
+},
+"Golem Foundry": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Artifact",
+"cost": "{3}",
+"cmc": 3.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "Whenever you cast an artifact spell, you may put a charge counter on this artifact.\nRemove three charge counters from this artifact: Create a 3/3 colorless Golem artifact creature token.",
+"gc": false
+},
+"Great Furnace": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Artifact Land",
+"cost": "",
+"cmc": 0.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "{T}: Add {R}.",
+"gc": false
+},
+"Hangarback Walker": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Artifact Creature — Construct",
+"cost": "{X}{X}",
+"cmc": 0.0,
+"pt": [
+"0",
+"0"
+],
+"kw": [],
+"text": "This creature enters with X +1/+1 counters on it.\nWhen this creature dies, create a 1/1 colorless Thopter artifact creature token with flying for each +1/+1 counter on this creature.\n{1}, {T}: Put a +1/+1 counter on this creature.",
+"gc": false
+},
+"Headsplitter": {
+"es": 2,
+"kilo": 0,
+"others": {},
+"avail": 2,
+"type": "Artifact — Equipment",
+"cost": "{1}{R}",
+"cmc": 2.0,
+"pt": [
+null,
+null
+],
+"kw": [
+"Equip"
+],
+"text": "When this Equipment enters, create a 1/1 black Assassin creature token with menace, then attach this Equipment to it.\nEquipped creature gets +1/+0.\nEquip {2} ({2}: Attach to target creature you control. Equip only as a sorcery.)",
+"gc": false
+},
+"Helm of the Host": {
+"es": 1,
+"kilo": 0,
+"others": {
+"fire-lord-azula": 1
+},
+"avail": 0,
+"type": "Legendary Artifact — Equipment",
+"cost": "{4}",
+"cmc": 4.0,
+"pt": [
+null,
+null
+],
+"kw": [
+"Equip"
+],
+"text": "At the beginning of combat on your turn, create a token that's a copy of equipped creature, except the token isn't legendary. That token gains haste.\nEquip {5}",
+"gc": false
+},
+"Hookblade": {
+"es": 3,
+"kilo": 0,
+"others": {},
+"avail": 3,
+"type": "Artifact — Equipment",
+"cost": "{1}{W}",
+"cmc": 2.0,
+"pt": [
+null,
+null
+],
+"kw": [
+"Equip"
+],
+"text": "When this Equipment enters, attach it to target creature you control.\nEquipped creature gets +1/+0.\nDuring your turn, equipped creature has flying.\nEquip {2} ({2}: Attach to target creature you control. Equip only as a sorcery.)",
+"gc": false
+},
+"Hookblade Veteran": {
+"es": 2,
+"kilo": 0,
+"others": {
+"ezio-auditore-da-firenze": 1
+},
+"avail": 1,
+"type": "Creature — Human Assassin",
+"cost": "{U}",
+"cmc": 1.0,
+"pt": [
+"1",
+"2"
+],
+"kw": [],
+"text": "During your turn, this creature has flying. (It can't be blocked except by creatures with flying or reach.)",
+"gc": false
+},
+"Insight Engine": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Artifact",
+"cost": "{2}{U}",
+"cmc": 3.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "{2}, {T}: Put a charge counter on this artifact, then draw a card for each charge counter on it.",
+"gc": false
+},
+"Inspiring Overseer": {
+"es": 2,
+"kilo": 0,
+"others": {},
+"avail": 2,
+"type": "Creature — Angel Cleric",
+"cost": "{2}{W}",
+"cmc": 3.0,
+"pt": [
+"2",
+"1"
+],
+"kw": [
+"Flying"
+],
+"text": "Flying\nWhen this creature enters, you gain 1 life and draw a card.",
+"gc": false
+},
+"Inspirit, Flagship Vessel": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Legendary Artifact — Spacecraft",
+"cost": "{U}{R}{W}",
+"cmc": 3.0,
+"pt": [
+"5",
+"5"
+],
+"kw": [
+"Station"
+],
+"text": "Station (Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery. It's an artifact creature at 8+.)\n1+ | At the beginning of combat on your turn, put your choice of a +1/+1 counter or two charge counters on up to one other target artifact.\n8+ | Flying\nOther artifacts you control have hexproof and indestructible.",
+"gc": false
+},
+"Irrigated Farmland": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Land — Plains Island",
+"cost": "",
+"cmc": 0.0,
+"pt": [
+null,
+null
+],
+"kw": [
+"Cycling"
+],
+"text": "({T}: Add {W} or {U}.)\nThis land enters tapped.\nCycling {2} ({2}, Discard this card: Draw a card.)",
+"gc": false
+},
+"Island": {
+"es": 12,
+"kilo": 8,
+"others": {},
+"avail": 12,
+"type": "Basic Land — Island",
+"cost": "",
+"cmc": 0.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "({T}: Add {U}.)",
+"gc": false
+},
+"Jasmine Dragon Tea Shop": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Land",
+"cost": "",
+"cmc": 0.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "{T}: Add {C}.\n{T}: Add one mana of any color. Spend this mana only to cast an Ally spell or activate an ability of an Ally source.\n{5}, {T}: Create a 1/1 white Ally creature token.",
+"gc": false
+},
+"Jhoira, Weatherlight Captain": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Legendary Creature — Human Artificer",
+"cost": "{2}{U}{R}",
+"cmc": 4.0,
+"pt": [
+"3",
+"3"
+],
+"kw": [],
+"text": "Whenever you cast a historic spell, draw a card. (Artifacts, legendaries, and Sagas are historic.)",
+"gc": false
+},
+"Kappa Cannoneer": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Artifact Creature — Turtle Warrior",
+"cost": "{5}{U}",
+"cmc": 6.0,
+"pt": [
+"4",
+"4"
+],
+"kw": [
+"Improvise",
+"Ward"
+],
+"text": "Improvise (Your artifacts can help cast this spell. Each artifact you tap after you're done activating mana abilities pays for {1}.)\nWard {4}\nWhenever this creature or another artifact you control enters, put a +1/+1 counter on this creature. It can't be blocked this turn.",
+"gc": false
+},
+"Karn's Bastion": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Land",
+"cost": "",
+"cmc": 0.0,
+"pt": [
+null,
+null
+],
+"kw": [
+"Proliferate"
+],
+"text": "{T}: Add {C}.\n{4}, {T}: Proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",
+"gc": false
+},
+"Katara, Bending Prodigy": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Legendary Creature — Human Warrior Ally",
+"cost": "{2}{U}",
+"cmc": 3.0,
+"pt": [
+"2",
+"3"
+],
+"kw": [
+"Waterbend"
+],
+"text": "At the beginning of your end step, if Katara is tapped, put a +1/+1 counter on her.\nWaterbend {6}: Draw a card. (While paying a waterbend cost, you can tap your artifacts and creatures to help. Each one pays for {1}.)",
+"gc": false
+},
+"Keen-Eyed Raven": {
+"es": 3,
+"kilo": 0,
+"others": {},
+"avail": 3,
+"type": "Creature — Bird",
+"cost": "{2}{W}",
+"cmc": 3.0,
+"pt": [
+"2",
+"2"
+],
+"kw": [
+"Flying"
+],
+"text": "Flying (This creature can't be blocked except by creatures with flying or reach.)\nWhen this creature enters, put a +1/+1 counter on another target creature you control.",
+"gc": false
+},
+"Knowledge Seeker": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Creature — Fox Spirit",
+"cost": "{1}{U}",
+"cmc": 2.0,
+"pt": [
+"2",
+"1"
+],
+"kw": [
+"Vigilance"
+],
+"text": "Vigilance\nWhenever you draw your second card each turn, put a +1/+1 counter on this creature.\nWhen this creature dies, create a Clue token. (It's an artifact with \"{2}, Sacrifice this token: Draw a card.\")",
+"gc": false
+},
+"Kyoshi Battle Fan": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Artifact — Equipment",
+"cost": "{2}",
+"cmc": 2.0,
+"pt": [
+null,
+null
+],
+"kw": [
+"Equip"
+],
+"text": "When this Equipment enters, create a 1/1 white Ally creature token, then attach this Equipment to it.\nEquipped creature gets +1/+0.\nEquip {2} ({2}: Attach to target creature you control. Equip only as a sorcery.)",
+"gc": false
+},
+"Kyoshi Warriors": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Creature — Human Warrior Ally",
+"cost": "{3}{W}",
+"cmc": 4.0,
+"pt": [
+"3",
+"3"
+],
+"kw": [],
+"text": "When this creature enters, create a 1/1 white Ally creature token.",
+"gc": false
+},
+"Labyrinth Adversary": {
+"es": 3,
+"kilo": 0,
+"others": {},
+"avail": 3,
+"type": "Creature — Minotaur",
+"cost": "{3}{R}",
+"cmc": 4.0,
+"pt": [
+"4",
+"3"
+],
+"kw": [
+"Trample"
+],
+"text": "Trample (This creature can deal excess combat damage to the player it's attacking.)\nWhenever you attack, you may pay {1}{R}. When you do, target creature can't block this turn.",
+"gc": false
+},
+"Lithoform Engine": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Legendary Artifact",
+"cost": "{4}",
+"cmc": 4.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "{2}, {T}: Copy target activated or triggered ability you control. You may choose new targets for the copy.\n{3}, {T}: Copy target instant or sorcery spell you control. You may choose new targets for the copy.\n{4}, {T}: Copy target permanent spell you control. (The copy becomes a token.)",
+"gc": false
+},
+"Lonely Sandbar": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Land",
+"cost": "",
+"cmc": 0.0,
+"pt": [
+null,
+null
+],
+"kw": [
+"Cycling"
+],
+"text": "This land enters tapped.\n{T}: Add {U}.\nCycling {U} ({U}, Discard this card: Draw a card.)",
+"gc": false
+},
+"Long-Range Sensor": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Artifact",
+"cost": "{2}{R}",
+"cmc": 3.0,
+"pt": [
+null,
+null
+],
+"kw": [
+"Discover"
+],
+"text": "Whenever you attack a player, put a charge counter on this artifact.\n{1}, Remove two charge counters from this artifact: Discover 4. Activate only as a sorcery. (Exile cards from the top of your library until you exile a nonland card with mana value 4 or less. Cast it without paying its mana cost or put it into your hand. Put the rest on the bottom in a random order.)",
+"gc": false
+},
+"Loyal Inventor": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Creature — Human Artificer",
+"cost": "{2}{U}",
+"cmc": 3.0,
+"pt": [
+"2",
+"3"
+],
+"kw": [
+"Vigilance"
+],
+"text": "Vigilance\nWhen this creature enters, you may search your library for an artifact card, reveal it, then shuffle. Put that card into your hand if you control an Assassin. Otherwise, put that card on top of your library.",
+"gc": false
+},
+"Lux Artillery": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Artifact",
+"cost": "{4}",
+"cmc": 4.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "Whenever you cast an artifact creature spell, it gains sunburst. (It enters with a +1/+1 counter on it for each color of mana spent to cast it.)\nAt the beginning of your end step, if there are thirty or more counters among artifacts and creatures you control, this artifact deals 10 damage to each opponent.",
+"gc": false
+},
+"Lux Cannon": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Artifact",
+"cost": "{4}",
+"cmc": 4.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "{T}: Put a charge counter on this artifact.\n{T}, Remove three charge counters from this artifact: Destroy target permanent.",
+"gc": false
+},
+"Make a Stand": {
+"es": 1,
+"kilo": 0,
+"others": {
+"toph-the-first-metalbender": 1
+},
+"avail": 0,
+"type": "Instant",
+"cost": "{2}{W}",
+"cmc": 3.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "Creatures you control get +1/+0 and gain indestructible until end of turn. (Damage and effects that say \"destroy\" don't destroy them.)",
+"gc": false
+},
+"Master Piandao": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Legendary Creature — Human Warrior Ally",
+"cost": "{4}{W}",
+"cmc": 5.0,
+"pt": [
+"4",
+"4"
+],
+"kw": [
+"First strike"
+],
+"text": "First strike\nWhenever Master Piandao attacks, look at the top four cards of your library. You may reveal an Ally, Equipment, or Lesson card from among them and put it into your hand. Put the rest on the bottom of your library in a random order.",
+"gc": false
+},
+"Meteor Sword": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Artifact — Equipment",
+"cost": "{7}",
+"cmc": 7.0,
+"pt": [
+null,
+null
+],
+"kw": [
+"Equip"
+],
+"text": "When this Equipment enters, destroy target permanent.\nEquipped creature gets +3/+3.\nEquip {3} ({3}: Attach to target creature you control. Equip only as a sorcery.)",
+"gc": false
+},
+"Meticulous Excavation": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Enchantment",
+"cost": "{W}",
+"cmc": 1.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "{2}{W}: Return target permanent you control to its owner's hand. If it has unearth, instead exile it, then return that card to its owner's hand. Activate only during your turn.",
+"gc": false
+},
+"Mind Stone": {
+"es": 1,
+"kilo": 0,
+"others": {
+"fire-lord-azula": 1
+},
+"avail": 0,
+"type": "Artifact",
+"cost": "{2}",
+"cmc": 2.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "{T}: Add {C}.\n{1}, {T}, Sacrifice this artifact: Draw a card.",
+"gc": false
+},
+"Mindless Automaton": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Artifact Creature — Construct",
+"cost": "{4}",
+"cmc": 4.0,
+"pt": [
+"0",
+"0"
+],
+"kw": [],
+"text": "This creature enters with two +1/+1 counters on it.\n{1}, Discard a card: Put a +1/+1 counter on this creature.\nRemove two +1/+1 counters from this creature: Draw a card.",
+"gc": false
+},
+"Misthios's Fury": {
+"es": 3,
+"kilo": 0,
+"others": {},
+"avail": 3,
+"type": "Instant",
+"cost": "{1}{R}",
+"cmc": 2.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "Misthios's Fury deals 3 damage to target creature. If you control an Equipment, Misthios's Fury also deals 2 damage to that creature's controller.",
+"gc": false
+},
+"Momo, Playful Pet": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Legendary Creature — Lemur Bat Ally",
+"cost": "{W}",
+"cmc": 1.0,
+"pt": [
+"1",
+"1"
+],
+"kw": [
+"Scry",
+"Flying",
+"Vigilance",
+"Food"
+],
+"text": "Flying, vigilance\nWhen Momo leaves the battlefield, choose one —\n• Create a Food token. (It's an artifact with \"{2}, {T}, Sacrifice this token: You gain 3 life.\")\n• Put a +1/+1 counter on target creature you control.\n• Scry 2.",
+"gc": false
+},
+"Mongoose Lizard": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Creature — Mongoose Lizard",
+"cost": "{4}{R}{R}",
+"cmc": 6.0,
+"pt": [
+"5",
+"6"
+],
+"kw": [
+"Mountaincycling",
+"Landcycling",
+"Menace",
+"Typecycling",
+"Cycling"
+],
+"text": "Menace (This creature can't be blocked except by two or more creatures.)\nWhen this creature enters, it deals 1 damage to any target.\nMountaincycling {2} ({2}, Discard this card: Search your library for a Mountain card, reveal it, put it into your hand, then shuffle.)",
+"gc": false
+},
+"Mountain": {
+"es": 17,
+"kilo": 4,
+"others": {},
+"avail": 17,
+"type": "Basic Land — Mountain",
+"cost": "",
+"cmc": 0.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "({T}: Add {R}.)",
+"gc": false
+},
+"Moxite Refinery": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Artifact",
+"cost": "{2}",
+"cmc": 2.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "{2}, {T}, Remove X counters from an artifact or creature you control: Choose one. Activate only as a sorcery.\n• Put X charge counters on target artifact.\n• Put X +1/+1 counters on target creature.",
+"gc": false
+},
+"Mystic Monastery": {
+"es": 2,
+"kilo": 1,
+"others": {},
+"avail": 2,
+"type": "Land",
+"cost": "",
+"cmc": 0.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "This land enters tapped.\n{T}: Add {U}, {R}, or {W}.",
+"gc": false
+},
+"Narset's Reversal": {
+"es": 1,
+"kilo": 0,
+"others": {
+"fire-lord-azula": 1
+},
+"avail": 0,
+"type": "Instant",
+"cost": "{U}{U}",
+"cmc": 2.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "Copy target instant or sorcery spell, then return it to its owner's hand. You may choose new targets for the copy.",
+"gc": false
+},
+"Negate": {
+"es": 2,
+"kilo": 1,
+"others": {
+"fire-lord-azula": 1
+},
+"avail": 1,
+"type": "Instant",
+"cost": "{1}{U}",
+"cmc": 2.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "Counter target noncreature spell.",
+"gc": false
+},
+"North Pole Patrol": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Creature — Human Soldier Ally",
+"cost": "{2}{U}",
+"cmc": 3.0,
+"pt": [
+"2",
+"3"
+],
+"kw": [
+"Waterbend"
+],
+"text": "{T}: Untap another target permanent you control.\nWaterbend {3}, {T}: Tap target creature an opponent controls. (While paying a waterbend cost, you can tap your artifacts and creatures to help. Each one pays for {1}.)",
+"gc": false
+},
+"Organic Extinction": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Sorcery",
+"cost": "{8}{W}{W}",
+"cmc": 10.0,
+"pt": [
+null,
+null
+],
+"kw": [
+"Improvise"
+],
+"text": "Improvise (Your artifacts can help cast this spell. Each artifact you tap after you're done activating mana abilities pays for {1}.)\nDestroy all nonartifact creatures.",
+"gc": false
+},
+"Ovalchase Dragster": {
+"es": 2,
+"kilo": 0,
+"others": {},
+"avail": 2,
+"type": "Artifact — Vehicle",
+"cost": "{4}",
+"cmc": 4.0,
+"pt": [
+"6",
+"1"
+],
+"kw": [
+"Haste",
+"Crew",
+"Trample"
+],
+"text": "Trample, haste\nCrew 1 (Tap any number of creatures you control with total power 1 or more: This Vehicle becomes an artifact creature until end of turn.)",
+"gc": false
+},
+"Overpowering Attack": {
+"es": 1,
+"kilo": 0,
+"others": {
+"ezio-auditore-da-firenze": 1
+},
+"avail": 0,
+"type": "Sorcery",
+"cost": "{3}{R}{R}",
+"cmc": 5.0,
+"pt": [
+null,
+null
+],
+"kw": [
+"Freerunning"
+],
+"text": "Freerunning {2}{R} (You may cast this spell for its freerunning cost if you dealt combat damage to a player this turn with an Assassin or commander.)\nUntap all creatures you control that attacked this turn. If it's your main phase, there is an additional combat phase after this phase, followed by an additional main phase.",
+"gc": false
+},
+"Path of Ancestry": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Land",
+"cost": "",
+"cmc": 0.0,
+"pt": [
+null,
+null
+],
+"kw": [
+"Scry"
+],
+"text": "This land enters tapped.\n{T}: Add one mana of any color in your commander's color identity. When that mana is spent to cast a creature spell that shares a creature type with your commander, scry 1. (Look at the top card of your library. You may put that card on the bottom.)",
+"gc": false
+},
+"Path to Exile": {
+"es": 1,
+"kilo": 0,
+"others": {
+"ezio-auditore-da-firenze": 1
+},
+"avail": 0,
+"type": "Instant",
+"cost": "{W}",
+"cmc": 1.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "Exile target creature. Its controller may search their library for a basic land card, put that card onto the battlefield tapped, then shuffle.",
+"gc": false
+},
+"Patrolling Peacemaker": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Artifact Creature — Robot Soldier",
+"cost": "{2}{W}",
+"cmc": 3.0,
+"pt": [
+"0",
+"0"
+],
+"kw": [
+"Proliferate"
+],
+"text": "This creature enters with two +1/+1 counters on it.\nWhenever an opponent commits a crime, proliferate. (They commit a crime if they target an opponent, anything an opponent controls, and/or cards in an opponent's graveyard. To proliferate, you choose any number of permanents and/or players, then give each another counter of each kind already there.)",
+"gc": false
+},
+"Pentad Prism": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Artifact",
+"cost": "{2}",
+"cmc": 2.0,
+"pt": [
+null,
+null
+],
+"kw": [
+"Sunburst"
+],
+"text": "Sunburst (This artifact enters with a charge counter on it for each color of mana spent to cast it.)\nRemove a charge counter from this artifact: Add one mana of any color.",
+"gc": false
+},
+"Phyrexian Metamorph": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Artifact Creature — Phyrexian Shapeshifter",
+"cost": "{3}{U/P}",
+"cmc": 4.0,
+"pt": [
+"0",
+"0"
+],
+"kw": [],
+"text": "({U/P} can be paid with either {U} or 2 life.)\nYou may have this creature enter as a copy of any artifact or creature on the battlefield, except it's an artifact in addition to its other types.",
+"gc": false
+},
+"Plains": {
+"es": 14,
+"kilo": 6,
+"others": {},
+"avail": 14,
+"type": "Basic Land — Plains",
+"cost": "",
+"cmc": 0.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "({T}: Add {W}.)",
+"gc": false
+},
+"Planar Cleansing": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Sorcery",
+"cost": "{3}{W}{W}{W}",
+"cmc": 6.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "Destroy all nonland permanents.",
+"gc": false
+},
+"Planar Outburst": {
+"es": 1,
+"kilo": 0,
+"others": {
+"toph-the-first-metalbender": 1
+},
+"avail": 0,
+"type": "Sorcery",
+"cost": "{3}{W}{W}",
+"cmc": 5.0,
+"pt": [
+null,
+null
+],
+"kw": [
+"Awaken"
+],
+"text": "Destroy all nonland creatures.\nAwaken 4—{5}{W}{W}{W} (If you cast this spell for {5}{W}{W}{W}, also put four +1/+1 counters on target land you control and it becomes a 0/0 Elemental creature with haste. It's still a land.)",
+"gc": false
+},
+"Planetarium of Wan Shi Tong": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Legendary Artifact",
+"cost": "{6}",
+"cmc": 6.0,
+"pt": [
+null,
+null
+],
+"kw": [
+"Scry"
+],
+"text": "{1}, {T}: Scry 2.\nWhenever you scry or surveil, look at the top card of your library. You may cast that card without paying its mana cost. Do this only once each turn. (Look at the card after you scry or surveil.)",
+"gc": false
+},
+"Pull from Tomorrow": {
+"es": 1,
+"kilo": 0,
+"others": {
+"fire-lord-azula": 1
+},
+"avail": 0,
+"type": "Instant",
+"cost": "{X}{U}{U}",
+"cmc": 2.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "Draw X cards, then discard a card.",
+"gc": false
+},
+"Rabaroo Troop": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Creature — Rabbit Kangaroo",
+"cost": "{3}{W}{W}",
+"cmc": 5.0,
+"pt": [
+"3",
+"5"
+],
+"kw": [
+"Plainscycling",
+"Landcycling",
+"Typecycling",
+"Cycling",
+"Landfall"
+],
+"text": "Landfall — Whenever a land you control enters, this creature gains flying until end of turn and you gain 1 life.\nPlainscycling {2} ({2}, Discard this card: Search your library for a Plains card, reveal it, put it into your hand, then shuffle.)",
+"gc": false
+},
+"Radiant Summit": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Land — Mountain Plains",
+"cost": "",
+"cmc": 0.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "({T}: Add {R} or {W}.)\nThis land enters tapped unless you control two or more basic lands.",
+"gc": false
+},
+"Raven Clan War-Axe": {
+"es": 2,
+"kilo": 0,
+"others": {},
+"avail": 2,
+"type": "Artifact — Equipment",
+"cost": "{1}{R}{W}",
+"cmc": 3.0,
+"pt": [
+null,
+null
+],
+"kw": [
+"Equip"
+],
+"text": "When this Equipment enters, you may search your library and/or graveyard for a card named Eivor, Battle-Ready, reveal it, and put it into your hand. If you search your library this way, shuffle.\nEquipped creature gets +2/+0 and has trample.\nEquip {2}",
+"gc": false
+},
+"Razortide Bridge": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Artifact Land",
+"cost": "",
+"cmc": 0.0,
+"pt": [
+null,
+null
+],
+"kw": [
+"Indestructible"
+],
+"text": "This land enters tapped.\nIndestructible\n{T}: Add {W} or {U}.",
+"gc": false
+},
+"Reckless Fireweaver": {
+"es": 1,
+"kilo": 0,
+"others": {
+"toph-the-first-metalbender": 1
+},
+"avail": 0,
+"type": "Creature — Human Artificer",
+"cost": "{1}{R}",
+"cmc": 2.0,
+"pt": [
+"1",
+"3"
+],
+"kw": [],
+"text": "Whenever an artifact you control enters, this creature deals 1 damage to each opponent.",
+"gc": false
+},
+"Relic of Legends": {
+"es": 1,
+"kilo": 0,
+"others": {
+"ezio-auditore-da-firenze": 1
+},
+"avail": 0,
+"type": "Artifact",
+"cost": "{3}",
+"cmc": 3.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "{T}: Add one mana of any color.\nTap an untapped legendary creature you control: Add one mana of any color.",
+"gc": false
+},
+"Resourceful Defense": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Enchantment",
+"cost": "{2}{W}",
+"cmc": 3.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "Whenever a permanent you control leaves the battlefield, if it had counters on it, put those counters on target permanent you control.\n{4}{W}: Move any number of counters from target permanent you control onto a second target permanent you control.",
+"gc": false
+},
+"Ripples of Potential": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Instant",
+"cost": "{1}{U}",
+"cmc": 2.0,
+"pt": [
+null,
+null
+],
+"kw": [
+"Proliferate"
+],
+"text": "Proliferate, then choose any number of permanents you control that had a counter put on them this way. Those permanents phase out. (To proliferate, choose any number of permanents and/or players, then give each another counter of each kind already there. Treat phased-out permanents and anything attached to them as though they don't exist until their controller's next turn.)",
+"gc": false
+},
+"Rowdy Snowballers": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Creature — Human Peasant Ally",
+"cost": "{2}{U}",
+"cmc": 3.0,
+"pt": [
+"2",
+"2"
+],
+"kw": [],
+"text": "When this creature enters, tap target creature an opponent controls and put a stun counter on it. (If a permanent with a stun counter would become untapped, remove one from it instead.)",
+"gc": false
+},
+"Rugged Prairie": {
+"es": 2,
+"kilo": 1,
+"others": {
+"toph-the-first-metalbender": 1
+},
+"avail": 1,
+"type": "Land",
+"cost": "",
+"cmc": 0.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "{T}: Add {C}.\n{R/W}, {T}: Add {R}{R}, {R}{W}, or {W}{W}.",
+"gc": false
+},
+"Rustvale Bridge": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Artifact Land",
+"cost": "",
+"cmc": 0.0,
+"pt": [
+null,
+null
+],
+"kw": [
+"Indestructible"
+],
+"text": "This land enters tapped.\nIndestructible\n{T}: Add {R} or {W}.",
+"gc": false
+},
+"Sandbenders' Storm": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Instant",
+"cost": "{3}{W}",
+"cmc": 4.0,
+"pt": [
+null,
+null
+],
+"kw": [
+"Earthbend"
+],
+"text": "Choose one —\n• Destroy target creature with power 4 or greater.\n• Earthbend 3. (Target land you control becomes a 0/0 creature with haste that's still a land. Put three +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.)",
+"gc": false
+},
+"Seat of the Synod": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Artifact Land",
+"cost": "",
+"cmc": 0.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "{T}: Add {U}.",
+"gc": false
+},
+"Secluded Steppe": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Land",
+"cost": "",
+"cmc": 0.0,
+"pt": [
+null,
+null
+],
+"kw": [
+"Cycling"
+],
+"text": "This land enters tapped.\n{T}: Add {W}.\nCycling {W} ({W}, Discard this card: Draw a card.)",
+"gc": false
+},
+"Settlement Blacksmith": {
+"es": 3,
+"kilo": 0,
+"others": {},
+"avail": 3,
+"type": "Creature — Human Artificer",
+"cost": "{2}{W}",
+"cmc": 3.0,
+"pt": [
+"3",
+"3"
+],
+"kw": [],
+"text": "When this creature enters, if you control an Equipment, draw a card.",
+"gc": false
+},
+"Shivan Reef": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Land",
+"cost": "",
+"cmc": 0.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "{T}: Add {C}.\n{T}: Add {U} or {R}. This land deals 1 damage to you.",
+"gc": false
+},
+"Silverbluff Bridge": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Artifact Land",
+"cost": "",
+"cmc": 0.0,
+"pt": [
+null,
+null
+],
+"kw": [
+"Indestructible"
+],
+"text": "This land enters tapped.\nIndestructible\n{T}: Add {U} or {R}.",
+"gc": false
+},
+"Skycloud Expanse": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Land",
+"cost": "",
+"cmc": 0.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "{1}, {T}: Add {W}{U}.",
+"gc": false
+},
+"Sokrates, Athenian Teacher": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Legendary Creature — Human Advisor",
+"cost": "{1}{W}{U}",
+"cmc": 3.0,
+"pt": [
+"0",
+"4"
+],
+"kw": [
+"Sokratic Dialogue",
+"Defender"
+],
+"text": "Defender\nSokrates has hexproof as long as it's untapped.\nSokratic Dialogue — {T}: Until end of turn, target creature gains \"If this creature would deal combat damage to a player, prevent that damage. This creature's controller and that player each draw half that many cards, rounded down.\"",
+"gc": false
+},
+"Sol Ring": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Artifact",
+"cost": "{1}",
+"cmc": 1.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "{T}: Add {C}{C}.",
+"gc": false
+},
+"Solar Array": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Artifact",
+"cost": "{3}",
+"cmc": 3.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "{T}: Add one mana of any color. When you next cast an artifact spell this turn, that spell gains sunburst. (If it's a creature, it enters with a +1/+1 counter on it for each color of mana spent to cast it. Otherwise, it enters with that many charge counters on it.)",
+"gc": false
+},
+"Solve the Equation": {
+"es": 1,
+"kilo": 0,
+"others": {
+"fire-lord-azula": 1
+},
+"avail": 0,
+"type": "Sorcery",
+"cost": "{2}{U}",
+"cmc": 3.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "Search your library for an instant or sorcery card, reveal it, put it into your hand, then shuffle.",
+"gc": false
+},
+"Soul-Guide Lantern": {
+"es": 2,
+"kilo": 1,
+"others": {
+"toph-the-first-metalbender": 1
+},
+"avail": 1,
+"type": "Artifact",
+"cost": "{1}",
+"cmc": 1.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "When this artifact enters, exile target card from a graveyard.\n{T}, Sacrifice this artifact: Exile each opponent's graveyard.\n{1}, {T}, Sacrifice this artifact: Draw a card.",
+"gc": false
+},
+"Spartan Veteran": {
+"es": 2,
+"kilo": 0,
+"others": {},
+"avail": 2,
+"type": "Creature — Human Soldier",
+"cost": "{R}",
+"cmc": 1.0,
+"pt": [
+"1",
+"1"
+],
+"kw": [],
+"text": "During your turn, this creature has first strike. (It deals combat damage before creatures without first strike.)\n{2}: This creature gets +1/+0 until end of turn.",
+"gc": false
+},
+"Spire of Industry": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Land",
+"cost": "",
+"cmc": 0.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "{T}: Add {C}.\n{T}, Pay 1 life: Add one mana of any color. Activate only if you control an artifact.",
+"gc": false
+},
+"Starfall Invocation": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Sorcery",
+"cost": "{3}{W}{W}",
+"cmc": 5.0,
+"pt": [
+null,
+null
+],
+"kw": [
+"Gift"
+],
+"text": "Gift a card (You may promise an opponent a gift as you cast this spell. If you do, they draw a card before its other effects.)\nDestroy all creatures. If the gift was promised, return a creature card put into your graveyard this way to the battlefield under your control.",
+"gc": false
+},
+"Steel Overseer": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Artifact Creature — Construct",
+"cost": "{2}",
+"cmc": 2.0,
+"pt": [
+"1",
+"1"
+],
+"kw": [],
+"text": "{T}: Put a +1/+1 counter on each artifact creature you control.",
+"gc": false
+},
+"Stone Quarry": {
+"es": 3,
+"kilo": 0,
+"others": {},
+"avail": 3,
+"type": "Land",
+"cost": "",
+"cmc": 0.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "This land enters tapped.\n{T}: Add {R} or {W}.",
+"gc": false
+},
+"Strionic Resonator": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Artifact",
+"cost": "{2}",
+"cmc": 2.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "{2}, {T}: Copy target triggered ability you control. You may choose new targets for the copy. (A triggered ability uses the words \"when,\" \"whenever,\" or \"at.\")",
+"gc": false
+},
+"Sulfur Falls": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Land",
+"cost": "",
+"cmc": 0.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "This land enters tapped unless you control an Island or a Mountain.\n{T}: Add {U} or {R}.",
+"gc": false
+},
+"Surge Conductor": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Artifact Creature — Robot",
+"cost": "{3}",
+"cmc": 3.0,
+"pt": [
+"3",
+"2"
+],
+"kw": [
+"Proliferate"
+],
+"text": "Whenever another nontoken artifact you control enters, proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",
+"gc": false
+},
+"Swan Song": {
+"es": 1,
+"kilo": 0,
+"others": {
+"fire-lord-azula": 1
+},
+"avail": 0,
+"type": "Instant",
+"cost": "{U}",
+"cmc": 1.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "Counter target enchantment, instant, or sorcery spell. Its controller creates a 2/2 blue Bird creature token with flying.",
+"gc": false
+},
+"Swords to Plowshares": {
+"es": 3,
+"kilo": 1,
+"others": {
+"toph-the-first-metalbender": 1,
+"ezio-auditore-da-firenze": 1
+},
+"avail": 1,
+"type": "Instant",
+"cost": "{W}",
+"cmc": 1.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "Exile target creature. Its controller gains life equal to its power.",
+"gc": false
+},
+"Tekuthal, Inquiry Dominus": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Legendary Creature — Phyrexian Horror",
+"cost": "{2}{U}{U}",
+"cmc": 4.0,
+"pt": [
+"3",
+"5"
+],
+"kw": [
+"Flying",
+"Proliferate"
+],
+"text": "Flying\nIf you would proliferate, proliferate twice instead.\n{1}{U/P}{U/P}, Remove three counters from among other artifacts, creatures, and planeswalkers you control: Put an indestructible counter on Tekuthal. ({U/P} can be paid with either {U} or 2 life.)",
+"gc": false
+},
+"Temple of Enlightenment": {
+"es": 4,
+"kilo": 0,
+"others": {},
+"avail": 4,
+"type": "Land",
+"cost": "",
+"cmc": 0.0,
+"pt": [
+null,
+null
+],
+"kw": [
+"Scry"
+],
+"text": "This land enters tapped.\nWhen this land enters, scry 1. (Look at the top card of your library. You may put that card on the bottom.)\n{T}: Add {W} or {U}.",
+"gc": false
+},
+"Temple of Epiphany": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Land",
+"cost": "",
+"cmc": 0.0,
+"pt": [
+null,
+null
+],
+"kw": [
+"Scry"
+],
+"text": "This land enters tapped.\nWhen this land enters, scry 1. (Look at the top card of your library. You may put that card on the bottom.)\n{T}: Add {U} or {R}.",
+"gc": false
+},
+"Temple of Triumph": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Land",
+"cost": "",
+"cmc": 0.0,
+"pt": [
+null,
+null
+],
+"kw": [
+"Scry"
+],
+"text": "This land enters tapped.\nWhen this land enters, scry 1. (Look at the top card of your library. You may put that card on the bottom.)\n{T}: Add {R} or {W}.",
+"gc": false
+},
+"Teo, Spirited Glider": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Legendary Creature — Human Pilot Ally",
+"cost": "{3}{U}",
+"cmc": 4.0,
+"pt": [
+"1",
+"4"
+],
+"kw": [
+"Flying"
+],
+"text": "Flying\nWhenever one or more creatures you control with flying attack, draw a card, then discard a card. When you discard a nonland card this way, put a +1/+1 counter on target creature you control.",
+"gc": false
+},
+"Terramorphic Expanse": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Land",
+"cost": "",
+"cmc": 0.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "{T}, Sacrifice this land: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.",
+"gc": false
+},
+"Tezzeret's Gambit": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Sorcery",
+"cost": "{3}{U/P}",
+"cmc": 4.0,
+"pt": [
+null,
+null
+],
+"kw": [
+"Proliferate"
+],
+"text": "({U/P} can be paid with either {U} or 2 life.)\nDraw two cards, then proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",
+"gc": false
+},
+"The Mycosynth Gardens": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Land — Sphere",
+"cost": "",
+"cmc": 0.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "{T}: Add {C}.\n{1}, {T}: Add one mana of any color.\n{X}, {T}: This land becomes a copy of target nontoken artifact you control with mana value X.",
+"gc": false
+},
+"Thirst for Knowledge": {
+"es": 2,
+"kilo": 1,
+"others": {
+"fire-lord-azula": 1
+},
+"avail": 1,
+"type": "Instant",
+"cost": "{2}{U}",
+"cmc": 3.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "Draw three cards. Then discard two cards unless you discard an artifact card.",
+"gc": false
+},
+"Thought Monitor": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Artifact Creature — Construct",
+"cost": "{6}{U}",
+"cmc": 7.0,
+"pt": [
+"2",
+"2"
+],
+"kw": [
+"Flying",
+"Affinity"
+],
+"text": "Affinity for artifacts (This spell costs {1} less to cast for each artifact you control.)\nFlying\nWhen this creature enters, draw two cards.",
+"gc": false
+},
+"Threefold Thunderhulk": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Artifact Creature — Gnome",
+"cost": "{7}",
+"cmc": 7.0,
+"pt": [
+"0",
+"0"
+],
+"kw": [],
+"text": "This creature enters with three +1/+1 counters on it.\nWhenever this creature enters or attacks, create a number of 1/1 colorless Gnome artifact creature tokens equal to its power.\n{2}, Sacrifice another artifact: Put a +1/+1 counter on this creature.",
+"gc": false
+},
+"Thrill of Possibility": {
+"es": 1,
+"kilo": 0,
+"others": {
+"fire-lord-azula": 1
+},
+"avail": 0,
+"type": "Instant",
+"cost": "{1}{R}",
+"cmc": 2.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "As an additional cost to cast this spell, discard a card.\nDraw two cards.",
+"gc": false
+},
+"Thrummingbird": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Creature — Phyrexian Bird Horror",
+"cost": "{1}{U}",
+"cmc": 2.0,
+"pt": [
+"1",
+"1"
+],
+"kw": [
+"Flying",
+"Proliferate"
+],
+"text": "Flying\nWhenever this creature deals combat damage to a player, proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",
+"gc": false
+},
+"Titan Forge": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Artifact",
+"cost": "{3}",
+"cmc": 3.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "{3}, {T}: Put a charge counter on this artifact.\n{T}, Remove three charge counters from this artifact: Create a 9/9 colorless Golem artifact creature token.",
+"gc": false
+},
+"Torrential Gearhulk": {
+"es": 1,
+"kilo": 0,
+"others": {
+"fire-lord-azula": 1
+},
+"avail": 0,
+"type": "Artifact Creature — Construct",
+"cost": "{4}{U}{U}",
+"cmc": 6.0,
+"pt": [
+"5",
+"6"
+],
+"kw": [
+"Flash"
+],
+"text": "Flash\nWhen this creature enters, you may cast target instant card from your graveyard without paying its mana cost. If that spell would be put into your graveyard, exile it instead.",
+"gc": false
+},
+"Towering Viewpoint": {
+"es": 3,
+"kilo": 0,
+"others": {},
+"avail": 3,
+"type": "Artifact Creature — Wall",
+"cost": "{2}",
+"cmc": 2.0,
+"pt": [
+"0",
+"4"
+],
+"kw": [
+"Reach",
+"Leap of Faith",
+"Defender"
+],
+"text": "Defender, reach\nLeap of Faith — {3}: Target creature gains flying until end of turn.",
+"gc": false
+},
+"Tranquil Cove": {
+"es": 3,
+"kilo": 0,
+"others": {},
+"avail": 3,
+"type": "Land",
+"cost": "",
+"cmc": 0.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "This land enters tapped.\nWhen this land enters, you gain 1 life.\n{T}: Add {W} or {U}.",
+"gc": false
+},
+"Tranquilize": {
+"es": 3,
+"kilo": 1,
+"others": {},
+"avail": 3,
+"type": "Sorcery",
+"cost": "{1}{U}",
+"cmc": 2.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "Tap target creature an opponent controls and put three stun counters on it. (If a permanent with a stun counter would become untapped, remove one from it instead.)",
+"gc": false
+},
+"Trophy Mage": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Creature — Human Wizard",
+"cost": "{2}{U}",
+"cmc": 3.0,
+"pt": [
+"2",
+"2"
+],
+"kw": [],
+"text": "When this creature enters, you may search your library for an artifact card with mana value 3, reveal it, put it into your hand, then shuffle.",
+"gc": false
+},
+"Universal Surveillance": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Sorcery",
+"cost": "{X}{U}{U}{U}",
+"cmc": 3.0,
+"pt": [
+null,
+null
+],
+"kw": [
+"Improvise"
+],
+"text": "Improvise (Your artifacts can help cast this spell. Each artifact you tap after you're done activating mana abilities pays for {1}.)\nDraw X cards.",
+"gc": false
+},
+"Uthros Research Craft": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Artifact — Spacecraft",
+"cost": "{2}{U}",
+"cmc": 3.0,
+"pt": [
+"0",
+"8"
+],
+"kw": [
+"Station"
+],
+"text": "Station (Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery. It's an artifact creature at 12+.)\n3+ | Whenever you cast an artifact spell, draw a card. Put a charge counter on this Spacecraft.\n12+ | Flying\nThis Spacecraft gets +1/+0 for each artifact you control.",
+"gc": false
+},
+"Verge Rangers": {
+"es": 2,
+"kilo": 0,
+"others": {},
+"avail": 2,
+"type": "Creature — Human Scout Ranger",
+"cost": "{2}{W}",
+"cmc": 3.0,
+"pt": [
+"3",
+"3"
+],
+"kw": [
+"First strike"
+],
+"text": "First strike\nYou may look at the top card of your library any time.\nAs long as an opponent controls more lands than you, you may play lands from the top of your library. (You can play a land this way only if you have an available land play remaining.)",
+"gc": false
+},
+"Vibrant Cityscape": {
+"es": 2,
+"kilo": 0,
+"others": {
+"toph-the-first-metalbender": 1
+},
+"avail": 1,
+"type": "Land",
+"cost": "",
+"cmc": 0.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "{T}, Sacrifice this land: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.",
+"gc": false
+},
+"Volt Charge": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Instant",
+"cost": "{2}{R}",
+"cmc": 3.0,
+"pt": [
+null,
+null
+],
+"kw": [
+"Proliferate"
+],
+"text": "Volt Charge deals 3 damage to any target. Proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",
+"gc": false
+},
+"Wake the Past": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Sorcery",
+"cost": "{5}{R}{W}",
+"cmc": 7.0,
+"pt": [
+null,
+null
+],
+"kw": [],
+"text": "Return all artifact cards from your graveyard to the battlefield. They gain haste until end of turn.",
+"gc": false
+},
+"Wandering Musicians": {
+"es": 2,
+"kilo": 0,
+"others": {},
+"avail": 2,
+"type": "Creature — Human Bard Ally",
+"cost": "{3}{R/W}",
+"cmc": 4.0,
+"pt": [
+"2",
+"5"
+],
+"kw": [],
+"text": "Whenever this creature attacks, creatures you control get +1/+0 until end of turn.",
+"gc": false
+},
+"Waterbending Lesson": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Sorcery — Lesson",
+"cost": "{3}{U}",
+"cmc": 4.0,
+"pt": [
+null,
+null
+],
+"kw": [
+"Waterbend"
+],
+"text": "Draw three cards. Then discard a card unless you waterbend {2}. (While paying a waterbend cost, you can tap your artifacts and creatures to help. Each one pays for {1}.)",
+"gc": false
+},
+"Watery Grasp": {
+"es": 1,
+"kilo": 0,
+"others": {},
+"avail": 1,
+"type": "Enchantment — Aura",
+"cost": "{U}",
+"cmc": 1.0,
+"pt": [
+null,
+null
+],
+"kw": [
+"Enchant",
+"Waterbend"
+],
+"text": "Enchant creature\nEnchanted creature doesn't untap during its controller's untap step.\nWaterbend {5}: Enchanted creature's owner shuffles it into their library. (While paying a waterbend cost, you can tap your artifacts and creatures to help. Each one pays for {1}.)",
+"gc": false
+},
+"Zuko, Exiled Prince": {
+"es": 1,
+"kilo": 1,
+"others": {},
+"avail": 1,
+"type": "Legendary Creature — Human Noble",
+"cost": "{3}{R}",
+"cmc": 4.0,
+"pt": [
+"4",
+"3"
+],
+"kw": [
+"Firebending"
+],
+"text": "Firebending 3 (Whenever this creature attacks, add {R}{R}{R}. This mana lasts until end of combat.)\n{3}: Exile the top card of your library. You may play that card this turn.",
+"gc": false
+}
+}

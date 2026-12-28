@@ -1,0 +1,387 @@
+{
+ "plan": "Kilo is tapped once a round (at home through a station, waterbend or improvise; by an attack when a lane is open) and proliferates the counters that rocks, engines and creatures place; other proliferate sources repeat it. The counters become mana and cards, Planetarium of Wan Shi Tong casts a free spell each turn from turn 6 on, and Arbaaz Mir takes a life from each opponent for every artifact that enters. The deck closes with the first closer it reaches: Darksteel Reactor at 20 charge counters, Lux Artillery's 10 damage to each opponent, an artifact attack, or a Gavel of the Righteous that every proliferate makes bigger, on the unblockable Kappa Cannoneer or a creature that Cyberdrive Awakener makes fly.",
+ "backup": "The same artifacts attack: Depthshaker Titan (trample, haste and melee for every artifact creature, the spare artifacts as 3/3 bodies) or Cyberdrive Awakener (every noncreature artifact a 4/4 for the turn, all other artifact creatures flying), with Alibou shooting on each attack and Kappa Cannoneer unblockable.",
+ "archetype": "plus_one_counters",
+ "secondary": "artifacts",
+ "secondary_role": "plan",
+ "commander_dependence": "enabler",
+ "commander_mv": 3,
+ "win_routes": {
+  "Darksteel Reactor": {
+   "cards": [
+    "Darksteel Reactor",
+    "Moxite Refinery",
+    "Deepglow Skate"
+   ],
+   "axis": "alternate",
+   "vs_three": "At twenty charge counters I win against all three at once. One counter each upkeep and one per proliferate; Inspirit adds two a combat, Coretapper one a turn, Solar Array lets it enter with three to five. Moxite Refinery moves every counter of one permanent onto it and Deepglow Skate doubles it. About six turns from cast on a normal board; a funnel (Skate, Moxite) saves up to one."
+  },
+  "Artifact alpha strike": {
+   "cards": [
+    "Depthshaker Titan",
+    "Cyberdrive Awakener",
+    "Kappa Cannoneer",
+    "Alibou, Ancient Witness",
+    "Gavel of the Righteous",
+    "Threefold Thunderhulk"
+   ],
+   "axis": "combat",
+   "vs_three": "On turn 8 of a normal board Depthshaker Titan represents about 48 trample damage and Cyberdrive Awakener about 25 flying damage, divided among the opponents; the Awakener and the Titan keep giving flying or trample and melee on later turns, Alibou shoots 3 to 5 at any target on each attack and Cannoneer is unblockable every turn an artifact enters. Gavel of the Righteous gains a charge counter each combat and one per proliferate; from four counters its bearer has double strike. Threefold Thunderhulk brings three Gnomes, and more with each attack."
+  },
+  "Lux Artillery": {
+   "cards": [
+    "Lux Artillery"
+   ],
+   "axis": "combat",
+   "vs_three": "With thirty counters among my artifacts and creatures each of my end steps deals 10 to EACH opponent; the counters of Gavel count too."
+  }
+ },
+ "functions": {
+  "counter_sources": {
+   "needed_by": "early",
+   "cards": [
+    "Everflowing Chalice",
+    "Pentad Prism",
+    "Astral Cornucopia",
+    "Empowered Autogenerator",
+    "Crystalline Crawler",
+    "Solar Array",
+    "Coretapper",
+    "Steel Overseer",
+    "Patrolling Peacemaker",
+    "Chrome Host Seedshark",
+    "Insight Engine",
+    "Uthros Research Craft",
+    "Inspirit, Flagship Vessel",
+    "Long-Range Sensor",
+    "Etched Oracle",
+    "Lux Cannon",
+    "Lux Artillery",
+    "Darksteel Reactor",
+    "Kappa Cannoneer",
+    "Hangarback Walker",
+    "Tranquilize",
+    "Gavel of the Righteous",
+    "Threefold Thunderhulk",
+    "Mindless Automaton",
+    "Golem Foundry"
+   ]
+  },
+  "counter_payoffs": {
+   "needed_by": "late",
+   "cards": [
+    "Darksteel Reactor",
+    "Lux Artillery",
+    "Insight Engine",
+    "Etched Oracle",
+    "Lux Cannon",
+    "Long-Range Sensor",
+    "Uthros Research Craft",
+    "Inspirit, Flagship Vessel",
+    "Crystalline Crawler",
+    "Everflowing Chalice",
+    "Astral Cornucopia",
+    "Empowered Autogenerator",
+    "Pentad Prism",
+    "Moxite Refinery",
+    "Deepglow Skate",
+    "Kappa Cannoneer",
+    "Gavel of the Righteous",
+    "Threefold Thunderhulk",
+    "Mindless Automaton",
+    "Golem Foundry"
+   ]
+  },
+  "counter_doublers": {
+   "needed_by": "early",
+   "cards": [
+    "Kilo, Apogee Mind",
+    "Tekuthal, Inquiry Dominus",
+    "Deepglow Skate",
+    "Surge Conductor",
+    "Patrolling Peacemaker",
+    "Karn's Bastion",
+    "Tezzeret's Gambit",
+    "Experimental Augury",
+    "Volt Charge",
+    "Ripples of Potential"
+   ]
+  },
+  "kilo_tap_outlets": {
+   "needed_by": "late",
+   "cards": [
+    "Kilo, Apogee Mind",
+    "Inspirit, Flagship Vessel",
+    "Uthros Research Craft",
+    "Waterbending Lesson",
+    "Universal Surveillance",
+    "Organic Extinction",
+    "Kappa Cannoneer"
+   ]
+  },
+  "artifact_density": {
+   "needed_by": "early",
+   "cards": [
+    "Kilo, Apogee Mind",
+    "Sol Ring",
+    "Arcane Signet",
+    "Everflowing Chalice",
+    "Pentad Prism",
+    "Etherium Sculptor",
+    "Enthusiastic Mechanaut",
+    "Solar Array",
+    "Astral Cornucopia",
+    "Crystalline Crawler",
+    "Empowered Autogenerator",
+    "Inspirit, Flagship Vessel",
+    "Uthros Research Craft",
+    "Coretapper",
+    "Steel Overseer",
+    "Surge Conductor",
+    "Patrolling Peacemaker",
+    "Phyrexian Metamorph",
+    "Moxite Refinery",
+    "Insight Engine",
+    "Thought Monitor",
+    "Etched Oracle",
+    "Long-Range Sensor",
+    "Lux Cannon",
+    "Soul-Guide Lantern",
+    "Darksteel Reactor",
+    "Lux Artillery",
+    "Depthshaker Titan",
+    "Cyberdrive Awakener",
+    "Kappa Cannoneer",
+    "Alibou, Ancient Witness",
+    "Seat of the Synod",
+    "Ancient Den",
+    "Great Furnace",
+    "Rustvale Bridge",
+    "Hangarback Walker",
+    "Chromatic Star",
+    "Gavel of the Righteous",
+    "Planetarium of Wan Shi Tong",
+    "Threefold Thunderhulk",
+    "Mindless Automaton",
+    "Golem Foundry"
+   ]
+  },
+  "artifact_payoffs": {
+   "needed_by": "early",
+   "cards": [
+    "Etherium Sculptor",
+    "Enthusiastic Mechanaut",
+    "Surge Conductor",
+    "Uthros Research Craft",
+    "Jhoira, Weatherlight Captain",
+    "Emry, Lurker of the Loch",
+    "Thought Monitor",
+    "Universal Surveillance",
+    "Organic Extinction",
+    "Dispatch",
+    "Steel Overseer",
+    "Solar Array",
+    "Lux Artillery",
+    "Kappa Cannoneer",
+    "Alibou, Ancient Witness",
+    "Cyberdrive Awakener",
+    "Depthshaker Titan",
+    "Inspirit, Flagship Vessel",
+    "Wake the Past",
+    "Arbaaz Mir",
+    "Golem Foundry"
+   ]
+  },
+  "closers": {
+   "needed_by": "late",
+   "cards": [
+    "Darksteel Reactor",
+    "Lux Artillery",
+    "Depthshaker Titan",
+    "Cyberdrive Awakener",
+    "Kappa Cannoneer",
+    "Alibou, Ancient Witness",
+    "Gavel of the Righteous",
+    "Threefold Thunderhulk"
+   ]
+  },
+  "through_wide_board": {
+   "needed_by": "early",
+   "cards": [
+    "Darksteel Reactor",
+    "Lux Artillery",
+    "Depthshaker Titan",
+    "Cyberdrive Awakener",
+    "Kappa Cannoneer",
+    "Alibou, Ancient Witness",
+    "Tekuthal, Inquiry Dominus",
+    "Organic Extinction",
+    "Starfall Invocation",
+    "Arbaaz Mir",
+    "Threefold Thunderhulk"
+   ]
+  },
+  "through_big_creatures": {
+   "needed_by": "early",
+   "cards": [
+    "Swords to Plowshares",
+    "Dispatch",
+    "Fateful Absence",
+    "Chaos Warp",
+    "Airbending Lesson",
+    "Lux Cannon",
+    "Organic Extinction",
+    "Starfall Invocation",
+    "Alibou, Ancient Witness",
+    "Cyberdrive Awakener",
+    "Kappa Cannoneer",
+    "Lux Artillery",
+    "Darksteel Reactor",
+    "Tranquilize",
+    "Gavel of the Righteous"
+   ]
+  }
+ },
+ "support": {
+  "evasion": [
+   "Cyberdrive Awakener",
+   "Kappa Cannoneer",
+   "Tekuthal, Inquiry Dominus",
+   "Enthusiastic Mechanaut",
+   "Chrome Host Seedshark",
+   "Thought Monitor",
+   "Depthshaker Titan"
+  ],
+  "wipe_insurance": [
+   "Ripples of Potential",
+   "Wake the Past",
+   "Inspirit, Flagship Vessel",
+   "Emry, Lurker of the Loch",
+   "Darksteel Reactor",
+   "Hangarback Walker",
+   "Resourceful Defense"
+  ]
+ },
+ "tutors": {
+  "Trophy Mage": [
+   "counter_sources",
+   "counter_doublers",
+   "kilo_tap_outlets",
+   "artifact_payoffs",
+   "artifact_density"
+  ]
+ },
+ "tags": {
+  "Sol Ring": "ramp",
+  "Arcane Signet": "ramp",
+  "Etherium Sculptor": "ramp",
+  "Enthusiastic Mechanaut": "ramp",
+  "Solar Array": "ramp",
+  "Everflowing Chalice": "ramp",
+  "Pentad Prism": "ramp",
+  "Astral Cornucopia": "ramp",
+  "Empowered Autogenerator": "ramp",
+  "Crystalline Crawler": "ramp",
+  "Coretapper": "engine",
+  "Steel Overseer": "engine",
+  "Surge Conductor": "engine",
+  "Tekuthal, Inquiry Dominus": "engine",
+  "Patrolling Peacemaker": "engine",
+  "Chrome Host Seedshark": "engine",
+  "Phyrexian Metamorph": "engine",
+  "Moxite Refinery": "engine",
+  "Soul-Guide Lantern": "engine",
+  "Inspirit, Flagship Vessel": [
+   "engine",
+   "protection"
+  ],
+  "Uthros Research Craft": [
+   "engine",
+   "draw"
+  ],
+  "Insight Engine": "draw",
+  "Jhoira, Weatherlight Captain": "draw",
+  "Thought Monitor": "draw",
+  "Etched Oracle": "draw",
+  "Long-Range Sensor": "draw",
+  "Tezzeret's Gambit": "draw",
+  "Thirst for Knowledge": "draw",
+  "Waterbending Lesson": "draw",
+  "Universal Surveillance": "draw",
+  "Emry, Lurker of the Loch": "engine",
+  "Experimental Augury": "engine",
+  "Trophy Mage": "tutor",
+  "Swords to Plowshares": "removal",
+  "Dispatch": "removal",
+  "Fateful Absence": "removal",
+  "Chaos Warp": "removal",
+  "Volt Charge": "removal",
+  "Lux Cannon": "removal",
+  "Airbending Lesson": [
+   "removal",
+   "protection"
+  ],
+  "Negate": [
+   "removal",
+   "protection"
+  ],
+  "Ripples of Potential": "protection",
+  "Wake the Past": "protection",
+  "Organic Extinction": "wipe",
+  "Starfall Invocation": "wipe",
+  "Darksteel Reactor": "payoff",
+  "Lux Artillery": "payoff",
+  "Depthshaker Titan": "payoff",
+  "Cyberdrive Awakener": "payoff",
+  "Kappa Cannoneer": "payoff",
+  "Alibou, Ancient Witness": "payoff",
+  "Deepglow Skate": "payoff",
+  "Command Tower": "land",
+  "Adarkar Wastes": "land",
+  "Shivan Reef": "land",
+  "Sulfur Falls": "land",
+  "Glacial Fortress": "land",
+  "Clifftop Retreat": "land",
+  "Radiant Summit": "land",
+  "Rugged Prairie": "land",
+  "Cascade Bluffs": "land",
+  "Exotic Orchard": "land",
+  "Spire of Industry": "land",
+  "Seat of the Synod": "land",
+  "Ancient Den": "land",
+  "Great Furnace": "land",
+  "Rustvale Bridge": "land",
+  "Karn's Bastion": "land",
+  "The Mycosynth Gardens": "land",
+  "Mystic Monastery": "land",
+  "Path of Ancestry": "land",
+  "Hangarback Walker": "engine",
+  "Tranquilize": "removal",
+  "Chromatic Star": "draw",
+  "Gavel of the Righteous": "payoff",
+  "Golem Foundry": "payoff",
+  "Planetarium of Wan Shi Tong": "engine",
+  "Resourceful Defense": "protection",
+  "Arbaaz Mir": "payoff",
+  "Threefold Thunderhulk": "payoff",
+  "Mindless Automaton": "draw"
+ },
+ "bad_when_drawn": {
+  "Depthshaker Titan": "early",
+  "Cyberdrive Awakener": "early",
+  "Kappa Cannoneer": "early",
+  "Alibou, Ancient Witness": "early",
+  "Organic Extinction": "early",
+  "Starfall Invocation": "early",
+  "Wake the Past": "early",
+  "Deepglow Skate": "early",
+  "Universal Surveillance": "early",
+  "Moxite Refinery": "early",
+  "Etherium Sculptor": "late",
+  "Hangarback Walker": "never",
+  "Astral Cornucopia": "early",
+  "Thought Monitor": "early",
+  "Planetarium of Wan Shi Tong": "early",
+  "Threefold Thunderhulk": "early"
+ }
+}

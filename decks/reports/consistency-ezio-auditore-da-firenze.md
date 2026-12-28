@@ -1,7 +1,7 @@
 # Consistency gate: ezio-auditore-da-firenze (PASS)
 
-Plan: Assassin tempo that ends the table: Ezio lands on turn 2 and cheap evasive Assassins (Hookblade Veteran, Basim, Brotherhood Spy, Ratonhnhaketon, Shao Jun, a flying or unblockable Ezio) connect from turn 3, so every Assassin costs {B}{B} for the rest of the turn and the hits draw cards (Ezio Blade of Vengeance, Coastal Piracy, Basim, Etrata, Waterbender Ascension, Eagle Vision); lords, double strike, Magister Sphinx (any player to 10) and the initiative (Ravenloft Adventurer) push one player after another to 10 or less, where Ezio's {W}{U}{B}{R}{G} trigger removes them, and with Ramses on the battlefield the FIRST elimination wins the whole game, while Arbaaz Mir and Shao Jun damage every opponent without combat and Propaganda, Royal Assassin, deathtouch and vigilance hold the crack-back.
-Backup: Without Ezio or Ramses the same Assassins keep connecting (freerunning works from any Assassin hit) under Arno, Bayek and Rally the Peasants and kill by plain damage, with Arbaaz Mir and Shao Jun adding damage that ignores blockers, and Ghostly Prison and Propaganda holding the counterattack; Restart Sequence, Layla, Jacob, Altair and The Revelations of Ezio rebuild after a wipe.
+Plan: Assassin tempo that ends the table: Ezio lands on turn 2, Ezio and cheap evasive Assassins connect from turn 3, every Assassin then costs {B}{B} for the rest of the turn and every hit draws or makes a body; Cover of Darkness, Assassin Gauntlet, Frostcliff Siege and the unblockable or flying Assassins carry the team past any wall of blockers onto ONE player until he has 10 or less life, where Ezio's {W}{U}{B}{R}{G} trigger (or plain damage) removes him, and with Ramses on the battlefield that first elimination wins the whole game.
+Backup: Without Ezio or Ramses the same Assassins keep connecting (any Assassin's hit turns the printed freerunning cards on) and kill by damage under Arno, Bayek and Overpowering Attack, Arbaaz Mir and Shao Jun lower all three opponents without combat, the taxes and Royal Assassin hold the counterattack, and Restart Sequence, Layla, Jacob, Altaïr and The Revelations of Ezio rebuild after a wipe.
 Archetype: combat_attackers + alternate_kill (plan)
 
 ## Failures
@@ -10,8 +10,9 @@ Archetype: combat_attackers + alternate_kill (plan)
 
 ## Warnings
 
-- support line team_evasion: 4 pieces, the combat_attackers profile asks 6; write the reason in the profile table or promote the line to a declared function
-- base: 9 draw cards, the combat_attackers profile asks for 10 or more
+- support line team_evasion: 5 pieces, the combat_attackers profile asks 6; write the reason in the profile table or promote the line to a declared function
+- base: 9 ramp cards, the combat_attackers profile asks for 10 or more
+- base: 3 protection cards, the combat_attackers profile asks for 6 or more
 
 ## Functions
 
@@ -19,46 +20,47 @@ Pieces count the commander (guaranteed) and the tutors that can fetch for the fu
 
 | Function | Needed by | Required | Pieces | Without commander | P(1+ in 7 cards) | P(1+ in 12 cards) | P(1+ in 16 cards) | P(1+ in 20 cards) |
 |---|---|---|---|---|---|---|---|---|
-| attackers | early (judged at 12 cards) | 12 | 22 | 21 (commander guaranteed) | 82% | 95% | 98% | 100% |
-| through_wide_board | early (judged at 12 cards) | 10 | 16 | 16 | 72% | 90% | 95% | 98% |
-| through_big_creatures | early (judged at 12 cards) | 10 | 15 | 15 | 70% | 88% | 94% | 97% |
-| condition_enablers | early (judged at 12 cards) | 10 | 18 | 17 (commander guaranteed) | 74% | 91% | 96% | 99% |
-| team_finishers | late (judged at 20 cards) | 6 | 7 | 7 | 41% | 61% | 72% | 81% |
+| attackers | early (judged at 12 cards) | 12 | 27 | 26 (commander guaranteed) | 89% | 98% | 100% | 100% |
+| through_wide_board | early (judged at 12 cards) | 10 | 17 | 17 | 74% | 91% | 96% | 99% |
+| through_big_creatures | early (judged at 12 cards) | 10 | 17 | 17 | 74% | 91% | 96% | 99% |
+| condition_enablers | early (judged at 12 cards) | 10 | 22 | 21 (commander guaranteed) | 82% | 95% | 98% | 100% |
+| team_finishers | late (judged at 20 cards) | 6 | 9 | 9 | 50% | 70% | 81% | 88% |
 
 ## Support lines
 
 | Line | Pieces | Profile minimum | Reported |
 |---|---|---|---|
 | haste | 4 | 4 | yes |
-| team_evasion | 4 | 6 | yes |
-| defense_while_tapped | 7 | 4 | yes |
-| combat_draw | 7 | 4 | yes |
-| wipe_insurance | 10 | 2 | yes |
-| payment_enablers | 10 | 6 | yes |
+| team_evasion | 5 | 6 | yes |
+| defense_while_tapped | 5 | 4 | yes |
+| combat_draw | 9 | 4 | yes |
+| wipe_insurance | 6 | 2 | yes |
+| payment_enablers | 12 | 6 | yes |
 
 ## Tags
 
-Plan cards (engine, payoff, backup): 29 of 63 non-land cards (46%). Plan cards in no function and no route: 0.
+Plan cards (engine, payoff, backup): 34 of 63 non-land cards (54%). Plan cards in no function and no route: 0.
 
 | Tag | Cards (primary tag) |
 |---|---|
 | backup | 2 |
-| draw | 5 |
-| engine | 19 |
+| draw | 7 |
+| engine | 21 |
 | land | 36 |
-| payoff | 8 |
-| protection | 8 |
-| ramp | 10 |
+| payoff | 11 |
+| protection | 3 |
+| ramp | 8 |
 | removal | 8 |
 | tutor | 2 |
 | wipe | 1 |
 
-Base functions, counting second tags too: ramp 11, draw 9, removal 11, wipe 1, protection 9.
+Base functions, counting second tags too: ramp 9, draw 13, removal 10, wipe 1, protection 3.
 
 ## Win routes
 
-- Ezio's elimination, made a table win by Ramses (combat): magister sphinx, ramses, assassin lord, unstoppable slasher. Against three opponents: With Ramses on the battlefield, any opponent who loses the game after an Assassin attacked them that turn makes me win at once (ruling 2022-09-09: any cause of loss counts), so ONE elimination beats all three: Ezio connects with a player at 10 or less and {W}{U}{B}{R}{G} removes them, or plain combat damage does. Magister Sphinx sets a player's life to 10 when it enters (a 5/5 flier that then connects), Unstoppable Slasher halves a player's life on a hit, and with Ezio in the same combat a player at 26 or less is removed (Slasher's trigger resolves first). On the kill turn every opponent is attacked by at least one Assassin. Without Ramses the route repeats once per opponent. Ramses is found by Diabolic Tutor, by Entomb plus Restart Sequence, Layla, Jacob, Altair or The Revelations of Ezio.
-- Assassin team beatdown (combat): arno dorian, bayek of siwa, rally the peasants. Against three opponents: Five or six Assassins split their attacks over the three opponents each turn: Arno gives every other Assassin +2/+0, Bayek gives the legendary attackers double strike on my turn, Rally the Peasants adds +2/+0 to the whole team at instant speed and again with flashback. Each of these raises the damage on all three players at once, and each kill by damage is also a Ramses win.
-- Noncombat damage to each opponent (noncombat): arbaaz mir, shao jun. Against three opponents: Both hit EACH opponent without passing a blocker: Arbaaz Mir deals 1 to each opponent whenever a nontoken historic permanent enters under my control (40 of the 99 cards are legendary, artifacts or the Saga, and each recast of Ezio counts), and Shao Jun deals 1 to each opponent for every two untapped artifacts I tap (17 artifacts; tapped Equipment keeps working). Together they bring all three players toward 10 at the same time, where Ezio's trigger or one attack finishes each of them.
+- One elimination, made a table win by Ramses (combat): magister sphinx, ramses, assassin lord, unstoppable slasher. Against three opponents: With Ramses out, any opponent who loses the game in a turn in which an Assassin of mine attacked him makes me win at once, so ONE elimination beats all three. The elimination: Ezio connects with a player at 10 or less and I pay {W}{U}{B}{R}{G}, or damage does it. Magister Sphinx sets a life total to 10, Unstoppable Slasher halves one. Without Ramses the route repeats once per opponent. Ramses is found by Diabolic Tutor, or by Entomb with Restart Sequence, Layla, Jacob, Altaïr or The Revelations of Ezio.
+- Assassin team beatdown (combat): arno dorian, bayek of siwa, overpowering attack. Against three opponents: The whole team hits every combat: Arno gives each other Assassin +2/+0, Bayek gives the historic attackers double strike, Overpowering Attack untaps the attackers for a second combat with every trigger again. The damage can be split over three opponents or put on one after another; each kill by damage also counts for Ramses.
+- Noncombat damage to each opponent (noncombat): arbaaz mir, shao jun. Against three opponents: Both hit EACH opponent and no blocker matters: Arbaaz Mir deals 1 to each opponent for every nontoken legend, artifact or Saga that enters, Shao Jun deals 1 to each opponent for every two untapped artifacts I tap. They bring all three opponents toward 10 at the same time.
+- Godo and Helm of the Host (combat): godo, bandit warlord, helm of the host. Against three opponents: Godo puts Helm of the Host onto the battlefield; once equipped (five mana) every combat makes a new hasty Godo whose first attack untaps the Godos (Samurai) and adds another combat: attacks without end against the three players. It needs neither Ezio nor Ramses.
 
-Cards bad when drawn (early and late only): {'late': 3, 'early': 8}
+Cards bad when drawn (early and late only): {'early': 9, 'late': 3}

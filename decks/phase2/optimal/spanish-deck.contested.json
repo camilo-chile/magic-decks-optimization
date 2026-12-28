@@ -1,0 +1,370 @@
+{
+ "deck": "spanish-deck",
+ "date": "2026-12-27",
+ "final_list": "decks/phase2/optimal/spanish-deck.txt",
+ "cards_also_in_another_final_list_without_a_copy_for_both": [],
+ "freed": {
+  "Arbaaz Mir": {
+   "gain_here": 0.63,
+   "against": "Commander's Sphere",
+   "spanish_copies": 2,
+   "note": "free because Toph's final list (2026-12-27 19:03) left him; undo this row if that list changes"
+  }
+ },
+ "released_copies": [
+  "Commander's Sphere",
+  "Lithoform Engine",
+  "Zuko, Exiled Prince"
+ ],
+ "contested_cards": {
+  "Aether Gale": {
+   "gain_here": -0.632,
+   "ci99": [
+    -0.796,
+    -0.467
+   ],
+   "seat": "Waterbending Lesson",
+   "spanish_copies": 1,
+   "held_by": [
+    "fire-lord-azula"
+   ],
+   "still_in_their_final_list": {
+    "fire-lord-azula": true
+   }
+  },
+  "Battlefield Forge": {
+   "gain_here": -0.246,
+   "ci99": [
+    -0.361,
+    -0.13
+   ],
+   "seat": "Island",
+   "spanish_copies": 1,
+   "held_by": [
+    "toph-the-first-metalbender"
+   ],
+   "still_in_their_final_list": {
+    "toph-the-first-metalbender": true
+   }
+  },
+  "Consider": {
+   "gain_here": -0.092,
+   "ci99": [
+    -0.276,
+    0.092
+   ],
+   "seat": "Waterbending Lesson",
+   "spanish_copies": 1,
+   "held_by": [
+    "fire-lord-azula"
+   ],
+   "still_in_their_final_list": {
+    "fire-lord-azula": true
+   }
+  },
+  "Elsewhere Flask": {
+   "gain_here": 0.091,
+   "ci99": [
+    -0.099,
+    0.28
+   ],
+   "seat": "Waterbending Lesson",
+   "spanish_copies": 1,
+   "held_by": [
+    "toph-the-first-metalbender"
+   ],
+   "still_in_their_final_list": {
+    "toph-the-first-metalbender": true
+   }
+  },
+  "Evie Frye": {
+   "gain_here": -0.508,
+   "ci99": [
+    -0.687,
+    -0.33
+   ],
+   "seat": "Waterbending Lesson",
+   "spanish_copies": 1,
+   "held_by": [
+    "ezio-auditore-da-firenze"
+   ],
+   "still_in_their_final_list": {
+    "ezio-auditore-da-firenze": true
+   }
+  },
+  "Helm of the Host": {
+   "gain_here": -0.179,
+   "ci99": [
+    -0.352,
+    -0.006
+   ],
+   "seat": "Waterbending Lesson",
+   "spanish_copies": 1,
+   "held_by": [
+    "fire-lord-azula"
+   ],
+   "still_in_their_final_list": {
+    "fire-lord-azula": true
+   }
+  },
+  "Make a Stand": {
+   "gain_here": -0.654,
+   "ci99": [
+    -0.821,
+    -0.488
+   ],
+   "seat": "Waterbending Lesson",
+   "spanish_copies": 1,
+   "held_by": [
+    "toph-the-first-metalbender"
+   ],
+   "still_in_their_final_list": {
+    "toph-the-first-metalbender": true
+   }
+  },
+  "Mind Stone": {
+   "gain_here": 0.002,
+   "ci99": [
+    -0.174,
+    0.177
+   ],
+   "seat": "Chromatic Star",
+   "spanish_copies": 1,
+   "held_by": [
+    "fire-lord-azula"
+   ],
+   "still_in_their_final_list": {
+    "fire-lord-azula": true
+   }
+  },
+  "Narset's Reversal": {
+   "gain_here": -0.362,
+   "ci99": [
+    -0.539,
+    -0.184
+   ],
+   "seat": "Waterbending Lesson",
+   "spanish_copies": 1,
+   "held_by": [
+    "fire-lord-azula"
+   ],
+   "still_in_their_final_list": {
+    "fire-lord-azula": true
+   }
+  },
+  "Overpowering Attack": {
+   "gain_here": -0.237,
+   "ci99": [
+    -0.404,
+    -0.071
+   ],
+   "seat": "Waterbending Lesson",
+   "spanish_copies": 1,
+   "held_by": [
+    "ezio-auditore-da-firenze"
+   ],
+   "still_in_their_final_list": {
+    "ezio-auditore-da-firenze": true
+   }
+  },
+  "Path to Exile": {
+   "gain_here": -0.572,
+   "ci99": [
+    -0.748,
+    -0.395
+   ],
+   "seat": "Waterbending Lesson",
+   "spanish_copies": 1,
+   "held_by": [
+    "ezio-auditore-da-firenze"
+   ],
+   "still_in_their_final_list": {
+    "ezio-auditore-da-firenze": true
+   }
+  },
+  "Planar Outburst": {
+   "gain_here": -0.556,
+   "ci99": [
+    -0.717,
+    -0.395
+   ],
+   "seat": "Waterbending Lesson",
+   "spanish_copies": 1,
+   "held_by": [
+    "toph-the-first-metalbender"
+   ],
+   "still_in_their_final_list": {
+    "toph-the-first-metalbender": true
+   }
+  },
+  "Pull from Tomorrow": {
+   "gain_here": -0.028,
+   "ci99": [
+    -0.19,
+    0.135
+   ],
+   "seat": "Waterbending Lesson",
+   "spanish_copies": 1,
+   "held_by": [
+    "fire-lord-azula"
+   ],
+   "still_in_their_final_list": {
+    "fire-lord-azula": true
+   }
+  },
+  "Reckless Fireweaver": {
+   "gain_here": -0.099,
+   "ci99": [
+    -0.288,
+    0.09
+   ],
+   "seat": "Waterbending Lesson",
+   "spanish_copies": 1,
+   "held_by": [
+    "toph-the-first-metalbender"
+   ],
+   "still_in_their_final_list": {
+    "toph-the-first-metalbender": true
+   }
+  },
+  "Relic of Legends": {
+   "gain_here": 0.059,
+   "ci99": [
+    -0.144,
+    0.263
+   ],
+   "seat": "Waterbending Lesson",
+   "spanish_copies": 1,
+   "held_by": [
+    "ezio-auditore-da-firenze"
+   ],
+   "still_in_their_final_list": {
+    "ezio-auditore-da-firenze": true
+   }
+  },
+  "Solve the Equation": {
+   "gain_here": -0.157,
+   "ci99": [
+    -0.336,
+    0.022
+   ],
+   "seat": "Waterbending Lesson",
+   "spanish_copies": 1,
+   "held_by": [
+    "fire-lord-azula"
+   ],
+   "still_in_their_final_list": {
+    "fire-lord-azula": true
+   }
+  },
+  "Swan Song": {
+   "gain_here": -0.088,
+   "ci99": [
+    -0.28,
+    0.104
+   ],
+   "seat": "Waterbending Lesson",
+   "spanish_copies": 1,
+   "held_by": [
+    "fire-lord-azula"
+   ],
+   "still_in_their_final_list": {
+    "fire-lord-azula": true
+   }
+  },
+  "Thrill of Possibility": {
+   "gain_here": -0.15,
+   "ci99": [
+    -0.324,
+    0.024
+   ],
+   "seat": "Waterbending Lesson",
+   "spanish_copies": 1,
+   "held_by": [
+    "fire-lord-azula"
+   ],
+   "still_in_their_final_list": {
+    "fire-lord-azula": true
+   }
+  },
+  "Torrential Gearhulk": {
+   "gain_here": -0.287,
+   "ci99": [
+    -0.452,
+    -0.121
+   ],
+   "seat": "Waterbending Lesson",
+   "spanish_copies": 1,
+   "held_by": [
+    "fire-lord-azula"
+   ],
+   "still_in_their_final_list": {
+    "fire-lord-azula": true
+   }
+  }
+ },
+ "loss_here_if_a_card_of_this_list_left": {
+  "Airbending Lesson": -0.02,
+  "Alibou, Ancient Witness": -0.55,
+  "Arbaaz Mir": -0.63,
+  "Arcane Signet": -1.15,
+  "Astral Cornucopia": -1.22,
+  "Chaos Warp": -0.0,
+  "Chromatic Star": -0.79,
+  "Chrome Host Seedshark": -1.24,
+  "Contentious Plan": -0.53,
+  "Coretapper": -0.93,
+  "Crystalline Crawler": -1.02,
+  "Cyberdrive Awakener": -1.1,
+  "Darksteel Reactor": -2.8,
+  "Deepglow Skate": -0.98,
+  "Depthshaker Titan": -1.33,
+  "Dispatch": -0.11,
+  "Empowered Autogenerator": -0.68,
+  "Emry, Lurker of the Loch": -1.48,
+  "Enthusiastic Mechanaut": -1.25,
+  "Etched Oracle": -0.79,
+  "Etherium Sculptor": -1.07,
+  "Everflowing Chalice": -2.19,
+  "Experimental Augury": -0.9,
+  "Fateful Absence": -0.02,
+  "Gavel of the Righteous": -1.8,
+  "Hangarback Walker": -0.54,
+  "Insight Engine": -1.57,
+  "Inspirit, Flagship Vessel": -1.38,
+  "Jhoira, Weatherlight Captain": -0.94,
+  "Kappa Cannoneer": -1.18,
+  "Long-Range Sensor": -2.1,
+  "Loyal Inventor": -0.39,
+  "Lux Artillery": -2.34,
+  "Lux Cannon": -0.19,
+  "Moxite Refinery": -1.48,
+  "Negate": -0.43,
+  "Organic Extinction": -0.29,
+  "Patrolling Peacemaker": -0.9,
+  "Pentad Prism": -0.63,
+  "Phyrexian Metamorph": -0.78,
+  "Planetarium of Wan Shi Tong": -1.12,
+  "Ripples of Potential": -0.19,
+  "Sol Ring": -2.32,
+  "Solar Array": -1.47,
+  "Soul-Guide Lantern": -0.66,
+  "Starfall Invocation": 0.01,
+  "Steel Overseer": -1.28,
+  "Strionic Resonator": -0.38,
+  "Surge Conductor": -1.24,
+  "Swords to Plowshares": -0.11,
+  "Tekuthal, Inquiry Dominus": -0.7,
+  "Tezzeret's Gambit": -0.69,
+  "Thirst for Knowledge": -0.76,
+  "Thought Monitor": -1.28,
+  "Titan Forge": -0.28,
+  "Tranquilize": 0.03,
+  "Trophy Mage": -1.09,
+  "Universal Surveillance": -0.58,
+  "Uthros Research Craft": -1.92,
+  "Volt Charge": -0.05,
+  "Wake the Past": -0.92,
+  "Waterbending Lesson": -0.58
+ }
+}

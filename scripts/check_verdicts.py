@@ -19,8 +19,9 @@ decks/phase2/iter35/<slug>.verdicts.md, the table the owner reads. The proof (ow
 it has to be true) is decks/phase2/optimal/<slug>.measure.json, with the rule fixed beforehand in
 docs/proposals/optimality-round-brief-20261226.md; `check` includes it, so no list is final without it.
 "X is out because Y is better" is not a reason, both could play (owner, 2026-12-27): decks/phase2/optimal/<slug>.reasons.json
-gives, per serious card left out, {"job", "doers": [cards of the list that do it], "needed": how many the plan needs, "fit": why
-those work better with the rest of this deck}; the card that would leave for it and the cost come from the measurement row.
+gives, for each card left out, {job, doers: the cards of the list that do it, needed: how many the plan needs, needed_from: the density
+sweep that shows it, fit: what the DECK gains or loses with one more card of this job, seat_test: the block measured when the list has
+fewer than needed}; the card that would leave for it and the cost come from the measurement row.
 """
 import json
 import re
@@ -251,16 +252,57 @@ def check_verdicts(pool, verdicts, deck, current, mandatory, other_lists=None):
     return problems
 
 
-def evidence_problems(deck, verdicts, measure, declared_blind=()):
-    """The proof behind the verdicts: whole deck with the card against whole deck without it (delta_W > 0 favors the card)."""
+def serious_left_out(deck, verdicts):
+    """{key: name} of every card that needs its proof and its reason outside: the serious cards the draft left out AND the cards the draft
+    played that the final list no longer does (they were in no check until 2026-12-27: a card could leave without a reason)."""
+    names = [n for n, v in verdicts.get("out", {}).items() if v.get("class") == "serious"] + list(verdicts.get("in", {}))
+    return {key(n): n for n in names if key(n) not in deck[1] and key(n) not in deck[0] and not is_basic(key(n))}
+
+
+RANK = {"in": 2, "close": 1, "out": 0}  # the blind expert's three answers
+MIN_REAL = 0.15  # share of real decks that defends a card, the mark of scripts/edhrec_alarm.py
+
+
+def seat_defence(slug, pool):
+    """Who defends a card of the list when the simulator prefers a rival (owner, 2026-12-26: a card leaves only when the simulator, the
+    real decks and the blind expert agree; otherwise it stays and he sees the disagreement). Returns f(seat, rival) -> text or None."""
+    path = DECKS / "optimal" / f"{slug}.expert.json"
+    experts = {key(n): r.get("verdict") for n, r in read_json(path)["cards"].items()} if path.exists() else {}
+    real = {key(c["name"]): (c.get("edhrec") or {}).get("inclusion") or 0 for c in pool["cards"]}
+    config = read_json(DECKS.parent / "phase2.json")
+    proven = {key(n) for n in config.get("proven_cards", {}).get(slug, ())}
+    path = paths(slug)["verdicts"]
+    rows = read_json(path) if path.exists() else {"in": {}, "out": {}}
+    jobs = {key(n): set(r.get("functions") or ()) for side in ("out", "in") for n, r in rows[side].items()}
+    count = Counter(f for n in rows["in"] for f in jobs[key(n)])
+    least = {f: n for f, n in config.get("answer_minimums", {}).get(slug, {}).items() if count[f] <= n}  # the jobs with no card to spare
+
+    def defence(seat, rival):
+        a, b, why = key(seat), key(rival), []
+        if a in proven:
+            why.append("proven by the owner at the table")
+        if real.get(a, 0) >= MIN_REAL:
+            why.append(f"{real[a]:.0%} of the real decks play it")
+        if RANK.get(experts.get(a), -1) > RANK.get(experts.get(b), 0) or experts.get(a) == "in":
+            why.append(f"the blind expert says {experts[a]} for it and {experts.get(b) or 'nothing'} for the rival")
+        short = [f for f in least if f in jobs.get(a, ()) and f not in jobs.get(b, ())]
+        if short:
+            why.append("the plan would fall under its minimum of " + ", ".join(f"{f} ({least[f]})" for f in short))
+        return "; ".join(why) or None
+    return defence
+
+
+def evidence_problems(deck, verdicts, measure, declared_blind=(), defence=None, disagreements=None):
+    """The proof behind the verdicts: whole deck with the card against whole deck without it (delta_W > 0 favors the card).
+
+    With `defence`, a contested seat that somebody defends is a disagreement (added to the list `disagreements`), not a problem."""
     if not measure:
         return ["no measurement file: the written reasons are not proven"]
     problems = []
     rows = {key(n): (n, r) for n, r in measure.get("cards", {}).items()}
     spells = {k for k in deck[1] if not is_basic(k)}
     blind = {key(n) for n in declared_blind}
-    need = {key(n): n for n, v in verdicts.get("out", {}).items() if v.get("class") == "serious"}
-    need.update({k: k for k in spells})
+    need = {**serious_left_out(deck, verdicts), **{k: k for k in spells}}
     problems += [f"{need[k]}: no measurement" for k in sorted(need) if k not in rows]
     for k, (name, r) in rows.items():
         inside, kind = k in spells, r.get("evidence")
@@ -291,6 +333,12 @@ def evidence_problems(deck, verdicts, measure, declared_blind=()):
         if inside:  # seen from the rival that would take the slot
             delta, low, high, pods = -delta, -high, -low, [-v for v in pods]
         wins = delta >= MIN_GAIN and low > 0 and min(pods, default=0) >= -MAX_POD_LOSS
+        seat, rival = (name, str(r.get("slot"))) if inside else (str(r.get("slot")), name)
+        why = defence(seat, rival) if wins and defence else None
+        if why:
+            if disagreements is not None:
+                disagreements.append((delta, seat, rival, why))
+            continue
         if wins and not r.get("pilots"):
             problems.append(f"{name}: a gain of {delta:.2f} needs the test with the 12 pilots")
         elif wins and int(str(r["pilots"]).split("/")[0]) >= MIN_PILOTS:
@@ -378,7 +426,23 @@ def card_against_card(text, names):
     return bool(VERSUS.search(text)) and len(named) == 1 and not re.search(r"\b(deck|plan|list|pieces|copies|enough|already has|sweep)\b", text, re.I)
 
 
-def reason_problems(deck, verdicts, reasons, measure):
+def no_seat_pays(reason, row, defended=False):
+    """The deck would use more pieces of this job and still has no seat for one: true only with proof, `seat_test` (the text and number of
+    the block of such cards measured in the whole deck) and a row of this card under the mark. `needed` stays as the sweep says."""
+    text, delta, gain = str(reason.get("seat_test") or ""), row.get("delta_W"), reason.get("seat_gain")
+    proven = len(text) >= MIN_WHY["serious"] and re.search(r"\bblocks?\b", text, re.I) and re.search(r"[+-]\d+\.\d+", text)
+    # seat_gain: the best block of the open seats, in its worst condition; the text alone let a block over the mark pass (2026-12-27)
+    # defended: the card only wins in a seat that somebody defends (seat_defence), so the block of the open seats is what counts
+    return bool(proven and all(isinstance(v, (int, float)) and v < MIN_GAIN for v in ((gain,) if defended else (delta, gain))))
+
+
+def shared_copy(row):
+    """True when the only copy plays in another deck and the row says, with numbers, what each deck gains and loses with it."""
+    joint = row.get("joint") or ""
+    return row.get("evidence") == "illegal" and len(re.findall(r"\d+\.\d+", joint)) >= 2
+
+
+def reason_problems(deck, verdicts, reasons, measure, defence=None):
     """The four points behind every serious card left out: its job, who does it, why the deck needs no more, and the price of the swap.
 
     Until 2026-12-27 the fit had to NAME a card that does the job, which pushed every writer to card against card ("Electro keeps the
@@ -388,7 +452,7 @@ def reason_problems(deck, verdicts, reasons, measure):
         return ["no reasons file: the cards left out have no four-point reason"]
     problems, rows = [], {key(n): r for n, r in reasons.get("cards", {}).items()}
     measured = {key(n): r for n, r in (measure or {}).get("cards", {}).items()}
-    for name in sorted(n for n, v in verdicts.get("out", {}).items() if v.get("class") == "serious" and key(n) not in deck[1]):
+    for name in sorted(serious_left_out(deck, verdicts).values()):
         r = rows.get(key(name))
         if not r:
             problems.append(f"{name}: no four-point reason")
@@ -400,7 +464,8 @@ def reason_problems(deck, verdicts, reasons, measure):
             problems.append(f"{name}: {', '.join(absent)} not in the list")
         if type(needed) is not int or needed < 0:
             problems.append(f"{name}: say how many cards of this job the plan needs")
-        elif len({key(d) for d in doers}) < needed:
+        elif len({key(d) for d in doers}) < needed and not shared_copy(measured.get(key(name)) or {}) and not no_seat_pays(
+                r, measured.get(key(name)) or {}, bool(defence and defence((measured.get(key(name)) or {}).get("slot") or "", name))):
             problems.append(f"{name}: the plan needs {needed} cards of this job and has {len(doers)}; that argues for the card")
         if not re.search(r"sweep", str(r.get("needed_from") or ""), re.I):
             problems.append(f"{name}: needed_from must cite the density sweep that shows how many cards of this job help the deck")
@@ -413,11 +478,20 @@ def reason_problems(deck, verdicts, reasons, measure):
 
 
 def paths(slug):
+    final = DECKS / "optimal" / f"{slug}.txt"  # the list of the optimality round once it exists, else the draft
     return {"pool": MODEL / f"pool-{slug}.json", "blind": MODEL / "iter35" / f"blind-{slug}.json",
-            "triage": MODEL / "iter35" / f"triage-{slug}.json", "list": DECKS / "iter35" / f"{slug}.txt",
+            "triage": MODEL / "iter35" / f"triage-{slug}.json", "list": final if final.exists() else DECKS / "iter35" / f"{slug}.txt",
             "verdicts": DECKS / "iter35" / f"{slug}.verdicts.json", "table": DECKS / "iter35" / f"{slug}.verdicts.md",
             "measure": DECKS / "optimal" / f"{slug}.measure.json", "reasons": DECKS / "optimal" / f"{slug}.reasons.json",
             "current": ROOT / "decks" / "history" / f"{HISTORY_NAME[slug]}-iter3.txt"}  # the deck the drafts replaced
+
+
+def write_disagreements(slug, rows):
+    """The seats where the simulator prefers another card and somebody defends the one in the list: the owner reads this table."""
+    lines = [f"# Disagreements, {slug}", "", "The simulator gains with the rival, but a card leaves only when the simulator, the real decks and the blind expert agree.",
+             "", "| Card in the list | Rival outside | Gain in W | Why the card stays |", "|---|---|---|---|"]
+    lines += [f"| {seat} | {rival} | +{delta:.2f} | {why} |" for delta, seat, rival, why in sorted(set(rows), key=lambda x: (x[1], -x[0]))]
+    (DECKS / "optimal" / f"{slug}.disagreements.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
 def show(slug, what, problems, limit=60):
@@ -447,10 +521,12 @@ def run(command, slug, mandatory):
     others = {s: read_list(paths(s)["list"])[1] for s in SLUGS if s != slug and paths(s)["list"].exists()}
     deck = read_list(p["list"])
     measure = read_json(p["measure"]) if p["measure"].exists() else None
-    proof = evidence_problems(deck, verdicts, measure, (measure or {}).get("blind_cards", ()))
+    disagreements = []
+    proof = evidence_problems(deck, verdicts, measure, (measure or {}).get("blind_cards", ()), seat_defence(slug, pool), disagreements)
+    write_disagreements(slug, disagreements)
     if command == "evidence":
         return show(slug, "evidence", proof)
-    reasons = reason_problems(deck, verdicts, read_json(p["reasons"]) if p["reasons"].exists() else None, measure)
+    reasons = reason_problems(deck, verdicts, read_json(p["reasons"]) if p["reasons"].exists() else None, measure, seat_defence(slug, pool))
     if command == "reasons":
         return show(slug, "reasons", reasons)
     problems = check_verdicts(pool, verdicts, deck, read_list(p["current"]), mandatory, others) + proof + reasons

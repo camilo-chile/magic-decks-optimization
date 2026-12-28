@@ -1,0 +1,3754 @@
+{
+ "deck": "spanish-deck",
+ "date": "2026-12-27",
+ "sweeps": {
+  "answers": {
+   "pieces_tested": 10,
+   "result": "one fewer -0.05, one more +0.09, two +0.18, three -0.14; the removal gate fails, so this row is weak evidence",
+   "in_the_list": 10
+  },
+  "draw": {
+   "pieces_tested": 14,
+   "result": "one fewer -0.99, one more +1.12, two +1.58, three +1.74, most of it the Planetarium",
+   "in_the_list": 14
+  },
+  "ramp": {
+   "pieces_tested": 12,
+   "result": "one fewer -1.13, one more +0.34, two +0.75, three +0.69",
+   "in_the_list": 11
+  },
+  "ways to tap Kilo": {
+   "pieces_tested": 2,
+   "result": "one fewer -1.70, one more +0.37, two +0.41, three +0.26",
+   "in_the_list": 2
+  },
+  "closers and attack": {
+   "pieces_tested": 9,
+   "result": "one fewer -1.38, one more +1.97, two +2.77, three +3.12, most of it the Gavel",
+   "in_the_list": 11
+  },
+  "counter and proliferate sources": {
+   "pieces_tested": 30,
+   "result": "one fewer -1.14, one more +1.97, two +2.26, three +2.37, nearly all of it the Gavel",
+   "in_the_list": 31
+  },
+  "protection": {
+   "pieces_tested": 2,
+   "result": "one fewer -0.27, one more +0.33, two +0.51, three +0.42; the protection gate of the friends' pod fails",
+   "in_the_list": 2
+  },
+  "lands": {
+   "pieces_tested": 37,
+   "result": "one basic more +0.35, two +0.56, three +0.54",
+   "in_the_list": 37
+  }
+ },
+ "groups": {
+  "answers": {
+   "cards_whose_number_is_better_than_the_seat": [],
+   "reason": "The engine sees almost no difference between 9 and 13 answers and its removal gate fails, so it can not say that an answer is too many or too few. The deck keeps the same number as today because a pod at this level wins by turn 8 to 10 when nobody stops it."
+  },
+  "draw": {
+   "cards_whose_number_is_better_than_the_seat": [
+    "Divination +0.04",
+    "Elsewhere Flask +0.09",
+    "Mindless Automaton +0.07"
+   ],
+   "reason": "Any plain draw helps this deck a little, because its hand is empty by turn 6. The large gain of the sweep was the Planetarium, which is in; the others add a card without counters, artifact or proliferate."
+  },
+  "ramp": {
+   "cards_whose_number_is_better_than_the_seat": [
+    "Commander's Sphere +0.10",
+    "Mind Stone +0.00"
+   ],
+   "reason": "One more rock is worth about a third of a point and one fewer costs about one; the seats pay more as sources of counters or damage."
+  },
+  "closers and attack": {
+   "cards_whose_number_is_better_than_the_seat": [
+    "Threefold Thunderhulk +0.14",
+    "Towering Viewpoint +0.00"
+   ],
+   "reason": "More ways to turn artifacts and counters into damage help this deck more than anything else, and that is why Gavel and Arbaaz are in. What remains outside gains under half a point in the seats that may open."
+  },
+  "counter and proliferate sources": {
+   "cards_whose_number_is_better_than_the_seat": [],
+   "reason": "One piece that places or multiplies counters is in hand by turn 6 in more than 99 % of the games, so the function does not run dry; a new piece helps by its own quality."
+  },
+  "protection": {
+   "cards_whose_number_is_better_than_the_seat": [],
+   "reason": "Protection is thin, and the engine fails its gate in the friends' pod. The question stays open: Swan Song is the first card to add if Azula ever releases her copy."
+  },
+  "ways to tap Kilo": {
+   "cards_whose_number_is_better_than_the_seat": [
+    "Relic of Legends +0.06"
+   ],
+   "reason": "A further way to tap Kilo only pays when there are counters to grow, and each one takes the seat of a card that makes them."
+  },
+  "lands": {
+   "cards_whose_number_is_better_than_the_seat": [],
+   "reason": "One land for another moves the deck by little; ten lands of the base list in one block lost 0.69 W on today's route, because most enter tapped."
+  }
+ },
+ "cards": {
+  "Aang, the Last Airbender": {
+   "job": "Sends one permanent away for a while and leaves a 3/2 flyer.",
+   "function": "answers",
+   "doers": [
+    "Swords to Plowshares",
+    "Tranquilize",
+    "Dispatch",
+    "Fateful Absence",
+    "Chaos Warp",
+    "Airbending Lesson",
+    "Volt Charge",
+    "Lux Cannon",
+    "Organic Extinction",
+    "Starfall Invocation"
+   ],
+   "needed": 10,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (10 pieces): one fewer -0.05, one more +0.09, two +0.18, three -0.14; the removal gate fails, so this row is weak evidence. No turning point: 10 is the number tested, not a ceiling. The list has 10.",
+   "fit": "The deck is ahead when its mana goes into engines on turns 3 to 5; Aang asks four of it for an answer that comes back, usually on a commander, and he is neither an artifact nor a holder of counters, so Kilo, affinity and improvise get nothing from him. He was cast in 336 of 600 games, on turn 7.4.",
+   "odds": "one of the 10 in the first 13 cards (turn 6): 77 %",
+   "swap": "Whole deck with Aang, the Last Airbender in the seat of Waterbending Lesson: -0.52 (+-0.16).",
+   "expert": "out",
+   "real_decks_percent": 0
+  },
+  "Adrestia": {
+   "job": "Crewed by Kilo, taps him at home every turn.",
+   "function": "ways to tap Kilo",
+   "doers": [
+    "Inspirit, Flagship Vessel",
+    "Uthros Research Craft"
+   ],
+   "needed": 2,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (2 pieces): one fewer -1.70, one more +0.37, two +0.41, three +0.26. No turning point: 2 is the number tested, not a ceiling. The list has 2.",
+   "fit": "It did tap Kilo at home 1,458 times in 600 games and the whole deck still loses with it: the proliferate is worth little unless counters are already there, and the ship brings no counter, mana or card. Its draw needs Assassins, of which the list has none.",
+   "odds": "one of the 2 in the first 13 cards (turn 6): 25 %",
+   "swap": "Whole deck with Adrestia in the seat of Waterbending Lesson: -0.54 (+-0.18).",
+   "expert": "out",
+   "real_decks_percent": 0
+  },
+  "Aether Gale": {
+   "job": "Returns six nonland permanents of the opponents to hand.",
+   "function": "answers",
+   "doers": [
+    "Swords to Plowshares",
+    "Tranquilize",
+    "Dispatch",
+    "Fateful Absence",
+    "Chaos Warp",
+    "Airbending Lesson",
+    "Volt Charge",
+    "Lux Cannon",
+    "Organic Extinction",
+    "Starfall Invocation"
+   ],
+   "needed": 10,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (10 pieces): one fewer -0.05, one more +0.09, two +0.18, three -0.14; the removal gate fails, so this row is weak evidence. No turning point: 10 is the number tested, not a ceiling. The list has 10.",
+   "fit": "It buys this deck one turn when a closer is ready, and five mana is that closer's turn. It was cast on turn 9.1 on average, in half of the games, when the table is usually decided; before that it sits in hand.",
+   "odds": "one of the 10 in the first 13 cards (turn 6): 77 %",
+   "swap": "Whole deck with Aether Gale in the seat of Waterbending Lesson: -0.63 (+-0.16). No free Spanish copy: held by fire-lord-azula.",
+   "expert": "close",
+   "real_decks_percent": 0
+  },
+  "Airship Engine Room": {
+   "job": "A blue-red land that enters tapped and can become a card late.",
+   "function": "lands",
+   "doers": [
+    "Command Tower",
+    "Adarkar Wastes",
+    "Shivan Reef",
+    "Sulfur Falls",
+    "Glacial Fortress",
+    "Clifftop Retreat",
+    "Radiant Summit",
+    "Rugged Prairie",
+    "Cascade Bluffs",
+    "Exotic Orchard",
+    "Spire of Industry",
+    "Seat of the Synod",
+    "Ancient Den",
+    "Great Furnace",
+    "Rustvale Bridge",
+    "Karn's Bastion",
+    "The Mycosynth Gardens",
+    "Mystic Monastery",
+    "Path of Ancestry",
+    "Island",
+    "Plains",
+    "Mountain"
+   ],
+   "needed": 37,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (37 pieces): one basic more +0.35, two +0.56, three +0.54. No turning point: 37 is the number tested, not a ceiling. The list has 37.",
+   "fit": "The whole deck neither gains nor loses with it. It would be one more land that costs a turn, in a list that casts a rock on turn 2 and a three-color commander on turn 3; its late card costs four mana and the land.",
+   "odds": "one of the 37 in the first 13 cards (turn 6): 100 %",
+   "swap": "Whole deck with Airship Engine Room in the seat of Island: -0.10 (+-0.12).",
+   "expert": "out",
+   "real_decks_percent": 0,
+   "seat_gain": -0.0516,
+   "seat_test": "Two more pieces of this job (Buried Ruin, Irrigated Farmland) measured as a block in the seats of two basics, whole deck: -0.05 (+-0.13). The list plays 37 lands with the basics counted; the count of names is lower because basics repeat."
+  },
+  "Angel of the Ruins": {
+   "job": "Cycles for a Plains early; late, exiles two artifacts or enchantments and leaves a 5/7 flyer.",
+   "function": "answers",
+   "doers": [
+    "Swords to Plowshares",
+    "Tranquilize",
+    "Dispatch",
+    "Fateful Absence",
+    "Chaos Warp",
+    "Airbending Lesson",
+    "Volt Charge",
+    "Lux Cannon",
+    "Organic Extinction",
+    "Starfall Invocation"
+   ],
+   "needed": 10,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (10 pieces): one fewer -0.05, one more +0.09, two +0.18, three -0.14; the removal gate fails, so this row is weak evidence. No turning point: 10 is the number tested, not a ceiling. The list has 10.",
+   "fit": "The deck breaks even with her in a closer's place and gains only when an answer to creatures leaves, and those answers are not cut on a number (the removal gate fails). What kills this deck is mostly creatures, which she touches only if they are artifacts; seven mana arrived in 218 of 600 games, on turn 8.5. The plan does want an answer to noncreature permanents, so she is the first free card to add if one of them starts losing games.",
+   "odds": "one of the 10 in the first 13 cards (turn 6): 77 %",
+   "swap": "Whole deck with Angel of the Ruins in the seat of Waterbending Lesson: -0.17 (+-0.18). In the seat of Titan Forge, which the expert and a quarter of the real decks defend: +0.21 (+-0.16).",
+   "expert": "in",
+   "real_decks_percent": 12
+  },
+  "Assassin Den": {
+   "job": "A 2/4 wall that puts a +1/+1 counter on a creature and makes it unblockable for {3}{U}.",
+   "function": "counter and proliferate sources",
+   "doers": [
+    "Everflowing Chalice",
+    "Pentad Prism",
+    "Solar Array",
+    "Astral Cornucopia",
+    "Crystalline Crawler",
+    "Empowered Autogenerator",
+    "Inspirit, Flagship Vessel",
+    "Uthros Research Craft",
+    "Coretapper",
+    "Steel Overseer",
+    "Surge Conductor",
+    "Tekuthal, Inquiry Dominus",
+    "Patrolling Peacemaker",
+    "Chrome Host Seedshark",
+    "Deepglow Skate",
+    "Insight Engine",
+    "Etched Oracle",
+    "Long-Range Sensor",
+    "Tezzeret's Gambit",
+    "Experimental Augury",
+    "Volt Charge",
+    "Hangarback Walker",
+    "Ripples of Potential",
+    "Lux Cannon",
+    "Darksteel Reactor",
+    "Lux Artillery",
+    "Gavel of the Righteous",
+    "Kappa Cannoneer",
+    "Karn's Bastion"
+   ],
+   "needed": 30,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (30 pieces): one fewer -1.14, one more +1.97, two +2.26, three +2.37, nearly all of it the Gavel. No turning point: 30 is the number tested, not a ceiling. The list has 31.",
+   "fit": "The plan wants counters that arrive while the mana goes into spells; the Den was cast on turn 7.7 and paid four more mana for each counter it gave, on turns when the deck wants to cast its closers.",
+   "odds": "one of the 31 in the first 13 cards (turn 6): 99 %",
+   "swap": "Whole deck with Assassin Den in the seat of Waterbending Lesson: -0.37 (+-0.16).",
+   "expert": "out",
+   "real_decks_percent": 0,
+   "seat_test": "Block of the 1 missing piece (Thrummingbird) in the seat that nobody defends (Path of Ancestry), whole deck against whole deck: -0.18 W, 99 % interval -0.37 to +0.02, 40,000 games. The sweep would use more, but no open seat pays for them.",
+   "seat_gain": -0.18
+  },
+  "Assassin Gauntlet": {
+   "job": "Taps one opponent's creatures for one attack and loots.",
+   "function": "closers and attack",
+   "doers": [
+    "Hangarback Walker",
+    "Wake the Past",
+    "Darksteel Reactor",
+    "Lux Artillery",
+    "Gavel of the Righteous",
+    "Arbaaz Mir",
+    "Depthshaker Titan",
+    "Cyberdrive Awakener",
+    "Kappa Cannoneer",
+    "Alibou, Ancient Witness"
+   ],
+   "needed": 9,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (9 pieces): one fewer -1.38, one more +1.97, two +2.77, three +3.12, most of it the Gavel. No turning point: 9 is the number tested, not a ceiling. The list has 11.",
+   "fit": "It opens one table for one turn. The deck attacks with a full team only on its last turn, and most of the time Kilo wore it alone (242 equips in 600 games), so the way it opens has little to go through. The whole deck gains nothing that can be told from zero.",
+   "odds": "one of the 11 in the first 13 cards (turn 6): 81 %",
+   "swap": "Whole deck with Assassin Gauntlet in the seat of Waterbending Lesson: -0.13 (+-0.19). In the seat of Titan Forge, which the expert and a quarter of the real decks defend: +0.34 (+-0.15).",
+   "expert": "out",
+   "real_decks_percent": 0
+  },
+  "Astral Wingspan": {
+   "job": "Gives +2/+2, flying and a card; convoke can tap Kilo.",
+   "function": "closers and attack",
+   "doers": [
+    "Hangarback Walker",
+    "Wake the Past",
+    "Darksteel Reactor",
+    "Lux Artillery",
+    "Gavel of the Righteous",
+    "Arbaaz Mir",
+    "Depthshaker Titan",
+    "Cyberdrive Awakener",
+    "Kappa Cannoneer",
+    "Alibou, Ancient Witness"
+   ],
+   "needed": 9,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (9 pieces): one fewer -1.38, one more +1.97, two +2.77, three +3.12, most of it the Gavel. No turning point: 9 is the number tested, not a ceiling. The list has 11.",
+   "fit": "Five mana, or the taps of five creatures, make one creature fly and leave no counter behind; it was cast on turn 7.8 in half of the games, and when the creature is answered both cards leave. The deck does slightly worse with it.",
+   "odds": "one of the 11 in the first 13 cards (turn 6): 81 %",
+   "swap": "Whole deck with Astral Wingspan in the seat of Waterbending Lesson: -0.25 (+-0.16).",
+   "expert": "out",
+   "real_decks_percent": 0
+  },
+  "Barrels of Blasting Jelly": {
+   "job": "Filters one mana a turn; five mana and itself deal five damage.",
+   "function": "ramp",
+   "doers": [
+    "Sol Ring",
+    "Arcane Signet",
+    "Everflowing Chalice",
+    "Pentad Prism",
+    "Etherium Sculptor",
+    "Enthusiastic Mechanaut",
+    "Chromatic Star",
+    "Solar Array",
+    "Astral Cornucopia",
+    "Crystalline Crawler",
+    "Empowered Autogenerator"
+   ],
+   "needed": 12,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (12 pieces): one fewer -1.13, one more +0.34, two +0.75, three +0.69. No turning point: 12 is the number tested, not a ceiling. The list has 11.",
+   "fit": "It changes the color of a mana and does not add one, so the deck reaches Kilo and its four-drops no sooner: the simulation loses with it although it was cast on turn 1.4 in every game. The three-color base with 37 lands already casts Kilo on time without it.",
+   "odds": "one of the 11 in the first 13 cards (turn 6): 81 %",
+   "swap": "Whole deck with Barrels of Blasting Jelly in the seat of Waterbending Lesson: -0.63 (+-0.19).",
+   "expert": "out",
+   "real_decks_percent": 0,
+   "seat_gain": -0.09,
+   "seat_test": "Block of the 1 missing piece (Cloud Key) in the seat that nobody defends (Path of Ancestry), whole deck against whole deck: -0.09 W, 99 % interval -0.30 to +0.12, 40,000 games. The sweep would use more, but no open seat pays for them."
+  },
+  "Battlefield Forge": {
+   "job": "An untapped red or white land.",
+   "function": "lands",
+   "doers": [
+    "Command Tower",
+    "Adarkar Wastes",
+    "Shivan Reef",
+    "Sulfur Falls",
+    "Glacial Fortress",
+    "Clifftop Retreat",
+    "Radiant Summit",
+    "Rugged Prairie",
+    "Cascade Bluffs",
+    "Exotic Orchard",
+    "Spire of Industry",
+    "Seat of the Synod",
+    "Ancient Den",
+    "Great Furnace",
+    "Rustvale Bridge",
+    "Karn's Bastion",
+    "The Mycosynth Gardens",
+    "Mystic Monastery",
+    "Path of Ancestry",
+    "Island",
+    "Plains",
+    "Mountain"
+   ],
+   "needed": 37,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (37 pieces): one basic more +0.35, two +0.56, three +0.54. No turning point: 37 is the number tested, not a ceiling. The list has 37.",
+   "fit": "The deck gets weaker with it in a basic Island's place: blue is the color of most of its spells, and the Forge makes none. Red and white come from the other dual lands and from the rocks.",
+   "odds": "one of the 37 in the first 13 cards (turn 6): 100 %",
+   "swap": "Whole deck with Battlefield Forge in the seat of Island: -0.25 (+-0.12). No free Spanish copy: held by toph-the-first-metalbender.",
+   "expert": "in",
+   "real_decks_percent": 59,
+   "seat_gain": -0.0516,
+   "seat_test": "Two more pieces of this job (Buried Ruin, Irrigated Farmland) measured as a block in the seats of two basics, whole deck: -0.05 (+-0.13). The list plays 37 lands with the basics counted; the count of names is lower because basics repeat."
+  },
+  "Brute Suit": {
+   "job": "Crewed by Kilo, taps him at home; a 4/3 with vigilance.",
+   "function": "ways to tap Kilo",
+   "doers": [
+    "Inspirit, Flagship Vessel",
+    "Uthros Research Craft"
+   ],
+   "needed": 2,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (2 pieces): one fewer -1.70, one more +0.37, two +0.41, three +0.26. No turning point: 2 is the number tested, not a ceiling. The list has 2.",
+   "fit": "It tapped Kilo 1,497 times in 600 games and the deck still loses with it. As with every vehicle here, the extra tap only pays when there are counters to grow, and three mana for the Suit is one counter source fewer on the table by turn 5.",
+   "odds": "one of the 2 in the first 13 cards (turn 6): 25 %",
+   "swap": "Whole deck with Brute Suit in the seat of Waterbending Lesson: -0.66 (+-0.18).",
+   "expert": "close",
+   "real_decks_percent": 0
+  },
+  "Bumi Bash": {
+   "job": "Deals damage equal to my lands to a creature, or destroys a land creature or nonbasic land.",
+   "function": "answers",
+   "doers": [
+    "Swords to Plowshares",
+    "Tranquilize",
+    "Dispatch",
+    "Fateful Absence",
+    "Chaos Warp",
+    "Airbending Lesson",
+    "Volt Charge",
+    "Lux Cannon",
+    "Organic Extinction",
+    "Starfall Invocation"
+   ],
+   "needed": 10,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (10 pieces): one fewer -0.05, one more +0.09, two +0.18, three -0.14; the removal gate fails, so this row is weak evidence. No turning point: 10 is the number tested, not a ceiling. The list has 10.",
+   "fit": "Four mana at sorcery speed is a full turn of this deck, on the turn an engine should land. It was cast in 253 of 600 games and discarded in 102. The whole deck loses with it in either slot.",
+   "odds": "one of the 10 in the first 13 cards (turn 6): 77 %",
+   "swap": "Whole deck with Bumi Bash in the seat of Waterbending Lesson: -0.72 (+-0.16).",
+   "expert": "out",
+   "real_decks_percent": 0
+  },
+  "Buried Ruin": {
+   "job": "A colorless land that returns a destroyed artifact.",
+   "function": "lands",
+   "doers": [
+    "Command Tower",
+    "Adarkar Wastes",
+    "Shivan Reef",
+    "Sulfur Falls",
+    "Glacial Fortress",
+    "Clifftop Retreat",
+    "Radiant Summit",
+    "Rugged Prairie",
+    "Cascade Bluffs",
+    "Exotic Orchard",
+    "Spire of Industry",
+    "Seat of the Synod",
+    "Ancient Den",
+    "Great Furnace",
+    "Rustvale Bridge",
+    "Karn's Bastion",
+    "The Mycosynth Gardens",
+    "Mystic Monastery",
+    "Path of Ancestry",
+    "Island",
+    "Plains",
+    "Mountain"
+   ],
+   "needed": 37,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (37 pieces): one basic more +0.35, two +0.56, three +0.54. No turning point: 37 is the number tested, not a ceiling. The list has 37.",
+   "fit": "Six of ten real decks play it. This list needs three colors by turn 3 and already runs two lands that start colorless. The deck neither gains nor loses with it in a basic's place. Its recovery is real in long games, and the simulator uses it only as mana, so this one is a doubt and not a proof.",
+   "odds": "one of the 37 in the first 13 cards (turn 6): 100 %",
+   "swap": "Whole deck with Buried Ruin in the seat of Island: -0.06 (+-0.11).",
+   "expert": "close",
+   "real_decks_percent": 60,
+   "seat_gain": -0.0516,
+   "seat_test": "Two more pieces of this job (Buried Ruin, Irrigated Farmland) measured as a block in the seats of two basics, whole deck: -0.05 (+-0.13). The list plays 37 lands with the basics counted; the count of names is lower because basics repeat."
+  },
+  "Burnished Hart": {
+   "job": "Turns six mana in two payments into two basic lands.",
+   "function": "ramp",
+   "doers": [
+    "Sol Ring",
+    "Arcane Signet",
+    "Everflowing Chalice",
+    "Pentad Prism",
+    "Etherium Sculptor",
+    "Enthusiastic Mechanaut",
+    "Chromatic Star",
+    "Solar Array",
+    "Astral Cornucopia",
+    "Crystalline Crawler",
+    "Empowered Autogenerator"
+   ],
+   "needed": 12,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (12 pieces): one fewer -1.13, one more +0.34, two +0.75, three +0.69. No turning point: 12 is the number tested, not a ceiling. The list has 11.",
+   "fit": "Six mana for two lands arrives on turns 4 to 6, when the plan is paying for engines; the lands do not grow with Kilo. The deck does not win or lose measurably with it.",
+   "odds": "one of the 11 in the first 13 cards (turn 6): 81 %",
+   "swap": "Whole deck with Burnished Hart in the seat of Waterbending Lesson: -0.47 (+-0.19).",
+   "expert": "close",
+   "real_decks_percent": 0,
+   "seat_gain": -0.09,
+   "seat_test": "Block of the 1 missing piece (Cloud Key) in the seat that nobody defends (Path of Ancestry), whole deck against whole deck: -0.09 W, 99 % interval -0.30 to +0.12, 40,000 games. The sweep would use more, but no open seat pays for them."
+  },
+  "Cat-Owl": {
+   "job": "Attacks and untaps Kilo or a rock.",
+   "function": "ways to tap Kilo",
+   "doers": [
+    "Inspirit, Flagship Vessel",
+    "Uthros Research Craft"
+   ],
+   "needed": 2,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (2 pieces): one fewer -1.70, one more +0.37, two +0.41, three +0.26. No turning point: 2 is the number tested, not a ceiling. The list has 2.",
+   "fit": "It must survive a round and attack each turn at four mana, and Kilo then needs a second way to tap in the same turn. It was cast in 334 of 600 games, on turn 7.4; the deck loses with it in the four pods.",
+   "odds": "one of the 2 in the first 13 cards (turn 6): 25 %",
+   "swap": "Whole deck with Cat-Owl in the seat of Waterbending Lesson: -0.49 (+-0.16).",
+   "expert": "close",
+   "real_decks_percent": 0
+  },
+  "Cathartic Reunion": {
+   "job": "Discards two cards to draw three.",
+   "function": "draw",
+   "doers": [
+    "Uthros Research Craft",
+    "Insight Engine",
+    "Jhoira, Weatherlight Captain",
+    "Emry, Lurker of the Loch",
+    "Thought Monitor",
+    "Etched Oracle",
+    "Long-Range Sensor",
+    "Planetarium of Wan Shi Tong",
+    "Tezzeret's Gambit",
+    "Experimental Augury",
+    "Thirst for Knowledge",
+    "Waterbending Lesson",
+    "Universal Surveillance"
+   ],
+   "needed": 14,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (14 pieces): one fewer -0.99, one more +1.12, two +1.58, three +1.74, most of it the Planetarium. No turning point: 14 is the number tested, not a ceiling. The list has 14.",
+   "fit": "The deck gains a little with it, because it floods on lands and late rocks and wants to see its engines. It asks for two cards from a hand that is empty by turn 6, and a counterspell takes three cards; the engine does not know which spell an opponent would choose to counter, so its number is on the kind side.",
+   "odds": "one of the 14 in the first 13 cards (turn 6): 88 %",
+   "swap": "Whole deck with Cathartic Reunion in the seat of Waterbending Lesson: -0.03 (+-0.18). In the seat of Titan Forge, which the expert and a quarter of the real decks defend: +0.42 (+-0.17).",
+   "expert": "out",
+   "real_decks_percent": 0,
+   "seat_test": "Block of the 1 missing piece (Cathartic Reunion) in the seat that nobody defends (Path of Ancestry), whole deck against whole deck: +0.08 W, 99 % interval -0.13 to +0.28, 40,000 games. The sweep would use more, but no open seat pays for them.",
+   "seat_gain": 0.08
+  },
+  "Chain Reaction": {
+   "job": "A four-mana wipe that counts creatures.",
+   "function": "answers",
+   "doers": [
+    "Swords to Plowshares",
+    "Tranquilize",
+    "Dispatch",
+    "Fateful Absence",
+    "Chaos Warp",
+    "Airbending Lesson",
+    "Volt Charge",
+    "Lux Cannon",
+    "Organic Extinction",
+    "Starfall Invocation"
+   ],
+   "needed": 10,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (10 pieces): one fewer -0.05, one more +0.09, two +0.18, three -0.14; the removal gate fails, so this row is weak evidence. No turning point: 10 is the number tested, not a ceiling. The list has 10.",
+   "fit": "The plan keeps its own creatures at work (Kilo, the counter makers, the big artifact bodies), so a full wipe undoes the deck's own board too. It was cast in 129 of 600 games, on turn 10, and discarded in 138. Two of the ten answers already sweep the table and leave the deck something.",
+   "odds": "one of the 10 in the first 13 cards (turn 6): 77 %",
+   "swap": "Whole deck with Chain Reaction in the seat of Waterbending Lesson: -0.69 (+-0.16).",
+   "expert": "close",
+   "real_decks_percent": 23
+  },
+  "Cloud Key": {
+   "job": "Makes every artifact spell cost one less.",
+   "function": "ramp",
+   "doers": [
+    "Sol Ring",
+    "Arcane Signet",
+    "Everflowing Chalice",
+    "Pentad Prism",
+    "Etherium Sculptor",
+    "Enthusiastic Mechanaut",
+    "Chromatic Star",
+    "Solar Array",
+    "Astral Cornucopia",
+    "Crystalline Crawler",
+    "Empowered Autogenerator"
+   ],
+   "needed": 12,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (12 pieces): one fewer -1.13, one more +0.34, two +0.75, three +0.69. No turning point: 12 is the number tested, not a ceiling. The list has 11.",
+   "fit": "About half of the real decks play it. In this list it lands on Kilo's turn and gives no color for him; it pays back after three more artifacts, and by then the hand is short. The whole deck does not change measurably with it (control pod up, wide pod down).",
+   "odds": "one of the 11 in the first 13 cards (turn 6): 81 %",
+   "swap": "Whole deck with Cloud Key in the seat of Waterbending Lesson: -0.12 (+-0.19). In the seat of Titan Forge, which the expert and a quarter of the real decks defend: +0.34 (+-0.15).",
+   "expert": "close",
+   "real_decks_percent": 49,
+   "seat_gain": -0.09,
+   "seat_test": "Block of the 1 missing piece (Cloud Key) in the seat that nobody defends (Path of Ancestry), whole deck against whole deck: -0.09 W, 99 % interval -0.30 to +0.12, 40,000 games. The sweep would use more, but no open seat pays for them."
+  },
+  "Coastal Piracy": {
+   "job": "Draws a card for each creature that connects.",
+   "function": "draw",
+   "doers": [
+    "Uthros Research Craft",
+    "Insight Engine",
+    "Jhoira, Weatherlight Captain",
+    "Emry, Lurker of the Loch",
+    "Thought Monitor",
+    "Etched Oracle",
+    "Long-Range Sensor",
+    "Planetarium of Wan Shi Tong",
+    "Tezzeret's Gambit",
+    "Experimental Augury",
+    "Thirst for Knowledge",
+    "Waterbending Lesson",
+    "Universal Surveillance"
+   ],
+   "needed": 14,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (14 pieces): one fewer -0.99, one more +1.12, two +1.58, three +1.74, most of it the Planetarium. No turning point: 14 is the number tested, not a ceiling. The list has 14.",
+   "fit": "This plan taps its creatures at home and wins with one large attack or without attacking, so few creatures connect in the turns when cards are needed. Cast in 250 of 600 games, on turn 8.1. The deck gains nothing that can be told from zero.",
+   "odds": "one of the 14 in the first 13 cards (turn 6): 88 %",
+   "swap": "Whole deck with Coastal Piracy in the seat of Waterbending Lesson: -0.09 (+-0.16). In the seat of Titan Forge, which the expert and a quarter of the real decks defend: +0.34 (+-0.16).",
+   "expert": "out",
+   "real_decks_percent": 0,
+   "seat_test": "Block of the 1 missing piece (Cathartic Reunion) in the seat that nobody defends (Path of Ancestry), whole deck against whole deck: +0.08 W, 99 % interval -0.13 to +0.28, 40,000 games. The sweep would use more, but no open seat pays for them.",
+   "seat_gain": 0.08
+  },
+  "Cobbled Wings": {
+   "job": "Gives a creature flying for {1}.",
+   "function": "closers and attack",
+   "doers": [
+    "Hangarback Walker",
+    "Wake the Past",
+    "Darksteel Reactor",
+    "Lux Artillery",
+    "Gavel of the Righteous",
+    "Arbaaz Mir",
+    "Depthshaker Titan",
+    "Cyberdrive Awakener",
+    "Kappa Cannoneer",
+    "Alibou, Ancient Witness"
+   ],
+   "needed": 9,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (9 pieces): one fewer -1.38, one more +1.97, two +2.77, three +3.12, most of it the Gavel. No turning point: 9 is the number tested, not a ceiling. The list has 11.",
+   "fit": "Kilo wore it 830 times in 600 games: it makes his attack safe and does nothing else, and he already taps at home. One flying 3/3 does not close a game of 120 life, so the deck does not gain with it.",
+   "odds": "one of the 11 in the first 13 cards (turn 6): 81 %",
+   "swap": "Whole deck with Cobbled Wings in the seat of Waterbending Lesson: -0.38 (+-0.18).",
+   "expert": "out",
+   "real_decks_percent": 0
+  },
+  "Commander's Sphere": {
+   "job": "A three-mana rock of any color that can become a card.",
+   "function": "ramp",
+   "doers": [
+    "Sol Ring",
+    "Arcane Signet",
+    "Everflowing Chalice",
+    "Pentad Prism",
+    "Etherium Sculptor",
+    "Enthusiastic Mechanaut",
+    "Chromatic Star",
+    "Solar Array",
+    "Astral Cornucopia",
+    "Crystalline Crawler",
+    "Empowered Autogenerator"
+   ],
+   "needed": 12,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (12 pieces): one fewer -1.13, one more +0.34, two +0.75, three +0.69. No turning point: 12 is the number tested, not a ceiling. The list has 11.",
+   "fit": "It lands on Kilo's turn and never grows with his trigger; the deck keeps its ramp on the cheaper rocks and on those with counters. Against an empty slot it is worth half a point of W.",
+   "odds": "one of the 11 in the first 13 cards (turn 6): 81 %",
+   "swap": "Whole deck with Commander's Sphere in the seat of Waterbending Lesson: +0.10 (+-0.19). In the seat of Titan Forge, which the expert and a quarter of the real decks defend: +0.48 (+-0.16). The number leans to the card; it stays out because the gain is under the mark of 0.50.",
+   "expert": "close",
+   "real_decks_percent": 0,
+   "seat_gain": -0.09,
+   "seat_test": "Block of the 1 missing piece (Cloud Key) in the seat that nobody defends (Path of Ancestry), whole deck against whole deck: -0.09 W, 99 % interval -0.30 to +0.12, 40,000 games. The sweep would use more, but no open seat pays for them."
+  },
+  "Consider": {
+   "job": "Looks at one card and draws one for a single mana.",
+   "function": "draw",
+   "doers": [
+    "Uthros Research Craft",
+    "Insight Engine",
+    "Jhoira, Weatherlight Captain",
+    "Emry, Lurker of the Loch",
+    "Thought Monitor",
+    "Etched Oracle",
+    "Long-Range Sensor",
+    "Planetarium of Wan Shi Tong",
+    "Tezzeret's Gambit",
+    "Experimental Augury",
+    "Thirst for Knowledge",
+    "Waterbending Lesson",
+    "Universal Surveillance"
+   ],
+   "needed": 14,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (14 pieces): one fewer -0.99, one more +1.12, two +1.58, three +1.74, most of it the Planetarium. No turning point: 14 is the number tested, not a ceiling. The list has 14.",
+   "fit": "It replaces itself and leaves no counter, artifact or mana behind; in this deck a one-mana card that is an artifact also feeds affinity and the Conductor. The deck does not change measurably with it.",
+   "odds": "one of the 14 in the first 13 cards (turn 6): 88 %",
+   "swap": "Whole deck with Consider in the seat of Waterbending Lesson: -0.09 (+-0.18). In the seat of Titan Forge, which the expert and a quarter of the real decks defend: +0.37 (+-0.16). No free Spanish copy: held by fire-lord-azula.",
+   "expert": "close",
+   "real_decks_percent": 0,
+   "seat_test": "Block of the 1 missing piece (Cathartic Reunion) in the seat that nobody defends (Path of Ancestry), whole deck against whole deck: +0.08 W, 99 % interval -0.13 to +0.28, 40,000 games. The sweep would use more, but no open seat pays for them.",
+   "seat_gain": 0.08
+  },
+  "Deserter's Disciple": {
+   "job": "Makes a creature with power 2 or less unblockable.",
+   "function": "closers and attack",
+   "doers": [
+    "Hangarback Walker",
+    "Wake the Past",
+    "Darksteel Reactor",
+    "Lux Artillery",
+    "Gavel of the Righteous",
+    "Arbaaz Mir",
+    "Depthshaker Titan",
+    "Cyberdrive Awakener",
+    "Kappa Cannoneer",
+    "Alibou, Ancient Witness"
+   ],
+   "needed": 9,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (9 pieces): one fewer -1.38, one more +1.97, two +2.77, three +3.12, most of it the Gavel. No turning point: 9 is the number tested, not a ceiling. The list has 11.",
+   "fit": "Kilo has power 3 and the bodies that win grow past 2 within a turn or two of proliferate, so the plan has almost no target for it. The deck loses with it in the four pods.",
+   "odds": "one of the 11 in the first 13 cards (turn 6): 81 %",
+   "swap": "Whole deck with Deserter's Disciple in the seat of Waterbending Lesson: -0.66 (+-0.17).",
+   "expert": "out",
+   "real_decks_percent": 0
+  },
+  "Detained by Legionnaires": {
+   "job": "Keeps a creature from attacking and blocking.",
+   "function": "answers",
+   "doers": [
+    "Swords to Plowshares",
+    "Tranquilize",
+    "Dispatch",
+    "Fateful Absence",
+    "Chaos Warp",
+    "Airbending Lesson",
+    "Volt Charge",
+    "Lux Cannon",
+    "Organic Extinction",
+    "Starfall Invocation"
+   ],
+   "needed": 10,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (10 pieces): one fewer -0.05, one more +0.09, two +0.18, three -0.14; the removal gate fails, so this row is weak evidence. No turning point: 10 is the number tested, not a ceiling. The list has 10.",
+   "fit": "What beats this deck from a commander is often its abilities, and those stay on under the aura. It was used on a commander 380 times in 600 games and the deck still loses with it; two mana at sorcery speed is a rock or a reducer less that turn.",
+   "odds": "one of the 10 in the first 13 cards (turn 6): 77 %",
+   "swap": "Whole deck with Detained by Legionnaires in the seat of Waterbending Lesson: -0.69 (+-0.17).",
+   "expert": "out",
+   "real_decks_percent": 0
+  },
+  "Divination": {
+   "job": "Draws two cards for three mana.",
+   "function": "draw",
+   "doers": [
+    "Uthros Research Craft",
+    "Insight Engine",
+    "Jhoira, Weatherlight Captain",
+    "Emry, Lurker of the Loch",
+    "Thought Monitor",
+    "Etched Oracle",
+    "Long-Range Sensor",
+    "Planetarium of Wan Shi Tong",
+    "Tezzeret's Gambit",
+    "Experimental Augury",
+    "Thirst for Knowledge",
+    "Waterbending Lesson",
+    "Universal Surveillance"
+   ],
+   "needed": 14,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (14 pieces): one fewer -0.99, one more +1.12, two +1.58, three +1.74, most of it the Planetarium. No turning point: 14 is the number tested, not a ceiling. The list has 14.",
+   "fit": "The deck gains a little from any plain draw. Three mana with no counter, no artifact and no proliferate is the smallest step the plan can take on turn 3, Kilo's turn, and the gain is far under the mark of a change.",
+   "odds": "one of the 14 in the first 13 cards (turn 6): 88 %",
+   "swap": "Whole deck with Divination in the seat of Waterbending Lesson: +0.04 (+-0.16). In the seat of Titan Forge, which the expert and a quarter of the real decks defend: +0.48 (+-0.15). The number leans to the card; it stays out because the gain is under the mark of 0.50.",
+   "expert": "out",
+   "real_decks_percent": 0,
+   "seat_test": "Block of the 1 missing piece (Cathartic Reunion) in the seat that nobody defends (Path of Ancestry), whole deck against whole deck: +0.08 W, 99 % interval -0.13 to +0.28, 40,000 games. The sweep would use more, but no open seat pays for them.",
+   "seat_gain": 0.08
+  },
+  "Elsewhere Flask": {
+   "job": "A two-mana artifact that replaces itself.",
+   "function": "draw",
+   "doers": [
+    "Uthros Research Craft",
+    "Insight Engine",
+    "Jhoira, Weatherlight Captain",
+    "Emry, Lurker of the Loch",
+    "Thought Monitor",
+    "Etched Oracle",
+    "Long-Range Sensor",
+    "Planetarium of Wan Shi Tong",
+    "Tezzeret's Gambit",
+    "Experimental Augury",
+    "Thirst for Knowledge",
+    "Waterbending Lesson",
+    "Universal Surveillance"
+   ],
+   "needed": 14,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (14 pieces): one fewer -0.99, one more +1.12, two +1.58, three +1.74, most of it the Planetarium. No turning point: 14 is the number tested, not a ceiling. The list has 14.",
+   "fit": "The deck gains a little with it: it is an artifact for affinity, for the Conductor and for the station ships, and costs no card. It adds neither mana nor counters, so it moves the plan forward only through the cards that see an artifact enter.",
+   "odds": "one of the 14 in the first 13 cards (turn 6): 88 %",
+   "swap": "Whole deck with Elsewhere Flask in the seat of Waterbending Lesson: +0.09 (+-0.19). In the seat of Titan Forge, which the expert and a quarter of the real decks defend: +0.52 (+-0.16). No free Spanish copy: held by toph-the-first-metalbender. The number leans to the card; it stays out because the gain is under the mark of 0.50.",
+   "expert": "close",
+   "real_decks_percent": 0,
+   "seat_test": "Block of the 1 missing piece (Cathartic Reunion) in the seat that nobody defends (Path of Ancestry), whole deck against whole deck: +0.08 W, 99 % interval -0.13 to +0.28, 40,000 games. The sweep would use more, but no open seat pays for them.",
+   "seat_gain": 0.08
+  },
+  "Embodiment of Fury": {
+   "job": "Animates lands as 3/3 attackers on landfall.",
+   "function": "closers and attack",
+   "doers": [
+    "Hangarback Walker",
+    "Wake the Past",
+    "Darksteel Reactor",
+    "Lux Artillery",
+    "Gavel of the Righteous",
+    "Arbaaz Mir",
+    "Depthshaker Titan",
+    "Cyberdrive Awakener",
+    "Kappa Cannoneer",
+    "Alibou, Ancient Witness"
+   ],
+   "needed": 9,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (9 pieces): one fewer -1.38, one more +1.97, two +2.77, three +3.12, most of it the Gavel. No turning point: 9 is the number tested, not a ceiling. The list has 11.",
+   "fit": "The deck makes one land drop a turn and none after the hand is empty, and each attack puts at risk the land that pays for a closer. It loses in the four pods.",
+   "odds": "one of the 11 in the first 13 cards (turn 6): 81 %",
+   "swap": "Whole deck with Embodiment of Fury in the seat of Waterbending Lesson: -0.59 (+-0.16).",
+   "expert": "out",
+   "real_decks_percent": 0
+  },
+  "Enter the Enigma": {
+   "job": "Makes a creature unblockable for a turn and draws a card.",
+   "function": "closers and attack",
+   "doers": [
+    "Hangarback Walker",
+    "Wake the Past",
+    "Darksteel Reactor",
+    "Lux Artillery",
+    "Gavel of the Righteous",
+    "Arbaaz Mir",
+    "Depthshaker Titan",
+    "Cyberdrive Awakener",
+    "Kappa Cannoneer",
+    "Alibou, Ancient Witness"
+   ],
+   "needed": 9,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (9 pieces): one fewer -1.38, one more +1.97, two +2.77, three +3.12, most of it the Gavel. No turning point: 9 is the number tested, not a ceiling. The list has 11.",
+   "fit": "It is worth a card on the one turn that a big body attacks and a blank cantrip before that. The plan ends most games without needing that push, so the deck does not change measurably with it.",
+   "odds": "one of the 11 in the first 13 cards (turn 6): 81 %",
+   "swap": "Whole deck with Enter the Enigma in the seat of Waterbending Lesson: -0.03 (+-0.18). In the seat of Titan Forge, which the expert and a quarter of the real decks defend: +0.43 (+-0.16).",
+   "expert": "out",
+   "real_decks_percent": 0
+  },
+  "Escarpment Fortress": {
+   "job": "A 3/5 wall with reach that draws when two creatures attack.",
+   "function": "draw",
+   "doers": [
+    "Uthros Research Craft",
+    "Insight Engine",
+    "Jhoira, Weatherlight Captain",
+    "Emry, Lurker of the Loch",
+    "Thought Monitor",
+    "Etched Oracle",
+    "Long-Range Sensor",
+    "Planetarium of Wan Shi Tong",
+    "Tezzeret's Gambit",
+    "Experimental Augury",
+    "Thirst for Knowledge",
+    "Waterbending Lesson",
+    "Universal Surveillance"
+   ],
+   "needed": 14,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (14 pieces): one fewer -0.99, one more +1.12, two +1.58, three +1.74, most of it the Planetarium. No turning point: 14 is the number tested, not a ceiling. The list has 14.",
+   "fit": "Five mana on turn 8 on average for a body that is no artifact and holds no counters; two attackers in the same turn are rare in a plan that keeps its creatures home. The deck does not gain with it.",
+   "odds": "one of the 14 in the first 13 cards (turn 6): 88 %",
+   "swap": "Whole deck with Escarpment Fortress in the seat of Waterbending Lesson: -0.19 (+-0.16). In the seat of Titan Forge, which the expert and a quarter of the real decks defend: +0.24 (+-0.15).",
+   "expert": "out",
+   "real_decks_percent": 0,
+   "seat_test": "Block of the 1 missing piece (Cathartic Reunion) in the seat that nobody defends (Path of Ancestry), whole deck against whole deck: +0.08 W, 99 % interval -0.13 to +0.28, 40,000 games. The sweep would use more, but no open seat pays for them.",
+   "seat_gain": 0.08
+  },
+  "Evie Frye": {
+   "job": "Loots each turn and can make a creature unblockable.",
+   "function": "draw",
+   "doers": [
+    "Uthros Research Craft",
+    "Insight Engine",
+    "Jhoira, Weatherlight Captain",
+    "Emry, Lurker of the Loch",
+    "Thought Monitor",
+    "Etched Oracle",
+    "Long-Range Sensor",
+    "Planetarium of Wan Shi Tong",
+    "Tezzeret's Gambit",
+    "Experimental Augury",
+    "Thirst for Knowledge",
+    "Waterbending Lesson",
+    "Universal Surveillance"
+   ],
+   "needed": 14,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (14 pieces): one fewer -0.99, one more +1.12, two +1.58, three +1.74, most of it the Planetarium. No turning point: 14 is the number tested, not a ceiling. The list has 14.",
+   "fit": "She filters and does not add cards, and the unblockable clause asks to discard a creature from a hand that seldom has one to spare. No counter, no artifact: the deck neither gains nor loses with her.",
+   "odds": "one of the 14 in the first 13 cards (turn 6): 88 %",
+   "swap": "Whole deck with Evie Frye in the seat of Waterbending Lesson: -0.51 (+-0.18). No free Spanish copy: held by ezio-auditore-da-firenze.",
+   "expert": "out",
+   "real_decks_percent": 0,
+   "seat_test": "Block of the 1 missing piece (Cathartic Reunion) in the seat that nobody defends (Path of Ancestry), whole deck against whole deck: +0.08 W, 99 % interval -0.13 to +0.28, 40,000 games. The sweep would use more, but no open seat pays for them.",
+   "seat_gain": 0.08
+  },
+  "Evolving Wilds": {
+   "job": "Finds a basic land, which enters tapped.",
+   "function": "lands",
+   "doers": [
+    "Command Tower",
+    "Adarkar Wastes",
+    "Shivan Reef",
+    "Sulfur Falls",
+    "Glacial Fortress",
+    "Clifftop Retreat",
+    "Radiant Summit",
+    "Rugged Prairie",
+    "Cascade Bluffs",
+    "Exotic Orchard",
+    "Spire of Industry",
+    "Seat of the Synod",
+    "Ancient Den",
+    "Great Furnace",
+    "Rustvale Bridge",
+    "Karn's Bastion",
+    "The Mycosynth Gardens",
+    "Mystic Monastery",
+    "Path of Ancestry",
+    "Island",
+    "Plains",
+    "Mountain"
+   ],
+   "needed": 37,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (37 pieces): one basic more +0.35, two +0.56, three +0.54. No turning point: 37 is the number tested, not a ceiling. The list has 37.",
+   "fit": "The deck loses a little tempo with it: the land comes a turn late, and nothing in the plan rewards a land in the graveyard or a shuffle. Three colors come from nonbasic lands that give two of them at once.",
+   "odds": "one of the 37 in the first 13 cards (turn 6): 100 %",
+   "swap": "Whole deck with Evolving Wilds in the seat of Island: -0.21 (+-0.17).",
+   "expert": "out",
+   "real_decks_percent": 31,
+   "seat_gain": -0.0516,
+   "seat_test": "Two more pieces of this job (Buried Ruin, Irrigated Farmland) measured as a block in the seats of two basics, whole deck: -0.05 (+-0.13). The list plays 37 lands with the basics counted; the count of names is lower because basics repeat."
+  },
+  "Fall of the First Civilization": {
+   "job": "Gives two cards to me and to an opponent, exiles an artifact and leaves each player three nonland permanents.",
+   "function": "answers",
+   "doers": [
+    "Swords to Plowshares",
+    "Tranquilize",
+    "Dispatch",
+    "Fateful Absence",
+    "Chaos Warp",
+    "Airbending Lesson",
+    "Volt Charge",
+    "Lux Cannon",
+    "Organic Extinction",
+    "Starfall Invocation"
+   ],
+   "needed": 10,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (10 pieces): one fewer -0.05, one more +0.09, two +0.18, three -0.14; the removal gate fails, so this row is weak evidence. No turning point: 10 is the number tested, not a ceiling. The list has 10.",
+   "fit": "This deck has more nonland permanents than any other at the table and it wins with ten of them in play; Kilo's own proliferate hurries the chapter that destroys them. The number agrees, though the card was declared blind.",
+   "odds": "one of the 10 in the first 13 cards (turn 6): 77 %",
+   "swap": "Whole deck with Fall of the First Civilization in the seat of Waterbending Lesson: -0.92 (+-0.18). Declared blind before measuring: Chapter I gives two cards to an opponent of our choice and chapter III lets each player choose three permanents; what the opponent does with either is not modelled.",
+   "expert": "out",
+   "real_decks_percent": 0
+  },
+  "Firebender Ascension": {
+   "job": "Copies attack triggers after four quest counters.",
+   "function": "counter and proliferate sources",
+   "doers": [
+    "Everflowing Chalice",
+    "Pentad Prism",
+    "Solar Array",
+    "Astral Cornucopia",
+    "Crystalline Crawler",
+    "Empowered Autogenerator",
+    "Inspirit, Flagship Vessel",
+    "Uthros Research Craft",
+    "Coretapper",
+    "Steel Overseer",
+    "Surge Conductor",
+    "Tekuthal, Inquiry Dominus",
+    "Patrolling Peacemaker",
+    "Chrome Host Seedshark",
+    "Deepglow Skate",
+    "Insight Engine",
+    "Etched Oracle",
+    "Long-Range Sensor",
+    "Tezzeret's Gambit",
+    "Experimental Augury",
+    "Volt Charge",
+    "Hangarback Walker",
+    "Ripples of Potential",
+    "Lux Cannon",
+    "Darksteel Reactor",
+    "Lux Artillery",
+    "Gavel of the Righteous",
+    "Kappa Cannoneer",
+    "Karn's Bastion"
+   ],
+   "needed": 30,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (30 pieces): one fewer -1.14, one more +1.97, two +2.26, three +2.37, nearly all of it the Gavel. No turning point: 30 is the number tested, not a ceiling. The list has 31.",
+   "fit": "It gathers counters fast (5,940 proliferated in 600 games) and then asks that Kilo attack, while the plan taps him at home to keep him alive. The deck does not change with it, and it is a copier that is dead without attack triggers.",
+   "odds": "one of the 31 in the first 13 cards (turn 6): 99 %",
+   "swap": "Whole deck with Firebender Ascension in the seat of Waterbending Lesson: -0.40 (+-0.18).",
+   "expert": "close",
+   "real_decks_percent": 0,
+   "seat_test": "Block of the 1 missing piece (Thrummingbird) in the seat that nobody defends (Path of Ancestry), whole deck against whole deck: -0.18 W, 99 % interval -0.37 to +0.02, 40,000 games. The sweep would use more, but no open seat pays for them.",
+   "seat_gain": -0.18
+  },
+  "Firebending Lesson": {
+   "job": "Deals two damage for one mana, five for five.",
+   "function": "answers",
+   "doers": [
+    "Swords to Plowshares",
+    "Tranquilize",
+    "Dispatch",
+    "Fateful Absence",
+    "Chaos Warp",
+    "Airbending Lesson",
+    "Volt Charge",
+    "Lux Cannon",
+    "Organic Extinction",
+    "Starfall Invocation"
+   ],
+   "needed": 10,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (10 pieces): one fewer -0.05, one more +0.09, two +0.18, three -0.14; the removal gate fails, so this row is weak evidence. No turning point: 10 is the number tested, not a ceiling. The list has 10.",
+   "fit": "Two damage kills few of the creatures that beat this deck and five mana is a closer's turn; it was cast in 16 of 600 games and used as an answer in 12. The deck loses with it in either slot.",
+   "odds": "one of the 10 in the first 13 cards (turn 6): 77 %",
+   "swap": "Whole deck with Firebending Lesson in the seat of Waterbending Lesson: -0.80 (+-0.17).",
+   "expert": "out",
+   "real_decks_percent": 0
+  },
+  "Flexible Waterbender": {
+   "job": "Waterbends to become a 5/2.",
+   "function": "ways to tap Kilo",
+   "doers": [
+    "Inspirit, Flagship Vessel",
+    "Uthros Research Craft"
+   ],
+   "needed": 2,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (2 pieces): one fewer -1.70, one more +0.37, two +0.41, three +0.26. No turning point: 2 is the number tested, not a ceiling. The list has 2.",
+   "fit": "It can spend Kilo's tap, and what the deck gets for it is two power on the ground for a turn. Discarded in 129 of 600 games; the deck loses with it in the four pods.",
+   "odds": "one of the 2 in the first 13 cards (turn 6): 25 %",
+   "swap": "Whole deck with Flexible Waterbender in the seat of Waterbending Lesson: -0.66 (+-0.16).",
+   "expert": "out",
+   "real_decks_percent": 0
+  },
+  "Fumigate": {
+   "job": "Destroys all creatures and gains life.",
+   "function": "answers",
+   "doers": [
+    "Swords to Plowshares",
+    "Tranquilize",
+    "Dispatch",
+    "Fateful Absence",
+    "Chaos Warp",
+    "Airbending Lesson",
+    "Volt Charge",
+    "Lux Cannon",
+    "Organic Extinction",
+    "Starfall Invocation"
+   ],
+   "needed": 10,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (10 pieces): one fewer -0.05, one more +0.09, two +0.18, three -0.14; the removal gate fails, so this row is weak evidence. No turning point: 10 is the number tested, not a ceiling. The list has 10.",
+   "fit": "The noncreature engines survive it, which suits the plan, but Kilo and the makers of counters die too. It was cast in 125 of 600 games, on turn 10.1, and discarded in 140. With ten answers, two of them sweepers, the whole deck is level or slightly worse with it. The removal gate fails, so this is weak evidence.",
+   "odds": "one of the 10 in the first 13 cards (turn 6): 77 %",
+   "swap": "Whole deck with Fumigate in the seat of Waterbending Lesson: -0.54 (+-0.16).",
+   "expert": "close",
+   "real_decks_percent": 23
+  },
+  "Geyser Leaper": {
+   "job": "A flyer that loots by tapping artifacts.",
+   "function": "ways to tap Kilo",
+   "doers": [
+    "Inspirit, Flagship Vessel",
+    "Uthros Research Craft"
+   ],
+   "needed": 2,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (2 pieces): one fewer -1.70, one more +0.37, two +0.41, three +0.26. No turning point: 2 is the number tested, not a ceiling. The list has 2.",
+   "fit": "Five mana for a 4/3 whose loot taps the same artifacts that pay for the deck's spells; it nets no card. Cast on turn 8, in half of the games, and the deck loses a little with it.",
+   "odds": "one of the 2 in the first 13 cards (turn 6): 25 %",
+   "swap": "Whole deck with Geyser Leaper in the seat of Waterbending Lesson: -0.39 (+-0.16).",
+   "expert": "out",
+   "real_decks_percent": 0
+  },
+  "Glider Staff": {
+   "job": "Airbends a creature on arrival and gives flying.",
+   "function": "answers",
+   "doers": [
+    "Swords to Plowshares",
+    "Tranquilize",
+    "Dispatch",
+    "Fateful Absence",
+    "Chaos Warp",
+    "Airbending Lesson",
+    "Volt Charge",
+    "Lux Cannon",
+    "Organic Extinction",
+    "Starfall Invocation"
+   ],
+   "needed": 10,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (10 pieces): one fewer -0.05, one more +0.09, two +0.18, three -0.14; the removal gate fails, so this row is weak evidence. No turning point: 10 is the number tested, not a ceiling. The list has 10.",
+   "fit": "The creature it answers is cast again for two mana, mostly a commander (401 of 446 uses), so the deck pays three mana to delay it one turn. What stays is a flying Kilo. No measurable change for the deck.",
+   "odds": "one of the 10 in the first 13 cards (turn 6): 77 %",
+   "swap": "Whole deck with Glider Staff in the seat of Waterbending Lesson: -0.31 (+-0.18).",
+   "expert": "out",
+   "real_decks_percent": 0
+  },
+  "Glittering Massif": {
+   "job": "A red-white land that enters tapped and can be cycled.",
+   "function": "lands",
+   "doers": [
+    "Command Tower",
+    "Adarkar Wastes",
+    "Shivan Reef",
+    "Sulfur Falls",
+    "Glacial Fortress",
+    "Clifftop Retreat",
+    "Radiant Summit",
+    "Rugged Prairie",
+    "Cascade Bluffs",
+    "Exotic Orchard",
+    "Spire of Industry",
+    "Seat of the Synod",
+    "Ancient Den",
+    "Great Furnace",
+    "Rustvale Bridge",
+    "Karn's Bastion",
+    "The Mycosynth Gardens",
+    "Mystic Monastery",
+    "Path of Ancestry",
+    "Island",
+    "Plains",
+    "Mountain"
+   ],
+   "needed": 37,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (37 pieces): one basic more +0.35, two +0.56, three +0.54. No turning point: 37 is the number tested, not a ceiling. The list has 37.",
+   "fit": "The pair it makes is the one this deck needs least, since most of its colored symbols are blue, and it always costs the turn. The deck loses slightly with it.",
+   "odds": "one of the 37 in the first 13 cards (turn 6): 100 %",
+   "swap": "Whole deck with Glittering Massif in the seat of Island: -0.20 (+-0.14).",
+   "expert": "out",
+   "real_decks_percent": 32,
+   "seat_gain": -0.0516,
+   "seat_test": "Two more pieces of this job (Buried Ruin, Irrigated Farmland) measured as a block in the seats of two basics, whole deck: -0.05 (+-0.13). The list plays 37 lands with the basics counted; the count of names is lower because basics repeat."
+  },
+  "Goblin Bombardment": {
+   "job": "Sacrifices creatures for one damage each.",
+   "function": "closers and attack",
+   "doers": [
+    "Hangarback Walker",
+    "Wake the Past",
+    "Darksteel Reactor",
+    "Lux Artillery",
+    "Gavel of the Righteous",
+    "Arbaaz Mir",
+    "Depthshaker Titan",
+    "Cyberdrive Awakener",
+    "Kappa Cannoneer",
+    "Alibou, Ancient Witness"
+   ],
+   "needed": 9,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (9 pieces): one fewer -1.38, one more +1.97, two +2.77, three +3.12, most of it the Gavel. No turning point: 9 is the number tested, not a ceiling. The list has 11.",
+   "fit": "The creatures of this deck are its engines, and the tokens it makes are few, so the damage is one or two points a game or the engine itself. The deck loses about half a point of W with it.",
+   "odds": "one of the 11 in the first 13 cards (turn 6): 81 %",
+   "swap": "Whole deck with Goblin Bombardment in the seat of Waterbending Lesson: -0.78 (+-0.17).",
+   "expert": "close",
+   "real_decks_percent": 0
+  },
+  "Golem Foundry": {
+   "job": "Turns three artifact spells or counters into a 3/3 artifact.",
+   "function": "counter and proliferate sources",
+   "doers": [
+    "Everflowing Chalice",
+    "Pentad Prism",
+    "Solar Array",
+    "Astral Cornucopia",
+    "Crystalline Crawler",
+    "Empowered Autogenerator",
+    "Inspirit, Flagship Vessel",
+    "Uthros Research Craft",
+    "Coretapper",
+    "Steel Overseer",
+    "Surge Conductor",
+    "Tekuthal, Inquiry Dominus",
+    "Patrolling Peacemaker",
+    "Chrome Host Seedshark",
+    "Deepglow Skate",
+    "Insight Engine",
+    "Etched Oracle",
+    "Long-Range Sensor",
+    "Tezzeret's Gambit",
+    "Experimental Augury",
+    "Volt Charge",
+    "Hangarback Walker",
+    "Ripples of Potential",
+    "Lux Cannon",
+    "Darksteel Reactor",
+    "Lux Artillery",
+    "Gavel of the Righteous",
+    "Kappa Cannoneer",
+    "Karn's Bastion"
+   ],
+   "needed": 30,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (30 pieces): one fewer -1.14, one more +1.97, two +2.26, three +2.37, nearly all of it the Gavel. No turning point: 30 is the number tested, not a ceiling. The list has 31.",
+   "fit": "The deck gains a little: it collected 2,062 proliferated counters in 600 games, and its Golems block and crew. The expert would play it and a third of the real decks do. It arrives on turn 6 when not drawn early and each Golem spends the counters that Kilo grew, so the gain stays under the mark; a real option and not a refusal.",
+   "odds": "one of the 31 in the first 13 cards (turn 6): 99 %",
+   "swap": "Whole deck with Golem Foundry in the seat of Waterbending Lesson: -0.07 (+-0.18). In the seat of Titan Forge, which the expert and a quarter of the real decks defend: +0.35 (+-0.13).",
+   "expert": "in",
+   "real_decks_percent": 32,
+   "seat_test": "Block of the 1 missing piece (Thrummingbird) in the seat that nobody defends (Path of Ancestry), whole deck against whole deck: -0.18 W, 99 % interval -0.37 to +0.02, 40,000 games. The sweep would use more, but no open seat pays for them.",
+   "seat_gain": -0.18
+  },
+  "Helm of the Host": {
+   "job": "Makes a copy of the equipped creature each combat.",
+   "function": "closers and attack",
+   "doers": [
+    "Hangarback Walker",
+    "Wake the Past",
+    "Darksteel Reactor",
+    "Lux Artillery",
+    "Gavel of the Righteous",
+    "Arbaaz Mir",
+    "Depthshaker Titan",
+    "Cyberdrive Awakener",
+    "Kappa Cannoneer",
+    "Alibou, Ancient Witness"
+   ],
+   "needed": 9,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (9 pieces): one fewer -1.38, one more +1.97, two +2.77, three +3.12, most of it the Gavel. No turning point: 9 is the number tested, not a ceiling. The list has 11.",
+   "fit": "A second Kilo each turn would win, but the deck must spend nine mana and keep a creature alive until combat first; it equips so late (cast on turn 7.2) that the game is mostly decided. No measurable change.",
+   "odds": "one of the 11 in the first 13 cards (turn 6): 81 %",
+   "swap": "Whole deck with Helm of the Host in the seat of Waterbending Lesson: -0.18 (+-0.17). In the seat of Titan Forge, which the expert and a quarter of the real decks defend: +0.28 (+-0.14). No free Spanish copy: held by fire-lord-azula.",
+   "expert": "close",
+   "real_decks_percent": 0
+  },
+  "Hookblade": {
+   "job": "Gives flying in my own turn for a cheap equip.",
+   "function": "closers and attack",
+   "doers": [
+    "Hangarback Walker",
+    "Wake the Past",
+    "Darksteel Reactor",
+    "Lux Artillery",
+    "Gavel of the Righteous",
+    "Arbaaz Mir",
+    "Depthshaker Titan",
+    "Cyberdrive Awakener",
+    "Kappa Cannoneer",
+    "Alibou, Ancient Witness"
+   ],
+   "needed": 9,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (9 pieces): one fewer -1.38, one more +1.97, two +2.77, three +3.12, most of it the Gavel. No turning point: 9 is the number tested, not a ceiling. The list has 11.",
+   "fit": "It keeps Kilo's attack safe, which the plan needs only when no ship or improvise card taps him at home. Alone it adds no counter and no card, and the deck does not change with it.",
+   "odds": "one of the 11 in the first 13 cards (turn 6): 81 %",
+   "swap": "Whole deck with Hookblade in the seat of Waterbending Lesson: -0.21 (+-0.19).",
+   "expert": "close",
+   "real_decks_percent": 0
+  },
+  "Inspiring Overseer": {
+   "job": "A 2/1 flyer that draws a card.",
+   "function": "draw",
+   "doers": [
+    "Uthros Research Craft",
+    "Insight Engine",
+    "Jhoira, Weatherlight Captain",
+    "Emry, Lurker of the Loch",
+    "Thought Monitor",
+    "Etched Oracle",
+    "Long-Range Sensor",
+    "Planetarium of Wan Shi Tong",
+    "Tezzeret's Gambit",
+    "Experimental Augury",
+    "Thirst for Knowledge",
+    "Waterbending Lesson",
+    "Universal Surveillance"
+   ],
+   "needed": 14,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (14 pieces): one fewer -0.99, one more +1.12, two +1.58, three +1.74, most of it the Planetarium. No turning point: 14 is the number tested, not a ceiling. The list has 14.",
+   "fit": "It replaces itself and pecks for two in the air, but none of the deck's cards that count artifacts or counters see it. Three mana on Kilo's turn for one card: no measurable change.",
+   "odds": "one of the 14 in the first 13 cards (turn 6): 88 %",
+   "swap": "Whole deck with Inspiring Overseer in the seat of Waterbending Lesson: -0.17 (+-0.17). In the seat of Titan Forge, which the expert and a quarter of the real decks defend: +0.27 (+-0.15).",
+   "expert": "out",
+   "real_decks_percent": 0,
+   "seat_test": "Block of the 1 missing piece (Cathartic Reunion) in the seat that nobody defends (Path of Ancestry), whole deck against whole deck: +0.08 W, 99 % interval -0.13 to +0.28, 40,000 games. The sweep would use more, but no open seat pays for them.",
+   "seat_gain": 0.08
+  },
+  "Irrigated Farmland": {
+   "job": "A white-blue land that enters tapped and can be cycled.",
+   "function": "lands",
+   "doers": [
+    "Command Tower",
+    "Adarkar Wastes",
+    "Shivan Reef",
+    "Sulfur Falls",
+    "Glacial Fortress",
+    "Clifftop Retreat",
+    "Radiant Summit",
+    "Rugged Prairie",
+    "Cascade Bluffs",
+    "Exotic Orchard",
+    "Spire of Industry",
+    "Seat of the Synod",
+    "Ancient Den",
+    "Great Furnace",
+    "Rustvale Bridge",
+    "Karn's Bastion",
+    "The Mycosynth Gardens",
+    "Mystic Monastery",
+    "Path of Ancestry",
+    "Island",
+    "Plains",
+    "Mountain"
+   ],
+   "needed": 37,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (37 pieces): one basic more +0.35, two +0.56, three +0.54. No turning point: 37 is the number tested, not a ceiling. The list has 37.",
+   "fit": "The right colors at the wrong speed: the plan casts something on each of its first four turns, and the land that enters tapped takes one of them away. Its card costs two mana late. The deck neither gains nor loses.",
+   "odds": "one of the 37 in the first 13 cards (turn 6): 100 %",
+   "swap": "Whole deck with Irrigated Farmland in the seat of Island: -0.07 (+-0.13).",
+   "expert": "out",
+   "real_decks_percent": 35,
+   "seat_gain": -0.0516,
+   "seat_test": "Two more pieces of this job (Buried Ruin, Irrigated Farmland) measured as a block in the seats of two basics, whole deck: -0.05 (+-0.13). The list plays 37 lands with the basics counted; the count of names is lower because basics repeat."
+  },
+  "Katara, Bending Prodigy": {
+   "job": "Waterbends six for a card and grows each turn.",
+   "function": "draw",
+   "doers": [
+    "Uthros Research Craft",
+    "Insight Engine",
+    "Jhoira, Weatherlight Captain",
+    "Emry, Lurker of the Loch",
+    "Thought Monitor",
+    "Etched Oracle",
+    "Long-Range Sensor",
+    "Planetarium of Wan Shi Tong",
+    "Tezzeret's Gambit",
+    "Experimental Augury",
+    "Thirst for Knowledge",
+    "Waterbending Lesson",
+    "Universal Surveillance"
+   ],
+   "needed": 14,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (14 pieces): one fewer -0.99, one more +1.12, two +1.58, three +1.74, most of it the Planetarium. No turning point: 14 is the number tested, not a ceiling. The list has 14.",
+   "fit": "Six taps are nearly all the artifacts of this deck on turn 6, the same ones that give mana. She collected 1,051 proliferated counters as a ground body, which is not how the plan wins. No measurable change.",
+   "odds": "one of the 14 in the first 13 cards (turn 6): 88 %",
+   "swap": "Whole deck with Katara, Bending Prodigy in the seat of Waterbending Lesson: -0.24 (+-0.17).",
+   "expert": "close",
+   "real_decks_percent": 0,
+   "seat_test": "Block of the 1 missing piece (Cathartic Reunion) in the seat that nobody defends (Path of Ancestry), whole deck against whole deck: +0.08 W, 99 % interval -0.13 to +0.28, 40,000 games. The sweep would use more, but no open seat pays for them.",
+   "seat_gain": 0.08
+  },
+  "Lithoform Engine": {
+   "job": "Copies a triggered or activated ability for {2}, or a spell for more.",
+   "function": "counter and proliferate sources",
+   "doers": [
+    "Everflowing Chalice",
+    "Pentad Prism",
+    "Solar Array",
+    "Astral Cornucopia",
+    "Crystalline Crawler",
+    "Empowered Autogenerator",
+    "Inspirit, Flagship Vessel",
+    "Uthros Research Craft",
+    "Coretapper",
+    "Steel Overseer",
+    "Surge Conductor",
+    "Tekuthal, Inquiry Dominus",
+    "Patrolling Peacemaker",
+    "Chrome Host Seedshark",
+    "Deepglow Skate",
+    "Insight Engine",
+    "Etched Oracle",
+    "Long-Range Sensor",
+    "Tezzeret's Gambit",
+    "Experimental Augury",
+    "Volt Charge",
+    "Hangarback Walker",
+    "Ripples of Potential",
+    "Lux Cannon",
+    "Darksteel Reactor",
+    "Lux Artillery",
+    "Gavel of the Righteous",
+    "Kappa Cannoneer",
+    "Karn's Bastion"
+   ],
+   "needed": 30,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (30 pieces): one fewer -1.14, one more +1.97, two +2.26, three +2.37, nearly all of it the Gavel. No turning point: 30 is the number tested, not a ceiling. The list has 31.",
+   "fit": "It costs four and then two for each copy, on turns 4 to 6, when the deck is paying for engines; it does nothing alone and the copy of Kilo's trigger grows only what is already there. Against an empty slot the whole deck loses about a quarter of a point without it.",
+   "odds": "one of the 31 in the first 13 cards (turn 6): 99 %",
+   "swap": "Whole deck with Lithoform Engine in the seat of Waterbending Lesson: -0.44 (+-0.17).",
+   "expert": "close",
+   "real_decks_percent": 0,
+   "seat_test": "Block of the 1 missing piece (Thrummingbird) in the seat that nobody defends (Path of Ancestry), whole deck against whole deck: -0.18 W, 99 % interval -0.37 to +0.02, 40,000 games. The sweep would use more, but no open seat pays for them.",
+   "seat_gain": -0.18
+  },
+  "Lonely Sandbar": {
+   "job": "A blue land that enters tapped and can be cycled.",
+   "function": "lands",
+   "doers": [
+    "Command Tower",
+    "Adarkar Wastes",
+    "Shivan Reef",
+    "Sulfur Falls",
+    "Glacial Fortress",
+    "Clifftop Retreat",
+    "Radiant Summit",
+    "Rugged Prairie",
+    "Cascade Bluffs",
+    "Exotic Orchard",
+    "Spire of Industry",
+    "Seat of the Synod",
+    "Ancient Den",
+    "Great Furnace",
+    "Rustvale Bridge",
+    "Karn's Bastion",
+    "The Mycosynth Gardens",
+    "Mystic Monastery",
+    "Path of Ancestry",
+    "Island",
+    "Plains",
+    "Mountain"
+   ],
+   "needed": 37,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (37 pieces): one basic more +0.35, two +0.56, three +0.54. No turning point: 37 is the number tested, not a ceiling. The list has 37.",
+   "fit": "One color and a lost turn; the late card costs one mana and a land drop. The deck does slightly worse than with a basic Island, which feeds the check lands as well.",
+   "odds": "one of the 37 in the first 13 cards (turn 6): 100 %",
+   "swap": "Whole deck with Lonely Sandbar in the seat of Island: -0.12 (+-0.13).",
+   "expert": "out",
+   "real_decks_percent": 18,
+   "seat_gain": -0.0516,
+   "seat_test": "Two more pieces of this job (Buried Ruin, Irrigated Farmland) measured as a block in the seats of two basics, whole deck: -0.05 (+-0.13). The list plays 37 lands with the basics counted; the count of names is lower because basics repeat."
+  },
+  "Make a Stand": {
+   "job": "Saves my creatures from a wipe that destroys and gives them +1/+0.",
+   "function": "protection",
+   "doers": [
+    "Negate",
+    "Ripples of Potential"
+   ],
+   "needed": 2,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (2 pieces): one fewer -0.27, one more +0.33, two +0.51, three +0.42; the protection gate of the friends' pod fails. No turning point: 2 is the number tested, not a ceiling. The list has 2.",
+   "fit": "It answered 130 times in 600 games and the deck does not gain: three mana held up in a deck that wants to tap out, and it does not cover the noncreature engines that hold the counters, nor exile. The protection gate fails in the friends' pod, so the number is weak evidence; the expert would play it.",
+   "odds": "one of the 2 in the first 13 cards (turn 6): 25 %",
+   "swap": "Whole deck with Make a Stand in the seat of Waterbending Lesson: -0.65 (+-0.17). No free Spanish copy: held by toph-the-first-metalbender.",
+   "expert": "in",
+   "real_decks_percent": 0
+  },
+  "Meteor Sword": {
+   "job": "Destroys a permanent and is a large Equipment.",
+   "function": "answers",
+   "doers": [
+    "Swords to Plowshares",
+    "Tranquilize",
+    "Dispatch",
+    "Fateful Absence",
+    "Chaos Warp",
+    "Airbending Lesson",
+    "Volt Charge",
+    "Lux Cannon",
+    "Organic Extinction",
+    "Starfall Invocation"
+   ],
+   "needed": 10,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (10 pieces): one fewer -0.05, one more +0.09, two +0.18, three -0.14; the removal gate fails, so this row is weak evidence. No turning point: 10 is the number tested, not a ceiling. The list has 10.",
+   "fit": "Seven mana is the turn on which this deck should win. It was cast in 253 of 600 games, on turn 9, and the answer came too late to matter; the deck is level only when an answer leaves for it.",
+   "odds": "one of the 10 in the first 13 cards (turn 6): 77 %",
+   "swap": "Whole deck with Meteor Sword in the seat of Waterbending Lesson: -0.51 (+-0.16).",
+   "expert": "out",
+   "real_decks_percent": 0
+  },
+  "Meticulous Excavation": {
+   "job": "Returns my permanents to hand in my own turn.",
+   "function": "protection",
+   "doers": [
+    "Negate",
+    "Ripples of Potential"
+   ],
+   "needed": 2,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (2 pieces): one fewer -0.27, one more +0.33, two +0.51, three +0.42; the protection gate of the friends' pod fails. No turning point: 2 is the number tested, not a ceiling. The list has 2.",
+   "fit": "The plan stores its value as counters on permanents, and returning one loses them all. It works only in my turn, when no removal is coming, and it was one more card on turn 2.6 with nothing to do. The deck is level with it in a closer's place.",
+   "odds": "one of the 2 in the first 13 cards (turn 6): 25 %",
+   "swap": "Whole deck with Meticulous Excavation in the seat of Waterbending Lesson: -0.54 (+-0.18).",
+   "expert": "out",
+   "real_decks_percent": 0
+  },
+  "Mind Stone": {
+   "job": "Two-mana rock that becomes a card late.",
+   "function": "ramp",
+   "doers": [
+    "Sol Ring",
+    "Arcane Signet",
+    "Everflowing Chalice",
+    "Pentad Prism",
+    "Etherium Sculptor",
+    "Enthusiastic Mechanaut",
+    "Chromatic Star",
+    "Solar Array",
+    "Astral Cornucopia",
+    "Crystalline Crawler",
+    "Empowered Autogenerator"
+   ],
+   "needed": 12,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (12 pieces): one fewer -1.13, one more +0.34, two +0.75, three +0.69. No turning point: 12 is the number tested, not a ceiling. The list has 11.",
+   "fit": "The deck gains a little with it: turn-2 mana leads to Kilo and an engine. It takes no counters, so Kilo never makes it grow, and the ramp sweep says that one more good rock is worth about a third of a point. Its copies are in another list.",
+   "odds": "one of the 11 in the first 13 cards (turn 6): 81 %",
+   "swap": "Whole deck with Mind Stone in the seat of Chromatic Star: +0.00 (+-0.18). In the seat of Titan Forge, which the expert and a quarter of the real decks defend: +0.56 (+-0.10). No free Spanish copy: held by fire-lord-azula. The number leans to the card; it stays out because the gain is under the mark of 0.50.",
+   "expert": "in",
+   "real_decks_percent": 0,
+   "seat_gain": -0.09,
+   "seat_test": "Block of the 1 missing piece (Cloud Key) in the seat that nobody defends (Path of Ancestry), whole deck against whole deck: -0.09 W, 99 % interval -0.30 to +0.12, 40,000 games. The sweep would use more, but no open seat pays for them."
+  },
+  "Mindless Automaton": {
+   "job": "Turns two counters into a card and discards for counters.",
+   "function": "draw",
+   "doers": [
+    "Uthros Research Craft",
+    "Insight Engine",
+    "Jhoira, Weatherlight Captain",
+    "Emry, Lurker of the Loch",
+    "Thought Monitor",
+    "Etched Oracle",
+    "Long-Range Sensor",
+    "Planetarium of Wan Shi Tong",
+    "Tezzeret's Gambit",
+    "Experimental Augury",
+    "Thirst for Knowledge",
+    "Waterbending Lesson",
+    "Universal Surveillance"
+   ],
+   "needed": 14,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (14 pieces): one fewer -0.99, one more +1.12, two +1.58, three +1.74, most of it the Planetarium. No turning point: 14 is the number tested, not a ceiling. The list has 14.",
+   "fit": "The deck gains with it: it holds counters, is an artifact body, and collected 1,982 proliferated counters in 600 games. It is one card for two counters at four mana, on the turns when Lux, Uthros and the ships ask for the same proliferate, and the gain measured is under the mark. A third of the real decks play it; a real option.",
+   "odds": "one of the 14 in the first 13 cards (turn 6): 88 %",
+   "swap": "Whole deck with Mindless Automaton in the seat of Waterbending Lesson: +0.06 (+-0.17). In the seat of Titan Forge, which the expert and a quarter of the real decks defend: +0.52 (+-0.09). The number leans to the card; it stays out because the gain is under the mark of 0.50.",
+   "expert": "close",
+   "real_decks_percent": 37,
+   "seat_test": "Block of the 1 missing piece (Cathartic Reunion) in the seat that nobody defends (Path of Ancestry), whole deck against whole deck: +0.08 W, 99 % interval -0.13 to +0.28, 40,000 games. The sweep would use more, but no open seat pays for them.",
+   "seat_gain": 0.08
+  },
+  "Misthios's Fury": {
+   "job": "Deals three damage to a creature.",
+   "function": "answers",
+   "doers": [
+    "Swords to Plowshares",
+    "Tranquilize",
+    "Dispatch",
+    "Fateful Absence",
+    "Chaos Warp",
+    "Airbending Lesson",
+    "Volt Charge",
+    "Lux Cannon",
+    "Organic Extinction",
+    "Starfall Invocation"
+   ],
+   "needed": 10,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (10 pieces): one fewer -0.05, one more +0.09, two +0.18, three -0.14; the removal gate fails, so this row is weak evidence. No turning point: 10 is the number tested, not a ceiling. The list has 10.",
+   "fit": "Three damage misses most of the creatures that beat this deck, and the extra clause needs an Equipment. Used in 103 of 600 games. The deck loses with it in either slot.",
+   "odds": "one of the 10 in the first 13 cards (turn 6): 77 %",
+   "swap": "Whole deck with Misthios's Fury in the seat of Waterbending Lesson: -0.78 (+-0.17).",
+   "expert": "out",
+   "real_decks_percent": 0
+  },
+  "Mongoose Lizard": {
+   "job": "Cycles for a Mountain or is a late body.",
+   "function": "lands",
+   "doers": [
+    "Command Tower",
+    "Adarkar Wastes",
+    "Shivan Reef",
+    "Sulfur Falls",
+    "Glacial Fortress",
+    "Clifftop Retreat",
+    "Radiant Summit",
+    "Rugged Prairie",
+    "Cascade Bluffs",
+    "Exotic Orchard",
+    "Spire of Industry",
+    "Seat of the Synod",
+    "Ancient Den",
+    "Great Furnace",
+    "Rustvale Bridge",
+    "Karn's Bastion",
+    "The Mycosynth Gardens",
+    "Mystic Monastery",
+    "Path of Ancestry",
+    "Island",
+    "Plains",
+    "Mountain"
+   ],
+   "needed": 37,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (37 pieces): one basic more +0.35, two +0.56, three +0.54. No turning point: 37 is the number tested, not a ceiling. The list has 37.",
+   "fit": "Two mana for a Mountain, the basic this deck needs least, or six for a creature with no link to counters or artifacts. The deck loses with it.",
+   "odds": "one of the 37 in the first 13 cards (turn 6): 100 %",
+   "swap": "Whole deck with Mongoose Lizard in the seat of Waterbending Lesson: -0.41 (+-0.17).",
+   "expert": "out",
+   "real_decks_percent": 0,
+   "seat_gain": -0.0516,
+   "seat_test": "Two more pieces of this job (Buried Ruin, Irrigated Farmland) measured as a block in the seats of two basics, whole deck: -0.05 (+-0.13). The list plays 37 lands with the basics counted; the count of names is lower because basics repeat."
+  },
+  "Narset's Reversal": {
+   "job": "Returns a spell to its owner and copies it.",
+   "function": "protection",
+   "doers": [
+    "Negate",
+    "Ripples of Potential"
+   ],
+   "needed": 2,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (2 pieces): one fewer -0.27, one more +0.33, two +0.51, three +0.42; the protection gate of the friends' pod fails. No turning point: 2 is the number tested, not a ceiling. The list has 2.",
+   "fit": "It answered 299 times in 600 games and the deck is level with it, with the copy not modelled. Two blue mana held up, and the spell can be cast again the next turn; it does nothing against what is already on the table. Declared blind, undervalued: the engine cannot say more.",
+   "odds": "one of the 2 in the first 13 cards (turn 6): 25 %",
+   "swap": "Whole deck with Narset's Reversal in the seat of Waterbending Lesson: -0.36 (+-0.18). No free Spanish copy: held by fire-lord-azula. Declared blind before measuring: It copies an opponent's instant or sorcery, whose identity the model does not know; only the counterspell half is played.",
+   "expert": "close",
+   "real_decks_percent": 0
+  },
+  "North Pole Patrol": {
+   "job": "Untaps Kilo or a rock; can tap an attacker.",
+   "function": "ways to tap Kilo",
+   "doers": [
+    "Inspirit, Flagship Vessel",
+    "Uthros Research Craft"
+   ],
+   "needed": 2,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (2 pieces): one fewer -1.70, one more +0.37, two +0.41, three +0.26. No turning point: 2 is the number tested, not a ceiling. The list has 2.",
+   "fit": "For a second proliferate the deck needs the Patrol untapped after a full round, Kilo, and two separate ways to tap him in one turn. It was cast in 467 of 600 games on turn 6 and the deck loses with it in the four pods. The expert would play it: that disagreement is listed.",
+   "odds": "one of the 2 in the first 13 cards (turn 6): 25 %",
+   "swap": "Whole deck with North Pole Patrol in the seat of Waterbending Lesson: -0.68 (+-0.18).",
+   "expert": "in",
+   "real_decks_percent": 0
+  },
+  "Ovalchase Dragster": {
+   "job": "Crewed by Kilo, a 6/1 with trample and haste.",
+   "function": "ways to tap Kilo",
+   "doers": [
+    "Inspirit, Flagship Vessel",
+    "Uthros Research Craft"
+   ],
+   "needed": 2,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (2 pieces): one fewer -1.70, one more +0.37, two +0.41, three +0.26. No turning point: 2 is the number tested, not a ceiling. The list has 2.",
+   "fit": "It tapped Kilo at home 858 times in 600 games and the deck loses with it: the body dies to any blocker, and it leaves no counter, card or mana behind for the proliferate to use.",
+   "odds": "one of the 2 in the first 13 cards (turn 6): 25 %",
+   "swap": "Whole deck with Ovalchase Dragster in the seat of Waterbending Lesson: -0.36 (+-0.17).",
+   "expert": "out",
+   "real_decks_percent": 0
+  },
+  "Overpowering Attack": {
+   "job": "Untaps attackers for a second combat.",
+   "function": "closers and attack",
+   "doers": [
+    "Hangarback Walker",
+    "Wake the Past",
+    "Darksteel Reactor",
+    "Lux Artillery",
+    "Gavel of the Righteous",
+    "Arbaaz Mir",
+    "Depthshaker Titan",
+    "Cyberdrive Awakener",
+    "Kappa Cannoneer",
+    "Alibou, Ancient Witness"
+   ],
+   "needed": 9,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (9 pieces): one fewer -1.38, one more +1.97, two +2.77, three +3.12, most of it the Gavel. No turning point: 9 is the number tested, not a ceiling. The list has 11.",
+   "fit": "The plan attacks with few creatures until the final turn, and that turn usually wins by itself. It was cast in 175 of 600 games and discarded in 137; no measurable change for the deck.",
+   "odds": "one of the 11 in the first 13 cards (turn 6): 81 %",
+   "swap": "Whole deck with Overpowering Attack in the seat of Waterbending Lesson: -0.24 (+-0.17). No free Spanish copy: held by ezio-auditore-da-firenze.",
+   "expert": "out",
+   "real_decks_percent": 0
+  },
+  "Path to Exile": {
+   "job": "Exiles a creature for one mana.",
+   "function": "answers",
+   "doers": [
+    "Swords to Plowshares",
+    "Tranquilize",
+    "Dispatch",
+    "Fateful Absence",
+    "Chaos Warp",
+    "Airbending Lesson",
+    "Volt Charge",
+    "Lux Cannon",
+    "Organic Extinction",
+    "Starfall Invocation"
+   ],
+   "needed": 10,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (10 pieces): one fewer -0.05, one more +0.09, two +0.18, three -0.14; the removal gate fails, so this row is weak evidence. No turning point: 10 is the number tested, not a ceiling. The list has 10.",
+   "fit": "The deck is level when it takes another answer's place and loses when it takes a closer's place: it was used 279 times in 600 games, and eleven answers do not win more than ten in this model. The removal gate fails, so the number is weak evidence; the expert and a quarter of the real decks play it, and only the copies settle it today.",
+   "odds": "one of the 10 in the first 13 cards (turn 6): 77 %",
+   "swap": "Whole deck with Path to Exile in the seat of Waterbending Lesson: -0.57 (+-0.18). No free Spanish copy: held by ezio-auditore-da-firenze.",
+   "expert": "in",
+   "real_decks_percent": 23
+  },
+  "Planar Cleansing": {
+   "job": "Destroys all nonland permanents.",
+   "function": "answers",
+   "doers": [
+    "Swords to Plowshares",
+    "Tranquilize",
+    "Dispatch",
+    "Fateful Absence",
+    "Chaos Warp",
+    "Airbending Lesson",
+    "Volt Charge",
+    "Lux Cannon",
+    "Organic Extinction",
+    "Starfall Invocation"
+   ],
+   "needed": 10,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (10 pieces): one fewer -0.05, one more +0.09, two +0.18, three -0.14; the removal gate fails, so this row is weak evidence. No turning point: 10 is the number tested, not a ceiling. The list has 10.",
+   "fit": "This deck has the most nonland permanents of the table and wins with them, so the spell undoes six turns of its own work. Cast in 44 of 600 games. The deck loses with it.",
+   "odds": "one of the 10 in the first 13 cards (turn 6): 77 %",
+   "swap": "Whole deck with Planar Cleansing in the seat of Waterbending Lesson: -0.61 (+-0.16).",
+   "expert": "out",
+   "real_decks_percent": 0
+  },
+  "Planar Outburst": {
+   "job": "Destroys all nonland creatures; late, animates a land.",
+   "function": "answers",
+   "doers": [
+    "Swords to Plowshares",
+    "Tranquilize",
+    "Dispatch",
+    "Fateful Absence",
+    "Chaos Warp",
+    "Airbending Lesson",
+    "Volt Charge",
+    "Lux Cannon",
+    "Organic Extinction",
+    "Starfall Invocation"
+   ],
+   "needed": 10,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (10 pieces): one fewer -0.05, one more +0.09, two +0.18, three -0.14; the removal gate fails, so this row is weak evidence. No turning point: 10 is the number tested, not a ceiling. The list has 10.",
+   "fit": "It kills Kilo and the counter makers with the rest, on turn 10.3 on average, in 127 of 600 games. Two of the ten answers already sweep and leave the deck a creature or its artifacts. Level or slightly worse; weak evidence, because the removal gate fails.",
+   "odds": "one of the 10 in the first 13 cards (turn 6): 77 %",
+   "swap": "Whole deck with Planar Outburst in the seat of Waterbending Lesson: -0.56 (+-0.16). No free Spanish copy: held by toph-the-first-metalbender.",
+   "expert": "out",
+   "real_decks_percent": 0
+  },
+  "Pull from Tomorrow": {
+   "job": "Draws X at instant speed.",
+   "function": "draw",
+   "doers": [
+    "Uthros Research Craft",
+    "Insight Engine",
+    "Jhoira, Weatherlight Captain",
+    "Emry, Lurker of the Loch",
+    "Thought Monitor",
+    "Etched Oracle",
+    "Long-Range Sensor",
+    "Planetarium of Wan Shi Tong",
+    "Tezzeret's Gambit",
+    "Experimental Augury",
+    "Thirst for Knowledge",
+    "Waterbending Lesson",
+    "Universal Surveillance"
+   ],
+   "needed": 14,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (14 pieces): one fewer -0.99, one more +1.12, two +1.58, three +1.74, most of it the Planetarium. No turning point: 14 is the number tested, not a ceiling. The list has 14.",
+   "fit": "The deck gains a little with it: the grown rocks can pay a large X late. In the first six turns it is the worst draw of the hand, and it asks for the mana of a whole turn. Under the mark, and its Spanish copy is in another list.",
+   "odds": "one of the 14 in the first 13 cards (turn 6): 88 %",
+   "swap": "Whole deck with Pull from Tomorrow in the seat of Waterbending Lesson: -0.03 (+-0.16). In the seat of Titan Forge, which the expert and a quarter of the real decks defend: +0.45 (+-0.16). No free Spanish copy: held by fire-lord-azula.",
+   "expert": "close",
+   "real_decks_percent": 21,
+   "seat_test": "Block of the 1 missing piece (Cathartic Reunion) in the seat that nobody defends (Path of Ancestry), whole deck against whole deck: +0.08 W, 99 % interval -0.13 to +0.28, 40,000 games. The sweep would use more, but no open seat pays for them.",
+   "seat_gain": 0.08
+  },
+  "Rabaroo Troop": {
+   "job": "Cycles for a Plains or is a late 3/5 body.",
+   "function": "lands",
+   "doers": [
+    "Command Tower",
+    "Adarkar Wastes",
+    "Shivan Reef",
+    "Sulfur Falls",
+    "Glacial Fortress",
+    "Clifftop Retreat",
+    "Radiant Summit",
+    "Rugged Prairie",
+    "Cascade Bluffs",
+    "Exotic Orchard",
+    "Spire of Industry",
+    "Seat of the Synod",
+    "Ancient Den",
+    "Great Furnace",
+    "Rustvale Bridge",
+    "Karn's Bastion",
+    "The Mycosynth Gardens",
+    "Mystic Monastery",
+    "Path of Ancestry",
+    "Island",
+    "Plains",
+    "Mountain"
+   ],
+   "needed": 37,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (37 pieces): one basic more +0.35, two +0.56, three +0.54. No turning point: 37 is the number tested, not a ceiling. The list has 37.",
+   "fit": "Two mana for a basic or five for a body without counters or artifacts; cast in 188 of 600 games on turn 8. The deck loses with it in the four pods.",
+   "odds": "one of the 37 in the first 13 cards (turn 6): 100 %",
+   "swap": "Whole deck with Rabaroo Troop in the seat of Waterbending Lesson: -0.39 (+-0.17).",
+   "expert": "out",
+   "real_decks_percent": 0,
+   "seat_gain": -0.0516,
+   "seat_test": "Two more pieces of this job (Buried Ruin, Irrigated Farmland) measured as a block in the seats of two basics, whole deck: -0.05 (+-0.13). The list plays 37 lands with the basics counted; the count of names is lower because basics repeat."
+  },
+  "Razortide Bridge": {
+   "job": "A white-blue artifact land that enters tapped.",
+   "function": "lands",
+   "doers": [
+    "Command Tower",
+    "Adarkar Wastes",
+    "Shivan Reef",
+    "Sulfur Falls",
+    "Glacial Fortress",
+    "Clifftop Retreat",
+    "Radiant Summit",
+    "Rugged Prairie",
+    "Cascade Bluffs",
+    "Exotic Orchard",
+    "Spire of Industry",
+    "Seat of the Synod",
+    "Ancient Den",
+    "Great Furnace",
+    "Rustvale Bridge",
+    "Karn's Bastion",
+    "The Mycosynth Gardens",
+    "Mystic Monastery",
+    "Path of Ancestry",
+    "Island",
+    "Plains",
+    "Mountain"
+   ],
+   "needed": 37,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (37 pieces): one basic more +0.35, two +0.56, three +0.54. No turning point: 37 is the number tested, not a ceiling. The list has 37.",
+   "fit": "Six of ten real decks play it and the expert too, for affinity and improvise. This list already has four artifact lands among its 40 artifacts, so those costs are paid without it, while the tapped turn is always lost; measured, the deck neither gains nor loses. A matter of taste, not of strength.",
+   "odds": "one of the 37 in the first 13 cards (turn 6): 100 %",
+   "swap": "Whole deck with Razortide Bridge in the seat of Island: -0.14 (+-0.13).",
+   "expert": "in",
+   "real_decks_percent": 61,
+   "seat_gain": -0.0516,
+   "seat_test": "Two more pieces of this job (Buried Ruin, Irrigated Farmland) measured as a block in the seats of two basics, whole deck: -0.05 (+-0.13). The list plays 37 lands with the basics counted; the count of names is lower because basics repeat."
+  },
+  "Reckless Fireweaver": {
+   "job": "Deals one damage to each opponent for each artifact that enters.",
+   "function": "closers and attack",
+   "doers": [
+    "Hangarback Walker",
+    "Wake the Past",
+    "Darksteel Reactor",
+    "Lux Artillery",
+    "Gavel of the Righteous",
+    "Arbaaz Mir",
+    "Depthshaker Titan",
+    "Cyberdrive Awakener",
+    "Kappa Cannoneer",
+    "Alibou, Ancient Witness"
+   ],
+   "needed": 9,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (9 pieces): one fewer -1.38, one more +1.97, two +2.77, three +3.12, most of it the Gavel. No turning point: 9 is the number tested, not a ceiling. The list has 11.",
+   "fit": "The deck gains a little with it, mostly against wide boards (+0.8 there): about one point of damage to each opponent per artifact from turn 3, past any blocker. Three players have 120 life, so it shortens the game and does not end it. Under the mark, and the copies are in another list.",
+   "odds": "one of the 11 in the first 13 cards (turn 6): 81 %",
+   "swap": "Whole deck with Reckless Fireweaver in the seat of Waterbending Lesson: -0.10 (+-0.19). In the seat of Titan Forge, which the expert and a quarter of the real decks defend: +0.47 (+-0.16). No free Spanish copy: held by toph-the-first-metalbender.",
+   "expert": "in",
+   "real_decks_percent": 0
+  },
+  "Relic of Legends": {
+   "job": "A rock that also makes mana by tapping Kilo.",
+   "function": "ways to tap Kilo",
+   "doers": [
+    "Inspirit, Flagship Vessel",
+    "Uthros Research Craft"
+   ],
+   "needed": 2,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (2 pieces): one fewer -1.70, one more +0.37, two +0.41, three +0.26. No turning point: 2 is the number tested, not a ceiling. The list has 2.",
+   "fit": "The deck gains a little with it: it is a color rock and the only outlet that taps Kilo for mana on the turn he lands. It costs three on the same turn as Kilo. Expert and half of the real decks play it; its Spanish copy is in another list.",
+   "odds": "one of the 2 in the first 13 cards (turn 6): 25 %",
+   "swap": "Whole deck with Relic of Legends in the seat of Waterbending Lesson: +0.06 (+-0.20). In the seat of Titan Forge, which the expert and a quarter of the real decks defend: +0.55 (+-0.10). No free Spanish copy: held by ezio-auditore-da-firenze. The number leans to the card; it stays out because the gain is under the mark of 0.50.",
+   "expert": "in",
+   "real_decks_percent": 46
+  },
+  "Resourceful Defense": {
+   "job": "Moves the counters of a permanent that leaves to another one.",
+   "function": "protection",
+   "doers": [
+    "Negate",
+    "Ripples of Potential"
+   ],
+   "needed": 2,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (2 pieces): one fewer -0.27, one more +0.33, two +0.51, three +0.42; the protection gate of the friends' pod fails. No turning point: 2 is the number tested, not a ceiling. The list has 2.",
+   "fit": "Six of ten real decks play it, and in this deck it is worth something whenever an engine full of counters dies (cast in 413 of 600 games). It protects nothing by itself: it does nothing on the turn it lands and needs a second holder in play. The deck is level with it in a closer's place and gains only if an answer leaves, and answers do not leave on a number. The best free option if the owner wants one answer fewer.",
+   "odds": "one of the 2 in the first 13 cards (turn 6): 25 %",
+   "swap": "Whole deck with Resourceful Defense in the seat of Waterbending Lesson: -0.24 (+-0.17).",
+   "expert": "close",
+   "real_decks_percent": 60
+  },
+  "Rowdy Snowballers": {
+   "job": "Puts a stun counter that Kilo can renew.",
+   "function": "answers",
+   "doers": [
+    "Swords to Plowshares",
+    "Tranquilize",
+    "Dispatch",
+    "Fateful Absence",
+    "Chaos Warp",
+    "Airbending Lesson",
+    "Volt Charge",
+    "Lux Cannon",
+    "Organic Extinction",
+    "Starfall Invocation"
+   ],
+   "needed": 10,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (10 pieces): one fewer -0.05, one more +0.09, two +0.18, three -0.14; the removal gate fails, so this row is weak evidence. No turning point: 10 is the number tested, not a ceiling. The list has 10.",
+   "fit": "The lock costs the deck a proliferate every round for one creature and leaves its abilities on. Used on a commander 309 times in 600 games and the deck still loses with it.",
+   "odds": "one of the 10 in the first 13 cards (turn 6): 77 %",
+   "swap": "Whole deck with Rowdy Snowballers in the seat of Waterbending Lesson: -0.61 (+-0.17).",
+   "expert": "close",
+   "real_decks_percent": 0
+  },
+  "Sandbenders' Storm": {
+   "job": "Destroys a creature with power 4 or greater, or animates a land.",
+   "function": "answers",
+   "doers": [
+    "Swords to Plowshares",
+    "Tranquilize",
+    "Dispatch",
+    "Fateful Absence",
+    "Chaos Warp",
+    "Airbending Lesson",
+    "Volt Charge",
+    "Lux Cannon",
+    "Organic Extinction",
+    "Starfall Invocation"
+   ],
+   "needed": 10,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (10 pieces): one fewer -0.05, one more +0.09, two +0.18, three -0.14; the removal gate fails, so this row is weak evidence. No turning point: 10 is the number tested, not a ceiling. The list has 10.",
+   "fit": "The pieces that beat this deck early are small engines, which it cannot touch, and four mana takes the turn of an engine of my own. Cast in 35 of 600 games. The deck loses with it.",
+   "odds": "one of the 10 in the first 13 cards (turn 6): 77 %",
+   "swap": "Whole deck with Sandbenders' Storm in the seat of Waterbending Lesson: -0.68 (+-0.16).",
+   "expert": "out",
+   "real_decks_percent": 0
+  },
+  "Secluded Steppe": {
+   "job": "A white land that enters tapped and can be cycled.",
+   "function": "lands",
+   "doers": [
+    "Command Tower",
+    "Adarkar Wastes",
+    "Shivan Reef",
+    "Sulfur Falls",
+    "Glacial Fortress",
+    "Clifftop Retreat",
+    "Radiant Summit",
+    "Rugged Prairie",
+    "Cascade Bluffs",
+    "Exotic Orchard",
+    "Spire of Industry",
+    "Seat of the Synod",
+    "Ancient Den",
+    "Great Furnace",
+    "Rustvale Bridge",
+    "Karn's Bastion",
+    "The Mycosynth Gardens",
+    "Mystic Monastery",
+    "Path of Ancestry",
+    "Island",
+    "Plains",
+    "Mountain"
+   ],
+   "needed": 37,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (37 pieces): one basic more +0.35, two +0.56, three +0.54. No turning point: 37 is the number tested, not a ceiling. The list has 37.",
+   "fit": "One color, not the main one, and a lost turn. The deck loses about a quarter of a point against a basic.",
+   "odds": "one of the 37 in the first 13 cards (turn 6): 100 %",
+   "swap": "Whole deck with Secluded Steppe in the seat of Island: -0.24 (+-0.15).",
+   "expert": "out",
+   "real_decks_percent": 17,
+   "seat_gain": -0.0516,
+   "seat_test": "Two more pieces of this job (Buried Ruin, Irrigated Farmland) measured as a block in the seats of two basics, whole deck: -0.05 (+-0.13). The list plays 37 lands with the basics counted; the count of names is lower because basics repeat."
+  },
+  "Settlement Blacksmith": {
+   "job": "A 3/3 that draws a card on arrival if I have an Equipment.",
+   "function": "draw",
+   "doers": [
+    "Uthros Research Craft",
+    "Insight Engine",
+    "Jhoira, Weatherlight Captain",
+    "Emry, Lurker of the Loch",
+    "Thought Monitor",
+    "Etched Oracle",
+    "Long-Range Sensor",
+    "Planetarium of Wan Shi Tong",
+    "Tezzeret's Gambit",
+    "Experimental Augury",
+    "Thirst for Knowledge",
+    "Waterbending Lesson",
+    "Universal Surveillance"
+   ],
+   "needed": 14,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (14 pieces): one fewer -0.99, one more +1.12, two +1.58, three +1.74, most of it the Planetarium. No turning point: 14 is the number tested, not a ceiling. The list has 14.",
+   "fit": "The list has one Equipment at most, so the draw is off in nearly every game and what remains is a 3/3 for three with no link to artifacts or counters. The deck loses with it.",
+   "odds": "one of the 14 in the first 13 cards (turn 6): 88 %",
+   "swap": "Whole deck with Settlement Blacksmith in the seat of Waterbending Lesson: -0.64 (+-0.17).",
+   "expert": "out",
+   "real_decks_percent": 0,
+   "seat_test": "Block of the 1 missing piece (Cathartic Reunion) in the seat that nobody defends (Path of Ancestry), whole deck against whole deck: +0.08 W, 99 % interval -0.13 to +0.28, 40,000 games. The sweep would use more, but no open seat pays for them.",
+   "seat_gain": 0.08
+  },
+  "Silverbluff Bridge": {
+   "job": "A blue-red artifact land that enters tapped.",
+   "function": "lands",
+   "doers": [
+    "Command Tower",
+    "Adarkar Wastes",
+    "Shivan Reef",
+    "Sulfur Falls",
+    "Glacial Fortress",
+    "Clifftop Retreat",
+    "Radiant Summit",
+    "Rugged Prairie",
+    "Cascade Bluffs",
+    "Exotic Orchard",
+    "Spire of Industry",
+    "Seat of the Synod",
+    "Ancient Den",
+    "Great Furnace",
+    "Rustvale Bridge",
+    "Karn's Bastion",
+    "The Mycosynth Gardens",
+    "Mystic Monastery",
+    "Path of Ancestry",
+    "Island",
+    "Plains",
+    "Mountain"
+   ],
+   "needed": 37,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (37 pieces): one basic more +0.35, two +0.56, three +0.54. No turning point: 37 is the number tested, not a ceiling. The list has 37.",
+   "fit": "Same case as its white-blue sister: played in six of ten real decks, and by the expert. The deck has 40 artifacts, so metalcraft and affinity are on without it, and the turn it costs balances the rest. Level in the measurement, in both slots.",
+   "odds": "one of the 37 in the first 13 cards (turn 6): 100 %",
+   "swap": "Whole deck with Silverbluff Bridge in the seat of Island: -0.14 (+-0.13).",
+   "expert": "in",
+   "real_decks_percent": 59,
+   "seat_gain": -0.0516,
+   "seat_test": "Two more pieces of this job (Buried Ruin, Irrigated Farmland) measured as a block in the seats of two basics, whole deck: -0.05 (+-0.13). The list plays 37 lands with the basics counted; the count of names is lower because basics repeat."
+  },
+  "Skycloud Expanse": {
+   "job": "Turns one mana into white and blue.",
+   "function": "lands",
+   "doers": [
+    "Command Tower",
+    "Adarkar Wastes",
+    "Shivan Reef",
+    "Sulfur Falls",
+    "Glacial Fortress",
+    "Clifftop Retreat",
+    "Radiant Summit",
+    "Rugged Prairie",
+    "Cascade Bluffs",
+    "Exotic Orchard",
+    "Spire of Industry",
+    "Seat of the Synod",
+    "Ancient Den",
+    "Great Furnace",
+    "Rustvale Bridge",
+    "Karn's Bastion",
+    "The Mycosynth Gardens",
+    "Mystic Monastery",
+    "Path of Ancestry",
+    "Island",
+    "Plains",
+    "Mountain"
+   ],
+   "needed": 37,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (37 pieces): one basic more +0.35, two +0.56, three +0.54. No turning point: 37 is the number tested, not a ceiling. The list has 37.",
+   "fit": "It makes nothing alone, so an opening hand with it and one other land is slower; later it colors the colorless mana of Sol Ring and Chalice. Both effects cancel out: the deck is level with it. The expert and four of ten real decks play it.",
+   "odds": "one of the 37 in the first 13 cards (turn 6): 100 %",
+   "swap": "Whole deck with Skycloud Expanse in the seat of Island: -0.09 (+-0.11).",
+   "expert": "in",
+   "real_decks_percent": 43,
+   "seat_gain": -0.0516,
+   "seat_test": "Two more pieces of this job (Buried Ruin, Irrigated Farmland) measured as a block in the seats of two basics, whole deck: -0.05 (+-0.13). The list plays 37 lands with the basics counted; the count of names is lower because basics repeat."
+  },
+  "Sokrates, Athenian Teacher": {
+   "job": "Prevents an attack and shares cards with the attacker.",
+   "function": "draw",
+   "doers": [
+    "Uthros Research Craft",
+    "Insight Engine",
+    "Jhoira, Weatherlight Captain",
+    "Emry, Lurker of the Loch",
+    "Thought Monitor",
+    "Etched Oracle",
+    "Long-Range Sensor",
+    "Planetarium of Wan Shi Tong",
+    "Tezzeret's Gambit",
+    "Experimental Augury",
+    "Thirst for Knowledge",
+    "Waterbending Lesson",
+    "Universal Surveillance"
+   ],
+   "needed": 14,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (14 pieces): one fewer -0.99, one more +1.12, two +1.58, three +1.74, most of it the Planetarium. No turning point: 14 is the number tested, not a ceiling. The list has 14.",
+   "fit": "He gives cards to an opponent as well, in a deck that wins by outgrowing the table, and he is neither artifact nor holder of counters. Declared blind, undervalued: how the table would steer its attacks around him is not modelled, so the zero measured is not a proof.",
+   "odds": "one of the 14 in the first 13 cards (turn 6): 88 %",
+   "swap": "Whole deck with Sokrates, Athenian Teacher in the seat of Waterbending Lesson: -0.25 (+-0.17). Declared blind before measuring: Sokratic Dialogue shares cards with the attacker and changes whom the table attacks (politics); the model only prevents one attack a turn.",
+   "expert": "out",
+   "real_decks_percent": 0,
+   "seat_test": "Block of the 1 missing piece (Cathartic Reunion) in the seat that nobody defends (Path of Ancestry), whole deck against whole deck: +0.08 W, 99 % interval -0.13 to +0.28, 40,000 games. The sweep would use more, but no open seat pays for them.",
+   "seat_gain": 0.08
+  },
+  "Solve the Equation": {
+   "job": "Finds an instant or sorcery.",
+   "function": "draw",
+   "doers": [
+    "Uthros Research Craft",
+    "Insight Engine",
+    "Jhoira, Weatherlight Captain",
+    "Emry, Lurker of the Loch",
+    "Thought Monitor",
+    "Etched Oracle",
+    "Long-Range Sensor",
+    "Planetarium of Wan Shi Tong",
+    "Tezzeret's Gambit",
+    "Experimental Augury",
+    "Thirst for Knowledge",
+    "Waterbending Lesson",
+    "Universal Surveillance"
+   ],
+   "needed": 14,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (14 pieces): one fewer -0.99, one more +1.12, two +1.58, three +1.74, most of it the Planetarium. No turning point: 14 is the number tested, not a ceiling. The list has 14.",
+   "fit": "The cards that win for this deck are artifacts, and three mana plus the card found is a full turn; it would find a wipe when behind. No measurable change.",
+   "odds": "one of the 14 in the first 13 cards (turn 6): 88 %",
+   "swap": "Whole deck with Solve the Equation in the seat of Waterbending Lesson: -0.16 (+-0.18). In the seat of Titan Forge, which the expert and a quarter of the real decks defend: +0.27 (+-0.17). No free Spanish copy: held by fire-lord-azula.",
+   "expert": "out",
+   "real_decks_percent": 0,
+   "seat_test": "Block of the 1 missing piece (Cathartic Reunion) in the seat that nobody defends (Path of Ancestry), whole deck against whole deck: +0.08 W, 99 % interval -0.13 to +0.28, 40,000 games. The sweep would use more, but no open seat pays for them.",
+   "seat_gain": 0.08
+  },
+  "Stone Quarry": {
+   "job": "A red-white land that enters tapped.",
+   "function": "lands",
+   "doers": [
+    "Command Tower",
+    "Adarkar Wastes",
+    "Shivan Reef",
+    "Sulfur Falls",
+    "Glacial Fortress",
+    "Clifftop Retreat",
+    "Radiant Summit",
+    "Rugged Prairie",
+    "Cascade Bluffs",
+    "Exotic Orchard",
+    "Spire of Industry",
+    "Seat of the Synod",
+    "Ancient Den",
+    "Great Furnace",
+    "Rustvale Bridge",
+    "Karn's Bastion",
+    "The Mycosynth Gardens",
+    "Mystic Monastery",
+    "Path of Ancestry",
+    "Island",
+    "Plains",
+    "Mountain"
+   ],
+   "needed": 37,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (37 pieces): one basic more +0.35, two +0.56, three +0.54. No turning point: 37 is the number tested, not a ceiling. The list has 37.",
+   "fit": "The pair the deck needs least, always a turn late, and no artifact. It loses against a basic in every pod but one.",
+   "odds": "one of the 37 in the first 13 cards (turn 6): 100 %",
+   "swap": "Whole deck with Stone Quarry in the seat of Island: -0.31 (+-0.13).",
+   "expert": "out",
+   "real_decks_percent": 0,
+   "seat_gain": -0.0516,
+   "seat_test": "Two more pieces of this job (Buried Ruin, Irrigated Farmland) measured as a block in the seats of two basics, whole deck: -0.05 (+-0.13). The list plays 37 lands with the basics counted; the count of names is lower because basics repeat."
+  },
+  "Swan Song": {
+   "job": "Counters an instant, sorcery or enchantment for one mana.",
+   "function": "protection",
+   "doers": [
+    "Negate",
+    "Ripples of Potential"
+   ],
+   "needed": 2,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (2 pieces): one fewer -0.27, one more +0.33, two +0.51, three +0.42; the protection gate of the friends' pod fails. No turning point: 2 is the number tested, not a ceiling. The list has 2.",
+   "fit": "The deck gains with it: it answered 418 times in 600 games, for one mana, which leaves the turn free for an engine. More than half of the real decks and the expert play it. This is an argument FOR it; only the copies keep it out.",
+   "odds": "one of the 2 in the first 13 cards (turn 6): 25 %",
+   "swap": "Whole deck with Swan Song in the seat of Waterbending Lesson: -0.09 (+-0.19). In the seat of Titan Forge, which the expert and a quarter of the real decks defend: +0.40 (+-0.16). No free Spanish copy: held by fire-lord-azula.",
+   "expert": "in",
+   "real_decks_percent": 63
+  },
+  "Temple of Enlightenment": {
+   "job": "A white-blue land that enters tapped and scries 1.",
+   "function": "lands",
+   "doers": [
+    "Command Tower",
+    "Adarkar Wastes",
+    "Shivan Reef",
+    "Sulfur Falls",
+    "Glacial Fortress",
+    "Clifftop Retreat",
+    "Radiant Summit",
+    "Rugged Prairie",
+    "Cascade Bluffs",
+    "Exotic Orchard",
+    "Spire of Industry",
+    "Seat of the Synod",
+    "Ancient Den",
+    "Great Furnace",
+    "Rustvale Bridge",
+    "Karn's Bastion",
+    "The Mycosynth Gardens",
+    "Mystic Monastery",
+    "Path of Ancestry",
+    "Island",
+    "Plains",
+    "Mountain"
+   ],
+   "needed": 37,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (37 pieces): one basic more +0.35, two +0.56, three +0.54. No turning point: 37 is the number tested, not a ceiling. The list has 37.",
+   "fit": "One look at the top card does not pay for the turn it takes from a deck that has a play on each of turns 1 to 4. Slightly worse than a basic.",
+   "odds": "one of the 37 in the first 13 cards (turn 6): 100 %",
+   "swap": "Whole deck with Temple of Enlightenment in the seat of Island: -0.21 (+-0.14).",
+   "expert": "out",
+   "real_decks_percent": 36,
+   "seat_gain": -0.0516,
+   "seat_test": "Two more pieces of this job (Buried Ruin, Irrigated Farmland) measured as a block in the seats of two basics, whole deck: -0.05 (+-0.13). The list plays 37 lands with the basics counted; the count of names is lower because basics repeat."
+  },
+  "Temple of Epiphany": {
+   "job": "A blue-red land that enters tapped and scries 1.",
+   "function": "lands",
+   "doers": [
+    "Command Tower",
+    "Adarkar Wastes",
+    "Shivan Reef",
+    "Sulfur Falls",
+    "Glacial Fortress",
+    "Clifftop Retreat",
+    "Radiant Summit",
+    "Rugged Prairie",
+    "Cascade Bluffs",
+    "Exotic Orchard",
+    "Spire of Industry",
+    "Seat of the Synod",
+    "Ancient Den",
+    "Great Furnace",
+    "Rustvale Bridge",
+    "Karn's Bastion",
+    "The Mycosynth Gardens",
+    "Mystic Monastery",
+    "Path of Ancestry",
+    "Island",
+    "Plains",
+    "Mountain"
+   ],
+   "needed": 37,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (37 pieces): one basic more +0.35, two +0.56, three +0.54. No turning point: 37 is the number tested, not a ceiling. The list has 37.",
+   "fit": "The deck already accepts three lands that enter tapped, each of which gives three colors or is an artifact; a fourth one costs tempo for a scry. Level or slightly worse.",
+   "odds": "one of the 37 in the first 13 cards (turn 6): 100 %",
+   "swap": "Whole deck with Temple of Epiphany in the seat of Island: -0.17 (+-0.14).",
+   "expert": "out",
+   "real_decks_percent": 35,
+   "seat_gain": -0.0516,
+   "seat_test": "Two more pieces of this job (Buried Ruin, Irrigated Farmland) measured as a block in the seats of two basics, whole deck: -0.05 (+-0.13). The list plays 37 lands with the basics counted; the count of names is lower because basics repeat."
+  },
+  "Temple of Triumph": {
+   "job": "A red-white land that enters tapped and scries 1.",
+   "function": "lands",
+   "doers": [
+    "Command Tower",
+    "Adarkar Wastes",
+    "Shivan Reef",
+    "Sulfur Falls",
+    "Glacial Fortress",
+    "Clifftop Retreat",
+    "Radiant Summit",
+    "Rugged Prairie",
+    "Cascade Bluffs",
+    "Exotic Orchard",
+    "Spire of Industry",
+    "Seat of the Synod",
+    "Ancient Den",
+    "Great Furnace",
+    "Rustvale Bridge",
+    "Karn's Bastion",
+    "The Mycosynth Gardens",
+    "Mystic Monastery",
+    "Path of Ancestry",
+    "Island",
+    "Plains",
+    "Mountain"
+   ],
+   "needed": 37,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (37 pieces): one basic more +0.35, two +0.56, three +0.54. No turning point: 37 is the number tested, not a ceiling. The list has 37.",
+   "fit": "No blue, always tapped: the deck loses a quarter of a point against an Island.",
+   "odds": "one of the 37 in the first 13 cards (turn 6): 100 %",
+   "swap": "Whole deck with Temple of Triumph in the seat of Island: -0.31 (+-0.14).",
+   "expert": "out",
+   "real_decks_percent": 31,
+   "seat_gain": -0.0516,
+   "seat_test": "Two more pieces of this job (Buried Ruin, Irrigated Farmland) measured as a block in the seats of two basics, whole deck: -0.05 (+-0.13). The list plays 37 lands with the basics counted; the count of names is lower because basics repeat."
+  },
+  "Teo, Spirited Glider": {
+   "job": "Loots and places a counter when flyers attack.",
+   "function": "draw",
+   "doers": [
+    "Uthros Research Craft",
+    "Insight Engine",
+    "Jhoira, Weatherlight Captain",
+    "Emry, Lurker of the Loch",
+    "Thought Monitor",
+    "Etched Oracle",
+    "Long-Range Sensor",
+    "Planetarium of Wan Shi Tong",
+    "Tezzeret's Gambit",
+    "Experimental Augury",
+    "Thirst for Knowledge",
+    "Waterbending Lesson",
+    "Universal Surveillance"
+   ],
+   "needed": 14,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (14 pieces): one fewer -0.99, one more +1.12, two +1.58, three +1.74, most of it the Planetarium. No turning point: 14 is the number tested, not a ceiling. The list has 14.",
+   "fit": "The plan has few flyers before its final attack, so the loot starts late (cast on turn 7.3) and it changes a card for a card. No measurable change.",
+   "odds": "one of the 14 in the first 13 cards (turn 6): 88 %",
+   "swap": "Whole deck with Teo, Spirited Glider in the seat of Waterbending Lesson: -0.29 (+-0.16).",
+   "expert": "out",
+   "real_decks_percent": 0,
+   "seat_test": "Block of the 1 missing piece (Cathartic Reunion) in the seat that nobody defends (Path of Ancestry), whole deck against whole deck: +0.08 W, 99 % interval -0.13 to +0.28, 40,000 games. The sweep would use more, but no open seat pays for them.",
+   "seat_gain": 0.08
+  },
+  "Terramorphic Expanse": {
+   "job": "Finds a basic, tapped, one turn late.",
+   "function": "lands",
+   "doers": [
+    "Command Tower",
+    "Adarkar Wastes",
+    "Shivan Reef",
+    "Sulfur Falls",
+    "Glacial Fortress",
+    "Clifftop Retreat",
+    "Radiant Summit",
+    "Rugged Prairie",
+    "Cascade Bluffs",
+    "Exotic Orchard",
+    "Spire of Industry",
+    "Seat of the Synod",
+    "Ancient Den",
+    "Great Furnace",
+    "Rustvale Bridge",
+    "Karn's Bastion",
+    "The Mycosynth Gardens",
+    "Mystic Monastery",
+    "Path of Ancestry",
+    "Island",
+    "Plains",
+    "Mountain"
+   ],
+   "needed": 37,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (37 pieces): one basic more +0.35, two +0.56, three +0.54. No turning point: 37 is the number tested, not a ceiling. The list has 37.",
+   "fit": "It gives this three-color deck a single color and takes the tempo of a turn; there is no landfall or graveyard use in the list. Slightly worse than a basic.",
+   "odds": "one of the 37 in the first 13 cards (turn 6): 100 %",
+   "swap": "Whole deck with Terramorphic Expanse in the seat of Island: -0.21 (+-0.17).",
+   "expert": "out",
+   "real_decks_percent": 0,
+   "seat_gain": -0.0516,
+   "seat_test": "Two more pieces of this job (Buried Ruin, Irrigated Farmland) measured as a block in the seats of two basics, whole deck: -0.05 (+-0.13). The list plays 37 lands with the basics counted; the count of names is lower because basics repeat."
+  },
+  "Threefold Thunderhulk": {
+   "job": "A seven-mana artifact with three counters that makes that many Gnomes, and more with each attack.",
+   "function": "closers and attack",
+   "doers": [
+    "Hangarback Walker",
+    "Wake the Past",
+    "Darksteel Reactor",
+    "Lux Artillery",
+    "Gavel of the Righteous",
+    "Arbaaz Mir",
+    "Depthshaker Titan",
+    "Cyberdrive Awakener",
+    "Kappa Cannoneer",
+    "Alibou, Ancient Witness"
+   ],
+   "needed": 9,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (9 pieces): one fewer -1.38, one more +1.97, two +2.77, three +3.12, most of it the Gavel. No turning point: 9 is the number tested, not a ceiling. The list has 11.",
+   "fit": "The deck gains with it: its counters grow with Kilo (918 proliferated in 600 games) and it rebuilds a board alone. It was cast in 354 of 600 games on turn 8.2, so it is a dead card in the opening hands that decide this deck's speed.",
+   "odds": "one of the 11 in the first 13 cards (turn 6): 81 %",
+   "swap": "Whole deck with Threefold Thunderhulk in the seat of Waterbending Lesson: +0.14 (+-0.17). In the seat of Titan Forge, which the expert and a quarter of the real decks defend: +0.55 (+-0.09). The number leans to the card; it stays out because the gain is under the mark of 0.50.",
+   "expert": "close",
+   "real_decks_percent": 30
+  },
+  "Thrill of Possibility": {
+   "job": "Discards a card to draw two.",
+   "function": "draw",
+   "doers": [
+    "Uthros Research Craft",
+    "Insight Engine",
+    "Jhoira, Weatherlight Captain",
+    "Emry, Lurker of the Loch",
+    "Thought Monitor",
+    "Etched Oracle",
+    "Long-Range Sensor",
+    "Planetarium of Wan Shi Tong",
+    "Tezzeret's Gambit",
+    "Experimental Augury",
+    "Thirst for Knowledge",
+    "Waterbending Lesson",
+    "Universal Surveillance"
+   ],
+   "needed": 14,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (14 pieces): one fewer -0.99, one more +1.12, two +1.58, three +1.74, most of it the Planetarium. No turning point: 14 is the number tested, not a ceiling. The list has 14.",
+   "fit": "The deck gains a little by trading a late land for a fresh card, but it nets nothing, and the plan runs out of cards by turn 6. It leaves no artifact or counter behind. Under the mark.",
+   "odds": "one of the 14 in the first 13 cards (turn 6): 88 %",
+   "swap": "Whole deck with Thrill of Possibility in the seat of Waterbending Lesson: -0.15 (+-0.17). In the seat of Titan Forge, which the expert and a quarter of the real decks defend: +0.34 (+-0.16). No free Spanish copy: held by fire-lord-azula.",
+   "expert": "out",
+   "real_decks_percent": 0,
+   "seat_test": "Block of the 1 missing piece (Cathartic Reunion) in the seat that nobody defends (Path of Ancestry), whole deck against whole deck: +0.08 W, 99 % interval -0.13 to +0.28, 40,000 games. The sweep would use more, but no open seat pays for them.",
+   "seat_gain": 0.08
+  },
+  "Thrummingbird": {
+   "job": "A 1/1 flyer that proliferates when it connects.",
+   "function": "counter and proliferate sources",
+   "doers": [
+    "Everflowing Chalice",
+    "Pentad Prism",
+    "Solar Array",
+    "Astral Cornucopia",
+    "Crystalline Crawler",
+    "Empowered Autogenerator",
+    "Inspirit, Flagship Vessel",
+    "Uthros Research Craft",
+    "Coretapper",
+    "Steel Overseer",
+    "Surge Conductor",
+    "Tekuthal, Inquiry Dominus",
+    "Patrolling Peacemaker",
+    "Chrome Host Seedshark",
+    "Deepglow Skate",
+    "Insight Engine",
+    "Etched Oracle",
+    "Long-Range Sensor",
+    "Tezzeret's Gambit",
+    "Experimental Augury",
+    "Volt Charge",
+    "Hangarback Walker",
+    "Ripples of Potential",
+    "Lux Cannon",
+    "Darksteel Reactor",
+    "Lux Artillery",
+    "Gavel of the Righteous",
+    "Kappa Cannoneer",
+    "Karn's Bastion"
+   ],
+   "needed": 30,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (30 pieces): one fewer -1.14, one more +1.97, two +2.26, three +2.37, nearly all of it the Gavel. No turning point: 30 is the number tested, not a ceiling. The list has 31.",
+   "fit": "Half of the real decks and the expert play it. It connected 1,678 times in 600 games, and a proliferate that early finds one or two counters to grow, so the deck as a whole is level with it. It keeps the plan alive when Kilo is gone, and any flying blocker or ping stops it. A disagreement, listed as such.",
+   "odds": "one of the 31 in the first 13 cards (turn 6): 99 %",
+   "swap": "Whole deck with Thrummingbird in the seat of Waterbending Lesson: -0.20 (+-0.18).",
+   "expert": "in",
+   "real_decks_percent": 53,
+   "seat_test": "Block of the 1 missing piece (Thrummingbird) in the seat that nobody defends (Path of Ancestry), whole deck against whole deck: -0.18 W, 99 % interval -0.37 to +0.02, 40,000 games. The sweep would use more, but no open seat pays for them.",
+   "seat_gain": -0.18
+  },
+  "Torrential Gearhulk": {
+   "job": "A 5/6 with flash that casts an instant from the graveyard again.",
+   "function": "answers",
+   "doers": [
+    "Swords to Plowshares",
+    "Tranquilize",
+    "Dispatch",
+    "Fateful Absence",
+    "Chaos Warp",
+    "Airbending Lesson",
+    "Volt Charge",
+    "Lux Cannon",
+    "Organic Extinction",
+    "Starfall Invocation"
+   ],
+   "needed": 10,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (10 pieces): one fewer -0.05, one more +0.09, two +0.18, three -0.14; the removal gate fails, so this row is weak evidence. No turning point: 10 is the number tested, not a ceiling. The list has 10.",
+   "fit": "Six mana with double blue at the point where the plan wants a closer; the instants of the list cost one to three, so the free cast saves little. The deck is level with it.",
+   "odds": "one of the 10 in the first 13 cards (turn 6): 77 %",
+   "swap": "Whole deck with Torrential Gearhulk in the seat of Waterbending Lesson: -0.29 (+-0.17). No free Spanish copy: held by fire-lord-azula.",
+   "expert": "close",
+   "real_decks_percent": 0
+  },
+  "Towering Viewpoint": {
+   "job": "A 0/4 blocker with reach that gives flying for {3}.",
+   "function": "closers and attack",
+   "doers": [
+    "Hangarback Walker",
+    "Wake the Past",
+    "Darksteel Reactor",
+    "Lux Artillery",
+    "Gavel of the Righteous",
+    "Arbaaz Mir",
+    "Depthshaker Titan",
+    "Cyberdrive Awakener",
+    "Kappa Cannoneer",
+    "Alibou, Ancient Witness"
+   ],
+   "needed": 9,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (9 pieces): one fewer -1.38, one more +1.97, two +2.77, three +3.12, most of it the Gavel. No turning point: 9 is the number tested, not a ceiling. The list has 11.",
+   "fit": "The deck gains a little, half of it in the friends' pod, where a 0/4 with reach stops early flyers (884 blocks in 600 games) and Kilo makes it larger. Its flying costs three mana each turn. Under the mark, and the expert would not play it.",
+   "odds": "one of the 11 in the first 13 cards (turn 6): 81 %",
+   "swap": "Whole deck with Towering Viewpoint in the seat of Waterbending Lesson: +0.00 (+-0.18). In the seat of Titan Forge, which the expert and a quarter of the real decks defend: +0.39 (+-0.15). The number leans to the card; it stays out because the gain is under the mark of 0.50.",
+   "expert": "out",
+   "real_decks_percent": 0
+  },
+  "Vibrant Cityscape": {
+   "job": "Finds a basic, tapped, when sacrificed.",
+   "function": "lands",
+   "doers": [
+    "Command Tower",
+    "Adarkar Wastes",
+    "Shivan Reef",
+    "Sulfur Falls",
+    "Glacial Fortress",
+    "Clifftop Retreat",
+    "Radiant Summit",
+    "Rugged Prairie",
+    "Cascade Bluffs",
+    "Exotic Orchard",
+    "Spire of Industry",
+    "Seat of the Synod",
+    "Ancient Den",
+    "Great Furnace",
+    "Rustvale Bridge",
+    "Karn's Bastion",
+    "The Mycosynth Gardens",
+    "Mystic Monastery",
+    "Path of Ancestry",
+    "Island",
+    "Plains",
+    "Mountain"
+   ],
+   "needed": 37,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (37 pieces): one basic more +0.35, two +0.56, three +0.54. No turning point: 37 is the number tested, not a ceiling. The list has 37.",
+   "fit": "A turn late for one color, and no card of the list looks at landfall or at lands in the graveyard, so the deck pays the tempo for nothing.",
+   "odds": "one of the 37 in the first 13 cards (turn 6): 100 %",
+   "swap": "Whole deck with Vibrant Cityscape in the seat of Island: -0.21 (+-0.17).",
+   "expert": "out",
+   "real_decks_percent": 0,
+   "seat_gain": -0.0516,
+   "seat_test": "Two more pieces of this job (Buried Ruin, Irrigated Farmland) measured as a block in the seats of two basics, whole deck: -0.05 (+-0.13). The list plays 37 lands with the basics counted; the count of names is lower because basics repeat."
+  },
+  "Watery Grasp": {
+   "job": "Keeps a creature tapped; waterbend five shuffles it away.",
+   "function": "answers",
+   "doers": [
+    "Swords to Plowshares",
+    "Tranquilize",
+    "Dispatch",
+    "Fateful Absence",
+    "Chaos Warp",
+    "Airbending Lesson",
+    "Volt Charge",
+    "Lux Cannon",
+    "Organic Extinction",
+    "Starfall Invocation"
+   ],
+   "needed": 10,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (10 pieces): one fewer -0.05, one more +0.09, two +0.18, three -0.14; the removal gate fails, so this row is weak evidence. No turning point: 10 is the number tested, not a ceiling. The list has 10.",
+   "fit": "The worst swap of the whole screen: 512 of its 529 targets were commanders, whose abilities stay on, and the five taps to be rid of them are the deck's mana for that turn.",
+   "odds": "one of the 10 in the first 13 cards (turn 6): 77 %",
+   "swap": "Whole deck with Watery Grasp in the seat of Waterbending Lesson: -1.17 (+-0.18).",
+   "expert": "close",
+   "real_decks_percent": 0
+  },
+  "Zuko, Exiled Prince": {
+   "job": "A 4/3 whose {3} gives the top card of the library to play this turn.",
+   "function": "draw",
+   "doers": [
+    "Uthros Research Craft",
+    "Insight Engine",
+    "Jhoira, Weatherlight Captain",
+    "Emry, Lurker of the Loch",
+    "Thought Monitor",
+    "Etched Oracle",
+    "Long-Range Sensor",
+    "Planetarium of Wan Shi Tong",
+    "Tezzeret's Gambit",
+    "Experimental Augury",
+    "Thirst for Knowledge",
+    "Waterbending Lesson",
+    "Universal Surveillance"
+   ],
+   "needed": 14,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (14 pieces): one fewer -0.99, one more +1.12, two +1.58, three +1.74, most of it the Planetarium. No turning point: 14 is the number tested, not a ceiling. The list has 14.",
+   "fit": "He turns spare mana into cards, but a third of the cards he digs cannot be played that turn, and he is neither an artifact nor a holder of counters. Against an empty slot the whole deck loses only about a third of a point without him.",
+   "odds": "one of the 14 in the first 13 cards (turn 6): 88 %",
+   "swap": "Whole deck with Zuko, Exiled Prince in the seat of Waterbending Lesson: -0.28 (+-0.16).",
+   "expert": "out",
+   "real_decks_percent": 0,
+   "seat_test": "Block of the 1 missing piece (Cathartic Reunion) in the seat that nobody defends (Path of Ancestry), whole deck against whole deck: +0.08 W, 99 % interval -0.13 to +0.28, 40,000 games. The sweep would use more, but no open seat pays for them.",
+   "seat_gain": 0.08
+  },
+  "Contentious Plan": {
+   "doers": [
+    "Uthros Research Craft",
+    "Insight Engine",
+    "Jhoira, Weatherlight Captain",
+    "Emry, Lurker of the Loch",
+    "Thought Monitor",
+    "Etched Oracle",
+    "Long-Range Sensor",
+    "Planetarium of Wan Shi Tong",
+    "Tezzeret's Gambit",
+    "Experimental Augury",
+    "Thirst for Knowledge",
+    "Waterbending Lesson",
+    "Universal Surveillance"
+   ],
+   "needed": 14,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (14 pieces): one fewer -0.99, one more +1.12, two +1.58, three +1.74, most of it the Planetarium. No turning point: 14 is the number tested, not a ceiling. The list has 14.",
+   "function": "draw",
+   "job": "Proliferate that replaces itself",
+   "fit": "The sweep of draw pays for engines that act each turn, most of it for one that casts from the library; a single card for two mana changes the hand and not the board.",
+   "seat_test": "Block of the 1 missing piece (Cathartic Reunion) in the seat that nobody defends (Path of Ancestry), whole deck against whole deck: +0.08 W, 99 % interval -0.13 to +0.28, 40,000 games. The sweep would use more, but no open seat pays for them.",
+   "seat_gain": 0.08
+  },
+  "Loyal Inventor": {
+   "doers": [
+    "Uthros Research Craft",
+    "Insight Engine",
+    "Jhoira, Weatherlight Captain",
+    "Emry, Lurker of the Loch",
+    "Thought Monitor",
+    "Etched Oracle",
+    "Long-Range Sensor",
+    "Planetarium of Wan Shi Tong",
+    "Tezzeret's Gambit",
+    "Experimental Augury",
+    "Thirst for Knowledge",
+    "Waterbending Lesson",
+    "Universal Surveillance"
+   ],
+   "needed": 14,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (14 pieces): one fewer -0.99, one more +1.12, two +1.58, three +1.74, most of it the Planetarium. No turning point: 14 is the number tested, not a ceiling. The list has 14.",
+   "function": "draw",
+   "job": "Tutor for the best artifact of the deck",
+   "fit": "The deck has many artifacts of the same value and no single one that it must find, so a tutor that gives no extra card slows the turn in which it should add counters.",
+   "seat_test": "Block of the 1 missing piece (Cathartic Reunion) in the seat that nobody defends (Path of Ancestry), whole deck against whole deck: +0.08 W, 99 % interval -0.13 to +0.28, 40,000 games. The sweep would use more, but no open seat pays for them.",
+   "seat_gain": 0.08
+  },
+  "Strionic Resonator": {
+   "doers": [
+    "Everflowing Chalice",
+    "Pentad Prism",
+    "Solar Array",
+    "Astral Cornucopia",
+    "Crystalline Crawler",
+    "Empowered Autogenerator",
+    "Inspirit, Flagship Vessel",
+    "Uthros Research Craft",
+    "Coretapper",
+    "Steel Overseer",
+    "Surge Conductor",
+    "Tekuthal, Inquiry Dominus",
+    "Patrolling Peacemaker",
+    "Chrome Host Seedshark",
+    "Deepglow Skate",
+    "Insight Engine",
+    "Etched Oracle",
+    "Long-Range Sensor",
+    "Tezzeret's Gambit",
+    "Experimental Augury",
+    "Volt Charge",
+    "Hangarback Walker",
+    "Ripples of Potential",
+    "Lux Cannon",
+    "Darksteel Reactor",
+    "Lux Artillery",
+    "Gavel of the Righteous",
+    "Kappa Cannoneer",
+    "Karn's Bastion"
+   ],
+   "needed": 30,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (30 pieces): one fewer -1.14, one more +1.97, two +2.26, three +2.37, nearly all of it the Gavel. No turning point: 30 is the number tested, not a ceiling. The list has 31.",
+   "function": "counter and proliferate sources",
+   "job": "Doubles each proliferate trigger of Kilo",
+   "fit": "The deck asks for pieces that work with or without Kilo; this one only multiplies him, and the opponents remove him first.",
+   "seat_test": "Block of the 1 missing piece (Thrummingbird) in the seat that nobody defends (Path of Ancestry), whole deck against whole deck: -0.18 W, 99 % interval -0.37 to +0.02, 40,000 games. The sweep would use more, but no open seat pays for them.",
+   "seat_gain": -0.18
+  },
+  "Titan Forge": {
+   "doers": [
+    "Hangarback Walker",
+    "Wake the Past",
+    "Darksteel Reactor",
+    "Lux Artillery",
+    "Gavel of the Righteous",
+    "Arbaaz Mir",
+    "Depthshaker Titan",
+    "Cyberdrive Awakener",
+    "Kappa Cannoneer",
+    "Alibou, Ancient Witness"
+   ],
+   "needed": 9,
+   "needed_from": "density sweep of 2026-12-27 on the list of iteration 3.5 (9 pieces): one fewer -1.38, one more +1.97, two +2.77, three +3.12, most of it the Gavel. No turning point: 9 is the number tested, not a ceiling. The list has 11.",
+   "function": "closers and attack",
+   "job": "Slow closer that makes 9/9 bodies",
+   "fit": "The closers that the list keeps attack or make bodies the turn after they land; the deck loses its games in the turns when this one is still charging."
+  }
+ },
+ "stay": {
+  "Sol Ring": {
+   "functions": [
+    "ramp"
+   ],
+   "pieces": {
+    "ramp": 11
+   },
+   "whole_deck_without_it": -2.32,
+   "against": "(empty seat)",
+   "expert": "in",
+   "expert_reason": "The strongest start: the generic costs of the engines, Cornucopia and Kappa come two turns earlier, and it is an artifact for affinity and metalcraft. Argument against: Kilo costs only colored mana, so it never speeds him up.",
+   "real_decks_percent": 92
+  },
+  "Arcane Signet": {
+   "functions": [
+    "ramp"
+   ],
+   "pieces": {
+    "ramp": 11
+   },
+   "whole_deck_without_it": -1.15,
+   "against": "(empty seat)",
+   "expert": "in",
+   "expert_reason": "Fixes any of Kilo's three colors on turn 2, so the commander arrives with mana to spare. Argument against: holds no counters, so it never grows with proliferate.",
+   "real_decks_percent": 85
+  },
+  "Everflowing Chalice": {
+   "functions": [
+    "ramp",
+    "counter and proliferate sources"
+   ],
+   "pieces": {
+    "ramp": 11,
+    "counter and proliferate sources": 31
+   },
+   "whole_deck_without_it": -2.19,
+   "against": "(empty seat)",
+   "expert": "in",
+   "expert_reason": "For two mana a rock on turn 2 that adds one colorless with every proliferate; later it takes several kicks, or enters free as an artifact for metalcraft. Argument against: only colorless, so it does not help cast Kilo's colors.",
+   "real_decks_percent": 81
+  },
+  "Pentad Prism": {
+   "functions": [
+    "ramp",
+    "counter and proliferate sources"
+   ],
+   "pieces": {
+    "ramp": 11,
+    "counter and proliferate sources": 31
+   },
+   "whole_deck_without_it": -0.63,
+   "against": "(empty seat)",
+   "expert": "in",
+   "expert_reason": "Turn 2, stores two mana of any color, so Kilo can come on turn 3 with two extra mana, and each proliferate stores one more. Argument against: runs empty if the counters are spent before Kilo works.",
+   "real_decks_percent": 69
+  },
+  "Etherium Sculptor": {
+   "functions": [
+    "ramp"
+   ],
+   "pieces": {
+    "ramp": 11
+   },
+   "whole_deck_without_it": -1.07,
+   "against": "(empty seat)",
+   "expert": "in",
+   "expert_reason": "Turn 2 artifact body that makes rocks, engines and Kappa cheaper for the whole game and stacks with Mechanaut. Argument against: a 1/2 that is a weak late draw and gives no colored mana.",
+   "real_decks_percent": 66
+  },
+  "Enthusiastic Mechanaut": {
+   "functions": [
+    "ramp"
+   ],
+   "pieces": {
+    "ramp": 11
+   },
+   "whole_deck_without_it": -1.25,
+   "against": "(empty seat)",
+   "expert": "in",
+   "expert_reason": "Two-mana artifact flyer that discounts about half the nonland cards, takes Overseer counters and can station. Argument against: gives no mana for Kilo and dies to any ping.",
+   "real_decks_percent": 64
+  },
+  "Chromatic Star": {
+   "functions": [
+    "ramp"
+   ],
+   "pieces": {
+    "ramp": 11
+   },
+   "whole_deck_without_it": -0.79,
+   "against": "(empty seat)",
+   "expert": "close",
+   "expert_reason": "One-mana artifact that fixes, replaces itself and is recast with Emry; it triggers Surge Conductor, Uthros, Jhoira and Fireweaver. Alone it neither adds mana nor holds counters, so without those engines it only spins in place.",
+   "real_decks_percent": 0
+  },
+  "Solar Array": {
+   "functions": [
+    "ramp",
+    "counter and proliferate sources"
+   ],
+   "pieces": {
+    "ramp": 11,
+    "counter and proliferate sources": 31
+   },
+   "whole_deck_without_it": -1.47,
+   "against": "(empty seat)",
+   "expert": "in",
+   "expert_reason": "A fixing rock that makes the next artifact enter with about three charge counters: Lux Cannon fires at once, Insight Engine starts at three and Reactor or the Gavel jump ahead. Argument against: a three-drop on Kilo's turn, and the bonus needs an artifact to cast after it.",
+   "real_decks_percent": 61
+  },
+  "Astral Cornucopia": {
+   "functions": [
+    "ramp",
+    "counter and proliferate sources"
+   ],
+   "pieces": {
+    "ramp": 11,
+    "counter and proliferate sources": 31
+   },
+   "whole_deck_without_it": -1.22,
+   "against": "(empty seat)",
+   "expert": "in",
+   "expert_reason": "The best use of Kilo: cast for X=1 it is a rock that adds one more colored mana with every proliferate, and late it takes a large X. Argument against: three mana for one mana at first, and dead if cast for zero without Coretapper or Inspirit.",
+   "real_decks_percent": 72
+  },
+  "Crystalline Crawler": {
+   "functions": [
+    "ramp",
+    "counter and proliferate sources"
+   ],
+   "pieces": {
+    "ramp": 11,
+    "counter and proliferate sources": 31
+   },
+   "whole_deck_without_it": -1.02,
+   "against": "(empty seat)",
+   "expert": "in",
+   "expert_reason": "Three colors make it a 4/4 that stores mana of any color; proliferate and its own tap refill it, so it is ramp, fixing and a station body in one card. Argument against: four mana and it dies to both creature and artifact removal.",
+   "real_decks_percent": 70
+  },
+  "Empowered Autogenerator": {
+   "functions": [
+    "ramp",
+    "counter and proliferate sources"
+   ],
+   "pieces": {
+    "ramp": 11,
+    "counter and proliferate sources": 31
+   },
+   "whole_deck_without_it": -0.68,
+   "against": "(empty seat)",
+   "expert": "in",
+   "expert_reason": "It grows by itself each time it is tapped and again with each proliferate, so two turns later it pays for the entire top end. Argument against: enters tapped at four mana, so it only pays back if it survives a round.",
+   "real_decks_percent": 36
+  },
+  "Inspirit, Flagship Vessel": {
+   "functions": [
+    "ways to tap Kilo",
+    "counter and proliferate sources"
+   ],
+   "pieces": {
+    "ways to tap Kilo": 2,
+    "counter and proliferate sources": 31
+   },
+   "whole_deck_without_it": -1.38,
+   "against": "(empty seat)",
+   "expert": "in",
+   "expert_reason": "Kilo taps to station it for three and proliferates at once, it seeds two charge counters on another artifact every turn, and at eight it gives every other artifact hexproof and indestructible. Seed, tap outlet, protection and 5/5 flyer in one three-mana card. Argument against: useless without creatures to station, and it cannot protect itself.",
+   "real_decks_percent": 82
+  },
+  "Uthros Research Craft": {
+   "functions": [
+    "draw",
+    "ways to tap Kilo",
+    "counter and proliferate sources"
+   ],
+   "pieces": {
+    "draw": 14,
+    "ways to tap Kilo": 2,
+    "counter and proliferate sources": 31
+   },
+   "whole_deck_without_it": -1.92,
+   "against": "(empty seat)",
+   "expert": "in",
+   "expert_reason": "Kilo stations it for three at once, which turns on a card for each artifact spell for the rest of the game, and it is a safe way to tap him; later a huge flyer. Trophy Mage finds it. Argument against: needs a creature to start and draws only from artifact spells still to cast.",
+   "real_decks_percent": 75
+  },
+  "Coretapper": {
+   "functions": [
+    "counter and proliferate sources"
+   ],
+   "pieces": {
+    "counter and proliferate sources": 31
+   },
+   "whole_deck_without_it": -0.93,
+   "against": "(empty seat)",
+   "expert": "in",
+   "expert_reason": "The cheapest repeatable seed: it charges Reactor, Cannon, Insight Engine, Titan Forge or a zero-cost Chalice, and sacrifices for two at instant speed in response to removal. Argument against: 1/1 body that does nothing without a target.",
+   "real_decks_percent": 39
+  },
+  "Steel Overseer": {
+   "functions": [
+    "counter and proliferate sources"
+   ],
+   "pieces": {
+    "counter and proliferate sources": 31
+   },
+   "whole_deck_without_it": -1.28,
+   "against": "(empty seat)",
+   "expert": "in",
+   "expert_reason": "Puts counters on Kilo and every artifact creature each turn, which proliferate then multiplies; it also makes Kilo station for more. Argument against: must survive until it can tap, with a 1/1 body.",
+   "real_decks_percent": 68
+  },
+  "Surge Conductor": {
+   "functions": [
+    "counter and proliferate sources"
+   ],
+   "pieces": {
+    "counter and proliferate sources": 31
+   },
+   "whole_deck_without_it": -1.24,
+   "against": "(empty seat)",
+   "expert": "in",
+   "expert_reason": "Each nontoken artifact that enters, artifact lands included, proliferates: with half the deck as artifacts it is a second Kilo with no tapping. Trophy Mage finds it. Argument against: a 3/2 that dies to everything and wants artifacts still in hand.",
+   "real_decks_percent": 80
+  },
+  "Tekuthal, Inquiry Dominus": {
+   "functions": [
+    "counter and proliferate sources"
+   ],
+   "pieces": {
+    "counter and proliferate sources": 31
+   },
+   "whole_deck_without_it": -0.7,
+   "against": "(empty seat)",
+   "expert": "in",
+   "expert_reason": "Doubles every proliferate from Kilo, Bastion, Surge Conductor and the spells, and a 3/5 flyer defends; with him Reactor grows two or more per tap and he can buy indestructible with spare counters. Argument against: four mana with double blue and no effect until something proliferates.",
+   "real_decks_percent": 85
+  },
+  "Patrolling Peacemaker": {
+   "functions": [
+    "counter and proliferate sources"
+   ],
+   "pieces": {
+    "counter and proliferate sources": 31
+   },
+   "whole_deck_without_it": -0.9,
+   "against": "(empty seat)",
+   "expert": "in",
+   "expert_reason": "It enters with counters and opponents commit crimes often in a pod full of removal, so it proliferates on other players' turns when Kilo is still tapped. Argument against: no control over the trigger, and it is a small body when nobody targets anything.",
+   "real_decks_percent": 76
+  },
+  "Chrome Host Seedshark": {
+   "functions": [
+    "counter and proliferate sources"
+   ],
+   "pieces": {
+    "counter and proliferate sources": 31
+   },
+   "whole_deck_without_it": -1.24,
+   "against": "(empty seat)",
+   "expert": "in",
+   "expert_reason": "Every rock, engine and removal spell leaves an artifact token whose +1/+1 counters grow with each proliferate, so development also becomes an army. A 2/4 flyer also defends early. Argument against: Incubators need two mana each to become creatures, and the Shark draws removal.",
+   "real_decks_percent": 21
+  },
+  "Strionic Resonator": {
+   "functions": [],
+   "pieces": {},
+   "whole_deck_without_it": -0.38,
+   "against": "(empty seat)",
+   "expert": "in",
+   "expert_reason": "For two mana each turn it copies Kilo's proliferate, also Skate, Alibou or Kappa triggers, and it costs only two to cast. Argument against: dead without a trigger worth copying, so it is bad when Kilo is away.",
+   "real_decks_percent": 0
+  },
+  "Phyrexian Metamorph": {
+   "functions": [],
+   "pieces": {},
+   "whole_deck_without_it": -0.78,
+   "against": "(empty seat)",
+   "expert": "in",
+   "expert_reason": "Three mana and two life for a second copy of the best artifact or an opponent's best creature, and it is itself an artifact. Copying an Autogenerator, Kappa or Angel is always good. Argument against: a copy starts without the original's counters, and copying Kilo breaks the legend rule.",
+   "real_decks_percent": 58
+  },
+  "Deepglow Skate": {
+   "functions": [
+    "counter and proliferate sources"
+   ],
+   "pieces": {
+    "counter and proliferate sources": 31
+   },
+   "whole_deck_without_it": -0.98,
+   "against": "(empty seat)",
+   "expert": "in",
+   "expert_reason": "Doubles counters on Reactor, all growing rocks, Cannon and Hangarback at once, the biggest single step toward any win of this deck. Argument against: five mana that does nothing on an empty board and only once.",
+   "real_decks_percent": 48
+  },
+  "Moxite Refinery": {
+   "functions": [],
+   "pieces": {},
+   "whole_deck_without_it": -1.48,
+   "against": "(empty seat)",
+   "expert": "close",
+   "expert_reason": "It moves the station counters of a spacecraft or the +1/+1 counters of Kappa onto Darksteel Reactor, which can win on the spot. With no Reactor and no large holder it only moves counters around, so it depends on a pair; Coretapper and Skate add counters instead of moving them.",
+   "real_decks_percent": 48
+  },
+  "Insight Engine": {
+   "functions": [
+    "draw",
+    "counter and proliferate sources"
+   ],
+   "pieces": {
+    "draw": 14,
+    "counter and proliferate sources": 31
+   },
+   "whole_deck_without_it": -1.57,
+   "against": "(empty seat)",
+   "expert": "in",
+   "expert_reason": "Each activation draws more than the last, and each proliferate adds one more card to every later activation: the best draw engine of the pool, and Trophy Mage finds it. Argument against: five mana in total for the first card, so it must survive one turn.",
+   "real_decks_percent": 81
+  },
+  "Jhoira, Weatherlight Captain": {
+   "functions": [
+    "draw"
+   ],
+   "pieces": {
+    "draw": 14
+   },
+   "whole_deck_without_it": -0.94,
+   "against": "(empty seat)",
+   "expert": "in",
+   "expert_reason": "Around half of the list is historic, so each rock and engine replaces itself and the hand never empties; as a legend she also taps for Relic. Argument against: four mana, draws nothing immediately and is removed on sight.",
+   "real_decks_percent": 67
+  },
+  "Emry, Lurker of the Loch": {
+   "functions": [
+    "draw"
+   ],
+   "pieces": {
+    "draw": 14
+   },
+   "whole_deck_without_it": -1.48,
+   "against": "(empty seat)",
+   "expert": "in",
+   "expert_reason": "Often costs one blue, then recasts a destroyed or milled Reactor, Cannon, Hangarback or rock every turn; the main recovery against artifact removal. Her tap ability runs while Kilo proliferates. Argument against: fragile, summoning sick, and the mill may miss.",
+   "real_decks_percent": 57
+  },
+  "Thought Monitor": {
+   "functions": [
+    "draw"
+   ],
+   "pieces": {
+    "draw": 14
+   },
+   "whole_deck_without_it": -1.28,
+   "against": "(empty seat)",
+   "expert": "in",
+   "expert_reason": "With the artifact lands and rocks it costs one to three mana for two cards and a flying artifact body. Best refill for the middle game. Argument against: expensive after an artifact wipe, exactly when the hand needs it.",
+   "real_decks_percent": 42
+  },
+  "Etched Oracle": {
+   "functions": [
+    "draw",
+    "counter and proliferate sources"
+   ],
+   "pieces": {
+    "draw": 14,
+    "counter and proliferate sources": 31
+   },
+   "whole_deck_without_it": -0.79,
+   "against": "(empty seat)",
+   "expert": "in",
+   "expert_reason": "Three colors plus one proliferate and it draws three cards for one mana, and Overseer or Inspirit reload it. Colored rocks can even give a fourth color. Argument against: four mana for a 3/3 that must wait for Kilo, and the sweepers catch it with its counters unspent.",
+   "real_decks_percent": 27
+  },
+  "Long-Range Sensor": {
+   "functions": [
+    "draw",
+    "counter and proliferate sources"
+   ],
+   "pieces": {
+    "draw": 14,
+    "counter and proliferate sources": 31
+   },
+   "whole_deck_without_it": -2.1,
+   "against": "(empty seat)",
+   "expert": "in",
+   "expert_reason": "Kilo attacks, the Sensor gets its counter and the proliferate adds the second, so for one mana each turn it discovers 4: a free rock, engine or removal every combat. Trophy Mage finds it. Argument against: does nothing if nobody can attack safely.",
+   "real_decks_percent": 52
+  },
+  "Planetarium of Wan Shi Tong": {
+   "functions": [
+    "draw"
+   ],
+   "pieces": {
+    "draw": 14
+   },
+   "whole_deck_without_it": -1.12,
+   "against": "Lithoform Engine",
+   "expert": "close",
+   "expert_reason": "One mana a turn to scry 2 and cast the top card free is strong with a deck full of four-drops, and Alibou's scry also triggers it. Six mana before any effect, X cards are cast for zero from it, and it neither seeds nor uses counters; the Sensor gives a free spell from three mana.",
+   "real_decks_percent": 0
+  },
+  "Tezzeret's Gambit": {
+   "functions": [
+    "draw",
+    "counter and proliferate sources"
+   ],
+   "pieces": {
+    "draw": 14,
+    "counter and proliferate sources": 31
+   },
+   "whole_deck_without_it": -0.69,
+   "against": "(empty seat)",
+   "expert": "in",
+   "expert_reason": "Two cards and a proliferate, payable with only colorless rock mana and two life; nets a card and moves the plan at once. Argument against: a sorcery on the turns when the big engines want the mana.",
+   "real_decks_percent": 68
+  },
+  "Experimental Augury": {
+   "functions": [
+    "draw",
+    "counter and proliferate sources"
+   ],
+   "pieces": {
+    "draw": 14,
+    "counter and proliferate sources": 31
+   },
+   "whole_deck_without_it": -0.9,
+   "against": "(empty seat)",
+   "expert": "in",
+   "expert_reason": "Instant dig of three cards plus a proliferate for two mana, playable at end of turn with counter mana held up. Argument against: does not net a card, and early the proliferate is empty.",
+   "real_decks_percent": 62
+  },
+  "Thirst for Knowledge": {
+   "functions": [
+    "draw"
+   ],
+   "pieces": {
+    "draw": 14
+   },
+   "whole_deck_without_it": -0.76,
+   "against": "(empty seat)",
+   "expert": "in",
+   "expert_reason": "Instant dig of three that keeps two with an artifact to discard, and that artifact returns with Emry. Good while holding up answers. Argument against: does not proliferate, and discarding a good artifact hurts without Emry.",
+   "real_decks_percent": 32
+  },
+  "Waterbending Lesson": {
+   "functions": [
+    "draw"
+   ],
+   "pieces": {
+    "draw": 14
+   },
+   "whole_deck_without_it": -0.58,
+   "against": "(empty seat)",
+   "expert": "out",
+   "expert_reason": "Three cards for four mana with waterbend that can tap Kilo, but at sorcery speed and with no lasting value; Tezzeret's Gambit and Universal Surveillance use the same turn better.",
+   "real_decks_percent": 0
+  },
+  "Universal Surveillance": {
+   "functions": [
+    "draw"
+   ],
+   "pieces": {
+    "draw": 14
+   },
+   "whole_deck_without_it": -0.58,
+   "against": "(empty seat)",
+   "expert": "in",
+   "expert_reason": "Improvise pays X with idle engines, spent stations and Kilo, whose tap also proliferates, so late it draws five or more cards. Argument against: triple blue in a three-color deck and useless before turn 5.",
+   "real_decks_percent": 29
+  },
+  "Trophy Mage": {
+   "functions": [],
+   "pieces": {},
+   "whole_deck_without_it": -1.09,
+   "against": "(empty seat)",
+   "expert": "in",
+   "expert_reason": "Finds the missing piece at three mana: Relic, Uthros, Inspirit, Insight Engine, Surge Conductor, Sensor, Titan Forge or Golem Foundry. The best tutor here because so many engines share that cost. Argument against: six mana for the Mage and the target together.",
+   "real_decks_percent": 0
+  },
+  "Loyal Inventor": {
+   "functions": [],
+   "pieces": {},
+   "whole_deck_without_it": -0.39,
+   "against": "(empty seat)",
+   "expert": "in",
+   "expert_reason": "Tutors any artifact, so it finds Reactor, Cannon, Kappa or Hangarback when the hand lacks a route; its 2/3 vigilant body can station. Argument against: with no Assassin the card goes on top, which costs a draw unless a cantrip follows.",
+   "real_decks_percent": 0
+  },
+  "Swords to Plowshares": {
+   "functions": [
+    "answers"
+   ],
+   "pieces": {
+    "answers": 10
+   },
+   "whole_deck_without_it": -0.11,
+   "against": "(empty seat)",
+   "expert": "in",
+   "expert_reason": "Best cheap creature answer: one white, instant, exile. Lets the deck keep building its counters. Argument against: only creatures.",
+   "real_decks_percent": 79,
+   "weak_evidence": "answer or protection: it stays by the plan and the expert, not by this number (failed gates)"
+  },
+  "Tranquilize": {
+   "functions": [
+    "answers"
+   ],
+   "pieces": {
+    "answers": 10
+   },
+   "whole_deck_without_it": 0.03,
+   "against": "(empty seat)",
+   "expert": "close",
+   "expert_reason": "Three stun counters that proliferate keeps topped up lock one creature for two mana, practically until the end of the game. Sorcery speed, abilities stay on, and choosing it over Fateful Absence only pays when Kilo is active.",
+   "real_decks_percent": 0,
+   "weak_evidence": "answer or protection: it stays by the plan and the expert, not by this number (failed gates)"
+  },
+  "Dispatch": {
+   "functions": [
+    "answers"
+   ],
+   "pieces": {
+    "answers": 10
+   },
+   "whole_deck_without_it": -0.11,
+   "against": "(empty seat)",
+   "expert": "in",
+   "expert_reason": "With the artifact lands and cheap rocks three artifacts by turn 4 is normal, and then it is a one-mana exile with no gift to the opponent. Argument against: only a tap effect in the first turns or after an artifact sweep.",
+   "real_decks_percent": 67,
+   "weak_evidence": "answer or protection: it stays by the plan and the expert, not by this number (failed gates)"
+  },
+  "Fateful Absence": {
+   "functions": [
+    "answers"
+   ],
+   "pieces": {
+    "answers": 10
+   },
+   "whole_deck_without_it": -0.02,
+   "against": "(empty seat)",
+   "expert": "in",
+   "expert_reason": "Two-mana instant that kills any creature or planeswalker without metalcraft, the third and fourth cheap answer beside Swords and Path. Argument against: gives a Clue and does not stop indestructible creatures.",
+   "real_decks_percent": 0,
+   "weak_evidence": "answer or protection: it stays by the plan and the expert, not by this number (failed gates)"
+  },
+  "Chaos Warp": {
+   "functions": [
+    "answers"
+   ],
+   "pieces": {
+    "answers": 10
+   },
+   "whole_deck_without_it": -0.0,
+   "against": "(empty seat)",
+   "expert": "in",
+   "expert_reason": "Red instant answer to any permanent type, commanders and indestructible things included. It covers what Swords, Path and Dispatch cannot hit. Argument against: three mana and it can turn up something good for the opponent.",
+   "real_decks_percent": 47,
+   "weak_evidence": "answer or protection: it stays by the plan and the expert, not by this number (failed gates)"
+  },
+  "Airbending Lesson": {
+   "functions": [
+    "answers"
+   ],
+   "pieces": {
+    "answers": 10
+   },
+   "whole_deck_without_it": -0.02,
+   "against": "(empty seat)",
+   "expert": "in",
+   "expert_reason": "Instant answer to any nonland permanent that replaces itself, and it can save my own artifact or Kilo from a removal spell. It covers the artifact and enchantment gap that the white one-mana removal leaves. Argument against: three mana for an answer the owner can recast for two.",
+   "real_decks_percent": 0,
+   "weak_evidence": "answer or protection: it stays by the plan and the expert, not by this number (failed gates)"
+  },
+  "Volt Charge": {
+   "functions": [
+    "answers",
+    "counter and proliferate sources"
+   ],
+   "pieces": {
+    "answers": 10,
+    "counter and proliferate sources": 31
+   },
+   "whole_deck_without_it": -0.05,
+   "against": "(empty seat)",
+   "expert": "in",
+   "expert_reason": "Three damage to a creature, planeswalker or player and a proliferate at instant speed: interaction that also advances the plan. Argument against: three mana, and three damage does not kill large creatures.",
+   "real_decks_percent": 0,
+   "weak_evidence": "answer or protection: it stays by the plan and the expert, not by this number (failed gates)"
+  },
+  "Hangarback Walker": {
+   "functions": [
+    "closers and attack",
+    "counter and proliferate sources"
+   ],
+   "pieces": {
+    "closers and attack": 11,
+    "counter and proliferate sources": 31
+   },
+   "whole_deck_without_it": -0.54,
+   "against": "(empty seat)",
+   "expert": "in",
+   "expert_reason": "Takes any amount of mana, grows with Kilo and Overseer, and leaves a flying army after a wipe, so it is both seed, mana sink and insurance. Argument against: exile and bounce leave nothing, and it is small when cast on turn 2.",
+   "real_decks_percent": 46
+  },
+  "Contentious Plan": {
+   "functions": [
+    "draw",
+    "counter and proliferate sources"
+   ],
+   "pieces": {
+    "draw": 14,
+    "counter and proliferate sources": 31
+   },
+   "whole_deck_without_it": -0.53,
+   "against": "(empty seat)",
+   "expert": "in",
+   "expert_reason": "Two mana, a card and a proliferate even when Kilo is gone; good from turn 4 with one charged rock. Argument against: with no counters on the board it is only a slow cantrip.",
+   "real_decks_percent": 11
+  },
+  "Negate": {
+   "functions": [
+    "protection"
+   ],
+   "pieces": {
+    "protection": 2
+   },
+   "whole_deck_without_it": -0.43,
+   "against": "(empty seat)",
+   "expert": "in",
+   "expert_reason": "Stops artifact wipes, combo pieces and removal on the engine for two mana; the counters on my board make protecting it worth more than one card. Argument against: does nothing against creatures and must be held up.",
+   "real_decks_percent": 8,
+   "weak_evidence": "answer or protection: it stays by the plan and the expert, not by this number (failed gates)"
+  },
+  "Ripples of Potential": {
+   "functions": [
+    "counter and proliferate sources",
+    "protection"
+   ],
+   "pieces": {
+    "counter and proliferate sources": 31,
+    "protection": 2
+   },
+   "whole_deck_without_it": -0.19,
+   "against": "(empty seat)",
+   "expert": "in",
+   "expert_reason": "Two mana at instant speed: proliferate, and every chosen permanent with a counter phases out of a wipe or removal, exile included. The best protection for this board and never dead with counters around. Argument against: Kilo himself needs a counter to be saved, and phased rocks give no mana until my turn.",
+   "real_decks_percent": 75,
+   "weak_evidence": "answer or protection: it stays by the plan and the expert, not by this number (failed gates)"
+  },
+  "Lux Cannon": {
+   "functions": [
+    "answers",
+    "counter and proliferate sources"
+   ],
+   "pieces": {
+    "answers": 10,
+    "counter and proliferate sources": 31
+   },
+   "whole_deck_without_it": -0.19,
+   "against": "(empty seat)",
+   "expert": "in",
+   "expert_reason": "Destroys any permanent, and with Kilo it reloads every turn or two instead of every fourth. Repeatable answer to lands, engines and blockers that costs no cards. Argument against: four mana and at least one turn without effect, and indestructible things survive.",
+   "real_decks_percent": 59,
+   "weak_evidence": "answer or protection: it stays by the plan and the expert, not by this number (failed gates)"
+  },
+  "Organic Extinction": {
+   "functions": [
+    "answers"
+   ],
+   "pieces": {
+    "answers": 10
+   },
+   "whole_deck_without_it": -0.29,
+   "against": "(empty seat)",
+   "expert": "in",
+   "expert_reason": "Improvise with the artifact lands, idle engines and Kilo brings the cost down, and Kilo, Golems, Hangarback and Kappa survive: a one-sided wipe on a stalled board. Argument against: ten mana without artifacts, and it kills Tekuthal, Jhoira, Emry and the Seedshark.",
+   "real_decks_percent": 63,
+   "weak_evidence": "answer or protection: it stays by the plan and the expert, not by this number (failed gates)"
+  },
+  "Starfall Invocation": {
+   "functions": [
+    "answers"
+   ],
+   "pieces": {
+    "answers": 10
+   },
+   "whole_deck_without_it": 0.01,
+   "against": "(empty seat)",
+   "expert": "in",
+   "expert_reason": "Wipes the board and returns the best creature of mine, a Kappa, Cyberdrive or Kilo himself, while rocks and Reactor stay. It is the reset when I fall behind to a creature deck. Argument against: loses my other bodies and gives an opponent a card.",
+   "real_decks_percent": 0,
+   "weak_evidence": "answer or protection: it stays by the plan and the expert, not by this number (failed gates)"
+  },
+  "Soul-Guide Lantern": {
+   "functions": [],
+   "pieces": {},
+   "whole_deck_without_it": -0.66,
+   "against": "(empty seat)",
+   "expert": "in",
+   "expert_reason": "The only graveyard hate of the pool: one mana, an artifact for metalcraft and Emry's loop, and it draws a card when not needed. Argument against: low impact against decks that do not use the graveyard.",
+   "real_decks_percent": 17
+  },
+  "Wake the Past": {
+   "functions": [
+    "closers and attack"
+   ],
+   "pieces": {
+    "closers and attack": 11
+   },
+   "whole_deck_without_it": -0.92,
+   "against": "(empty seat)",
+   "expert": "close",
+   "expert_reason": "Returns every destroyed artifact at once, creatures with haste, and turns an artifact wipe into a win. Seven mana with two colors after losing the rocks, and nearly dead if nothing was destroyed; X and charged artifacts also come back empty. Emry recovers one per turn from one mana.",
+   "real_decks_percent": 51
+  },
+  "Darksteel Reactor": {
+   "functions": [
+    "closers and attack",
+    "counter and proliferate sources"
+   ],
+   "pieces": {
+    "closers and attack": 11,
+    "counter and proliferate sources": 31
+   },
+   "whole_deck_without_it": -2.8,
+   "against": "(empty seat)",
+   "expert": "in",
+   "expert_reason": "Indestructible and wins against the whole table without combat; upkeep counter plus one or two proliferates a turn, Coretapper or a Skate doubling closes it in a few turns. Argument against: slow when drawn late, and exile or a tutor-equipped combo player can beat it.",
+   "real_decks_percent": 66
+  },
+  "Lux Artillery": {
+   "functions": [
+    "closers and attack",
+    "counter and proliferate sources"
+   ],
+   "pieces": {
+    "closers and attack": 11,
+    "counter and proliferate sources": 31
+   },
+   "whole_deck_without_it": -2.34,
+   "against": "(empty seat)",
+   "expert": "in",
+   "expert_reason": "Second noncombat win: with thirty counters over the rocks, Reactor, creatures and spacecraft it deals ten to each opponent every turn, and meanwhile each artifact creature enters with three +1/+1 counters. Argument against: thirty counters is late, and an artifact wipe resets the count.",
+   "real_decks_percent": 59
+  },
+  "Gavel of the Righteous": {
+   "functions": [
+    "closers and attack",
+    "counter and proliferate sources"
+   ],
+   "pieces": {
+    "closers and attack": 11,
+    "counter and proliferate sources": 31
+   },
+   "whole_deck_without_it": -1.8,
+   "against": "Zuko, Exiled Prince",
+   "expert": "in",
+   "expert_reason": "It charges itself every combat, Kilo adds another, and it equips by spending a counter, so by the third turn it gives a flying or unblockable body double strike, or makes Kilo a commander damage threat. A two-mana seed that needs no help. Argument against: equipped to a ground creature it meets chump blockers.",
+   "real_decks_percent": 29
+  },
+  "Arbaaz Mir": {
+   "functions": [
+    "closers and attack"
+   ],
+   "pieces": {
+    "closers and attack": 11
+   },
+   "whole_deck_without_it": -0.63,
+   "against": "Commander's Sphere",
+   "expert": "close",
+   "expert_reason": "Almost every spell and artifact land here is historic, so it drains the whole table steadily without combat. It dies easily, sees no tokens, and costs two colored mana when rocks should be cast; Reckless Fireweaver does the job and also counts Golems, Thopters and Incubators.",
+   "real_decks_percent": 0
+  },
+  "Titan Forge": {
+   "functions": [
+    "closers and attack",
+    "counter and proliferate sources"
+   ],
+   "pieces": {
+    "closers and attack": 11,
+    "counter and proliferate sources": 31
+   },
+   "whole_deck_without_it": -0.28,
+   "against": "(empty seat)",
+   "expert": "in",
+   "expert_reason": "One three-mana charge and then Kilo loads the rest; every three counters becomes a 9/9 artifact that dominates boards with creatures bigger than mine. Trophy Mage finds it. Argument against: six mana before any proliferate does something and Golems do not evade chump blockers.",
+   "real_decks_percent": 25
+  },
+  "Depthshaker Titan": {
+   "functions": [
+    "closers and attack"
+   ],
+   "pieces": {
+    "closers and attack": 11
+   },
+   "whole_deck_without_it": -1.33,
+   "against": "(empty seat)",
+   "expert": "close",
+   "expert_reason": "All artifacts attack as trampling hasty 3/3 with melee, a true one-turn kill against several players. It sacrifices the animated artifacts afterwards and costs seven with double red, so Cyberdrive Awakener is safer for one mana less, with flying and no sacrifice.",
+   "real_decks_percent": 23
+  },
+  "Cyberdrive Awakener": {
+   "functions": [
+    "closers and attack"
+   ],
+   "pieces": {
+    "closers and attack": 11
+   },
+   "whole_deck_without_it": -1.1,
+   "against": "(empty seat)",
+   "expert": "in",
+   "expert_reason": "Rocks, artifact lands, Reactor and Cannon become 4/4 flyers for one attack, enough to kill a player or two over chump blockers with no setup turn. The most direct combat finish in the pool. Argument against: six mana, and an instant sweeper then costs all the lands and rocks.",
+   "real_decks_percent": 51
+  },
+  "Kappa Cannoneer": {
+   "functions": [
+    "closers and attack",
+    "counter and proliferate sources"
+   ],
+   "pieces": {
+    "closers and attack": 11,
+    "counter and proliferate sources": 31
+   },
+   "whole_deck_without_it": -1.18,
+   "against": "(empty seat)",
+   "expert": "in",
+   "expert_reason": "Improvise taps Kilo and the rocks, so it often costs three or four; it then grows with each artifact and proliferate, cannot be blocked that turn and ward 4 makes it hard to answer. The best combat threat. Argument against: wipes and edicts ignore ward, and improvise uses rocks better tapped for several mana.",
+   "real_decks_percent": 53
+  },
+  "Alibou, Ancient Witness": {
+   "functions": [
+    "closers and attack"
+   ],
+   "pieces": {
+    "closers and attack": 11
+   },
+   "whole_deck_without_it": -0.55,
+   "against": "(empty seat)",
+   "expert": "in",
+   "expert_reason": "Artifact finisher: tapped rocks and artifact lands all count in X, so one attack with Kilo or a Golem usually deals five or more to any target and digs. It gives haste to Golems, Hangarback and Steel Overseer the turn they arrive. Argument against: five mana, needs an attack, and without other artifacts it is only a 4/5.",
+   "real_decks_percent": 44
+  },
+  "Command Tower": {
+   "functions": [
+    "lands"
+   ],
+   "pieces": {
+    "lands": 37
+   },
+   "whole_deck_without_it": -0.12,
+   "against": "Island",
+   "expert": "in",
+   "expert_reason": "All three colors, untapped, every turn; best land for a UWR commander on turn 3. Argument against: none beyond not being an artifact.",
+   "real_decks_percent": 96
+  },
+  "Adarkar Wastes": {
+   "functions": [
+    "lands"
+   ],
+   "pieces": {
+    "lands": 37
+   },
+   "whole_deck_without_it": 0.1,
+   "against": "Island",
+   "expert": "in",
+   "expert_reason": "Untapped on turn 1 for white or blue, which Kilo needs together with red by turn 3, and it gives painless colorless for the rocks. Argument against: the damage adds up in long games.",
+   "real_decks_percent": 63
+  },
+  "Shivan Reef": {
+   "functions": [
+    "lands"
+   ],
+   "pieces": {
+    "lands": 37
+   },
+   "whole_deck_without_it": 0.11,
+   "against": "Island",
+   "expert": "in",
+   "expert_reason": "Untapped blue or red, the pair for Volt Charge, Jhoira and Mechanaut. Argument against: small damage over the game.",
+   "real_decks_percent": 63
+  },
+  "Sulfur Falls": {
+   "functions": [
+    "lands"
+   ],
+   "pieces": {
+    "lands": 37
+   },
+   "whole_deck_without_it": 0.01,
+   "against": "Island",
+   "expert": "in",
+   "expert_reason": "Blue or red, untapped with an Island or Mountain. Argument against: tapped next to only artifact lands.",
+   "real_decks_percent": 68
+  },
+  "Glacial Fortress": {
+   "functions": [
+    "lands"
+   ],
+   "pieces": {
+    "lands": 37
+   },
+   "whole_deck_without_it": 0.01,
+   "against": "Island",
+   "expert": "in",
+   "expert_reason": "White or blue, untapped with a basic Island or Plains, the two largest groups of basics. Argument against: tapped in an opening of artifact lands only.",
+   "real_decks_percent": 69
+  },
+  "Clifftop Retreat": {
+   "functions": [
+    "lands"
+   ],
+   "pieces": {
+    "lands": 37
+   },
+   "whole_deck_without_it": 0.17,
+   "against": "Island",
+   "expert": "in",
+   "expert_reason": "Untapped with any basic Mountain or Plains, Radiant Summit included; gives the red and white halves of Kilo. Argument against: tapped beside only artifact or pain lands.",
+   "real_decks_percent": 63
+  },
+  "Radiant Summit": {
+   "functions": [
+    "lands"
+   ],
+   "pieces": {
+    "lands": 37
+   },
+   "whole_deck_without_it": 0.14,
+   "against": "Island",
+   "expert": "in",
+   "expert_reason": "Mountain and Plains in one land, which turns on the three check lands, and it gives two of Kilo's colors. Argument against: with thirteen basics it often enters tapped in the first three turns.",
+   "real_decks_percent": 49
+  },
+  "Rugged Prairie": {
+   "functions": [
+    "lands"
+   ],
+   "pieces": {
+    "lands": 37
+   },
+   "whole_deck_without_it": 0.08,
+   "against": "Island",
+   "expert": "in",
+   "expert_reason": "Makes RR, RW or WW from one colored source and helps Alibou, Starfall and Kilo. Argument against: no blue, and colorless alone.",
+   "real_decks_percent": 51
+  },
+  "Cascade Bluffs": {
+   "functions": [
+    "lands"
+   ],
+   "pieces": {
+    "lands": 37
+   },
+   "whole_deck_without_it": -0.07,
+   "against": "Island",
+   "expert": "in",
+   "expert_reason": "Turns any red, blue or hybrid-paying mana into UU for Tekuthal or into the blue plus red that Kilo asks. Argument against: colorless when it is the only colored source in hand.",
+   "real_decks_percent": 56
+  },
+  "Exotic Orchard": {
+   "functions": [
+    "lands"
+   ],
+   "pieces": {
+    "lands": 37
+   },
+   "whole_deck_without_it": -0.1,
+   "against": "Island",
+   "expert": "in",
+   "expert_reason": "In a pod of three or four it almost always makes two or three of my colors untapped. Argument against: weak as the first land and against opponents of other colors.",
+   "real_decks_percent": 70
+  },
+  "Spire of Industry": {
+   "functions": [
+    "lands"
+   ],
+   "pieces": {
+    "lands": 37
+   },
+   "whole_deck_without_it": -0.01,
+   "against": "Island",
+   "expert": "in",
+   "expert_reason": "Any color with one artifact on the battlefield, which this list has on turn 1 or 2. Argument against: costs life each time and is colorless without artifacts.",
+   "real_decks_percent": 62
+  },
+  "Seat of the Synod": {
+   "functions": [
+    "lands"
+   ],
+   "pieces": {
+    "lands": 37
+   },
+   "whole_deck_without_it": -0.09,
+   "against": "Island",
+   "expert": "in",
+   "expert_reason": "Untapped blue and an artifact on turn 1, the heaviest color. Argument against: only one color and weak to artifact sweepers.",
+   "real_decks_percent": 78
+  },
+  "Ancient Den": {
+   "functions": [
+    "lands"
+   ],
+   "pieces": {
+    "lands": 37
+   },
+   "whole_deck_without_it": 0.0,
+   "against": "Island",
+   "expert": "in",
+   "expert_reason": "Untapped white source that is also an artifact for Emry, Thought Monitor, Dispatch, improvise, Alibou and Uthros. Argument against: it dies to artifact sweepers, the same hate that already hurts the rest of the board.",
+   "real_decks_percent": 77
+  },
+  "Great Furnace": {
+   "functions": [
+    "lands"
+   ],
+   "pieces": {
+    "lands": 37
+   },
+   "whole_deck_without_it": -0.01,
+   "against": "Island",
+   "expert": "in",
+   "expert_reason": "Untapped red that is an artifact for affinity, metalcraft and Cyberdrive; red is the color with fewest sources. Argument against: vulnerable to artifact sweepers.",
+   "real_decks_percent": 76
+  },
+  "Rustvale Bridge": {
+   "functions": [
+    "lands"
+   ],
+   "pieces": {
+    "lands": 37
+   },
+   "whole_deck_without_it": 0.11,
+   "against": "Island",
+   "expert": "in",
+   "expert_reason": "Red-white indestructible artifact land, the two colors with fewest basics. Argument against: always tapped.",
+   "real_decks_percent": 57
+  },
+  "Karn's Bastion": {
+   "functions": [
+    "counter and proliferate sources",
+    "lands"
+   ],
+   "pieces": {
+    "counter and proliferate sources": 31,
+    "lands": 37
+   },
+   "whole_deck_without_it": 0.11,
+   "against": "Island",
+   "expert": "in",
+   "expert_reason": "A land that proliferates every turn once the rocks have grown, and it works when Kilo is dead or an opponent counters every spell. Argument against: colorless in a three-color deck.",
+   "real_decks_percent": 73
+  },
+  "The Mycosynth Gardens": {
+   "functions": [
+    "lands"
+   ],
+   "pieces": {
+    "lands": 37
+   },
+   "whole_deck_without_it": 0.01,
+   "against": "Island",
+   "expert": "in",
+   "expert_reason": "Becomes a second Sol Ring for one mana, or a copy of Lux Cannon, Insight Engine or Solar Array, and filters any color before that. Argument against: colorless at first, and copies do not take over counters.",
+   "real_decks_percent": 58
+  },
+  "Mystic Monastery": {
+   "functions": [
+    "lands"
+   ],
+   "pieces": {
+    "lands": 37
+   },
+   "whole_deck_without_it": -0.04,
+   "against": "Island",
+   "expert": "in",
+   "expert_reason": "All of Kilo's colors from one land, worth the tapped turn on turn 1 or 2. Argument against: the fourth always-tapped land after the bridges, bad on turn 3 or 4.",
+   "real_decks_percent": 63
+  },
+  "Path of Ancestry": {
+   "functions": [
+    "lands"
+   ],
+   "pieces": {
+    "lands": 37
+   },
+   "whole_deck_without_it": -0.04,
+   "against": "Island",
+   "expert": "close",
+   "expert_reason": "Three colors, and Robots and Artificers give an occasional scry. Always tapped, and that budget is already spent on the three artifact bridges and Mystic Monastery; it would be the first land to add if colors fail in tests.",
+   "real_decks_percent": 0
+  }
+ }
+}

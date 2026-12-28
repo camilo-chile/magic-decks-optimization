@@ -1,0 +1,7741 @@
+{
+ "engine": "patch9, md5 in data/cache/optimality/ezio/engine.md5",
+ "W": {
+  "final": 30.79,
+  "pods": {
+   "wide": 42.36,
+   "mid": 33.86,
+   "control": 27.36,
+   "friends": 25.19
+  },
+  "against": {
+   "iteration 1": {
+    "delta_W": 24.16,
+    "ci99": [
+     23.95,
+     24.36
+    ],
+    "pods": {
+     "wide": 33.35,
+     "mid": 25.95,
+     "control": 19.42,
+     "friends": 21.03
+    },
+    "games": 250000
+   },
+   "iteration 2": {
+    "delta_W": 9.55,
+    "ci99": [
+     9.32,
+     9.78
+    ],
+    "pods": {
+     "wide": 10.94,
+     "mid": 10.66,
+     "control": 7.7,
+     "friends": 9.22
+    },
+    "games": 250000
+   },
+   "iteration 3": {
+    "delta_W": 8.49,
+    "ci99": [
+     8.31,
+     8.66
+    ],
+    "pods": {
+     "wide": 11.19,
+     "mid": 9.35,
+     "control": 5.89,
+     "friends": 8.0
+    },
+    "games": 250000
+   },
+   "iteration 3.5 (today)": {
+    "delta_W": 3.33,
+    "ci99": [
+     3.2,
+     3.45
+    ],
+    "pods": {
+     "wide": 3.46,
+     "mid": 3.54,
+     "control": 2.48,
+     "friends": 3.58
+    },
+    "games": 250000
+   }
+  },
+  "against_hard_table": {
+   "iteration 1": {
+    "delta_W": 11.24,
+    "ci99": [
+     10.96,
+     11.53
+    ],
+    "pods": {
+     "wide": 17.2,
+     "mid": 11.69,
+     "control": 12.75,
+     "friends": 7.28
+    },
+    "games": 75000
+   },
+   "iteration 2": {
+    "delta_W": 4.47,
+    "ci99": [
+     4.14,
+     4.8
+    ],
+    "pods": {
+     "wide": 6.07,
+     "mid": 4.9,
+     "control": 5.34,
+     "friends": 3.02
+    },
+    "games": 75000
+   },
+   "iteration 3": {
+    "delta_W": 4.06,
+    "ci99": [
+     3.8,
+     4.33
+    ],
+    "pods": {
+     "wide": 6.3,
+     "mid": 4.76,
+     "control": 3.97,
+     "friends": 2.65
+    },
+    "games": 75000
+   },
+   "iteration 3.5 (today)": {
+    "delta_W": 1.69,
+    "ci99": [
+     1.5,
+     1.88
+    ],
+    "pods": {
+     "wide": 2.1,
+     "mid": 2.12,
+     "control": 1.66,
+     "friends": 1.29
+    },
+    "games": 75000
+   }
+  },
+  "games": "50,000 per generic pod and 100,000 friends"
+ },
+ "gates": "gates6.log: all pass (15,000 per generic pod, 30,000 friends)",
+ "mark": "0.50 returned alone",
+ "changes": [
+  {
+   "out": "Sulfur Falls",
+   "in": "Swamp",
+   "delta_W": 0.28,
+   "ci99": [
+    0.21,
+    0.34
+   ],
+   "pods": {
+    "wide": 0.26,
+    "mid": 0.35,
+    "control": 0.22,
+    "friends": 0.28
+   },
+   "games": 200000,
+   "pilots": "12/12",
+   "conditions": {
+    "rem0.5": 0.53,
+    "rem1.5": 0.26,
+    "blk0.5": 0.37,
+    "blk1.5": 0.25,
+    "thr1.5 blk1.5": 0.29,
+    "thr1.5 blk1.5 fast1": 0.16
+   }
+  },
+  {
+   "out": "Mechanical Glider",
+   "in": "Eivor, Wolf-Kissed",
+   "delta_W": 2.34,
+   "ci99": [
+    2.24,
+    2.44
+   ],
+   "pods": {
+    "wide": 2.52,
+    "mid": 2.38,
+    "control": 1.73,
+    "friends": 2.54
+   },
+   "games": 200000,
+   "pilots": "12/12",
+   "conditions": {
+    "rem0.5": 2.96,
+    "rem1.5": 1.99,
+    "blk0.5": 2.7,
+    "blk1.5": 2.12,
+    "thr1.5 blk1.5": 1.98,
+    "thr1.5 blk1.5 fast1": 1.12
+   }
+  },
+  {
+   "out": "Prairie Stream",
+   "in": "Swamp",
+   "delta_W": 0.21,
+   "ci99": [
+    0.14,
+    0.28
+   ],
+   "pods": {
+    "wide": 0.21,
+    "mid": 0.36,
+    "control": 0.12,
+    "friends": 0.19
+   },
+   "games": 200000,
+   "pilots": "11/12",
+   "conditions": {
+    "rem0.5": 0.28,
+    "rem1.5": 0.19,
+    "blk0.5": 0.22,
+    "blk1.5": 0.2,
+    "thr1.5 blk1.5": 0.28,
+    "thr1.5 blk1.5 fast1": -0.0
+   }
+  },
+  {
+   "out": "Glacial Fortress",
+   "in": "Swamp",
+   "delta_W": 0.26,
+   "ci99": [
+    0.2,
+    0.33
+   ],
+   "pods": {
+    "wide": 0.24,
+    "mid": 0.42,
+    "control": 0.28,
+    "friends": 0.19
+   },
+   "games": 200000,
+   "pilots": "12/12",
+   "conditions": {
+    "rem0.5": 0.44,
+    "rem1.5": 0.25,
+    "blk0.5": 0.34,
+    "blk1.5": 0.3,
+    "thr1.5 blk1.5": 0.29,
+    "thr1.5 blk1.5 fast1": 0.23
+   }
+  }
+ ],
+ "land_block": {
+  "out": [
+   "Prairie Stream",
+   "Sulfur Falls",
+   "Glacial Fortress"
+  ],
+  "in": "3 Swamp",
+  "delta_W": 0.92,
+  "ci99": [
+   0.81,
+   1.03
+  ],
+  "pods": {
+   "wide": 0.93,
+   "mid": 1.21,
+   "control": 0.78,
+   "friends": 0.84
+  },
+  "games": 200000,
+  "pilots": "12/12",
+  "conditions": {
+   "rem0.5": 1.42,
+   "rem1.5": 0.79,
+   "blk0.5": 1.15,
+   "blk1.5": 0.9,
+   "thr1.5 blk1.5": 0.93,
+   "thr1.5 blk1.5 fast1": 0.46
+  },
+  "mana": {
+   "final": {
+    "games": 160000,
+    "games_with_a_chance": 57843,
+    "games_paid": 33102,
+    "chances": 76724,
+    "paid": 40527
+   },
+   "duals back": {
+    "games": 160000,
+    "games_with_a_chance": 57345,
+    "games_paid": 35186,
+    "chances": 76277,
+    "paid": 43305
+   }
+  }
+ },
+ "blocks": {
+  "BLOCK ramp|Abundant Growth <- Gold-Forged Thopteryx": {
+   "delta_W": 0.19,
+   "ci99": [
+    0.08,
+    0.3
+   ],
+   "pods": {
+    "wide": 0.21,
+    "mid": 0.17,
+    "control": 0.47,
+    "friends": 0.05
+   },
+   "games": 75000
+  },
+  "BLOCK ramp|Abundant Growth + Talisman of Progress <- Gold-Forged Thopteryx + Hakoda, Selfless Commander": {
+   "delta_W": 0.02,
+   "ci99": [
+    -0.14,
+    0.18
+   ],
+   "pods": {
+    "wide": -0.13,
+    "mid": -0.04,
+    "control": 0.14,
+    "friends": 0.07
+   },
+   "games": 75000
+  },
+  "BLOCK ramp|Abundant Growth + Talisman of Progress + Verge Rangers <- Gold-Forged Thopteryx + Hakoda, Selfless Commander + Waterbender Ascension": {
+   "delta_W": -0.45,
+   "ci99": [
+    -0.63,
+    -0.27
+   ],
+   "pods": {
+    "wide": -0.82,
+    "mid": -0.68,
+    "control": -0.14,
+    "friends": -0.3
+   },
+   "games": 75000
+  },
+  "BLOCK draw|Seismic Sense <- Gold-Forged Thopteryx": {
+   "delta_W": 0.39,
+   "ci99": [
+    0.27,
+    0.5
+   ],
+   "pods": {
+    "wide": 0.51,
+    "mid": 0.41,
+    "control": 0.51,
+    "friends": 0.26
+   },
+   "games": 75000
+  },
+  "BLOCK draw|Seismic Sense + Lion Vulture <- Gold-Forged Thopteryx + Hakoda, Selfless Commander": {
+   "delta_W": 0.62,
+   "ci99": [
+    0.48,
+    0.76
+   ],
+   "pods": {
+    "wide": 0.98,
+    "mid": 0.7,
+    "control": 0.56,
+    "friends": 0.43
+   },
+   "games": 75000
+  },
+  "BLOCK removal|Origin of the Hidden Ones <- Gold-Forged Thopteryx": {
+   "delta_W": 0.46,
+   "ci99": [
+    0.33,
+    0.59
+   ],
+   "pods": {
+    "wide": 0.45,
+    "mid": 0.56,
+    "control": 0.49,
+    "friends": 0.4
+   },
+   "games": 75000
+  },
+  "BLOCK removal|Origin of the Hidden Ones + Rooftop Assassin <- Gold-Forged Thopteryx + Hakoda, Selfless Commander": {
+   "delta_W": 0.43,
+   "ci99": [
+    0.26,
+    0.59
+   ],
+   "pods": {
+    "wide": 0.4,
+    "mid": 0.54,
+    "control": -0.08,
+    "friends": 0.64
+   },
+   "games": 75000
+  },
+  "BLOCK removal|Origin of the Hidden Ones + Rooftop Assassin + Ty Lee, Chi Blocker <- Gold-Forged Thopteryx + Hakoda, Selfless Commander + Waterbender Ascension": {
+   "delta_W": -0.29,
+   "ci99": [
+    -0.48,
+    -0.1
+   ],
+   "pods": {
+    "wide": -0.67,
+    "mid": -0.4,
+    "control": -0.74,
+    "friends": 0.17
+   },
+   "games": 75000
+  },
+  "BLOCK protection|Octopus Form <- Waterbender Ascension": {
+   "delta_W": -0.41,
+   "ci99": [
+    -0.52,
+    -0.31
+   ],
+   "pods": {
+    "wide": -0.81,
+    "mid": -0.56,
+    "control": -0.12,
+    "friends": -0.28
+   },
+   "games": 75000
+  },
+  "BLOCK protection|Octopus Form + Angelic Intervention <- Waterbender Ascension + Thorn of the Black Rose": {
+   "delta_W": -0.97,
+   "ci99": [
+    -1.12,
+    -0.81
+   ],
+   "pods": {
+    "wide": -1.87,
+    "mid": -1.14,
+    "control": -0.46,
+    "friends": -0.69
+   },
+   "games": 75000
+  },
+  "BLOCK wide|Enter the Enigma <- Gold-Forged Thopteryx": {
+   "delta_W": 0.09,
+   "ci99": [
+    -0.01,
+    0.19
+   ],
+   "pods": {
+    "wide": 0.19,
+    "mid": 0.1,
+    "control": 0.31,
+    "friends": -0.08
+   },
+   "games": 75000
+  },
+  "BLOCK wide|Enter the Enigma + Kitesail <- Gold-Forged Thopteryx + Hakoda, Selfless Commander": {
+   "delta_W": 0.06,
+   "ci99": [
+    -0.09,
+    0.2
+   ],
+   "pods": {
+    "wide": 0.51,
+    "mid": 0.05,
+    "control": -0.18,
+    "friends": -0.04
+   },
+   "games": 75000
+  },
+  "BLOCK wide|Enter the Enigma + Kitesail + Towering Viewpoint <- Gold-Forged Thopteryx + Hakoda, Selfless Commander + Thorn of the Black Rose": {
+   "delta_W": -0.38,
+   "ci99": [
+    -0.56,
+    -0.21
+   ],
+   "pods": {
+    "wide": -0.14,
+    "mid": -0.49,
+    "control": -1.09,
+    "friends": -0.1
+   },
+   "games": 75000
+  },
+  "BLOCK teamev|Garruk's Uprising <- Gold-Forged Thopteryx": {
+   "delta_W": 0.13,
+   "ci99": [
+    0.01,
+    0.24
+   ],
+   "pods": {
+    "wide": 0.79,
+    "mid": -0.24,
+    "control": 0.11,
+    "friends": -0.02
+   },
+   "games": 75000
+  },
+  "BLOCK teamev|Garruk's Uprising + Bleeding Effect <- Gold-Forged Thopteryx + Hakoda, Selfless Commander": {
+   "delta_W": -0.15,
+   "ci99": [
+    -0.28,
+    -0.01
+   ],
+   "pods": {
+    "wide": 0.34,
+    "mid": -0.49,
+    "control": -0.33,
+    "friends": -0.13
+   },
+   "games": 75000
+  },
+  "BLOCK teamev|Garruk's Uprising + Bleeding Effect + Mephitic Vapors <- Gold-Forged Thopteryx + Hakoda, Selfless Commander + Waterbender Ascension": {
+   "delta_W": -0.75,
+   "ci99": [
+    -0.92,
+    -0.58
+   ],
+   "pods": {
+    "wide": -0.35,
+    "mid": -1.51,
+    "control": -0.94,
+    "friends": -0.47
+   },
+   "games": 75000
+  },
+  "BLOCK haste|Haunted Cloak <- Gold-Forged Thopteryx": {
+   "delta_W": -0.11,
+   "ci99": [
+    -0.21,
+    -0.0
+   ],
+   "pods": {
+    "wide": 0.2,
+    "mid": -0.3,
+    "control": 0.02,
+    "friends": -0.23
+   },
+   "games": 75000
+  },
+  "BLOCK haste|Haunted Cloak + Hidden Footblade <- Gold-Forged Thopteryx + Hakoda, Selfless Commander": {
+   "delta_W": -0.6,
+   "ci99": [
+    -0.76,
+    -0.45
+   ],
+   "pods": {
+    "wide": -0.53,
+    "mid": -0.78,
+    "control": -0.2,
+    "friends": -0.75
+   },
+   "games": 75000
+  },
+  "BLOCK haste|Haunted Cloak + Hidden Footblade + Boros Guildmage <- Gold-Forged Thopteryx + Hakoda, Selfless Commander + Waterbender Ascension": {
+   "delta_W": -1.3,
+   "ci99": [
+    -1.48,
+    -1.13
+   ],
+   "pods": {
+    "wide": -1.46,
+    "mid": -1.68,
+    "control": -0.76,
+    "friends": -1.31
+   },
+   "games": 75000
+  },
+  "BLOCK attack|Rakdos, the Muscle <- Gold-Forged Thopteryx": {
+   "delta_W": 0.49,
+   "ci99": [
+    0.37,
+    0.6
+   ],
+   "pods": {
+    "wide": 0.56,
+    "mid": 0.2,
+    "control": 0.65,
+    "friends": 0.51
+   },
+   "games": 75000
+  },
+  "BLOCK attack|Rakdos, the Muscle + Adrestia <- Gold-Forged Thopteryx + Hakoda, Selfless Commander": {
+   "delta_W": 0.89,
+   "ci99": [
+    0.74,
+    1.03
+   ],
+   "pods": {
+    "wide": 1.27,
+    "mid": 0.55,
+    "control": 0.96,
+    "friends": 0.82
+   },
+   "games": 75000
+  },
+  "BLOCK attack|Rakdos, the Muscle + Adrestia + Raven Eagle <- Gold-Forged Thopteryx + Hakoda, Selfless Commander + Waterbender Ascension": {
+   "delta_W": 0.99,
+   "ci99": [
+    0.81,
+    1.16
+   ],
+   "pods": {
+    "wide": 1.51,
+    "mid": 0.61,
+    "control": 0.84,
+    "friends": 0.99
+   },
+   "games": 75000
+  },
+  "BLOCK finish|Combustion Man <- Gold-Forged Thopteryx": {
+   "delta_W": 0.33,
+   "ci99": [
+    0.22,
+    0.45
+   ],
+   "pods": {
+    "wide": 0.46,
+    "mid": 0.35,
+    "control": 0.53,
+    "friends": 0.17
+   },
+   "games": 75000
+  },
+  "BLOCK finish|Combustion Man + Rally the Peasants <- Gold-Forged Thopteryx + Hakoda, Selfless Commander": {
+   "delta_W": 0.29,
+   "ci99": [
+    0.14,
+    0.43
+   ],
+   "pods": {
+    "wide": 0.2,
+    "mid": 0.3,
+    "control": 0.53,
+    "friends": 0.2
+   },
+   "games": 75000
+  },
+  "BLOCK finish|Combustion Man + Rally the Peasants + Caduceus, Staff of Hermes <- Gold-Forged Thopteryx + Hakoda, Selfless Commander + Waterbender Ascension": {
+   "delta_W": -0.09,
+   "ci99": [
+    -0.27,
+    0.08
+   ],
+   "pods": {
+    "wide": -0.5,
+    "mid": -0.16,
+    "control": 0.6,
+    "friends": -0.2
+   },
+   "games": 75000
+  },
+  "BLOCK drain|Kaya, Ghost Assassin <- Gold-Forged Thopteryx": {
+   "delta_W": -0.05,
+   "ci99": [
+    -0.16,
+    0.06
+   ],
+   "pods": {
+    "wide": -0.17,
+    "mid": -0.04,
+    "control": 0.18,
+    "friends": -0.12
+   },
+   "games": 75000
+  },
+  "BLOCK drain|Kaya, Ghost Assassin + Brotherhood Patriarch <- Gold-Forged Thopteryx + Hakoda, Selfless Commander": {
+   "delta_W": -0.25,
+   "ci99": [
+    -0.39,
+    -0.12
+   ],
+   "pods": {
+    "wide": -0.53,
+    "mid": -0.32,
+    "control": -0.06,
+    "friends": -0.18
+   },
+   "games": 75000
+  },
+  "BLOCK drain|Kaya, Ghost Assassin + Brotherhood Patriarch + Agate-Blade Assassin <- Gold-Forged Thopteryx + Hakoda, Selfless Commander + Waterbender Ascension": {
+   "delta_W": -0.77,
+   "ci99": [
+    -0.93,
+    -0.6
+   ],
+   "pods": {
+    "wide": -1.2,
+    "mid": -1.01,
+    "control": -0.57,
+    "friends": -0.54
+   },
+   "games": 75000
+  },
+  "BLOCK back|What Must Be Done <- Gold-Forged Thopteryx": {
+   "delta_W": -0.06,
+   "ci99": [
+    -0.17,
+    0.06
+   ],
+   "pods": {
+    "wide": -0.0,
+    "mid": -0.18,
+    "control": 0.35,
+    "friends": -0.22
+   },
+   "games": 75000
+  },
+  "BLOCK back|What Must Be Done + Rise of the Dread Marn <- Gold-Forged Thopteryx + Waterbender Ascension": {
+   "delta_W": -0.63,
+   "ci99": [
+    -0.78,
+    -0.49
+   ],
+   "pods": {
+    "wide": -1.0,
+    "mid": -0.9,
+    "control": 0.15,
+    "friends": -0.71
+   },
+   "games": 75000
+  },
+  "BLOCK home|Aang, Air Nomad <- Waterbender Ascension": {
+   "delta_W": -0.41,
+   "ci99": [
+    -0.52,
+    -0.3
+   ],
+   "pods": {
+    "wide": -0.51,
+    "mid": -0.63,
+    "control": -0.48,
+    "friends": -0.21
+   },
+   "games": 75000
+  },
+  "BLOCK tutor|Auditore Ambush <- Gold-Forged Thopteryx": {
+   "delta_W": 0.21,
+   "ci99": [
+    0.08,
+    0.34
+   ],
+   "pods": {
+    "wide": 0.27,
+    "mid": 0.25,
+    "control": 0.22,
+    "friends": 0.17
+   },
+   "games": 75000
+  },
+  "BLOCK tutor|Auditore Ambush + Loyal Inventor <- Gold-Forged Thopteryx + Hakoda, Selfless Commander": {
+   "delta_W": 0.2,
+   "ci99": [
+    0.03,
+    0.37
+   ],
+   "pods": {
+    "wide": 0.29,
+    "mid": 0.12,
+    "control": 0.12,
+    "friends": 0.23
+   },
+   "games": 75000
+  },
+  "BLOCK tutor|Auditore Ambush + Loyal Inventor + Reckless Handling <- Gold-Forged Thopteryx + Hakoda, Selfless Commander + Waterbender Ascension": {
+   "delta_W": -0.24,
+   "ci99": [
+    -0.43,
+    -0.04
+   ],
+   "pods": {
+    "wide": -0.39,
+    "mid": -0.33,
+    "control": -0.14,
+    "friends": -0.16
+   },
+   "games": 75000
+  },
+  "BLOCK wipeout|Fall of the First Civilization <- Gold-Forged Thopteryx": {
+   "delta_W": -0.27,
+   "ci99": [
+    -0.4,
+    -0.13
+   ],
+   "pods": {
+    "wide": -0.4,
+    "mid": -0.56,
+    "control": -0.23,
+    "friends": -0.07
+   },
+   "games": 75000
+  },
+  "BLOCK wipeout|Fall of the First Civilization + Mutinous Massacre <- Gold-Forged Thopteryx + Hakoda, Selfless Commander": {
+   "delta_W": -0.47,
+   "ci99": [
+    -0.63,
+    -0.3
+   ],
+   "pods": {
+    "wide": -0.69,
+    "mid": -0.68,
+    "control": -0.95,
+    "friends": -0.01
+   },
+   "games": 75000
+  },
+  "BLOCK wipeout|Fall of the First Civilization + Mutinous Massacre + Blasphemous Act <- Gold-Forged Thopteryx + Hakoda, Selfless Commander + Waterbender Ascension": {
+   "delta_W": -1.2,
+   "ci99": [
+    -1.4,
+    -1.01
+   ],
+   "pods": {
+    "wide": -2.18,
+    "mid": -1.6,
+    "control": -1.51,
+    "friends": -0.36
+   },
+   "games": 75000
+  },
+  "BLOCK land|Swamp <- Gold-Forged Thopteryx": {
+   "delta_W": 0.41,
+   "ci99": [
+    0.28,
+    0.54
+   ],
+   "pods": {
+    "wide": 0.47,
+    "mid": 0.28,
+    "control": 0.51,
+    "friends": 0.39
+   },
+   "games": 75000
+  },
+  "BLOCK land|Swamp + Swamp <- Gold-Forged Thopteryx + Hakoda, Selfless Commander": {
+   "delta_W": 0.58,
+   "ci99": [
+    0.4,
+    0.77
+   ],
+   "pods": {
+    "wide": 0.65,
+    "mid": 0.53,
+    "control": 0.35,
+    "friends": 0.7
+   },
+   "games": 75000
+  },
+  "Raven Eagle + Origin of the Hidden Ones <- Hakoda, Selfless Commander + Gold-Forged Thopteryx": {
+   "delta_W": 0.8,
+   "ci99": [
+    0.64,
+    0.95
+   ],
+   "pods": {
+    "wide": 1.08,
+    "mid": 0.88,
+    "control": 0.5,
+    "friends": 0.76
+   },
+   "games": 75000
+  }
+ },
+ "cards": {
+  "Aang's Iceberg": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.25,
+   "ci99": [
+    0.07,
+    0.44
+   ],
+   "pods": {
+    "wide": 0.49,
+    "mid": 0.5,
+    "control": 0.09,
+    "friends": 0.1
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Aang, Air Nomad": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.4,
+   "ci99": [
+    0.22,
+    0.58
+   ],
+   "pods": {
+    "wide": 0.69,
+    "mid": 0.51,
+    "control": -0.09,
+    "friends": 0.45
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Abrade": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.39,
+   "ci99": [
+    -0.56,
+    -0.22
+   ],
+   "pods": {
+    "wide": -0.57,
+    "mid": -0.38,
+    "control": -0.1,
+    "friends": -0.45
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Abundant Growth": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.68,
+   "ci99": [
+    0.46,
+    0.9
+   ],
+   "pods": {
+    "wide": 1.05,
+    "mid": 0.82,
+    "control": 0.74,
+    "friends": 0.39
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Adarkar Wastes": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Concealed Courtyard",
+   "delta_W": -0.0,
+   "ci99": [
+    -0.19,
+    0.19
+   ],
+   "pods": {
+    "wide": -0.13,
+    "mid": 0.2,
+    "control": 0.1,
+    "friends": -0.09
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Adrestia": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": -0.14,
+   "ci99": [
+    -0.34,
+    0.07
+   ],
+   "pods": {
+    "wide": 0.02,
+    "mid": -0.67,
+    "control": 0.25,
+    "friends": -0.14
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Aether Gale": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.28,
+   "ci99": [
+    0.08,
+    0.48
+   ],
+   "pods": {
+    "wide": 0.23,
+    "mid": 0.61,
+    "control": -0.25,
+    "friends": 0.4
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Agate-Blade Assassin": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.27,
+   "ci99": [
+    0.06,
+    0.47
+   ],
+   "pods": {
+    "wide": 0.69,
+    "mid": 0.47,
+    "control": 0.07,
+    "friends": 0.05
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Airbender's Reversal": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.21,
+   "ci99": [
+    0.01,
+    0.41
+   ],
+   "pods": {
+    "wide": 0.45,
+    "mid": 0.36,
+    "control": 0.17,
+    "friends": 0.03
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Alibou, Ancient Witness": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.21,
+   "ci99": [
+    0.03,
+    0.38
+   ],
+   "pods": {
+    "wide": 0.49,
+    "mid": 0.34,
+    "control": 0.08,
+    "friends": 0.06
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Amphibian Downpour": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.19,
+   "ci99": [
+    -0.37,
+    -0.01
+   ],
+   "pods": {
+    "wide": -0.4,
+    "mid": -0.33,
+    "control": -0.05,
+    "friends": -0.1
+   },
+   "games": 25000,
+   "contested": [
+    "fire"
+   ],
+   "note": "The free copies are in fire, so it cannot enter today. Final list with it in this seat against the final list."
+  },
+  "Angelic Intervention": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.35,
+   "ci99": [
+    0.14,
+    0.56
+   ],
+   "pods": {
+    "wide": 0.56,
+    "mid": 0.5,
+    "control": 0.42,
+    "friends": 0.14
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Annie Joins Up": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.11,
+   "ci99": [
+    -0.08,
+    0.31
+   ],
+   "pods": {
+    "wide": 0.26,
+    "mid": 0.14,
+    "control": -0.08,
+    "friends": 0.11
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Appa, Steadfast Guardian": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.21,
+   "ci99": [
+    0.03,
+    0.38
+   ],
+   "pods": {
+    "wide": 0.51,
+    "mid": 0.34,
+    "control": 0.04,
+    "friends": 0.07
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Assassin Den": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.2,
+   "ci99": [
+    -0.37,
+    -0.02
+   ],
+   "pods": {
+    "wide": -0.07,
+    "mid": -0.26,
+    "control": -0.05,
+    "friends": -0.3
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Assassin Initiate": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.22,
+   "ci99": [
+    0.01,
+    0.44
+   ],
+   "pods": {
+    "wide": 0.53,
+    "mid": 0.47,
+    "control": 0.07,
+    "friends": 0.02
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Auditore Ambush": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.57,
+   "ci99": [
+    0.37,
+    0.78
+   ],
+   "pods": {
+    "wide": 0.49,
+    "mid": 0.89,
+    "control": 0.2,
+    "friends": 0.64
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Aveline de Grandpré": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.5,
+   "ci99": [
+    0.33,
+    0.68
+   ],
+   "pods": {
+    "wide": 0.47,
+    "mid": 0.62,
+    "control": 0.36,
+    "friends": 0.54
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Aven Heartstabber": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.48,
+   "ci99": [
+    0.27,
+    0.69
+   ],
+   "pods": {
+    "wide": 0.73,
+    "mid": 0.65,
+    "control": 0.31,
+    "friends": 0.36
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Banefire": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.42,
+   "ci99": [
+    -0.61,
+    -0.24
+   ],
+   "pods": {
+    "wide": -0.56,
+    "mid": -0.63,
+    "control": 0.03,
+    "friends": -0.48
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Barrels of Blasting Jelly": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.35,
+   "ci99": [
+    0.14,
+    0.57
+   ],
+   "pods": {
+    "wide": 0.62,
+    "mid": 0.52,
+    "control": 0.29,
+    "friends": 0.17
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Beast Within": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.08,
+   "ci99": [
+    -0.1,
+    0.26
+   ],
+   "pods": {
+    "wide": 0.3,
+    "mid": 0.17,
+    "control": -0.04,
+    "friends": -0.01
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Bender's Waterskin": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.29,
+   "ci99": [
+    0.1,
+    0.48
+   ],
+   "pods": {
+    "wide": 0.62,
+    "mid": 0.56,
+    "control": 0.11,
+    "friends": 0.08
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Big Score": {
+   "side": "out",
+   "evidence": "gate",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.59,
+   "ci99": [
+    0.39,
+    0.78
+   ],
+   "pods": {
+    "wide": 0.84,
+    "mid": 0.92,
+    "control": 0.31,
+    "friends": 0.43
+   },
+   "games": 30000,
+   "note": "Copies: the owner's only copy plays in Azula, where the joint sharing step placed it; here it would add +0.59 W. Second copies are weighed in next-purchase.md."
+  },
+  "Bitter Triumph": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.13,
+   "ci99": [
+    -0.08,
+    0.33
+   ],
+   "pods": {
+    "wide": 0.29,
+    "mid": 0.23,
+    "control": 0.19,
+    "friends": -0.04
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Blasphemous Act": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.23,
+   "ci99": [
+    0.02,
+    0.43
+   ],
+   "pods": {
+    "wide": 0.23,
+    "mid": 0.22,
+    "control": -0.07,
+    "friends": 0.38
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Bleeding Effect": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.33,
+   "ci99": [
+    0.14,
+    0.52
+   ],
+   "pods": {
+    "wide": 0.58,
+    "mid": 0.56,
+    "control": 0.03,
+    "friends": 0.24
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Blossoming Tortoise": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.41,
+   "ci99": [
+    0.22,
+    0.59
+   ],
+   "pods": {
+    "wide": 0.73,
+    "mid": 0.5,
+    "control": 0.13,
+    "friends": 0.33
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Boros Guildmage": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.33,
+   "ci99": [
+    -0.49,
+    -0.17
+   ],
+   "pods": {
+    "wide": -0.34,
+    "mid": -0.34,
+    "control": -0.01,
+    "friends": -0.49
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Brainstone": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": 0.09,
+   "ci99": [
+    -0.1,
+    0.28
+   ],
+   "pods": {
+    "wide": 0.14,
+    "mid": -0.02,
+    "control": 0.18,
+    "friends": 0.07
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Brainstorm": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": 0.18,
+   "ci99": [
+    -0.01,
+    0.37
+   ],
+   "pods": {
+    "wide": 0.07,
+    "mid": 0.01,
+    "control": 0.35,
+    "friends": 0.23
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Brotherhood Ambushers": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.29,
+   "ci99": [
+    0.12,
+    0.46
+   ],
+   "pods": {
+    "wide": 0.45,
+    "mid": 0.36,
+    "control": 0.21,
+    "friends": 0.21
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Brotherhood Patriarch": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.31,
+   "ci99": [
+    0.13,
+    0.48
+   ],
+   "pods": {
+    "wide": 0.5,
+    "mid": 0.44,
+    "control": 0.13,
+    "friends": 0.23
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Cabaretti Courtyard": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Battlefield Forge",
+   "delta_W": -0.06,
+   "ci99": [
+    -0.31,
+    0.19
+   ],
+   "pods": {
+    "wide": -0.1,
+    "mid": -0.12,
+    "control": -0.4,
+    "friends": 0.17
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Caduceus, Staff of Hermes": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.45,
+   "ci99": [
+    0.25,
+    0.64
+   ],
+   "pods": {
+    "wide": 0.74,
+    "mid": 0.51,
+    "control": 0.56,
+    "friends": 0.21
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Canyon Slough": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Battlefield Forge",
+   "delta_W": 0.07,
+   "ci99": [
+    -0.14,
+    0.29
+   ],
+   "pods": {
+    "wide": -0.06,
+    "mid": -0.06,
+    "control": 0.07,
+    "friends": 0.21
+   },
+   "games": 25000,
+   "contested": [
+    "fire"
+   ],
+   "note": "The free copies are in fire, so it cannot enter today. Final list with it in this seat against the final list."
+  },
+  "Cascade Bluffs": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Concealed Courtyard",
+   "delta_W": -0.02,
+   "ci99": [
+    -0.21,
+    0.17
+   ],
+   "pods": {
+    "wide": 0.07,
+    "mid": 0.09,
+    "control": -0.14,
+    "friends": -0.06
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Cathartic Reunion": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.66,
+   "ci99": [
+    0.43,
+    0.88
+   ],
+   "pods": {
+    "wide": 1.0,
+    "mid": 0.59,
+    "control": 0.64,
+    "friends": 0.52
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Champion's Helm": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.35,
+   "ci99": [
+    0.15,
+    0.54
+   ],
+   "pods": {
+    "wide": 0.51,
+    "mid": 0.47,
+    "control": 0.31,
+    "friends": 0.23
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Chaos Warp": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.16,
+   "ci99": [
+    -0.02,
+    0.35
+   ],
+   "pods": {
+    "wide": 0.32,
+    "mid": 0.44,
+    "control": 0.05,
+    "friends": 0.0
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Choked Estuary": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Concealed Courtyard",
+   "delta_W": 0.11,
+   "ci99": [
+    -0.04,
+    0.26
+   ],
+   "pods": {
+    "wide": -0.03,
+    "mid": 0.3,
+    "control": 0.12,
+    "friends": 0.09
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Chord of Calling": {
+   "side": "out",
+   "evidence": "gate",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.71,
+   "ci99": [
+    0.52,
+    0.9
+   ],
+   "pods": {
+    "wide": 1.09,
+    "mid": 0.77,
+    "control": 0.33,
+    "friends": 0.68
+   },
+   "games": 30000,
+   "note": "Copies: the owner's only copy plays in Toph, where the joint sharing step placed it; here it would add +0.71 W. Second copies are weighed in next-purchase.md."
+  },
+  "Clifftop Retreat": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Concealed Courtyard",
+   "delta_W": -0.3,
+   "ci99": [
+    -0.48,
+    -0.12
+   ],
+   "pods": {
+    "wide": -0.24,
+    "mid": -0.1,
+    "control": -0.52,
+    "friends": -0.33
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Cobbled Wings": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.43,
+   "ci99": [
+    0.22,
+    0.64
+   ],
+   "pods": {
+    "wide": 1.11,
+    "mid": 0.63,
+    "control": 0.16,
+    "friends": 0.13
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Collective Resistance": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.22,
+   "ci99": [
+    0.01,
+    0.42
+   ],
+   "pods": {
+    "wide": 0.38,
+    "mid": 0.33,
+    "control": 0.34,
+    "friends": 0.01
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Combustion Man": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mortify",
+   "delta_W": 0.5,
+   "ci99": [
+    0.33,
+    0.68
+   ],
+   "pods": {
+    "wide": 0.69,
+    "mid": 0.61,
+    "control": 0.48,
+    "friends": 0.36
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Comet Storm": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.11,
+   "ci99": [
+    -0.1,
+    0.32
+   ],
+   "pods": {
+    "wide": 0.11,
+    "mid": 0.09,
+    "control": 0.14,
+    "friends": 0.1
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Command Bridge": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Battlefield Forge",
+   "delta_W": -0.02,
+   "ci99": [
+    -0.24,
+    0.2
+   ],
+   "pods": {
+    "wide": 0.11,
+    "mid": -0.04,
+    "control": -0.12,
+    "friends": -0.03
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Consider": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": 0.11,
+   "ci99": [
+    -0.08,
+    0.3
+   ],
+   "pods": {
+    "wide": 0.12,
+    "mid": -0.13,
+    "control": 0.22,
+    "friends": 0.17
+   },
+   "games": 25000,
+   "contested": [
+    "fire"
+   ],
+   "note": "The free copies are in fire, so it cannot enter today. Final list with it in this seat against the final list."
+  },
+  "Crop Rotation": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.07,
+   "ci99": [
+    -0.16,
+    0.29
+   ],
+   "pods": {
+    "wide": 0.09,
+    "mid": 0.04,
+    "control": 0.08,
+    "friends": 0.07
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Cryogen Relic": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": 0.36,
+   "ci99": [
+    0.27,
+    0.44
+   ],
+   "pods": {
+    "wide": 0.2,
+    "mid": 0.42,
+    "control": 0.44,
+    "friends": 0.36
+   },
+   "games": 125000,
+   "note": "Gain under the mark of 0.50, listed for the owner. Final list with it in this seat against the final list, fresh seeds."
+  },
+  "Crystal Skull, Isu Spyglass": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.41,
+   "ci99": [
+    0.23,
+    0.59
+   ],
+   "pods": {
+    "wide": 0.68,
+    "mid": 0.5,
+    "control": 0.23,
+    "friends": 0.31
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Crystalline Crawler": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.11,
+   "ci99": [
+    -0.06,
+    0.29
+   ],
+   "pods": {
+    "wide": 0.28,
+    "mid": 0.43,
+    "control": -0.17,
+    "friends": 0.0
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Curious Farm Animals": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.21,
+   "ci99": [
+    -0.39,
+    -0.04
+   ],
+   "pods": {
+    "wide": -0.32,
+    "mid": -0.4,
+    "control": -0.04,
+    "friends": -0.16
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Dai Li Agents": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": 0.0,
+   "ci99": [
+    -0.18,
+    0.19
+   ],
+   "pods": {
+    "wide": 0.04,
+    "mid": -0.04,
+    "control": 0.39,
+    "friends": -0.19
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Darkblade Agent": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.28,
+   "ci99": [
+    -0.43,
+    -0.12
+   ],
+   "pods": {
+    "wide": -0.23,
+    "mid": -0.37,
+    "control": 0.07,
+    "friends": -0.43
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Darkwater Catacombs": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Battlefield Forge",
+   "delta_W": 0.13,
+   "ci99": [
+    -0.07,
+    0.33
+   ],
+   "pods": {
+    "wide": 0.56,
+    "mid": 0.06,
+    "control": -0.09,
+    "friends": 0.06
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Deadeye Navigator": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.24,
+   "ci99": [
+    0.07,
+    0.42
+   ],
+   "pods": {
+    "wide": 0.49,
+    "mid": 0.28,
+    "control": 0.07,
+    "friends": 0.19
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Deadly Derision": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.22,
+   "ci99": [
+    -0.4,
+    -0.04
+   ],
+   "pods": {
+    "wide": -0.36,
+    "mid": -0.21,
+    "control": 0.07,
+    "friends": -0.3
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Deathcap Cultivator": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.15,
+   "ci99": [
+    -0.05,
+    0.36
+   ],
+   "pods": {
+    "wide": 0.62,
+    "mid": 0.29,
+    "control": 0.04,
+    "friends": -0.09
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Deserter's Disciple": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.21,
+   "ci99": [
+    0.0,
+    0.41
+   ],
+   "pods": {
+    "wide": 0.41,
+    "mid": 0.24,
+    "control": 0.15,
+    "friends": 0.12
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Dimir Locket": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Golgari Signet",
+   "delta_W": 0.02,
+   "ci99": [
+    -0.17,
+    0.2
+   ],
+   "pods": {
+    "wide": 0.11,
+    "mid": -0.09,
+    "control": -0.22,
+    "friends": 0.14
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Dimir Signet": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.39,
+   "ci99": [
+    0.17,
+    0.62
+   ],
+   "pods": {
+    "wide": 0.66,
+    "mid": 0.67,
+    "control": 0.33,
+    "friends": 0.15
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Disinformation Campaign": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.33,
+   "ci99": [
+    -0.52,
+    -0.14
+   ],
+   "pods": {
+    "wide": -0.38,
+    "mid": -0.56,
+    "control": 0.1,
+    "friends": -0.41
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Divination": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": 0.1,
+   "ci99": [
+    -0.09,
+    0.29
+   ],
+   "pods": {
+    "wide": 0.19,
+    "mid": -0.27,
+    "control": 0.46,
+    "friends": 0.07
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Drannith Magistrate": {
+   "side": "out",
+   "evidence": "gate",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.53,
+   "ci99": [
+    0.32,
+    0.73
+   ],
+   "pods": {
+    "wide": 0.45,
+    "mid": 0.39,
+    "control": 0.11,
+    "friends": 0.84
+   },
+   "games": 30000,
+   "note": "Copies: the owner's only copy plays in Toph, where the joint sharing step placed it; here it would add +0.53 W. Second copies are weighed in next-purchase.md."
+  },
+  "Dualcaster Mage": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.26,
+   "ci99": [
+    -0.43,
+    -0.08
+   ],
+   "pods": {
+    "wide": -0.34,
+    "mid": -0.26,
+    "control": 0.09,
+    "friends": -0.39
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Earth Kingdom Jailer": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mortify",
+   "delta_W": 0.05,
+   "ci99": [
+    -0.13,
+    0.22
+   ],
+   "pods": {
+    "wide": -0.02,
+    "mid": -0.07,
+    "control": -0.2,
+    "friends": 0.26
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Ember Island Production": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.16,
+   "ci99": [
+    -0.34,
+    0.02
+   ],
+   "pods": {
+    "wide": -0.18,
+    "mid": -0.24,
+    "control": 0.07,
+    "friends": -0.22
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Embodiment of Fury": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.15,
+   "ci99": [
+    -0.03,
+    0.33
+   ],
+   "pods": {
+    "wide": 0.36,
+    "mid": 0.23,
+    "control": 0.06,
+    "friends": 0.05
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Embodiment of Insight": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.2,
+   "ci99": [
+    0.03,
+    0.38
+   ],
+   "pods": {
+    "wide": 0.49,
+    "mid": 0.16,
+    "control": 0.09,
+    "friends": 0.13
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Energybending": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.5,
+   "ci99": [
+    0.29,
+    0.71
+   ],
+   "pods": {
+    "wide": 0.87,
+    "mid": 0.56,
+    "control": 0.46,
+    "friends": 0.3
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Enter the Enigma": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.6,
+   "ci99": [
+    0.38,
+    0.81
+   ],
+   "pods": {
+    "wide": 1.1,
+    "mid": 0.78,
+    "control": 0.4,
+    "friends": 0.35
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Epic Downfall": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.22,
+   "ci99": [
+    0.02,
+    0.42
+   ],
+   "pods": {
+    "wide": 0.52,
+    "mid": 0.45,
+    "control": 0.09,
+    "friends": 0.01
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Escape Detection": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.37,
+   "ci99": [
+    -0.55,
+    -0.19
+   ],
+   "pods": {
+    "wide": -0.57,
+    "mid": -0.47,
+    "control": 0.0,
+    "friends": -0.41
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Everflowing Chalice": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Golgari Signet",
+   "delta_W": -0.01,
+   "ci99": [
+    -0.18,
+    0.15
+   ],
+   "pods": {
+    "wide": 0.16,
+    "mid": -0.28,
+    "control": -0.07,
+    "friends": 0.06
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Evolving Wilds": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Battlefield Forge",
+   "delta_W": -0.17,
+   "ci99": [
+    -0.4,
+    0.05
+   ],
+   "pods": {
+    "wide": -0.01,
+    "mid": -0.33,
+    "control": -0.19,
+    "friends": -0.17
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Exorcise": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.19,
+   "ci99": [
+    -0.02,
+    0.39
+   ],
+   "pods": {
+    "wide": 0.45,
+    "mid": 0.39,
+    "control": 0.04,
+    "friends": 0.03
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Expedite": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.43,
+   "ci99": [
+    0.22,
+    0.65
+   ],
+   "pods": {
+    "wide": 0.88,
+    "mid": 0.46,
+    "control": 0.51,
+    "friends": 0.16
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Ezio, Brash Novice": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.27,
+   "ci99": [
+    0.07,
+    0.48
+   ],
+   "pods": {
+    "wide": 0.58,
+    "mid": 0.44,
+    "control": 0.41,
+    "friends": -0.03
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Fact or Fiction": {
+   "side": "out",
+   "evidence": "gate",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.77,
+   "ci99": [
+    0.57,
+    0.97
+   ],
+   "pods": {
+    "wide": 1.05,
+    "mid": 0.92,
+    "control": 0.5,
+    "friends": 0.69
+   },
+   "games": 30000,
+   "note": "Copies: the owner's only copy plays in Azula, where the joint sharing step placed it; here it would add +0.77 W. Second copies are weighed in next-purchase.md."
+  },
+  "Faithless Looting": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": 0.39,
+   "ci99": [
+    0.29,
+    0.49
+   ],
+   "pods": {
+    "wide": 0.24,
+    "mid": 0.39,
+    "control": 0.51,
+    "friends": 0.41
+   },
+   "games": 125000,
+   "note": "Gain under the mark of 0.50, listed for the owner. Final list with it in this seat against the final list, fresh seeds."
+  },
+  "Fall of the First Civilization": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.22,
+   "ci99": [
+    -0.01,
+    0.45
+   ],
+   "pods": {
+    "wide": 0.45,
+    "mid": 0.04,
+    "control": -0.19,
+    "friends": 0.4
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Fatal Push": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.17,
+   "ci99": [
+    -0.03,
+    0.38
+   ],
+   "pods": {
+    "wide": 0.46,
+    "mid": 0.36,
+    "control": -0.1,
+    "friends": 0.07
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Fateful Absence": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.22,
+   "ci99": [
+    0.02,
+    0.42
+   ],
+   "pods": {
+    "wide": 0.44,
+    "mid": 0.42,
+    "control": 0.13,
+    "friends": 0.06
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Feed the Swarm": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": -0.01,
+   "ci99": [
+    -0.22,
+    0.2
+   ],
+   "pods": {
+    "wide": 0.28,
+    "mid": 0.05,
+    "control": 0.07,
+    "friends": -0.23
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Fire Lord Azula": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.36,
+   "ci99": [
+    -0.54,
+    -0.19
+   ],
+   "pods": {
+    "wide": -0.45,
+    "mid": -0.57,
+    "control": 0.15,
+    "friends": -0.47
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Fire Nation's Conquest": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.35,
+   "ci99": [
+    -0.55,
+    -0.15
+   ],
+   "pods": {
+    "wide": -0.58,
+    "mid": -0.49,
+    "control": 0.25,
+    "friends": -0.47
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Firebender Ascension": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.38,
+   "ci99": [
+    -0.54,
+    -0.22
+   ],
+   "pods": {
+    "wide": -0.56,
+    "mid": -0.54,
+    "control": 0.01,
+    "friends": -0.4
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Foggy Bottom Swamp": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Battlefield Forge",
+   "delta_W": -0.08,
+   "ci99": [
+    -0.29,
+    0.13
+   ],
+   "pods": {
+    "wide": 0.05,
+    "mid": -0.31,
+    "control": -0.19,
+    "friends": 0.04
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Foggy Swamp Spirit Keeper": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.15,
+   "ci99": [
+    -0.32,
+    0.01
+   ],
+   "pods": {
+    "wide": -0.13,
+    "mid": -0.14,
+    "control": 0.03,
+    "friends": -0.26
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Foreboding Ruins": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Battlefield Forge",
+   "delta_W": 0.19,
+   "ci99": [
+    -0.0,
+    0.37
+   ],
+   "pods": {
+    "wide": 0.39,
+    "mid": 0.18,
+    "control": -0.0,
+    "friends": 0.18
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Fortified Village": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Concealed Courtyard",
+   "delta_W": -0.46,
+   "ci99": [
+    -0.62,
+    -0.29
+   ],
+   "pods": {
+    "wide": -0.26,
+    "mid": -0.28,
+    "control": -0.56,
+    "friends": -0.59
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Frantic Search": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.07,
+   "ci99": [
+    -0.25,
+    0.11
+   ],
+   "pods": {
+    "wide": -0.02,
+    "mid": -0.16,
+    "control": 0.21,
+    "friends": -0.19
+   },
+   "games": 25000,
+   "contested": [
+    "fire"
+   ],
+   "note": "The free copies are in fire, so it cannot enter today. Final list with it in this seat against the final list."
+  },
+  "Frostboil Snarl": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Battlefield Forge",
+   "delta_W": -0.14,
+   "ci99": [
+    -0.32,
+    0.05
+   ],
+   "pods": {
+    "wide": -0.15,
+    "mid": -0.08,
+    "control": -0.15,
+    "friends": -0.16
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Furycalm Snarl": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Battlefield Forge",
+   "delta_W": -0.28,
+   "ci99": [
+    -0.45,
+    -0.11
+   ],
+   "pods": {
+    "wide": -0.24,
+    "mid": -0.28,
+    "control": -0.35,
+    "friends": -0.26
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Game Trail": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Battlefield Forge",
+   "delta_W": -0.34,
+   "ci99": [
+    -0.53,
+    -0.16
+   ],
+   "pods": {
+    "wide": -0.29,
+    "mid": -0.53,
+    "control": -0.39,
+    "friends": -0.25
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Garruk's Uprising": {
+   "side": "out",
+   "evidence": "gate",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.57,
+   "ci99": [
+    0.37,
+    0.77
+   ],
+   "pods": {
+    "wide": 1.52,
+    "mid": 0.29,
+    "control": 0.21,
+    "friends": 0.42
+   },
+   "games": 30000,
+   "note": "Copies: the owner's only copy plays in Toph, where the joint sharing step placed it; here it would add +0.57 W. Second copies are weighed in next-purchase.md."
+  },
+  "Get Out": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.08,
+   "ci99": [
+    -0.11,
+    0.28
+   ],
+   "pods": {
+    "wide": 0.41,
+    "mid": 0.25,
+    "control": 0.04,
+    "friends": -0.14
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Gilacorn": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.1,
+   "ci99": [
+    -0.27,
+    0.08
+   ],
+   "pods": {
+    "wide": -0.29,
+    "mid": -0.2,
+    "control": -0.07,
+    "friends": 0.04
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Glacial Fortress": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Battlefield Forge",
+   "delta_W": -0.04,
+   "ci99": [
+    -0.22,
+    0.13
+   ],
+   "pods": {
+    "wide": -0.2,
+    "mid": 0.02,
+    "control": -0.01,
+    "friends": -0.01
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Glider Staff": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.16,
+   "ci99": [
+    -0.03,
+    0.35
+   ],
+   "pods": {
+    "wide": 0.86,
+    "mid": 0.12,
+    "control": -0.14,
+    "friends": -0.02
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Goblin Bombardment": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": -0.01,
+   "ci99": [
+    -0.21,
+    0.2
+   ],
+   "pods": {
+    "wide": 0.21,
+    "mid": 0.0,
+    "control": 0.05,
+    "friends": -0.15
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Godo, Bandit Warlord": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": 2.71,
+   "ci99": [
+    2.42,
+    2.99
+   ],
+   "pods": {
+    "wide": 2.92,
+    "mid": 2.73,
+    "control": 2.52,
+    "friends": 2.68
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Great Divide Guide": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.24,
+   "ci99": [
+    0.03,
+    0.44
+   ],
+   "pods": {
+    "wide": 0.57,
+    "mid": 0.41,
+    "control": 0.21,
+    "friends": -0.0
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Hardened Scales": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.07,
+   "ci99": [
+    -0.13,
+    0.27
+   ],
+   "pods": {
+    "wide": 0.36,
+    "mid": 0.11,
+    "control": -0.09,
+    "friends": -0.01
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Hardlight Containment": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.24,
+   "ci99": [
+    0.04,
+    0.45
+   ],
+   "pods": {
+    "wide": 0.4,
+    "mid": 0.44,
+    "control": 0.09,
+    "friends": 0.14
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Harrow": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.14,
+   "ci99": [
+    -0.05,
+    0.32
+   ],
+   "pods": {
+    "wide": 0.28,
+    "mid": 0.23,
+    "control": -0.06,
+    "friends": 0.12
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Haunted Cloak": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.33,
+   "ci99": [
+    0.14,
+    0.52
+   ],
+   "pods": {
+    "wide": 0.96,
+    "mid": 0.23,
+    "control": 0.25,
+    "friends": 0.1
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Haystack": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.26,
+   "ci99": [
+    0.05,
+    0.46
+   ],
+   "pods": {
+    "wide": 0.5,
+    "mid": 0.28,
+    "control": 0.42,
+    "friends": 0.04
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Haytham Kenway": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.28,
+   "ci99": [
+    0.08,
+    0.49
+   ],
+   "pods": {
+    "wide": 0.36,
+    "mid": 0.55,
+    "control": 0.21,
+    "friends": 0.15
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Haywire Mite": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.33,
+   "ci99": [
+    0.12,
+    0.55
+   ],
+   "pods": {
+    "wide": 0.52,
+    "mid": 0.39,
+    "control": 0.25,
+    "friends": 0.25
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Headsplitter": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.23,
+   "ci99": [
+    0.02,
+    0.43
+   ],
+   "pods": {
+    "wide": 0.35,
+    "mid": 0.41,
+    "control": 0.3,
+    "friends": 0.03
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Healer's Hawk": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.12,
+   "ci99": [
+    -0.29,
+    0.05
+   ],
+   "pods": {
+    "wide": -0.25,
+    "mid": -0.12,
+    "control": -0.13,
+    "friends": -0.05
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Heartless Act": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.23,
+   "ci99": [
+    0.03,
+    0.43
+   ],
+   "pods": {
+    "wide": 0.43,
+    "mid": 0.41,
+    "control": 0.22,
+    "friends": 0.05
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Helm of the Host": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": 2.64,
+   "ci99": [
+    2.32,
+    2.96
+   ],
+   "pods": {
+    "wide": 2.98,
+    "mid": 2.63,
+    "control": 2.57,
+    "friends": 2.51
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Hemlock Vial": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.01,
+   "ci99": [
+    -0.19,
+    0.17
+   ],
+   "pods": {
+    "wide": 0.03,
+    "mid": -0.29,
+    "control": 0.23,
+    "friends": -0.01
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Hero's Downfall": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.18,
+   "ci99": [
+    -0.01,
+    0.36
+   ],
+   "pods": {
+    "wide": 0.4,
+    "mid": 0.35,
+    "control": 0.11,
+    "friends": 0.01
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Hidden Blade": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": -0.16,
+   "ci99": [
+    -0.38,
+    0.05
+   ],
+   "pods": {
+    "wide": 0.29,
+    "mid": -0.21,
+    "control": -0.06,
+    "friends": -0.42
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Hidden Footblade": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": -0.05,
+   "ci99": [
+    -0.27,
+    0.17
+   ],
+   "pods": {
+    "wide": 0.18,
+    "mid": 0.07,
+    "control": 0.33,
+    "friends": -0.42
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Hinterland Harbor": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Battlefield Forge",
+   "delta_W": -0.15,
+   "ci99": [
+    -0.34,
+    0.03
+   ],
+   "pods": {
+    "wide": -0.19,
+    "mid": -0.07,
+    "control": -0.07,
+    "friends": -0.23
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Hired Blade": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.18,
+   "ci99": [
+    0.0,
+    0.36
+   ],
+   "pods": {
+    "wide": 0.56,
+    "mid": 0.29,
+    "control": 0.07,
+    "friends": -0.0
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Honest Work": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.34,
+   "ci99": [
+    0.13,
+    0.54
+   ],
+   "pods": {
+    "wide": 0.47,
+    "mid": 0.64,
+    "control": 0.16,
+    "friends": 0.21
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Hookblade": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.34,
+   "ci99": [
+    0.12,
+    0.56
+   ],
+   "pods": {
+    "wide": 1.35,
+    "mid": 0.45,
+    "control": -0.02,
+    "friends": -0.05
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Horizon Stone": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.15,
+   "ci99": [
+    -0.03,
+    0.33
+   ],
+   "pods": {
+    "wide": 0.4,
+    "mid": 0.29,
+    "control": -0.03,
+    "friends": 0.05
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Horrid Vigor": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.26,
+   "ci99": [
+    0.05,
+    0.47
+   ],
+   "pods": {
+    "wide": 0.42,
+    "mid": 0.21,
+    "control": 0.33,
+    "friends": 0.18
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "House Guildmage": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.33,
+   "ci99": [
+    -0.48,
+    -0.18
+   ],
+   "pods": {
+    "wide": -0.35,
+    "mid": -0.38,
+    "control": 0.06,
+    "friends": -0.49
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Hullcarver": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.46,
+   "ci99": [
+    0.24,
+    0.67
+   ],
+   "pods": {
+    "wide": 0.69,
+    "mid": 0.67,
+    "control": 0.3,
+    "friends": 0.31
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Hunter's Bow": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.27,
+   "ci99": [
+    0.06,
+    0.48
+   ],
+   "pods": {
+    "wide": 0.45,
+    "mid": 0.35,
+    "control": 0.15,
+    "friends": 0.19
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Huskburster Swarm": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.2,
+   "ci99": [
+    -0.38,
+    -0.02
+   ],
+   "pods": {
+    "wide": -0.21,
+    "mid": -0.14,
+    "control": 0.06,
+    "friends": -0.37
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Ice Tunnel": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Battlefield Forge",
+   "delta_W": -0.19,
+   "ci99": [
+    -0.4,
+    0.02
+   ],
+   "pods": {
+    "wide": -0.02,
+    "mid": -0.4,
+    "control": -0.36,
+    "friends": -0.07
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Imp's Mischief": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.44,
+   "ci99": [
+    0.23,
+    0.65
+   ],
+   "pods": {
+    "wide": 0.62,
+    "mid": 0.58,
+    "control": 0.47,
+    "friends": 0.27
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Imprisoned in the Moon": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.26,
+   "ci99": [
+    0.08,
+    0.44
+   ],
+   "pods": {
+    "wide": 0.4,
+    "mid": 0.42,
+    "control": 0.1,
+    "friends": 0.19
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Inscription of Abundance": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.26,
+   "ci99": [
+    0.05,
+    0.47
+   ],
+   "pods": {
+    "wide": 0.43,
+    "mid": 0.37,
+    "control": 0.02,
+    "friends": 0.24
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Inspiring Overseer": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.08,
+   "ci99": [
+    -0.28,
+    0.11
+   ],
+   "pods": {
+    "wide": 0.06,
+    "mid": -0.46,
+    "control": 0.14,
+    "friends": -0.08
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Intruder Alarm": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.41,
+   "ci99": [
+    -0.59,
+    -0.24
+   ],
+   "pods": {
+    "wide": -0.55,
+    "mid": -0.47,
+    "control": -0.34,
+    "friends": -0.36
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Invasion Submersible": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.28,
+   "ci99": [
+    -0.49,
+    -0.08
+   ],
+   "pods": {
+    "wide": -0.24,
+    "mid": -0.41,
+    "control": -0.05,
+    "friends": -0.36
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "It'll Quench Ya!": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Swiftfoot Boots",
+   "delta_W": -0.13,
+   "ci99": [
+    -0.32,
+    0.07
+   ],
+   "pods": {
+    "wide": 0.07,
+    "mid": -0.03,
+    "control": -0.33,
+    "friends": -0.17
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Izzet Signet": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.36,
+   "ci99": [
+    0.14,
+    0.59
+   ],
+   "pods": {
+    "wide": 0.59,
+    "mid": 0.54,
+    "control": 0.58,
+    "friends": 0.06
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Jhoira, Weatherlight Captain": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.4,
+   "ci99": [
+    0.21,
+    0.58
+   ],
+   "pods": {
+    "wide": 0.8,
+    "mid": 0.62,
+    "control": 0.27,
+    "friends": 0.15
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "June, Bounty Hunter": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.24,
+   "ci99": [
+    -0.39,
+    -0.08
+   ],
+   "pods": {
+    "wide": -0.23,
+    "mid": -0.45,
+    "control": -0.05,
+    "friends": -0.23
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Jungle Shrine": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Battlefield Forge",
+   "delta_W": -0.37,
+   "ci99": [
+    -0.56,
+    -0.18
+   ],
+   "pods": {
+    "wide": -0.31,
+    "mid": -0.49,
+    "control": -0.34,
+    "friends": -0.34
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Justice Strike": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.34,
+   "ci99": [
+    -0.5,
+    -0.17
+   ],
+   "pods": {
+    "wide": -0.52,
+    "mid": -0.28,
+    "control": -0.12,
+    "friends": -0.38
+   },
+   "games": 25000,
+   "contested": [
+    "toph"
+   ],
+   "note": "The free copies are in toph, so it cannot enter today. Final list with it in this seat against the final list."
+  },
+  "Kappa Cannoneer": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.25,
+   "ci99": [
+    -0.43,
+    -0.07
+   ],
+   "pods": {
+    "wide": -0.25,
+    "mid": -0.3,
+    "control": 0.15,
+    "friends": -0.43
+   },
+   "games": 25000,
+   "contested": [
+    "spanish"
+   ],
+   "note": "The free copies are in spanish, so it cannot enter today. Final list with it in this seat against the final list."
+  },
+  "Kaya, Ghost Assassin": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.43,
+   "ci99": [
+    0.23,
+    0.62
+   ],
+   "pods": {
+    "wide": 0.46,
+    "mid": 0.62,
+    "control": 0.34,
+    "friends": 0.36
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Kitesail": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": 0.07,
+   "ci99": [
+    -0.11,
+    0.25
+   ],
+   "pods": {
+    "wide": 0.56,
+    "mid": -0.19,
+    "control": 0.19,
+    "friends": -0.1
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Kolaghan's Command": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.17,
+   "ci99": [
+    -0.03,
+    0.36
+   ],
+   "pods": {
+    "wide": 0.42,
+    "mid": 0.31,
+    "control": 0.3,
+    "friends": -0.09
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Kyoshi Battle Fan": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.26,
+   "ci99": [
+    -0.42,
+    -0.1
+   ],
+   "pods": {
+    "wide": -0.38,
+    "mid": -0.4,
+    "control": 0.15,
+    "friends": -0.34
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Labyrinth Adversary": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.3,
+   "ci99": [
+    -0.47,
+    -0.12
+   ],
+   "pods": {
+    "wide": -0.27,
+    "mid": -0.27,
+    "control": -0.03,
+    "friends": -0.46
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Lava Coil": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.33,
+   "ci99": [
+    -0.5,
+    -0.16
+   ],
+   "pods": {
+    "wide": -0.48,
+    "mid": -0.47,
+    "control": -0.03,
+    "friends": -0.34
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Lightning Axe": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.35,
+   "ci99": [
+    -0.54,
+    -0.17
+   ],
+   "pods": {
+    "wide": -0.57,
+    "mid": -0.55,
+    "control": -0.07,
+    "friends": -0.29
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Lion Vulture": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.65,
+   "ci99": [
+    0.47,
+    0.83
+   ],
+   "pods": {
+    "wide": 1.26,
+    "mid": 0.73,
+    "control": 0.33,
+    "friends": 0.47
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Lithoform Engine": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.37,
+   "ci99": [
+    -0.55,
+    -0.19
+   ],
+   "pods": {
+    "wide": -0.43,
+    "mid": -0.46,
+    "control": -0.03,
+    "friends": -0.47
+   },
+   "games": 25000,
+   "contested": [
+    "spanish"
+   ],
+   "note": "The free copies are in spanish, so it cannot enter today. Final list with it in this seat against the final list."
+  },
+  "Long-Range Sensor": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.25,
+   "ci99": [
+    -0.43,
+    -0.08
+   ],
+   "pods": {
+    "wide": -0.24,
+    "mid": -0.33,
+    "control": 0.06,
+    "friends": -0.38
+   },
+   "games": 25000,
+   "contested": [
+    "spanish"
+   ],
+   "note": "The free copies are in spanish, so it cannot enter today. Final list with it in this seat against the final list."
+  },
+  "Lotus Cobra": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.22,
+   "ci99": [
+    0.02,
+    0.42
+   ],
+   "pods": {
+    "wide": 0.57,
+    "mid": 0.3,
+    "control": 0.26,
+    "friends": -0.02
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Loyal Inventor": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Infernal Grasp",
+   "delta_W": 0.41,
+   "ci99": [
+    0.2,
+    0.61
+   ],
+   "pods": {
+    "wide": 0.6,
+    "mid": 0.4,
+    "control": 0.37,
+    "friends": 0.33
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Lydia Frye": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.47,
+   "ci99": [
+    0.29,
+    0.65
+   ],
+   "pods": {
+    "wide": 0.63,
+    "mid": 0.74,
+    "control": 0.24,
+    "friends": 0.37
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Make a Stand": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.34,
+   "ci99": [
+    0.14,
+    0.53
+   ],
+   "pods": {
+    "wide": 0.61,
+    "mid": 0.49,
+    "control": 0.46,
+    "friends": 0.06
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Mask of Griselbrand": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": 0.06,
+   "ci99": [
+    -0.12,
+    0.24
+   ],
+   "pods": {
+    "wide": 0.2,
+    "mid": -0.2,
+    "control": 0.26,
+    "friends": 0.02
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Masked Vandal": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.07,
+   "ci99": [
+    -0.14,
+    0.27
+   ],
+   "pods": {
+    "wide": 0.41,
+    "mid": 0.09,
+    "control": -0.08,
+    "friends": -0.04
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Mechanical Glider": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.49,
+   "ci99": [
+    0.27,
+    0.71
+   ],
+   "pods": {
+    "wide": 1.32,
+    "mid": 0.51,
+    "control": 0.1,
+    "friends": 0.25
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Mephitic Vapors": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.38,
+   "ci99": [
+    0.18,
+    0.57
+   ],
+   "pods": {
+    "wide": 1.0,
+    "mid": 0.25,
+    "control": -0.1,
+    "friends": 0.37
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Merciless Harlequin": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.53,
+   "ci99": [
+    0.34,
+    0.73
+   ],
+   "pods": {
+    "wide": 0.94,
+    "mid": 0.61,
+    "control": 0.4,
+    "friends": 0.36
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Mind Stone": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Golgari Signet",
+   "delta_W": 0.24,
+   "ci99": [
+    0.08,
+    0.39
+   ],
+   "pods": {
+    "wide": 0.42,
+    "mid": 0.33,
+    "control": 0.14,
+    "friends": 0.14
+   },
+   "games": 25000,
+   "contested": [
+    "fire"
+   ],
+   "note": "The free copies are in fire, so it cannot enter today. Final list with it in this seat against the final list."
+  },
+  "Mindslaver": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.17,
+   "ci99": [
+    -0.01,
+    0.35
+   ],
+   "pods": {
+    "wide": 0.32,
+    "mid": 0.23,
+    "control": 0.01,
+    "friends": 0.15
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Mishra's Bauble": {
+   "side": "out",
+   "evidence": "gate",
+   "slot": "Brotherhood Spy",
+   "delta_W": 0.56,
+   "ci99": [
+    0.47,
+    0.65
+   ],
+   "pods": {
+    "wide": 0.45,
+    "mid": 0.69,
+    "control": 0.57,
+    "friends": 0.55
+   },
+   "games": 125000,
+   "contested": [
+    "toph"
+   ],
+   "pilots": "12/12",
+   "stress": {
+    "thr1.5 blk1.5": 0.46,
+    "rem1.5": 0.4
+   },
+   "in_the_open_seats": {
+    "Hakoda, Selfless Commander": [
+     0.36,
+     0.23,
+     0.48
+    ],
+    "Gold-Forged Thopteryx": [
+     0.47,
+     0.35,
+     0.59
+    ]
+   },
+   "note": "Copies: the owner's only copy plays in Toph, where the joint sharing step placed it; here it would add +0.56 W. Second copies are weighed in next-purchase.md."
+  },
+  "Moraug, Fury of Akoum": {
+   "side": "out",
+   "evidence": "gate",
+   "slot": "Mortify",
+   "delta_W": 1.08,
+   "ci99": [
+    0.91,
+    1.24
+   ],
+   "pods": {
+    "wide": 1.45,
+    "mid": 0.84,
+    "control": 1.16,
+    "friends": 0.97
+   },
+   "games": 30000,
+   "note": "Copies: the owner's only copy plays in Toph, where the joint sharing step placed it; here it would add +1.08 W. Second copies are weighed in next-purchase.md."
+  },
+  "Murder": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.18,
+   "ci99": [
+    -0.01,
+    0.36
+   ],
+   "pods": {
+    "wide": 0.4,
+    "mid": 0.35,
+    "control": 0.11,
+    "friends": 0.01
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Murderous Cut": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.33,
+   "ci99": [
+    -0.51,
+    -0.14
+   ],
+   "pods": {
+    "wide": -0.57,
+    "mid": -0.5,
+    "control": -0.03,
+    "friends": -0.27
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Murky Sewer": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Battlefield Forge",
+   "delta_W": -0.09,
+   "ci99": [
+    -0.29,
+    0.12
+   ],
+   "pods": {
+    "wide": 0.01,
+    "mid": -0.13,
+    "control": -0.24,
+    "friends": -0.03
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Mutinous Massacre": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.25,
+   "ci99": [
+    -0.45,
+    -0.04
+   ],
+   "pods": {
+    "wide": -0.12,
+    "mid": -0.32,
+    "control": -0.15,
+    "friends": -0.32
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Mystic Monastery": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Battlefield Forge",
+   "delta_W": -0.3,
+   "ci99": [
+    -0.5,
+    -0.11
+   ],
+   "pods": {
+    "wide": -0.29,
+    "mid": -0.36,
+    "control": -0.27,
+    "friends": -0.3
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Mystical Teachings": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.1,
+   "ci99": [
+    -0.08,
+    0.28
+   ],
+   "pods": {
+    "wide": 0.37,
+    "mid": -0.01,
+    "control": -0.01,
+    "friends": 0.07
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Narset's Reversal": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Swiftfoot Boots",
+   "delta_W": 0.11,
+   "ci99": [
+    -0.09,
+    0.3
+   ],
+   "pods": {
+    "wide": 0.42,
+    "mid": 0.21,
+    "control": 0.06,
+    "friends": -0.08
+   },
+   "games": 25000,
+   "contested": [
+    "fire"
+   ],
+   "note": "The free copies are in fire, so it cannot enter today. Final list with it in this seat against the final list."
+  },
+  "Narset, Parter of Veils": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.46,
+   "ci99": [
+    0.26,
+    0.65
+   ],
+   "pods": {
+    "wide": 0.76,
+    "mid": 0.47,
+    "control": 0.19,
+    "friends": 0.43
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Nebelgast Herald": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.27,
+   "ci99": [
+    -0.45,
+    -0.09
+   ],
+   "pods": {
+    "wide": -0.4,
+    "mid": -0.22,
+    "control": 0.12,
+    "friends": -0.42
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Negate": {
+   "side": "out",
+   "evidence": "gate",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.51,
+   "ci99": [
+    0.3,
+    0.72
+   ],
+   "pods": {
+    "wide": 0.74,
+    "mid": 0.73,
+    "control": 0.73,
+    "friends": 0.17
+   },
+   "games": 30000,
+   "note": "Copies: the owner's copies play in Azula, Kilo, where the joint sharing step placed it; here it would add +0.51 W. Second copies are weighed in next-purchase.md."
+  },
+  "Neglected Manor": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Battlefield Forge",
+   "delta_W": -0.08,
+   "ci99": [
+    -0.27,
+    0.12
+   ],
+   "pods": {
+    "wide": 0.02,
+    "mid": -0.21,
+    "control": -0.2,
+    "friends": 0.01
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Nekrataal": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.05,
+   "ci99": [
+    -0.15,
+    0.24
+   ],
+   "pods": {
+    "wide": 0.11,
+    "mid": 0.21,
+    "control": 0.08,
+    "friends": -0.09
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Nightshade Assassin": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.13,
+   "ci99": [
+    -0.06,
+    0.32
+   ],
+   "pods": {
+    "wide": 0.27,
+    "mid": 0.24,
+    "control": 0.03,
+    "friends": 0.06
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Nocturnal Hunger": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.32,
+   "ci99": [
+    -0.5,
+    -0.14
+   ],
+   "pods": {
+    "wide": -0.49,
+    "mid": -0.39,
+    "control": 0.04,
+    "friends": -0.39
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Notion Rain": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": 0.03,
+   "ci99": [
+    -0.17,
+    0.22
+   ],
+   "pods": {
+    "wide": 0.15,
+    "mid": -0.23,
+    "control": 0.29,
+    "friends": -0.04
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Octopus Form": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.54,
+   "ci99": [
+    0.32,
+    0.75
+   ],
+   "pods": {
+    "wide": 0.77,
+    "mid": 0.69,
+    "control": 0.51,
+    "friends": 0.36
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Opt": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": 0.11,
+   "ci99": [
+    -0.08,
+    0.3
+   ],
+   "pods": {
+    "wide": 0.11,
+    "mid": -0.13,
+    "control": 0.24,
+    "friends": 0.16
+   },
+   "games": 25000,
+   "contested": [
+    "fire"
+   ],
+   "note": "The free copies are in fire, so it cannot enter today. Final list with it in this seat against the final list."
+  },
+  "Origin of Metalbending": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.17,
+   "ci99": [
+    -0.04,
+    0.37
+   ],
+   "pods": {
+    "wide": 0.42,
+    "mid": 0.17,
+    "control": 0.27,
+    "friends": -0.01
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Origin of the Hidden Ones": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Infernal Grasp",
+   "delta_W": 0.84,
+   "ci99": [
+    0.62,
+    1.06
+   ],
+   "pods": {
+    "wide": 0.9,
+    "mid": 1.27,
+    "control": 0.34,
+    "friends": 0.85
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Orzhov Signet": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.35,
+   "ci99": [
+    0.13,
+    0.58
+   ],
+   "pods": {
+    "wide": 0.65,
+    "mid": 0.55,
+    "control": 0.34,
+    "friends": 0.12
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Ozai, the Phoenix King": {
+   "side": "out",
+   "evidence": "gate",
+   "slot": "Brotherhood Spy",
+   "delta_W": 0.68,
+   "ci99": [
+    0.58,
+    0.77
+   ],
+   "pods": {
+    "wide": 0.76,
+    "mid": 0.66,
+    "control": 0.75,
+    "friends": 0.6
+   },
+   "games": 125000,
+   "contested": [
+    "fire"
+   ],
+   "pilots": "12/12",
+   "stress": {
+    "thr1.5 blk1.5": 0.44,
+    "rem1.5": 0.52
+   },
+   "in_the_open_seats": {
+    "Hakoda, Selfless Commander": [
+     0.51,
+     0.41,
+     0.62
+    ],
+    "Gold-Forged Thopteryx": [
+     0.54,
+     0.42,
+     0.65
+    ]
+   },
+   "note": "Copies: the owner's only copy plays in Azula, where the joint sharing step placed it; here it would add +0.68 W. Second copies are weighed in next-purchase.md."
+  },
+  "Path to Redemption": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.17,
+   "ci99": [
+    -0.03,
+    0.37
+   ],
+   "pods": {
+    "wide": 0.52,
+    "mid": 0.46,
+    "control": 0.05,
+    "friends": -0.09
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Pentad Prism": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.38,
+   "ci99": [
+    0.17,
+    0.6
+   ],
+   "pods": {
+    "wide": 0.55,
+    "mid": 0.77,
+    "control": 0.34,
+    "friends": 0.13
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Petty Larceny": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.54,
+   "ci99": [
+    0.35,
+    0.74
+   ],
+   "pods": {
+    "wide": 0.88,
+    "mid": 0.68,
+    "control": 0.24,
+    "friends": 0.45
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Phantom Blade": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": -0.09,
+   "ci99": [
+    -0.3,
+    0.12
+   ],
+   "pods": {
+    "wide": 0.05,
+    "mid": 0.18,
+    "control": -0.27,
+    "friends": -0.2
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Phyrexian Metamorph": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.15,
+   "ci99": [
+    -0.34,
+    0.05
+   ],
+   "pods": {
+    "wide": -0.36,
+    "mid": -0.27,
+    "control": 0.04,
+    "friends": -0.07
+   },
+   "games": 25000,
+   "contested": [
+    "spanish"
+   ],
+   "note": "The free copies are in spanish, so it cannot enter today. Final list with it in this seat against the final list."
+  },
+  "Poison-Blade Mentor": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.2,
+   "ci99": [
+    -0.01,
+    0.4
+   ],
+   "pods": {
+    "wide": 0.5,
+    "mid": 0.52,
+    "control": 0.17,
+    "friends": -0.1
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Ponder": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": 0.08,
+   "ci99": [
+    -0.12,
+    0.27
+   ],
+   "pods": {
+    "wide": 0.05,
+    "mid": -0.16,
+    "control": 0.15,
+    "friends": 0.17
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Prairie Stream": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Concealed Courtyard",
+   "delta_W": -0.04,
+   "ci99": [
+    -0.22,
+    0.15
+   ],
+   "pods": {
+    "wide": -0.08,
+    "mid": 0.19,
+    "control": -0.11,
+    "friends": -0.09
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Radiant Summit": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Concealed Courtyard",
+   "delta_W": -0.16,
+   "ci99": [
+    -0.35,
+    0.02
+   ],
+   "pods": {
+    "wide": -0.1,
+    "mid": 0.03,
+    "control": -0.38,
+    "friends": -0.18
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Rakdos Signet": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.33,
+   "ci99": [
+    0.11,
+    0.56
+   ],
+   "pods": {
+    "wide": 0.66,
+    "mid": 0.61,
+    "control": 0.3,
+    "friends": 0.05
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Rakdos, the Muscle": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": 0.59,
+   "ci99": [
+    0.5,
+    0.68
+   ],
+   "pods": {
+    "wide": 0.49,
+    "mid": 0.38,
+    "control": 0.75,
+    "friends": 0.67
+   },
+   "games": 125000,
+   "pilots": "12/12",
+   "stress": {
+    "thr1.5 blk1.5": 0.41,
+    "rem1.5": 0.53
+   },
+   "in_the_open_seats": {
+    "Hakoda, Selfless Commander": [
+     0.42,
+     0.32,
+     0.52
+    ],
+    "Gold-Forged Thopteryx": [
+     0.49,
+     0.37,
+     0.6
+    ]
+   },
+   "note": "Gain under the mark of 0.50, listed for the owner. The number says that it takes the seat of Brotherhood Spy, which the blind expert calls in and 24 % of the real decks play, so today's card stays and the owner sees it (disagreements.json). Final list with it in this seat against the final list, fresh seeds."
+  },
+  "Rally the Peasants": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.5,
+   "ci99": [
+    0.31,
+    0.7
+   ],
+   "pods": {
+    "wide": 0.77,
+    "mid": 0.74,
+    "control": 0.33,
+    "friends": 0.34
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Rampant Growth": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.38,
+   "ci99": [
+    0.16,
+    0.6
+   ],
+   "pods": {
+    "wide": 0.41,
+    "mid": 0.44,
+    "control": 0.2,
+    "friends": 0.41
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Raven Eagle": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": 0.08,
+   "ci99": [
+    -0.12,
+    0.29
+   ],
+   "pods": {
+    "wide": 0.56,
+    "mid": 0.02,
+    "control": 0.19,
+    "friends": -0.17
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Reckless Fireweaver": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.32,
+   "ci99": [
+    -0.48,
+    -0.17
+   ],
+   "pods": {
+    "wide": -0.4,
+    "mid": -0.38,
+    "control": -0.11,
+    "friends": -0.36
+   },
+   "games": 25000,
+   "contested": [
+    "toph"
+   ],
+   "note": "The free copies are in toph, so it cannot enter today. Final list with it in this seat against the final list."
+  },
+  "Reckless Handling": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.21,
+   "ci99": [
+    -0.0,
+    0.43
+   ],
+   "pods": {
+    "wide": 0.46,
+    "mid": 0.17,
+    "control": 0.07,
+    "friends": 0.18
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Redirect": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Swiftfoot Boots",
+   "delta_W": 0.01,
+   "ci99": [
+    -0.18,
+    0.2
+   ],
+   "pods": {
+    "wide": 0.25,
+    "mid": 0.19,
+    "control": -0.18,
+    "friends": -0.11
+   },
+   "games": 25000,
+   "contested": [
+    "fire"
+   ],
+   "note": "The free copies are in fire, so it cannot enter today. Final list with it in this seat against the final list."
+  },
+  "Redirect Lightning": {
+   "side": "out",
+   "evidence": "gate",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.55,
+   "ci99": [
+    0.35,
+    0.74
+   ],
+   "pods": {
+    "wide": 0.64,
+    "mid": 0.69,
+    "control": 0.56,
+    "friends": 0.42
+   },
+   "games": 30000,
+   "note": "Copies: the owner's copies play in Toph, Azula, where the joint sharing step placed it; here it would add +0.55 W. Second copies are weighed in next-purchase.md."
+  },
+  "Return the Favor": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.3,
+   "ci99": [
+    0.11,
+    0.49
+   ],
+   "pods": {
+    "wide": 0.4,
+    "mid": 0.4,
+    "control": 0.28,
+    "friends": 0.2
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Return to Nature": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.06,
+   "ci99": [
+    -0.13,
+    0.26
+   ],
+   "pods": {
+    "wide": 0.32,
+    "mid": 0.14,
+    "control": -0.01,
+    "friends": -0.06
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Rise of the Dread Marn": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.25,
+   "ci99": [
+    -0.43,
+    -0.07
+   ],
+   "pods": {
+    "wide": -0.43,
+    "mid": -0.39,
+    "control": 0.32,
+    "friends": -0.38
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Rogue's Passage": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Concealed Courtyard",
+   "delta_W": 0.0,
+   "ci99": [
+    -0.18,
+    0.18
+   ],
+   "pods": {
+    "wide": 0.17,
+    "mid": 0.11,
+    "control": -0.17,
+    "friends": -0.05
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Rooftop Assassin": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.39,
+   "ci99": [
+    0.21,
+    0.57
+   ],
+   "pods": {
+    "wide": 0.59,
+    "mid": 0.47,
+    "control": 0.01,
+    "friends": 0.44
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Rooftop Bypass": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.26,
+   "ci99": [
+    0.09,
+    0.44
+   ],
+   "pods": {
+    "wide": 0.39,
+    "mid": 0.59,
+    "control": 0.08,
+    "friends": 0.13
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Rootbound Crag": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Battlefield Forge",
+   "delta_W": -0.31,
+   "ci99": [
+    -0.49,
+    -0.13
+   ],
+   "pods": {
+    "wide": -0.25,
+    "mid": -0.41,
+    "control": -0.33,
+    "friends": -0.27
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Roshan, Hidden Magister": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.41,
+   "ci99": [
+    0.25,
+    0.58
+   ],
+   "pods": {
+    "wide": 0.54,
+    "mid": 0.49,
+    "control": 0.41,
+    "friends": 0.31
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Rugged Prairie": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Concealed Courtyard",
+   "delta_W": -0.01,
+   "ci99": [
+    -0.19,
+    0.17
+   ],
+   "pods": {
+    "wide": -0.03,
+    "mid": 0.2,
+    "control": -0.22,
+    "friends": -0.01
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Rumble Arena": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Battlefield Forge",
+   "delta_W": 0.06,
+   "ci99": [
+    -0.11,
+    0.23
+   ],
+   "pods": {
+    "wide": 0.14,
+    "mid": 0.07,
+    "control": 0.0,
+    "friends": 0.04
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Sakura-Tribe Elder": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.36,
+   "ci99": [
+    0.14,
+    0.57
+   ],
+   "pods": {
+    "wide": 0.54,
+    "mid": 0.36,
+    "control": 0.12,
+    "friends": 0.38
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Seismic Sense": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": 0.5,
+   "ci99": [
+    0.41,
+    0.59
+   ],
+   "pods": {
+    "wide": 0.37,
+    "mid": 0.54,
+    "control": 0.63,
+    "friends": 0.48
+   },
+   "games": 125000,
+   "pilots": "12/12",
+   "stress": {
+    "thr1.5 blk1.5": 0.32,
+    "rem1.5": 0.4
+   },
+   "in_the_open_seats": {
+    "Hakoda, Selfless Commander": [
+     0.39,
+     0.27,
+     0.52
+    ],
+    "Gold-Forged Thopteryx": [
+     0.39,
+     0.27,
+     0.5
+    ]
+   },
+   "note": "Gain under the mark of 0.50, listed for the owner. The number says that it takes the seat of Brotherhood Spy, which the blind expert calls in and 24 % of the real decks play, so today's card stays and the owner sees it (disagreements.json). Final list with it in this seat against the final list, fresh seeds."
+  },
+  "Seismic Tutelage": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mortify",
+   "delta_W": 0.41,
+   "ci99": [
+    0.22,
+    0.59
+   ],
+   "pods": {
+    "wide": 0.2,
+    "mid": -0.02,
+    "control": 0.15,
+    "friends": 0.85
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Selesnya Signet": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.17,
+   "ci99": [
+    -0.05,
+    0.39
+   ],
+   "pods": {
+    "wide": 0.42,
+    "mid": 0.34,
+    "control": 0.26,
+    "friends": -0.09
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Senu, Keen-Eyed Protector": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.42,
+   "ci99": [
+    0.21,
+    0.62
+   ],
+   "pods": {
+    "wide": 0.76,
+    "mid": 0.6,
+    "control": 0.35,
+    "friends": 0.19
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Shadowblood Ridge": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Battlefield Forge",
+   "delta_W": -0.07,
+   "ci99": [
+    -0.25,
+    0.11
+   ],
+   "pods": {
+    "wide": 0.19,
+    "mid": -0.03,
+    "control": -0.26,
+    "friends": -0.12
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Shared Roots": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.35,
+   "ci99": [
+    0.14,
+    0.57
+   ],
+   "pods": {
+    "wide": 0.46,
+    "mid": 0.38,
+    "control": 0.28,
+    "friends": 0.32
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Shay Cormac": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.16,
+   "ci99": [
+    -0.04,
+    0.36
+   ],
+   "pods": {
+    "wide": 0.54,
+    "mid": 0.18,
+    "control": 0.01,
+    "friends": 0.03
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Shivan Reef": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Concealed Courtyard",
+   "delta_W": 0.03,
+   "ci99": [
+    -0.17,
+    0.22
+   ],
+   "pods": {
+    "wide": 0.03,
+    "mid": 0.1,
+    "control": 0.09,
+    "friends": -0.04
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Shred Memory": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.47,
+   "ci99": [
+    0.28,
+    0.66
+   ],
+   "pods": {
+    "wide": 0.75,
+    "mid": 0.5,
+    "control": 0.3,
+    "friends": 0.4
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Silumgar Assassin": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.14,
+   "ci99": [
+    -0.06,
+    0.35
+   ],
+   "pods": {
+    "wide": 0.39,
+    "mid": 0.53,
+    "control": 0.14,
+    "friends": -0.17
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Snap": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Swiftfoot Boots",
+   "delta_W": 0.14,
+   "ci99": [
+    -0.06,
+    0.33
+   ],
+   "pods": {
+    "wide": 0.45,
+    "mid": 0.38,
+    "control": -0.5,
+    "friends": 0.18
+   },
+   "games": 25000,
+   "contested": [
+    "fire"
+   ],
+   "note": "The free copies are in fire, so it cannot enter today. Final list with it in this seat against the final list."
+  },
+  "Sokka, Lateral Strategist": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.59,
+   "ci99": [
+    0.4,
+    0.78
+   ],
+   "pods": {
+    "wide": 1.04,
+    "mid": 0.54,
+    "control": 0.18,
+    "friends": 0.59
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Sokrates, Athenian Teacher": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.19,
+   "ci99": [
+    0.01,
+    0.38
+   ],
+   "pods": {
+    "wide": 0.44,
+    "mid": 0.39,
+    "control": -0.07,
+    "friends": 0.11
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Sold Out": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.32,
+   "ci99": [
+    -0.5,
+    -0.15
+   ],
+   "pods": {
+    "wide": -0.56,
+    "mid": -0.3,
+    "control": 0.01,
+    "friends": -0.39
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Solemn Simulacrum": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Golgari Signet",
+   "delta_W": 0.02,
+   "ci99": [
+    -0.23,
+    0.26
+   ],
+   "pods": {
+    "wide": 0.04,
+    "mid": -0.37,
+    "control": -0.15,
+    "friends": 0.29
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Solve the Equation": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": 0.09,
+   "ci99": [
+    -0.11,
+    0.29
+   ],
+   "pods": {
+    "wide": 0.27,
+    "mid": 0.07,
+    "control": 0.36,
+    "friends": -0.13
+   },
+   "games": 25000,
+   "contested": [
+    "fire"
+   ],
+   "note": "The free copies are in fire, so it cannot enter today. Final list with it in this seat against the final list."
+  },
+  "Soul-Guide Lantern": {
+   "side": "out",
+   "evidence": "gate",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.59,
+   "ci99": [
+    0.37,
+    0.8
+   ],
+   "pods": {
+    "wide": 1.02,
+    "mid": 0.81,
+    "control": 0.6,
+    "friends": 0.26
+   },
+   "games": 30000,
+   "note": "Copies: the owner's copies play in Toph, Kilo, where the joint sharing step placed it; here it would add +0.59 W. Second copies are weighed in next-purchase.md."
+  },
+  "Spell Pierce": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.29,
+   "ci99": [
+    0.08,
+    0.5
+   ],
+   "pods": {
+    "wide": 0.52,
+    "mid": 0.45,
+    "control": 0.37,
+    "friends": 0.06
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Spire of Industry": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Concealed Courtyard",
+   "delta_W": 0.12,
+   "ci99": [
+    -0.06,
+    0.29
+   ],
+   "pods": {
+    "wide": 0.14,
+    "mid": 0.29,
+    "control": -0.04,
+    "friends": 0.1
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Starfall Invocation": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.35,
+   "ci99": [
+    -0.54,
+    -0.16
+   ],
+   "pods": {
+    "wide": -0.71,
+    "mid": -0.79,
+    "control": -0.14,
+    "friends": -0.06
+   },
+   "games": 25000,
+   "contested": [
+    "spanish"
+   ],
+   "note": "The free copies are in spanish, so it cannot enter today. Final list with it in this seat against the final list."
+  },
+  "Strionic Resonator": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.42,
+   "ci99": [
+    -0.59,
+    -0.26
+   ],
+   "pods": {
+    "wide": -0.46,
+    "mid": -0.51,
+    "control": -0.08,
+    "friends": -0.54
+   },
+   "games": 25000,
+   "contested": [
+    "spanish"
+   ],
+   "note": "The free copies are in spanish, so it cannot enter today. Final list with it in this seat against the final list."
+  },
+  "Stroke of Midnight": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.11,
+   "ci99": [
+    -0.07,
+    0.29
+   ],
+   "pods": {
+    "wide": 0.29,
+    "mid": 0.26,
+    "control": -0.14,
+    "friends": 0.07
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Sulfur Falls": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Battlefield Forge",
+   "delta_W": -0.03,
+   "ci99": [
+    -0.21,
+    0.15
+   ],
+   "pods": {
+    "wide": -0.0,
+    "mid": 0.01,
+    "control": 0.02,
+    "friends": -0.09
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Sunken Ruins": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Battlefield Forge",
+   "delta_W": 0.25,
+   "ci99": [
+    0.06,
+    0.45
+   ],
+   "pods": {
+    "wide": 0.38,
+    "mid": 0.39,
+    "control": 0.11,
+    "friends": 0.2
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Sunpetal Grove": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Concealed Courtyard",
+   "delta_W": -0.36,
+   "ci99": [
+    -0.53,
+    -0.18
+   ],
+   "pods": {
+    "wide": -0.27,
+    "mid": -0.11,
+    "control": -0.52,
+    "friends": -0.44
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Survivors' Encampment": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Battlefield Forge",
+   "delta_W": 0.06,
+   "ci99": [
+    -0.13,
+    0.24
+   ],
+   "pods": {
+    "wide": 0.27,
+    "mid": 0.01,
+    "control": -0.03,
+    "friends": 0.01
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Swan Song": {
+   "side": "out",
+   "evidence": "gate",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.7,
+   "ci99": [
+    0.48,
+    0.92
+   ],
+   "pods": {
+    "wide": 0.98,
+    "mid": 0.97,
+    "control": 1.04,
+    "friends": 0.24
+   },
+   "games": 30000,
+   "note": "Copies: the owner's only copy plays in Azula, where the joint sharing step placed it; here it would add +0.70 W. Second copies are weighed in next-purchase.md."
+  },
+  "Swarm Culler": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.27,
+   "ci99": [
+    -0.44,
+    -0.1
+   ],
+   "pods": {
+    "wide": -0.29,
+    "mid": -0.25,
+    "control": -0.03,
+    "friends": -0.4
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Talisman of Conviction": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.48,
+   "ci99": [
+    0.26,
+    0.71
+   ],
+   "pods": {
+    "wide": 0.82,
+    "mid": 0.65,
+    "control": 0.59,
+    "friends": 0.18
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Talisman of Impulse": {
+   "side": "out",
+   "evidence": "gate",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.5,
+   "ci99": [
+    0.27,
+    0.72
+   ],
+   "pods": {
+    "wide": 0.89,
+    "mid": 0.74,
+    "control": 0.51,
+    "friends": 0.18
+   },
+   "games": 30000,
+   "note": "Copies: the owner's only copy plays in Toph, where the joint sharing step placed it; here it would add +0.50 W. Second copies are weighed in next-purchase.md."
+  },
+  "Talisman of Progress": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.57,
+   "ci99": [
+    0.34,
+    0.79
+   ],
+   "pods": {
+    "wide": 0.96,
+    "mid": 0.77,
+    "control": 0.72,
+    "friends": 0.19
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Temple of Deceit": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Battlefield Forge",
+   "delta_W": -0.24,
+   "ci99": [
+    -0.45,
+    -0.03
+   ],
+   "pods": {
+    "wide": -0.06,
+    "mid": -0.43,
+    "control": -0.39,
+    "friends": -0.17
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Temple of Malady": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Battlefield Forge",
+   "delta_W": -0.14,
+   "ci99": [
+    -0.35,
+    0.06
+   ],
+   "pods": {
+    "wide": -0.04,
+    "mid": -0.36,
+    "control": -0.22,
+    "friends": -0.06
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Temple of Malice": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Battlefield Forge",
+   "delta_W": -0.21,
+   "ci99": [
+    -0.42,
+    -0.01
+   ],
+   "pods": {
+    "wide": -0.18,
+    "mid": -0.37,
+    "control": -0.19,
+    "friends": -0.16
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Temple of Silence": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Battlefield Forge",
+   "delta_W": -0.23,
+   "ci99": [
+    -0.44,
+    -0.03
+   ],
+   "pods": {
+    "wide": 0.01,
+    "mid": -0.55,
+    "control": -0.32,
+    "friends": -0.16
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Terramorphic Expanse": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Battlefield Forge",
+   "delta_W": -0.17,
+   "ci99": [
+    -0.4,
+    0.05
+   ],
+   "pods": {
+    "wide": -0.01,
+    "mid": -0.33,
+    "control": -0.19,
+    "friends": -0.17
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Tezzeret's Gambit": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": 0.01,
+   "ci99": [
+    -0.19,
+    0.21
+   ],
+   "pods": {
+    "wide": -0.03,
+    "mid": -0.24,
+    "control": 0.26,
+    "friends": 0.03
+   },
+   "games": 25000,
+   "contested": [
+    "spanish"
+   ],
+   "note": "The free copies are in spanish, so it cannot enter today. Final list with it in this seat against the final list."
+  },
+  "The Animus": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.32,
+   "ci99": [
+    0.11,
+    0.53
+   ],
+   "pods": {
+    "wide": 0.66,
+    "mid": 0.39,
+    "control": 0.51,
+    "friends": 0.02
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "The Cave of Two Lovers": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Golgari Signet",
+   "delta_W": -0.15,
+   "ci99": [
+    -0.37,
+    0.07
+   ],
+   "pods": {
+    "wide": -0.13,
+    "mid": -0.3,
+    "control": -0.26,
+    "friends": -0.03
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "The Earth King": {
+   "side": "out",
+   "evidence": "gate",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.54,
+   "ci99": [
+    0.34,
+    0.75
+   ],
+   "pods": {
+    "wide": 1.05,
+    "mid": 0.27,
+    "control": 0.44,
+    "friends": 0.48
+   },
+   "games": 30000,
+   "note": "Copies: the owner's only copy plays in Toph, where the joint sharing step placed it; here it would add +0.54 W. Second copies are weighed in next-purchase.md."
+  },
+  "The Mycosynth Gardens": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Battlefield Forge",
+   "delta_W": 0.03,
+   "ci99": [
+    -0.14,
+    0.2
+   ],
+   "pods": {
+    "wide": 0.1,
+    "mid": -0.01,
+    "control": -0.03,
+    "friends": 0.05
+   },
+   "games": 25000,
+   "contested": [
+    "spanish"
+   ],
+   "note": "The free copies are in spanish, so it cannot enter today. Final list with it in this seat against the final list."
+  },
+  "The Stasis Coffin": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.12,
+   "ci99": [
+    -0.06,
+    0.3
+   ],
+   "pods": {
+    "wide": 0.34,
+    "mid": 0.15,
+    "control": -0.1,
+    "friends": 0.1
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Theater of Horrors": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.46,
+   "ci99": [
+    0.27,
+    0.65
+   ],
+   "pods": {
+    "wide": 0.85,
+    "mid": 0.51,
+    "control": 0.32,
+    "friends": 0.3
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Thirst for Knowledge": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": 0.15,
+   "ci99": [
+    -0.04,
+    0.35
+   ],
+   "pods": {
+    "wide": 0.39,
+    "mid": -0.12,
+    "control": 0.46,
+    "friends": 0.02
+   },
+   "games": 25000,
+   "contested": [
+    "fire",
+    "spanish"
+   ],
+   "note": "The free copies are in fire and spanish, so it cannot enter today. Final list with it in this seat against the final list."
+  },
+  "Thriving Grove": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Battlefield Forge",
+   "delta_W": -0.16,
+   "ci99": [
+    -0.36,
+    0.03
+   ],
+   "pods": {
+    "wide": 0.03,
+    "mid": -0.36,
+    "control": -0.27,
+    "friends": -0.11
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Thriving Heath": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Battlefield Forge",
+   "delta_W": -0.14,
+   "ci99": [
+    -0.33,
+    0.05
+   ],
+   "pods": {
+    "wide": 0.0,
+    "mid": -0.33,
+    "control": -0.27,
+    "friends": -0.05
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Thriving Isle": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Battlefield Forge",
+   "delta_W": -0.12,
+   "ci99": [
+    -0.31,
+    0.08
+   ],
+   "pods": {
+    "wide": -0.02,
+    "mid": -0.25,
+    "control": -0.21,
+    "friends": -0.05
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Thriving Moor": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Battlefield Forge",
+   "delta_W": -0.08,
+   "ci99": [
+    -0.29,
+    0.12
+   ],
+   "pods": {
+    "wide": 0.01,
+    "mid": -0.28,
+    "control": -0.22,
+    "friends": 0.04
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Ticket Booth // Tunnel of Hate": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.07,
+   "ci99": [
+    -0.26,
+    0.12
+   ],
+   "pods": {
+    "wide": 0.1,
+    "mid": -0.34,
+    "control": 0.27,
+    "friends": -0.18
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Tome of Legends": {
+   "side": "out",
+   "evidence": "gate",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.84,
+   "ci99": [
+    0.63,
+    1.06
+   ],
+   "pods": {
+    "wide": 1.28,
+    "mid": 1.14,
+    "control": 0.81,
+    "friends": 0.5
+   },
+   "games": 30000,
+   "note": "Copies: the owner's only copy plays in Azula, where the joint sharing step placed it; here it would add +0.84 W. Second copies are weighed in next-purchase.md."
+  },
+  "Torrential Gearhulk": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.23,
+   "ci99": [
+    0.05,
+    0.41
+   ],
+   "pods": {
+    "wide": 0.35,
+    "mid": 0.35,
+    "control": -0.05,
+    "friends": 0.24
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Towering Viewpoint": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": 0.07,
+   "ci99": [
+    -0.1,
+    0.23
+   ],
+   "pods": {
+    "wide": 0.28,
+    "mid": 0.03,
+    "control": -0.09,
+    "friends": 0.05
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Trapped in the Screen": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.19,
+   "ci99": [
+    0.0,
+    0.37
+   ],
+   "pods": {
+    "wide": 0.41,
+    "mid": 0.5,
+    "control": 0.04,
+    "friends": -0.0
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Turnabout": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.26,
+   "ci99": [
+    0.07,
+    0.45
+   ],
+   "pods": {
+    "wide": 0.62,
+    "mid": 0.42,
+    "control": -0.01,
+    "friends": 0.13
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Ty Lee, Chi Blocker": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.1,
+   "ci99": [
+    -0.29,
+    0.09
+   ],
+   "pods": {
+    "wide": -0.35,
+    "mid": -0.29,
+    "control": 0.07,
+    "friends": 0.04
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Ultimate Price": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.22,
+   "ci99": [
+    0.02,
+    0.41
+   ],
+   "pods": {
+    "wide": 0.46,
+    "mid": 0.41,
+    "control": 0.14,
+    "friends": 0.03
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Unable to Scream": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.15,
+   "ci99": [
+    -0.32,
+    0.02
+   ],
+   "pods": {
+    "wide": -0.31,
+    "mid": -0.2,
+    "control": -0.02,
+    "friends": -0.1
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Undying Malice": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.44,
+   "ci99": [
+    0.23,
+    0.66
+   ],
+   "pods": {
+    "wide": 0.73,
+    "mid": 0.46,
+    "control": 0.38,
+    "friends": 0.33
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Unleash Fury": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.24,
+   "ci99": [
+    0.04,
+    0.44
+   ],
+   "pods": {
+    "wide": 0.51,
+    "mid": 0.4,
+    "control": 0.16,
+    "friends": 0.07
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Urza's Cave": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Battlefield Forge",
+   "delta_W": -0.01,
+   "ci99": [
+    -0.18,
+    0.15
+   ],
+   "pods": {
+    "wide": -0.17,
+    "mid": 0.14,
+    "control": -0.07,
+    "friends": 0.01
+   },
+   "games": 25000,
+   "contested": [
+    "toph"
+   ],
+   "note": "The free copies are in toph, so it cannot enter today. Final list with it in this seat against the final list."
+  },
+  "Valakut Exploration": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.03,
+   "ci99": [
+    -0.21,
+    0.15
+   ],
+   "pods": {
+    "wide": 0.21,
+    "mid": -0.24,
+    "control": 0.27,
+    "friends": -0.2
+   },
+   "games": 25000,
+   "contested": [
+    "toph"
+   ],
+   "note": "The free copies are in toph, so it cannot enter today. Final list with it in this seat against the final list."
+  },
+  "Vega, the Watcher": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.21,
+   "ci99": [
+    -0.38,
+    -0.05
+   ],
+   "pods": {
+    "wide": -0.16,
+    "mid": -0.32,
+    "control": 0.03,
+    "friends": -0.31
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Venser, Shaper Savant": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Swiftfoot Boots",
+   "delta_W": -0.18,
+   "ci99": [
+    -0.39,
+    0.04
+   ],
+   "pods": {
+    "wide": 0.17,
+    "mid": -0.18,
+    "control": -0.39,
+    "friends": -0.25
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Verge Rangers": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Golgari Signet",
+   "delta_W": 0.03,
+   "ci99": [
+    -0.18,
+    0.24
+   ],
+   "pods": {
+    "wide": 0.1,
+    "mid": -0.25,
+    "control": -0.03,
+    "friends": 0.16
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Vibrant Cityscape": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Battlefield Forge",
+   "delta_W": -0.17,
+   "ci99": [
+    -0.4,
+    0.05
+   ],
+   "pods": {
+    "wide": -0.01,
+    "mid": -0.33,
+    "control": -0.19,
+    "friends": -0.17
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Vicious Rumors": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.26,
+   "ci99": [
+    -0.43,
+    -0.09
+   ],
+   "pods": {
+    "wide": -0.51,
+    "mid": -0.35,
+    "control": -0.16,
+    "friends": -0.14
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Water Whip": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.1,
+   "ci99": [
+    -0.3,
+    0.09
+   ],
+   "pods": {
+    "wide": -0.2,
+    "mid": -0.43,
+    "control": 0.17,
+    "friends": -0.03
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Waterbending Lesson": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.37,
+   "ci99": [
+    0.17,
+    0.57
+   ],
+   "pods": {
+    "wide": 0.6,
+    "mid": 0.54,
+    "control": 0.12,
+    "friends": 0.3
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Watery Grasp": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.38,
+   "ci99": [
+    -0.54,
+    -0.22
+   ],
+   "pods": {
+    "wide": -0.49,
+    "mid": -0.48,
+    "control": -0.06,
+    "friends": -0.44
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Wayfarer's Bauble": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.29,
+   "ci99": [
+    0.07,
+    0.52
+   ],
+   "pods": {
+    "wide": 0.44,
+    "mid": 0.43,
+    "control": 0.31,
+    "friends": 0.14
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "What Must Be Done": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.55,
+   "ci99": [
+    0.35,
+    0.75
+   ],
+   "pods": {
+    "wide": 0.71,
+    "mid": 0.72,
+    "control": 0.6,
+    "friends": 0.36
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "White Lotus Hideout": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Battlefield Forge",
+   "delta_W": 0.06,
+   "ci99": [
+    -0.11,
+    0.23
+   ],
+   "pods": {
+    "wide": 0.14,
+    "mid": 0.07,
+    "control": 0.0,
+    "friends": 0.04
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "White Lotus Tile": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Golgari Signet",
+   "delta_W": -0.1,
+   "ci99": [
+    -0.3,
+    0.1
+   ],
+   "pods": {
+    "wide": 0.0,
+    "mid": -0.35,
+    "control": -0.19,
+    "friends": 0.03
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Winter Soldier, Icy Assassin": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.33,
+   "ci99": [
+    0.13,
+    0.54
+   ],
+   "pods": {
+    "wide": 0.53,
+    "mid": 0.6,
+    "control": 0.25,
+    "friends": 0.15
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Woodland Chasm": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Battlefield Forge",
+   "delta_W": -0.18,
+   "ci99": [
+    -0.39,
+    0.03
+   ],
+   "pods": {
+    "wide": -0.02,
+    "mid": -0.15,
+    "control": -0.4,
+    "friends": -0.17
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Wrenn and Realmbreaker": {
+   "side": "out",
+   "evidence": "gate",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.74,
+   "ci99": [
+    0.55,
+    0.93
+   ],
+   "pods": {
+    "wide": 1.03,
+    "mid": 0.75,
+    "control": 0.42,
+    "friends": 0.75
+   },
+   "games": 30000,
+   "note": "Copies: the owner's only copy plays in Toph, where the joint sharing step placed it; here it would add +0.74 W. Second copies are weighed in next-purchase.md."
+  },
+  "Wrenn's Resolve": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": 0.27,
+   "ci99": [
+    0.18,
+    0.35
+   ],
+   "pods": {
+    "wide": 0.17,
+    "mid": 0.27,
+    "control": 0.41,
+    "friends": 0.24
+   },
+   "games": 125000,
+   "note": "Gain under the mark of 0.50, listed for the owner. Final list with it in this seat against the final list, fresh seeds."
+  },
+  "Zephyr Charge": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.21,
+   "ci99": [
+    -0.37,
+    -0.05
+   ],
+   "pods": {
+    "wide": -0.02,
+    "mid": -0.3,
+    "control": -0.08,
+    "friends": -0.32
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Zuko, Conflicted": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.18,
+   "ci99": [
+    -0.35,
+    -0.0
+   ],
+   "pods": {
+    "wide": -0.05,
+    "mid": -0.41,
+    "control": 0.22,
+    "friends": -0.33
+   },
+   "games": 25000,
+   "note": "Final list with it in this seat against the final list."
+  },
+  "Abstergo Entertainment": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": 0.04,
+   "ci99": [
+    -0.21,
+    0.29
+   ],
+   "pods": {
+    "wide": 0.22,
+    "mid": -0.35,
+    "control": 0.38,
+    "friends": -0.02
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Altaïr Ibn-La'Ahad": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": 0.81,
+   "ci99": [
+    0.58,
+    1.03
+   ],
+   "pods": {
+    "wide": 0.86,
+    "mid": 0.68,
+    "control": 1.19,
+    "friends": 0.65
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Arbaaz Mir": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": -0.5,
+   "ci99": [
+    -0.73,
+    -0.26
+   ],
+   "pods": {
+    "wide": -0.49,
+    "mid": -0.21,
+    "control": -0.31,
+    "friends": -0.74
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Arcane Signet": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": 0.14,
+   "ci99": [
+    -0.08,
+    0.37
+   ],
+   "pods": {
+    "wide": 0.05,
+    "mid": 0.24,
+    "control": 0.04,
+    "friends": 0.19
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Arno Dorian": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": -0.36,
+   "ci99": [
+    -0.58,
+    -0.14
+   ],
+   "pods": {
+    "wide": -0.16,
+    "mid": -0.76,
+    "control": -0.04,
+    "friends": -0.42
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Assassin Gauntlet": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": -0.48,
+   "ci99": [
+    -0.71,
+    -0.25
+   ],
+   "pods": {
+    "wide": -0.38,
+    "mid": -1.05,
+    "control": -0.06,
+    "friends": -0.46
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Assassin's Trophy": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": -0.79,
+   "ci99": [
+    -1.0,
+    -0.58
+   ],
+   "pods": {
+    "wide": -1.03,
+    "mid": -1.13,
+    "control": -0.36,
+    "friends": -0.72
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Aya of Alexandria": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": 0.38,
+   "ci99": [
+    0.17,
+    0.59
+   ],
+   "pods": {
+    "wide": 0.55,
+    "mid": 0.54,
+    "control": 0.33,
+    "friends": 0.24
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Basim Ibn Ishaq": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": 0.51,
+   "ci99": [
+    0.28,
+    0.74
+   ],
+   "pods": {
+    "wide": 0.99,
+    "mid": 0.38,
+    "control": 0.54,
+    "friends": 0.33
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Battlefield Forge": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": -0.32,
+   "ci99": [
+    -0.58,
+    -0.07
+   ],
+   "pods": {
+    "wide": -0.44,
+    "mid": -0.56,
+    "control": -0.18,
+    "friends": -0.22
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Bayek of Siwa": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": 0.79,
+   "ci99": [
+    0.56,
+    1.02
+   ],
+   "pods": {
+    "wide": 1.12,
+    "mid": 0.19,
+    "control": 1.19,
+    "friends": 0.72
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Relic of Legends": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": 0.03,
+   "ci99": [
+    -0.19,
+    0.26
+   ],
+   "pods": {
+    "wide": 0.18,
+    "mid": -0.06,
+    "control": 0.25,
+    "friends": -0.1
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Brotherhood Headquarters": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": 0.39,
+   "ci99": [
+    0.13,
+    0.65
+   ],
+   "pods": {
+    "wide": 0.73,
+    "mid": 0.09,
+    "control": 0.64,
+    "friends": 0.24
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Brotherhood Spy": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": -0.57,
+   "ci99": [
+    -0.79,
+    -0.35
+   ],
+   "pods": {
+    "wide": -0.28,
+    "mid": -0.96,
+    "control": -0.45,
+    "friends": -0.57
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Chromatic Lantern": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": -0.37,
+   "ci99": [
+    -0.58,
+    -0.15
+   ],
+   "pods": {
+    "wide": -0.24,
+    "mid": -0.46,
+    "control": -0.3,
+    "friends": -0.41
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Coastal Piracy": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": -0.24,
+   "ci99": [
+    -0.43,
+    -0.05
+   ],
+   "pods": {
+    "wide": -0.08,
+    "mid": -0.34,
+    "control": -0.09,
+    "friends": -0.34
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Command Tower": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": 0.39,
+   "ci99": [
+    0.13,
+    0.65
+   ],
+   "pods": {
+    "wide": 0.4,
+    "mid": 0.1,
+    "control": 0.79,
+    "friends": 0.33
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Commander's Sphere": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": -0.6,
+   "ci99": [
+    -0.82,
+    -0.39
+   ],
+   "pods": {
+    "wide": -0.49,
+    "mid": -0.76,
+    "control": -0.5,
+    "friends": -0.63
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Concealed Courtyard": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": -0.03,
+   "ci99": [
+    -0.28,
+    0.23
+   ],
+   "pods": {
+    "wide": -0.07,
+    "mid": -0.19,
+    "control": 0.06,
+    "friends": 0.03
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Cover of Darkness": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": 0.43,
+   "ci99": [
+    0.2,
+    0.66
+   ],
+   "pods": {
+    "wide": 1.32,
+    "mid": 0.09,
+    "control": -0.2,
+    "friends": 0.47
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Day of Black Sun": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": -0.58,
+   "ci99": [
+    -0.8,
+    -0.36
+   ],
+   "pods": {
+    "wide": -0.63,
+    "mid": -1.2,
+    "control": -0.45,
+    "friends": -0.31
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Desmond Miles": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": 0.21,
+   "ci99": [
+    -0.02,
+    0.43
+   ],
+   "pods": {
+    "wide": 0.55,
+    "mid": 0.05,
+    "control": 0.42,
+    "friends": -0.0
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Diabolic Tutor": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": 0.96,
+   "ci99": [
+    0.73,
+    1.19
+   ],
+   "pods": {
+    "wide": 1.17,
+    "mid": 0.75,
+    "control": 0.88,
+    "friends": 0.99
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Dragonskull Summit": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": 0.47,
+   "ci99": [
+    0.2,
+    0.74
+   ],
+   "pods": {
+    "wide": 0.87,
+    "mid": 0.1,
+    "control": 0.73,
+    "friends": 0.33
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Drowned Catacomb": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": 0.12,
+   "ci99": [
+    -0.13,
+    0.38
+   ],
+   "pods": {
+    "wide": -0.15,
+    "mid": -0.07,
+    "control": 0.59,
+    "friends": 0.12
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Eagle Vision": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": -0.01,
+   "ci99": [
+    -0.22,
+    0.21
+   ],
+   "pods": {
+    "wide": 0.35,
+    "mid": -0.1,
+    "control": 0.17,
+    "friends": -0.23
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Enter the Avatar State": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": -0.04,
+   "ci99": [
+    -0.27,
+    0.18
+   ],
+   "pods": {
+    "wide": -0.05,
+    "mid": -0.2,
+    "control": 0.15,
+    "friends": -0.06
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Entomb": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": 0.34,
+   "ci99": [
+    0.08,
+    0.59
+   ],
+   "pods": {
+    "wide": 0.29,
+    "mid": 0.18,
+    "control": 0.57,
+    "friends": 0.32
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Etrata, Deadly Fugitive": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": 0.03,
+   "ci99": [
+    -0.18,
+    0.24
+   ],
+   "pods": {
+    "wide": 0.46,
+    "mid": -0.44,
+    "control": 0.08,
+    "friends": 0.03
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Etrata, the Silencer": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": -0.83,
+   "ci99": [
+    -1.05,
+    -0.61
+   ],
+   "pods": {
+    "wide": -0.93,
+    "mid": -1.17,
+    "control": -0.34,
+    "friends": -0.85
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Evie Frye": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": -0.37,
+   "ci99": [
+    -0.71,
+    -0.03
+   ],
+   "pods": {
+    "wide": 0.2,
+    "mid": -0.97,
+    "control": 0.09,
+    "friends": -0.58
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Exotic Orchard": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": 0.36,
+   "ci99": [
+    0.09,
+    0.62
+   ],
+   "pods": {
+    "wide": 0.49,
+    "mid": -0.09,
+    "control": 0.72,
+    "friends": 0.33
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Ezio, Blade of Vengeance": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": 1.08,
+   "ci99": [
+    0.85,
+    1.32
+   ],
+   "pods": {
+    "wide": 1.3,
+    "mid": 0.83,
+    "control": 0.85,
+    "friends": 1.22
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Fellwar Stone": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": 0.02,
+   "ci99": [
+    -0.22,
+    0.25
+   ],
+   "pods": {
+    "wide": 0.06,
+    "mid": -0.17,
+    "control": 0.25,
+    "friends": -0.03
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Frostcliff Siege": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": 0.31,
+   "ci99": [
+    0.08,
+    0.54
+   ],
+   "pods": {
+    "wide": 1.21,
+    "mid": -0.2,
+    "control": 0.45,
+    "friends": 0.05
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Path to Exile": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": -0.56,
+   "ci99": [
+    -0.78,
+    -0.34
+   ],
+   "pods": {
+    "wide": -0.61,
+    "mid": -0.93,
+    "control": -0.39,
+    "friends": -0.42
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Ghostly Prison": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": -0.32,
+   "ci99": [
+    -0.39,
+    -0.26
+   ],
+   "pods": {
+    "wide": -0.6,
+    "mid": -0.47,
+    "control": -0.62,
+    "friends": 0.04
+   },
+   "games": 300000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Go for the Throat": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": -0.41,
+   "ci99": [
+    -0.62,
+    -0.19
+   ],
+   "pods": {
+    "wide": -0.52,
+    "mid": -0.4,
+    "control": -0.27,
+    "friends": -0.42
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Gold-Forged Thopteryx": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.5,
+   "ci99": [
+    0.3,
+    0.71
+   ],
+   "pods": {
+    "wide": 0.68,
+    "mid": 0.5,
+    "control": 0.3,
+    "friends": 0.52
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Golgari Signet": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": -0.46,
+   "ci99": [
+    -0.69,
+    -0.22
+   ],
+   "pods": {
+    "wide": -0.53,
+    "mid": -0.54,
+    "control": -0.33,
+    "friends": -0.45
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Hakoda, Selfless Commander": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.48,
+   "ci99": [
+    0.3,
+    0.66
+   ],
+   "pods": {
+    "wide": 0.79,
+    "mid": 0.5,
+    "control": 0.46,
+    "friends": 0.32
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Thorn of the Black Rose": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": 0.11,
+   "ci99": [
+    -0.09,
+    0.32
+   ],
+   "pods": {
+    "wide": 0.34,
+    "mid": 0.24,
+    "control": 0.04,
+    "friends": -0.03
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Adéwalé, Breaker of Chains": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": -0.07,
+   "ci99": [
+    -0.29,
+    0.16
+   ],
+   "pods": {
+    "wide": 0.23,
+    "mid": 0.14,
+    "control": -0.11,
+    "friends": -0.3
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Underground River": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": 0.1,
+   "ci99": [
+    -0.16,
+    0.35
+   ],
+   "pods": {
+    "wide": 0.18,
+    "mid": 0.03,
+    "control": 0.25,
+    "friends": 0.02
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Hookblade Veteran": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": -0.54,
+   "ci99": [
+    -0.77,
+    -0.32
+   ],
+   "pods": {
+    "wide": -0.17,
+    "mid": -1.15,
+    "control": -0.51,
+    "friends": -0.44
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Deflecting Swat": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": 0.16,
+   "ci99": [
+    -0.05,
+    0.37
+   ],
+   "pods": {
+    "wide": -0.15,
+    "mid": -0.05,
+    "control": 0.65,
+    "friends": 0.19
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Infernal Grasp": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": -0.84,
+   "ci99": [
+    -1.06,
+    -0.62
+   ],
+   "pods": {
+    "wide": -0.9,
+    "mid": -1.27,
+    "control": -0.34,
+    "friends": -0.85
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Isolated Chapel": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": 0.21,
+   "ci99": [
+    -0.04,
+    0.47
+   ],
+   "pods": {
+    "wide": 0.23,
+    "mid": -0.21,
+    "control": 0.66,
+    "friends": 0.19
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Jacob Frye": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": -0.15,
+   "ci99": [
+    -0.49,
+    0.18
+   ],
+   "pods": {
+    "wide": 0.59,
+    "mid": -0.52,
+    "control": 0.15,
+    "friends": -0.49
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Layla Hassan": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": 0.22,
+   "ci99": [
+    0.01,
+    0.43
+   ],
+   "pods": {
+    "wide": 0.37,
+    "mid": -0.1,
+    "control": 0.31,
+    "friends": 0.26
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Magister Sphinx": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": 0.13,
+   "ci99": [
+    -0.11,
+    0.37
+   ],
+   "pods": {
+    "wide": 0.39,
+    "mid": -0.25,
+    "control": 0.82,
+    "friends": -0.17
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Mana Leak": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.13,
+   "ci99": [
+    -0.07,
+    0.34
+   ],
+   "pods": {
+    "wide": 0.32,
+    "mid": 0.33,
+    "control": 0.24,
+    "friends": -0.11
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Eivor, Wolf-Kissed": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": 1.9,
+   "ci99": [
+    1.64,
+    2.15
+   ],
+   "pods": {
+    "wide": 2.35,
+    "mid": 1.73,
+    "control": 1.26,
+    "friends": 2.07
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Mortify": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": -0.72,
+   "ci99": [
+    -0.93,
+    -0.52
+   ],
+   "pods": {
+    "wide": -0.87,
+    "mid": -0.91,
+    "control": -0.42,
+    "friends": -0.71
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Overpowering Attack": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": -0.02,
+   "ci99": [
+    -0.23,
+    0.18
+   ],
+   "pods": {
+    "wide": 0.02,
+    "mid": -0.28,
+    "control": 0.41,
+    "friends": -0.14
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Path of Ancestry": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": 0.17,
+   "ci99": [
+    -0.08,
+    0.43
+   ],
+   "pods": {
+    "wide": 0.13,
+    "mid": 0.28,
+    "control": 0.32,
+    "friends": 0.07
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Propaganda": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": -0.28,
+   "ci99": [
+    -0.48,
+    -0.08
+   ],
+   "pods": {
+    "wide": -0.31,
+    "mid": -0.63,
+    "control": -0.51,
+    "friends": 0.03
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Queen Marchesa": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": 0.35,
+   "ci99": [
+    0.13,
+    0.57
+   ],
+   "pods": {
+    "wide": 0.46,
+    "mid": 0.26,
+    "control": 0.65,
+    "friends": 0.19
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Ramses, Assassin Lord": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": 7.71,
+   "ci99": [
+    7.34,
+    8.07
+   ],
+   "pods": {
+    "wide": 8.32,
+    "mid": 7.3,
+    "control": 6.09,
+    "friends": 8.41
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Ratonhnhaké꞉ton": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": -0.26,
+   "ci99": [
+    -0.46,
+    -0.06
+   ],
+   "pods": {
+    "wide": -0.5,
+    "mid": -0.15,
+    "control": -0.4,
+    "friends": -0.13
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Ravenloft Adventurer": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": 0.82,
+   "ci99": [
+    0.58,
+    1.06
+   ],
+   "pods": {
+    "wide": 0.75,
+    "mid": 0.46,
+    "control": 1.75,
+    "friends": 0.58
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Restart Sequence": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": 0.05,
+   "ci99": [
+    -0.16,
+    0.26
+   ],
+   "pods": {
+    "wide": 0.32,
+    "mid": -0.34,
+    "control": 0.4,
+    "friends": -0.07
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Royal Assassin": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": -0.69,
+   "ci99": [
+    -0.9,
+    -0.49
+   ],
+   "pods": {
+    "wide": -0.81,
+    "mid": -0.96,
+    "control": -0.69,
+    "friends": -0.5
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Secret Tunnel": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": 0.27,
+   "ci99": [
+    0.02,
+    0.51
+   ],
+   "pods": {
+    "wide": 0.27,
+    "mid": -0.09,
+    "control": 0.33,
+    "friends": 0.41
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Shao Jun": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": -0.44,
+   "ci99": [
+    -0.65,
+    -0.23
+   ],
+   "pods": {
+    "wide": -0.2,
+    "mid": -0.7,
+    "control": -0.14,
+    "friends": -0.58
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Smoldering Marsh": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": 0.27,
+   "ci99": [
+    0.01,
+    0.52
+   ],
+   "pods": {
+    "wide": 0.37,
+    "mid": -0.22,
+    "control": 0.61,
+    "friends": 0.28
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Sol Ring": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": 0.83,
+   "ci99": [
+    0.58,
+    1.08
+   ],
+   "pods": {
+    "wide": 0.76,
+    "mid": 0.54,
+    "control": 0.74,
+    "friends": 1.05
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Sunken Hollow": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": 0.29,
+   "ci99": [
+    0.04,
+    0.54
+   ],
+   "pods": {
+    "wide": 0.52,
+    "mid": -0.12,
+    "control": 0.51,
+    "friends": 0.28
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Swiftfoot Boots": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": -0.52,
+   "ci99": [
+    -0.76,
+    -0.29
+   ],
+   "pods": {
+    "wide": -0.72,
+    "mid": -0.7,
+    "control": 0.07,
+    "friends": -0.63
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Swords to Plowshares": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": -0.59,
+   "ci99": [
+    -0.8,
+    -0.37
+   ],
+   "pods": {
+    "wide": -0.57,
+    "mid": -0.91,
+    "control": -0.4,
+    "friends": -0.52
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Terminate": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": -0.56,
+   "ci99": [
+    -0.77,
+    -0.34
+   ],
+   "pods": {
+    "wide": -0.79,
+    "mid": -0.63,
+    "control": -0.23,
+    "friends": -0.57
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "The Revelations of Ezio": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": 0.44,
+   "ci99": [
+    0.23,
+    0.65
+   ],
+   "pods": {
+    "wide": 0.16,
+    "mid": 0.03,
+    "control": 0.47,
+    "friends": 0.78
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Black Market Connections": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": 0.36,
+   "ci99": [
+    0.14,
+    0.58
+   ],
+   "pods": {
+    "wide": 0.9,
+    "mid": -0.24,
+    "control": 1.21,
+    "friends": -0.03
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Unstoppable Slasher": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": -0.41,
+   "ci99": [
+    -0.62,
+    -0.2
+   ],
+   "pods": {
+    "wide": -0.46,
+    "mid": -0.77,
+    "control": 0.48,
+    "friends": -0.65
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Utter End": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Etrata, the Silencer",
+   "delta_W": 0.18,
+   "ci99": [
+    -0.01,
+    0.36
+   ],
+   "pods": {
+    "wide": 0.39,
+    "mid": 0.41,
+    "control": 0.14,
+    "friends": -0.03
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Viewpoint Synchronization": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": -0.45,
+   "ci99": [
+    -0.66,
+    -0.24
+   ],
+   "pods": {
+    "wide": -0.41,
+    "mid": -0.68,
+    "control": -0.29,
+    "friends": -0.44
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Waterbender Ascension": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": -0.06,
+   "ci99": [
+    -0.28,
+    0.16
+   ],
+   "pods": {
+    "wide": 0.01,
+    "mid": -0.33,
+    "control": -0.11,
+    "friends": 0.07
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Woodland Cemetery": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": 0.0,
+   "ci99": [
+    -0.26,
+    0.27
+   ],
+   "pods": {
+    "wide": 0.15,
+    "mid": -0.07,
+    "control": 0.59,
+    "friends": -0.33
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Sulfurous Springs": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Origin of the Hidden Ones",
+   "delta_W": 0.08,
+   "ci99": [
+    -0.18,
+    0.35
+   ],
+   "pods": {
+    "wide": 0.3,
+    "mid": -0.5,
+    "control": 0.4,
+    "friends": 0.11
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  }
+ },
+ "blind_cards": [
+  "Drannith Magistrate",
+  "Narset, Parter of Veils",
+  "Soul-Guide Lantern"
+ ]
+}

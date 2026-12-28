@@ -1,0 +1,3474 @@
+{
+ "deck": "spanish-deck",
+ "date": "2026-12-27",
+ "engine": "engine 3, frozen, 281 unit tests, 0 failures",
+ "W": {
+  "final": {
+   "W": 28.14,
+   "GEN": 27.64,
+   "friends": 28.89,
+   "wide": 36.19,
+   "mid": 24.34,
+   "control": 22.38
+  },
+  "gain_against": {
+   "the precon (base)": {
+    "delta_W": 1.62,
+    "ci99": [
+     1.44,
+     1.8
+    ],
+    "pods": {
+     "wide": 1.95,
+     "mid": 1.32,
+     "control": 1.18,
+     "friends": 1.82
+    },
+    "under_stress": 1.32
+   },
+   "iteration 2": {
+    "delta_W": 3.76,
+    "ci99": [
+     3.58,
+     3.95
+    ],
+    "pods": {
+     "wide": 5.37,
+     "mid": 2.02,
+     "control": 1.64,
+     "friends": 4.9
+    },
+    "under_stress": 2.39
+   },
+   "iteration 3": {
+    "delta_W": 6.04,
+    "ci99": [
+     5.88,
+     6.19
+    ],
+    "pods": {
+     "wide": 7.01,
+     "mid": 5.07,
+     "control": 5.42,
+     "friends": 6.34
+    },
+    "under_stress": 4.25
+   },
+   "iteration 3.5 (today)": {
+    "delta_W": 3.57,
+    "ci99": [
+     3.45,
+     3.69
+    ],
+    "pods": {
+     "wide": 4.25,
+     "mid": 3.01,
+     "control": 3.1,
+     "friends": 3.74
+    },
+    "under_stress": 2.64
+   }
+  },
+  "without_the_reactor": {
+   "react_0": 25.39,
+   "react_025": 25.47
+  },
+  "definition": "mean of P(won by turn t), t = 8 to 15, per 100 games; 0.6 generic pods + 0.4 friends pod",
+  "iteration_1": "no such list in decks/history for this deck"
+ },
+ "comparison": [
+  {
+   "list": "today + Gavel, Planetarium, Arbaaz",
+   "W": 28.14,
+   "against_F4": null,
+   "ci": null,
+   "pods": null,
+   "stress": null,
+   "pilots": null,
+   "half": null,
+   "flat": null,
+   "react": null,
+   "W_react": 26.7,
+   "answers": {
+    "spot": 8,
+    "wipes": 2,
+    "counters_and_protection": 2,
+    "total": 12,
+    "lands": 37
+   }
+  },
+  {
+   "list": "protected version",
+   "W": 29.21,
+   "against_F4": 1.074,
+   "ci": 0.12,
+   "pods": [
+    1.11,
+    0.97,
+    0.78,
+    1.25
+   ],
+   "stress": 0.9011,
+   "pilots": 12,
+   "half": [
+    1.33,
+    0.7787,
+    0.9035,
+    1.1097
+   ],
+   "flat": 1.2234,
+   "react": 1.067,
+   "W_react": 27.77,
+   "answers": {
+    "spot": 8,
+    "wipes": 2,
+    "counters_and_protection": 2,
+    "total": 12,
+    "lands": 37
+   }
+  },
+  {
+   "list": "route from the precon",
+   "W": 27.62,
+   "against_F4": -0.5167,
+   "ci": 0.17,
+   "pods": [
+    -0.6,
+    -0.54,
+    -0.5,
+    -0.47
+   ],
+   "stress": -0.3068,
+   "pilots": 0,
+   "half": [
+    -0.558,
+    -0.4867,
+    -0.5393,
+    -0.299
+   ],
+   "flat": -0.0959,
+   "react": -0.276,
+   "W_react": 26.43,
+   "answers": {
+    "spot": 8,
+    "wipes": 2,
+    "counters_and_protection": 2,
+    "total": 12,
+    "lands": 36
+   }
+  },
+  {
+   "list": "the precon (base)",
+   "W": 26.52,
+   "against_F4": -1.6173,
+   "ci": 0.18,
+   "pods": [
+    -1.95,
+    -1.32,
+    -1.18,
+    -1.82
+   ],
+   "stress": -1.3153,
+   "pilots": 0,
+   "half": [
+    -1.8283,
+    -0.9832,
+    -1.197,
+    -1.3245
+   ],
+   "flat": -0.7667,
+   "react": -1.6979,
+   "W_react": 25.01,
+   "answers": {
+    "spot": 5,
+    "wipes": 3,
+    "counters_and_protection": 2,
+    "total": 10,
+    "lands": 40
+   }
+  },
+  {
+   "list": "iteration 3.5 (today)",
+   "W": 24.57,
+   "against_F4": -3.5666,
+   "ci": 0.12,
+   "pods": [
+    -4.25,
+    -3.01,
+    -3.1,
+    -3.74
+   ],
+   "stress": -2.6383,
+   "pilots": null,
+   "half": null,
+   "flat": null,
+   "react": -4.2051,
+   "W_react": 22.5,
+   "answers": {
+    "spot": 8,
+    "wipes": 2,
+    "counters_and_protection": 2,
+    "total": 12,
+    "lands": 37
+   }
+  },
+  {
+   "list": "iteration 3",
+   "W": 22.1,
+   "against_F4": -6.0379,
+   "ci": 0.16,
+   "pods": [
+    -7.01,
+    -5.07,
+    -5.42,
+    -6.34
+   ],
+   "stress": -4.2522,
+   "pilots": null,
+   "half": null,
+   "flat": null,
+   "react": -6.4366,
+   "W_react": 20.27,
+   "answers": {
+    "spot": 8,
+    "wipes": 2,
+    "counters_and_protection": 2,
+    "total": 12,
+    "lands": 37
+   }
+  },
+  {
+   "list": "iteration 2",
+   "W": 24.38,
+   "against_F4": -3.7648,
+   "ci": 0.18,
+   "pods": [
+    -5.37,
+    -2.02,
+    -1.64,
+    -4.9
+   ],
+   "stress": -2.3861,
+   "pilots": null,
+   "half": null,
+   "flat": null,
+   "react": -4.361,
+   "W_react": 22.34,
+   "answers": {
+    "spot": 8,
+    "wipes": 2,
+    "counters_and_protection": 2,
+    "total": 12,
+    "lands": 37
+   }
+  }
+ ],
+ "mark": "A change needs +0.50 (brief, section 10).",
+ "gates": {
+  "mark": "a gate passes when the deck damaged with blanks loses 0.5 W or more with its whole 99 % interval below zero",
+  "generic pods (seed 91001, 20,000 games per pod)": {
+   "10 removal cards -> blanks": "-0.65 +-0.24 PASS",
+   "2 protection cards -> blanks": "-0.77 +-0.17 PASS",
+   "14 draw cards -> blanks": "-15.95 +-0.33 PASS",
+   "6 lands -> blanks": "-3.73 +-0.27 PASS",
+   "iteration 3": "-2.32 +-0.27 PASS",
+   "10 removal cards -> random pool cards": "+1.01 mean of 5: FAIL",
+   "draw / protection / lands / plan cards -> random pool cards": "-12.88 / -0.30 / -2.70 / -13.23"
+  },
+  "friends pod (seed 91002)": {
+   "removal": "-1.61 +-0.32 PASS",
+   "protection": "-0.22 +-0.21 FAIL",
+   "draw": "-16.30 PASS",
+   "6 lands": "-3.72 +-0.35 PASS",
+   "iteration 3": "-2.43 +-0.36 PASS",
+   "random pool cards for removal / protection": "-0.25 / +0.17"
+  },
+  "consequence": "The engine underrates answers and protection: none of them leaves on a number, and a row that keeps one out is weak evidence.",
+  "strategy gate": "PASS, 2 warnings (Lux Artillery is a route of one card; 14 cards are bad when drawn at some point, 12 asked); ramp 10, exactly the minimum",
+  "bracket 4 check": "PASS, 0 Game Changers"
+ },
+ "blind_cards": [
+  "Narset's Reversal",
+  "Sokrates, Athenian Teacher",
+  "Fall of the First Civilization"
+ ],
+ "cards": {
+  "Aang, the Last Airbender": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Airbending Lesson",
+   "delta_W": -0.04,
+   "ci99": [
+    -0.19,
+    0.11
+   ],
+   "pods": {
+    "wide": 0.03,
+    "mid": -0.23,
+    "control": 0.16,
+    "friends": -0.08
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Adrestia": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Airbending Lesson",
+   "delta_W": 0.1,
+   "ci99": [
+    -0.09,
+    0.29
+   ],
+   "pods": {
+    "wide": 0.26,
+    "mid": 0.04,
+    "control": 0.2,
+    "friends": 0.0
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Aether Gale": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Airbending Lesson",
+   "delta_W": -0.02,
+   "ci99": [
+    -0.17,
+    0.13
+   ],
+   "pods": {
+    "wide": -0.1,
+    "mid": -0.12,
+    "control": 0.09,
+    "friends": 0.02
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Airship Engine Room": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Adarkar Wastes",
+   "delta_W": 0.16,
+   "ci99": [
+    0.0,
+    0.32
+   ],
+   "pods": {
+    "wide": 0.29,
+    "mid": 0.05,
+    "control": -0.01,
+    "friends": 0.24
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Angel of the Ruins": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Dispatch",
+   "delta_W": 0.35,
+   "ci99": [
+    0.14,
+    0.55
+   ],
+   "pods": {
+    "wide": 0.64,
+    "mid": 0.26,
+    "control": 0.21,
+    "friends": 0.31
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Assassin Den": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Waterbending Lesson",
+   "delta_W": -0.372,
+   "ci99": [
+    -0.537,
+    -0.208
+   ],
+   "pods": {
+    "wide": -0.438,
+    "mid": -0.289,
+    "control": -0.256,
+    "friends": -0.44
+   },
+   "games": 40000,
+   "note": "Whole deck with Assassin Den in the seat of Waterbending Lesson: -0.37 (+-0.16)."
+  },
+  "Assassin Gauntlet": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Dispatch",
+   "delta_W": 0.61,
+   "ci99": [
+    0.4,
+    0.82
+   ],
+   "pods": {
+    "wide": 1.0,
+    "mid": 0.56,
+    "control": 0.67,
+    "friends": 0.41
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Astral Wingspan": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Airbending Lesson",
+   "delta_W": 0.25,
+   "ci99": [
+    0.1,
+    0.41
+   ],
+   "pods": {
+    "wide": 0.38,
+    "mid": 0.06,
+    "control": 0.45,
+    "friends": 0.19
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Barrels of Blasting Jelly": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Swords to Plowshares",
+   "delta_W": 0.05,
+   "ci99": [
+    -0.16,
+    0.27
+   ],
+   "pods": {
+    "wide": 0.21,
+    "mid": 0.07,
+    "control": 0.02,
+    "friends": -0.01
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Battlefield Forge": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Great Furnace",
+   "delta_W": -0.09,
+   "ci99": [
+    -0.22,
+    0.04
+   ],
+   "pods": {
+    "wide": -0.21,
+    "mid": -0.12,
+    "control": 0.01,
+    "friends": -0.07
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Brute Suit": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Airbending Lesson",
+   "delta_W": -0.06,
+   "ci99": [
+    -0.24,
+    0.13
+   ],
+   "pods": {
+    "wide": 0.19,
+    "mid": -0.19,
+    "control": 0.13,
+    "friends": -0.2
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Bumi Bash": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Airbending Lesson",
+   "delta_W": -0.1,
+   "ci99": [
+    -0.23,
+    0.04
+   ],
+   "pods": {
+    "wide": -0.04,
+    "mid": -0.24,
+    "control": -0.04,
+    "friends": -0.08
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Buried Ruin": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Adarkar Wastes",
+   "delta_W": 0.14,
+   "ci99": [
+    -0.01,
+    0.28
+   ],
+   "pods": {
+    "wide": 0.26,
+    "mid": 0.12,
+    "control": -0.06,
+    "friends": 0.18
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Burnished Hart": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Dispatch",
+   "delta_W": 0.19,
+   "ci99": [
+    -0.03,
+    0.41
+   ],
+   "pods": {
+    "wide": 0.4,
+    "mid": 0.12,
+    "control": 0.32,
+    "friends": 0.06
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Cat-Owl": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Dispatch",
+   "delta_W": 0.08,
+   "ci99": [
+    -0.08,
+    0.25
+   ],
+   "pods": {
+    "wide": 0.16,
+    "mid": 0.03,
+    "control": 0.0,
+    "friends": 0.11
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Cathartic Reunion": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Dispatch",
+   "delta_W": 0.63,
+   "ci99": [
+    0.42,
+    0.84
+   ],
+   "pods": {
+    "wide": 1.01,
+    "mid": 0.47,
+    "control": 0.54,
+    "friends": 0.56
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Chain Reaction": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Airbending Lesson",
+   "delta_W": -0.16,
+   "ci99": [
+    -0.28,
+    -0.03
+   ],
+   "pods": {
+    "wide": -0.14,
+    "mid": -0.23,
+    "control": -0.08,
+    "friends": -0.17
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Cloud Key": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Dispatch",
+   "delta_W": 0.54,
+   "ci99": [
+    0.33,
+    0.75
+   ],
+   "pods": {
+    "wide": 0.49,
+    "mid": 0.54,
+    "control": 0.44,
+    "friends": 0.61
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Coastal Piracy": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Airbending Lesson",
+   "delta_W": 0.44,
+   "ci99": [
+    0.28,
+    0.59
+   ],
+   "pods": {
+    "wide": 0.42,
+    "mid": 0.42,
+    "control": 0.76,
+    "friends": 0.29
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Cobbled Wings": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Dispatch",
+   "delta_W": 0.24,
+   "ci99": [
+    0.04,
+    0.44
+   ],
+   "pods": {
+    "wide": 0.64,
+    "mid": 0.28,
+    "control": 0.14,
+    "friends": 0.08
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Commander's Sphere": {
+   "side": "out",
+   "evidence": "gate",
+   "slot": "Airbending Lesson",
+   "delta_W": 0.64,
+   "ci99": [
+    0.43,
+    0.85
+   ],
+   "pods": {
+    "wide": 0.9,
+    "mid": 0.61,
+    "control": 0.61,
+    "friends": 0.53
+   },
+   "games": 30000,
+   "note": "Copies: the owner's copies play in Toph, Ezio, where the joint sharing step placed it; here it would add +0.64 W. Second copies are weighed in next-purchase.md."
+  },
+  "Consider": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Waterbending Lesson",
+   "delta_W": -0.092,
+   "ci99": [
+    -0.276,
+    0.092
+   ],
+   "pods": {
+    "wide": -0.037,
+    "mid": -0.2,
+    "control": -0.03,
+    "friends": -0.096
+   },
+   "games": 40000,
+   "note": "Whole deck with Consider in the seat of Waterbending Lesson: -0.09 (+-0.18). In the seat of Titan Forge, which the expert and a quarter of the real decks defend: +0.37 (+-0.16). No free Spanish copy: held by fire-lord-azula.",
+   "protected_seats": {
+    "Titan Forge": {
+     "delta_W": 0.372,
+     "ci99": [
+      0.211,
+      0.533
+     ]
+    }
+   },
+   "contested": [
+    "fire-lord-azula"
+   ]
+  },
+  "Deserter's Disciple": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Waterbending Lesson",
+   "delta_W": -0.662,
+   "ci99": [
+    -0.836,
+    -0.489
+   ],
+   "pods": {
+    "wide": -0.767,
+    "mid": -0.631,
+    "control": -0.502,
+    "friends": -0.706
+   },
+   "games": 40000,
+   "note": "Whole deck with Deserter's Disciple in the seat of Waterbending Lesson: -0.66 (+-0.17)."
+  },
+  "Detained by Legionnaires": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Airbending Lesson",
+   "delta_W": -0.17,
+   "ci99": [
+    -0.32,
+    -0.03
+   ],
+   "pods": {
+    "wide": -0.04,
+    "mid": -0.28,
+    "control": -0.36,
+    "friends": -0.09
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Divination": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Waterbending Lesson",
+   "delta_W": 0.041,
+   "ci99": [
+    -0.121,
+    0.204
+   ],
+   "pods": {
+    "wide": 0.155,
+    "mid": 0.089,
+    "control": 0.122,
+    "friends": -0.08
+   },
+   "games": 40000,
+   "note": "Whole deck with Divination in the seat of Waterbending Lesson: +0.04 (+-0.16). In the seat of Titan Forge, which the expert and a quarter of the real decks defend: +0.48 (+-0.15).",
+   "protected_seats": {
+    "Titan Forge": {
+     "delta_W": 0.482,
+     "ci99": [
+      0.327,
+      0.637
+     ]
+    }
+   }
+  },
+  "Elsewhere Flask": {
+   "side": "out",
+   "evidence": "gate",
+   "slot": "Dispatch",
+   "delta_W": 0.71,
+   "ci99": [
+    0.5,
+    0.93
+   ],
+   "pods": {
+    "wide": 1.08,
+    "mid": 0.57,
+    "control": 0.82,
+    "friends": 0.55
+   },
+   "games": 30000,
+   "note": "Copies: the owner's only copy plays in Toph, where the joint sharing step placed it; here it would add +0.71 W. Second copies are weighed in next-purchase.md."
+  },
+  "Embodiment of Fury": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Airbending Lesson",
+   "delta_W": -0.05,
+   "ci99": [
+    -0.2,
+    0.1
+   ],
+   "pods": {
+    "wide": 0.02,
+    "mid": -0.18,
+    "control": 0.16,
+    "friends": -0.13
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Enter the Enigma": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Airbending Lesson",
+   "delta_W": 0.51,
+   "ci99": [
+    0.32,
+    0.71
+   ],
+   "pods": {
+    "wide": 0.7,
+    "mid": 0.78,
+    "control": 0.62,
+    "friends": 0.24
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Escarpment Fortress": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Dispatch",
+   "delta_W": 0.41,
+   "ci99": [
+    0.24,
+    0.59
+   ],
+   "pods": {
+    "wide": 0.53,
+    "mid": 0.45,
+    "control": 0.29,
+    "friends": 0.39
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Evie Frye": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Swords to Plowshares",
+   "delta_W": 0.02,
+   "ci99": [
+    -0.18,
+    0.22
+   ],
+   "pods": {
+    "wide": 0.16,
+    "mid": 0.13,
+    "control": 0.17,
+    "friends": -0.19
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Evolving Wilds": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Adarkar Wastes",
+   "delta_W": -0.04,
+   "ci99": [
+    -0.25,
+    0.17
+   ],
+   "pods": {
+    "wide": -0.03,
+    "mid": 0.32,
+    "control": -0.42,
+    "friends": -0.05
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Fall of the First Civilization": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Swords to Plowshares",
+   "delta_W": -0.35,
+   "ci99": [
+    -0.54,
+    -0.17
+   ],
+   "pods": {
+    "wide": -0.19,
+    "mid": -0.47,
+    "control": -0.39,
+    "friends": -0.36
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Firebender Ascension": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Swords to Plowshares",
+   "delta_W": 0.04,
+   "ci99": [
+    -0.15,
+    0.22
+   ],
+   "pods": {
+    "wide": 0.1,
+    "mid": 0.15,
+    "control": 0.12,
+    "friends": -0.1
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Firebending Lesson": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Dispatch",
+   "delta_W": -0.25,
+   "ci99": [
+    -0.37,
+    -0.13
+   ],
+   "pods": {
+    "wide": -0.22,
+    "mid": -0.28,
+    "control": -0.13,
+    "friends": -0.31
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Flexible Waterbender": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Dispatch",
+   "delta_W": -0.11,
+   "ci99": [
+    -0.27,
+    0.06
+   ],
+   "pods": {
+    "wide": 0.04,
+    "mid": -0.15,
+    "control": -0.1,
+    "friends": -0.16
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Fumigate": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Dispatch",
+   "delta_W": -0.06,
+   "ci99": [
+    -0.22,
+    0.1
+   ],
+   "pods": {
+    "wide": -0.01,
+    "mid": -0.08,
+    "control": -0.13,
+    "friends": -0.03
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Geyser Leaper": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Dispatch",
+   "delta_W": 0.17,
+   "ci99": [
+    -0.01,
+    0.34
+   ],
+   "pods": {
+    "wide": 0.32,
+    "mid": 0.2,
+    "control": 0.11,
+    "friends": 0.1
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Glider Staff": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Airbending Lesson",
+   "delta_W": 0.19,
+   "ci99": [
+    0.01,
+    0.37
+   ],
+   "pods": {
+    "wide": 0.35,
+    "mid": 0.09,
+    "control": 0.16,
+    "friends": 0.17
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Glittering Massif": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Adarkar Wastes",
+   "delta_W": -0.01,
+   "ci99": [
+    -0.18,
+    0.15
+   ],
+   "pods": {
+    "wide": 0.14,
+    "mid": -0.09,
+    "control": -0.03,
+    "friends": -0.05
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Goblin Bombardment": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Dispatch",
+   "delta_W": -0.08,
+   "ci99": [
+    -0.25,
+    0.08
+   ],
+   "pods": {
+    "wide": 0.05,
+    "mid": -0.09,
+    "control": 0.04,
+    "friends": -0.21
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Golem Foundry": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Contentious Plan",
+   "delta_W": 0.1,
+   "ci99": [
+    -0.26,
+    0.47
+   ],
+   "pods": {
+    "wide": 0.71,
+    "mid": -0.13,
+    "control": -0.19,
+    "friends": 0.07
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Helm of the Host": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Dispatch",
+   "delta_W": 0.38,
+   "ci99": [
+    0.18,
+    0.58
+   ],
+   "pods": {
+    "wide": 0.7,
+    "mid": 0.27,
+    "control": 0.37,
+    "friends": 0.28
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Hookblade": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Dispatch",
+   "delta_W": 0.33,
+   "ci99": [
+    0.13,
+    0.53
+   ],
+   "pods": {
+    "wide": 0.59,
+    "mid": 0.49,
+    "control": 0.41,
+    "friends": 0.07
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Inspiring Overseer": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Airbending Lesson",
+   "delta_W": 0.38,
+   "ci99": [
+    0.22,
+    0.54
+   ],
+   "pods": {
+    "wide": 0.4,
+    "mid": 0.14,
+    "control": 0.49,
+    "friends": 0.43
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Irrigated Farmland": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Adarkar Wastes",
+   "delta_W": 0.06,
+   "ci99": [
+    -0.09,
+    0.21
+   ],
+   "pods": {
+    "wide": 0.33,
+    "mid": -0.0,
+    "control": -0.06,
+    "friends": 0.02
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Katara, Bending Prodigy": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Airbending Lesson",
+   "delta_W": 0.26,
+   "ci99": [
+    0.09,
+    0.42
+   ],
+   "pods": {
+    "wide": 0.61,
+    "mid": -0.01,
+    "control": 0.29,
+    "friends": 0.19
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Lithoform Engine": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Dispatch",
+   "delta_W": 0.17,
+   "ci99": [
+    -0.03,
+    0.36
+   ],
+   "pods": {
+    "wide": 0.29,
+    "mid": 0.17,
+    "control": 0.24,
+    "friends": 0.07
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Lonely Sandbar": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Island",
+   "delta_W": -0.12,
+   "ci99": [
+    -0.248,
+    0.008
+   ],
+   "pods": {
+    "wide": -0.064,
+    "mid": -0.113,
+    "control": -0.131,
+    "friends": -0.146
+   },
+   "games": 40000,
+   "note": "Whole deck with Lonely Sandbar in the seat of Island: -0.12 (+-0.13)."
+  },
+  "Make a Stand": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Dispatch",
+   "delta_W": -0.19,
+   "ci99": [
+    -0.35,
+    -0.03
+   ],
+   "pods": {
+    "wide": -0.12,
+    "mid": -0.18,
+    "control": 0.02,
+    "friends": -0.34
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Meteor Sword": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Waterbending Lesson",
+   "delta_W": -0.51,
+   "ci99": [
+    -0.673,
+    -0.346
+   ],
+   "pods": {
+    "wide": -0.597,
+    "mid": -0.509,
+    "control": -0.358,
+    "friends": -0.542
+   },
+   "games": 40000,
+   "note": "Whole deck with Meteor Sword in the seat of Waterbending Lesson: -0.51 (+-0.16)."
+  },
+  "Meticulous Excavation": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Dispatch",
+   "delta_W": 0.17,
+   "ci99": [
+    -0.0,
+    0.35
+   ],
+   "pods": {
+    "wide": 0.26,
+    "mid": 0.2,
+    "control": 0.15,
+    "friends": 0.13
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Mind Stone": {
+   "side": "out",
+   "evidence": "gate",
+   "slot": "Dispatch",
+   "delta_W": 0.85,
+   "ci99": [
+    0.61,
+    1.09
+   ],
+   "pods": {
+    "wide": 1.08,
+    "mid": 0.65,
+    "control": 0.69,
+    "friends": 0.9
+   },
+   "games": 30000,
+   "note": "Copies: the owner's only copy plays in Azula, where the joint sharing step placed it; here it would add +0.85 W. Second copies are weighed in next-purchase.md."
+  },
+  "Mindless Automaton": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Contentious Plan",
+   "delta_W": -0.02,
+   "ci99": [
+    -0.37,
+    0.32
+   ],
+   "pods": {
+    "wide": 0.59,
+    "mid": -0.37,
+    "control": -0.06,
+    "friends": -0.14
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Misthios's Fury": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Airbending Lesson",
+   "delta_W": -0.24,
+   "ci99": [
+    -0.35,
+    -0.12
+   ],
+   "pods": {
+    "wide": -0.33,
+    "mid": -0.38,
+    "control": 0.0,
+    "friends": -0.24
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Mongoose Lizard": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Waterbending Lesson",
+   "delta_W": -0.409,
+   "ci99": [
+    -0.581,
+    -0.238
+   ],
+   "pods": {
+    "wide": -0.539,
+    "mid": -0.32,
+    "control": -0.227,
+    "friends": -0.48
+   },
+   "games": 40000,
+   "note": "Whole deck with Mongoose Lizard in the seat of Waterbending Lesson: -0.41 (+-0.17)."
+  },
+  "Narset's Reversal": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Airbending Lesson",
+   "delta_W": 0.26,
+   "ci99": [
+    0.09,
+    0.42
+   ],
+   "pods": {
+    "wide": 0.45,
+    "mid": 0.3,
+    "control": 0.47,
+    "friends": 0.03
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "North Pole Patrol": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Dispatch",
+   "delta_W": -0.05,
+   "ci99": [
+    -0.23,
+    0.12
+   ],
+   "pods": {
+    "wide": 0.0,
+    "mid": 0.08,
+    "control": -0.05,
+    "friends": -0.15
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Ovalchase Dragster": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Airbending Lesson",
+   "delta_W": 0.3,
+   "ci99": [
+    0.12,
+    0.48
+   ],
+   "pods": {
+    "wide": 0.33,
+    "mid": 0.29,
+    "control": 0.52,
+    "friends": 0.18
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Overpowering Attack": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Dispatch",
+   "delta_W": 0.24,
+   "ci99": [
+    0.06,
+    0.41
+   ],
+   "pods": {
+    "wide": 0.26,
+    "mid": 0.32,
+    "control": 0.24,
+    "friends": 0.19
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Path to Exile": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Swords to Plowshares",
+   "delta_W": 0.08,
+   "ci99": [
+    0.02,
+    0.14
+   ],
+   "pods": {
+    "wide": 0.05,
+    "mid": 0.11,
+    "control": 0.03,
+    "friends": 0.11
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Planar Cleansing": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Dispatch",
+   "delta_W": -0.13,
+   "ci99": [
+    -0.29,
+    0.03
+   ],
+   "pods": {
+    "wide": -0.02,
+    "mid": -0.09,
+    "control": -0.15,
+    "friends": -0.2
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Planar Outburst": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Dispatch",
+   "delta_W": -0.09,
+   "ci99": [
+    -0.25,
+    0.08
+   ],
+   "pods": {
+    "wide": -0.04,
+    "mid": -0.07,
+    "control": -0.14,
+    "friends": -0.09
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Pull from Tomorrow": {
+   "side": "out",
+   "evidence": "gate",
+   "slot": "Airbending Lesson",
+   "delta_W": 0.56,
+   "ci99": [
+    0.39,
+    0.73
+   ],
+   "pods": {
+    "wide": 0.64,
+    "mid": 0.5,
+    "control": 0.75,
+    "friends": 0.46
+   },
+   "games": 30000,
+   "note": "Copies: the owner's only copy plays in Azula, where the joint sharing step placed it; here it would add +0.56 W. Second copies are weighed in next-purchase.md."
+  },
+  "Rabaroo Troop": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Waterbending Lesson",
+   "delta_W": -0.394,
+   "ci99": [
+    -0.567,
+    -0.22
+   ],
+   "pods": {
+    "wide": -0.492,
+    "mid": -0.33,
+    "control": -0.272,
+    "friends": -0.438
+   },
+   "games": 40000,
+   "note": "Whole deck with Rabaroo Troop in the seat of Waterbending Lesson: -0.39 (+-0.17)."
+  },
+  "Razortide Bridge": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Adarkar Wastes",
+   "delta_W": 0.15,
+   "ci99": [
+    -0.01,
+    0.3
+   ],
+   "pods": {
+    "wide": 0.26,
+    "mid": 0.08,
+    "control": 0.1,
+    "friends": 0.15
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Reckless Fireweaver": {
+   "side": "out",
+   "evidence": "gate",
+   "slot": "Swords to Plowshares",
+   "delta_W": 0.8,
+   "ci99": [
+    0.59,
+    1.01
+   ],
+   "pods": {
+    "wide": 1.34,
+    "mid": 1.09,
+    "control": 0.7,
+    "friends": 0.44
+   },
+   "games": 30000,
+   "note": "Copies: the owner's only copy plays in Toph, where the joint sharing step placed it; here it would add +0.80 W. Second copies are weighed in next-purchase.md."
+  },
+  "Relic of Legends": {
+   "side": "out",
+   "evidence": "gate",
+   "slot": "Airbending Lesson",
+   "delta_W": 0.71,
+   "ci99": [
+    0.48,
+    0.93
+   ],
+   "pods": {
+    "wide": 1.0,
+    "mid": 0.64,
+    "control": 0.65,
+    "friends": 0.63
+   },
+   "games": 30000,
+   "note": "Copies: the owner's only copy plays in Ezio, where the joint sharing step placed it; here it would add +0.71 W. Second copies are weighed in next-purchase.md."
+  },
+  "Resourceful Defense": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Contentious Plan",
+   "delta_W": -0.18,
+   "ci99": [
+    -0.26,
+    -0.11
+   ],
+   "pods": {
+    "wide": -0.29,
+    "mid": -0.22,
+    "control": -0.14,
+    "friends": -0.13
+   },
+   "games": 200000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Rowdy Snowballers": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Tranquilize",
+   "delta_W": 0.05,
+   "ci99": [
+    -0.07,
+    0.17
+   ],
+   "pods": {
+    "wide": 0.11,
+    "mid": -0.0,
+    "control": 0.01,
+    "friends": 0.06
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Sandbenders' Storm": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Dispatch",
+   "delta_W": -0.25,
+   "ci99": [
+    -0.4,
+    -0.1
+   ],
+   "pods": {
+    "wide": -0.2,
+    "mid": -0.26,
+    "control": -0.23,
+    "friends": -0.29
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Secluded Steppe": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Island",
+   "delta_W": -0.243,
+   "ci99": [
+    -0.389,
+    -0.096
+   ],
+   "pods": {
+    "wide": -0.188,
+    "mid": -0.119,
+    "control": -0.195,
+    "friends": -0.356
+   },
+   "games": 40000,
+   "note": "Whole deck with Secluded Steppe in the seat of Island: -0.24 (+-0.15)."
+  },
+  "Settlement Blacksmith": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Airbending Lesson",
+   "delta_W": -0.07,
+   "ci99": [
+    -0.2,
+    0.07
+   ],
+   "pods": {
+    "wide": -0.18,
+    "mid": -0.17,
+    "control": 0.1,
+    "friends": -0.04
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Silverbluff Bridge": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Adarkar Wastes",
+   "delta_W": 0.13,
+   "ci99": [
+    -0.04,
+    0.29
+   ],
+   "pods": {
+    "wide": 0.2,
+    "mid": 0.04,
+    "control": 0.18,
+    "friends": 0.1
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Skycloud Expanse": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Plains",
+   "delta_W": 0.01,
+   "ci99": [
+    -0.12,
+    0.14
+   ],
+   "pods": {
+    "wide": 0.01,
+    "mid": -0.1,
+    "control": 0.09,
+    "friends": 0.03
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Sokrates, Athenian Teacher": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Airbending Lesson",
+   "delta_W": 0.35,
+   "ci99": [
+    0.2,
+    0.5
+   ],
+   "pods": {
+    "wide": 0.71,
+    "mid": 0.07,
+    "control": 0.09,
+    "friends": 0.43
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Solve the Equation": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Dispatch",
+   "delta_W": 0.46,
+   "ci99": [
+    0.25,
+    0.67
+   ],
+   "pods": {
+    "wide": 0.81,
+    "mid": 0.43,
+    "control": 0.62,
+    "friends": 0.21
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Stone Quarry": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Island",
+   "delta_W": -0.313,
+   "ci99": [
+    -0.445,
+    -0.181
+   ],
+   "pods": {
+    "wide": -0.197,
+    "mid": -0.311,
+    "control": -0.27,
+    "friends": -0.394
+   },
+   "games": 40000,
+   "note": "Whole deck with Stone Quarry in the seat of Island: -0.31 (+-0.13)."
+  },
+  "Swan Song": {
+   "side": "out",
+   "evidence": "gate",
+   "slot": "Airbending Lesson",
+   "delta_W": 0.59,
+   "ci99": [
+    0.4,
+    0.79
+   ],
+   "pods": {
+    "wide": 0.87,
+    "mid": 0.68,
+    "control": 0.87,
+    "friends": 0.28
+   },
+   "games": 30000,
+   "note": "Copies: the owner's only copy plays in Azula, where the joint sharing step placed it; here it would add +0.59 W. Second copies are weighed in next-purchase.md."
+  },
+  "Temple of Enlightenment": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Adarkar Wastes",
+   "delta_W": -0.04,
+   "ci99": [
+    -0.2,
+    0.12
+   ],
+   "pods": {
+    "wide": -0.02,
+    "mid": -0.11,
+    "control": -0.07,
+    "friends": 0.0
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Temple of Epiphany": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Adarkar Wastes",
+   "delta_W": -0.01,
+   "ci99": [
+    -0.18,
+    0.16
+   ],
+   "pods": {
+    "wide": -0.0,
+    "mid": -0.0,
+    "control": -0.1,
+    "friends": 0.03
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Temple of Triumph": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Adarkar Wastes",
+   "delta_W": -0.08,
+   "ci99": [
+    -0.25,
+    0.09
+   ],
+   "pods": {
+    "wide": -0.06,
+    "mid": -0.14,
+    "control": -0.12,
+    "friends": -0.04
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Teo, Spirited Glider": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Airbending Lesson",
+   "delta_W": 0.24,
+   "ci99": [
+    0.08,
+    0.41
+   ],
+   "pods": {
+    "wide": 0.49,
+    "mid": 0.12,
+    "control": 0.42,
+    "friends": 0.1
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Terramorphic Expanse": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Adarkar Wastes",
+   "delta_W": -0.04,
+   "ci99": [
+    -0.25,
+    0.17
+   ],
+   "pods": {
+    "wide": -0.03,
+    "mid": 0.32,
+    "control": -0.42,
+    "friends": -0.05
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Threefold Thunderhulk": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Contentious Plan",
+   "delta_W": 0.41,
+   "ci99": [
+    0.03,
+    0.79
+   ],
+   "pods": {
+    "wide": 0.47,
+    "mid": 0.03,
+    "control": 0.07,
+    "friends": 0.74
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Thrill of Possibility": {
+   "side": "out",
+   "evidence": "gate",
+   "slot": "Dispatch",
+   "delta_W": 0.57,
+   "ci99": [
+    0.36,
+    0.77
+   ],
+   "pods": {
+    "wide": 0.78,
+    "mid": 0.48,
+    "control": 0.54,
+    "friends": 0.52
+   },
+   "games": 30000,
+   "note": "Copies: the owner's only copy plays in Azula, where the joint sharing step placed it; here it would add +0.57 W. Second copies are weighed in next-purchase.md."
+  },
+  "Thrummingbird": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Airbending Lesson",
+   "delta_W": 0.47,
+   "ci99": [
+    0.3,
+    0.64
+   ],
+   "pods": {
+    "wide": 0.57,
+    "mid": 0.31,
+    "control": 0.49,
+    "friends": 0.49
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Torrential Gearhulk": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Dispatch",
+   "delta_W": 0.24,
+   "ci99": [
+    0.05,
+    0.43
+   ],
+   "pods": {
+    "wide": 0.55,
+    "mid": 0.16,
+    "control": 0.3,
+    "friends": 0.1
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Towering Viewpoint": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Dispatch",
+   "delta_W": 0.62,
+   "ci99": [
+    0.42,
+    0.81
+   ],
+   "pods": {
+    "wide": 0.86,
+    "mid": 0.48,
+    "control": 0.28,
+    "friends": 0.73
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Vibrant Cityscape": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Adarkar Wastes",
+   "delta_W": -0.04,
+   "ci99": [
+    -0.25,
+    0.17
+   ],
+   "pods": {
+    "wide": -0.03,
+    "mid": 0.32,
+    "control": -0.42,
+    "friends": -0.05
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Watery Grasp": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Swords to Plowshares",
+   "delta_W": -0.63,
+   "ci99": [
+    -0.82,
+    -0.44
+   ],
+   "pods": {
+    "wide": -0.81,
+    "mid": -0.54,
+    "control": -0.68,
+    "friends": -0.56
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Zuko, Exiled Prince": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Airbending Lesson",
+   "delta_W": 0.22,
+   "ci99": [
+    0.04,
+    0.4
+   ],
+   "pods": {
+    "wide": 0.28,
+    "mid": 0.03,
+    "control": 0.42,
+    "friends": 0.18
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Airbending Lesson": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Divination",
+   "delta_W": -0.52,
+   "ci99": [
+    -0.7,
+    -0.34
+   ],
+   "pods": {
+    "wide": -0.55,
+    "mid": -0.66,
+    "control": -0.53,
+    "friends": -0.43
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Alibou, Ancient Witness": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "(empty seat)",
+   "delta_W": 0.552,
+   "ci99": [
+    0.388,
+    0.715
+   ],
+   "pods": {
+    "wide": 0.77,
+    "mid": 0.608,
+    "control": 0.459,
+    "friends": 0.46
+   },
+   "games": 40000,
+   "note": "Whole deck with Alibou, Ancient Witness against the same deck with a blank card in its place."
+  },
+  "Arbaaz Mir": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Contentious Plan",
+   "delta_W": 0.72,
+   "ci99": [
+    0.31,
+    1.12
+   ],
+   "pods": {
+    "wide": 1.6,
+    "mid": 0.68,
+    "control": -0.36,
+    "friends": 0.83
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Arcane Signet": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "(empty seat)",
+   "delta_W": 1.148,
+   "ci99": [
+    0.946,
+    1.35
+   ],
+   "pods": {
+    "wide": 1.434,
+    "mid": 1.061,
+    "control": 0.908,
+    "friends": 1.168
+   },
+   "games": 40000,
+   "note": "Whole deck with Arcane Signet against the same deck with a blank card in its place."
+  },
+  "Astral Cornucopia": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "(empty seat)",
+   "delta_W": 1.222,
+   "ci99": [
+    1.021,
+    1.422
+   ],
+   "pods": {
+    "wide": 1.269,
+    "mid": 1.198,
+    "control": 1.072,
+    "friends": 1.284
+   },
+   "games": 40000,
+   "note": "Whole deck with Astral Cornucopia against the same deck with a blank card in its place."
+  },
+  "Chaos Warp": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "(empty seat)",
+   "delta_W": 0.002,
+   "ci99": [
+    -0.109,
+    0.113
+   ],
+   "pods": {
+    "wide": -0.041,
+    "mid": -0.113,
+    "control": 0.025,
+    "friends": 0.069
+   },
+   "games": 40000,
+   "note": "Whole deck with Chaos Warp against the same deck with a blank card in its place."
+  },
+  "Chromatic Star": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "(empty seat)",
+   "delta_W": 0.789,
+   "ci99": [
+    0.61,
+    0.968
+   ],
+   "pods": {
+    "wide": 0.694,
+    "mid": 0.63,
+    "control": 0.733,
+    "friends": 0.945
+   },
+   "games": 40000,
+   "note": "Whole deck with Chromatic Star against the same deck with a blank card in its place.",
+   "best_rival_measured": {
+    "card": "Commander's Sphere",
+    "gain_of_the_rival": -0.0442,
+    "ci99": [
+     -0.207,
+     0.119
+    ]
+   }
+  },
+  "Chrome Host Seedshark": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "(empty seat)",
+   "delta_W": 1.242,
+   "ci99": [
+    1.061,
+    1.424
+   ],
+   "pods": {
+    "wide": 1.425,
+    "mid": 0.897,
+    "control": 0.739,
+    "friends": 1.576
+   },
+   "games": 40000,
+   "note": "Whole deck with Chrome Host Seedshark against the same deck with a blank card in its place."
+  },
+  "Contentious Plan": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Resourceful Defense",
+   "delta_W": 0.18,
+   "ci99": [
+    0.11,
+    0.26
+   ],
+   "pods": {
+    "wide": 0.29,
+    "mid": 0.22,
+    "control": 0.14,
+    "friends": 0.13
+   },
+   "games": 200000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Coretapper": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "(empty seat)",
+   "delta_W": 0.925,
+   "ci99": [
+    0.749,
+    1.102
+   ],
+   "pods": {
+    "wide": 1.006,
+    "mid": 0.881,
+    "control": 0.628,
+    "friends": 1.056
+   },
+   "games": 40000,
+   "note": "Whole deck with Coretapper against the same deck with a blank card in its place."
+  },
+  "Crystalline Crawler": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "(empty seat)",
+   "delta_W": 1.02,
+   "ci99": [
+    0.851,
+    1.189
+   ],
+   "pods": {
+    "wide": 1.163,
+    "mid": 0.934,
+    "control": 0.723,
+    "friends": 1.141
+   },
+   "games": 40000,
+   "note": "Whole deck with Crystalline Crawler against the same deck with a blank card in its place."
+  },
+  "Cyberdrive Awakener": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "(empty seat)",
+   "delta_W": 1.101,
+   "ci99": [
+    0.936,
+    1.266
+   ],
+   "pods": {
+    "wide": 1.478,
+    "mid": 0.897,
+    "control": 0.792,
+    "friends": 1.169
+   },
+   "games": 40000,
+   "note": "Whole deck with Cyberdrive Awakener against the same deck with a blank card in its place."
+  },
+  "Darksteel Reactor": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "(empty seat)",
+   "delta_W": 2.801,
+   "ci99": [
+    2.538,
+    3.065
+   ],
+   "pods": {
+    "wide": 3.109,
+    "mid": 2.697,
+    "control": 2.942,
+    "friends": 2.63
+   },
+   "games": 40000,
+   "note": "Whole deck with Darksteel Reactor against the same deck with a blank card in its place."
+  },
+  "Deepglow Skate": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "(empty seat)",
+   "delta_W": 0.981,
+   "ci99": [
+    0.841,
+    1.121
+   ],
+   "pods": {
+    "wide": 0.98,
+    "mid": 0.742,
+    "control": 0.955,
+    "friends": 1.115
+   },
+   "games": 40000,
+   "note": "Whole deck with Deepglow Skate against the same deck with a blank card in its place."
+  },
+  "Depthshaker Titan": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "(empty seat)",
+   "delta_W": 1.334,
+   "ci99": [
+    1.156,
+    1.513
+   ],
+   "pods": {
+    "wide": 1.945,
+    "mid": 1.183,
+    "control": 1.256,
+    "friends": 1.143
+   },
+   "games": 40000,
+   "note": "Whole deck with Depthshaker Titan against the same deck with a blank card in its place."
+  },
+  "Dispatch": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Cathartic Reunion",
+   "delta_W": -0.63,
+   "ci99": [
+    -0.84,
+    -0.42
+   ],
+   "pods": {
+    "wide": -1.01,
+    "mid": -0.47,
+    "control": -0.54,
+    "friends": -0.56
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Empowered Autogenerator": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "(empty seat)",
+   "delta_W": 0.684,
+   "ci99": [
+    0.512,
+    0.856
+   ],
+   "pods": {
+    "wide": 0.544,
+    "mid": 0.742,
+    "control": 0.602,
+    "friends": 0.766
+   },
+   "games": 40000,
+   "note": "Whole deck with Empowered Autogenerator against the same deck with a blank card in its place."
+  },
+  "Emry, Lurker of the Loch": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "(empty seat)",
+   "delta_W": 1.484,
+   "ci99": [
+    1.283,
+    1.685
+   ],
+   "pods": {
+    "wide": 1.802,
+    "mid": 1.534,
+    "control": 1.014,
+    "friends": 1.534
+   },
+   "games": 40000,
+   "note": "Whole deck with Emry, Lurker of the Loch against the same deck with a blank card in its place."
+  },
+  "Enthusiastic Mechanaut": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "(empty seat)",
+   "delta_W": 1.251,
+   "ci99": [
+    1.06,
+    1.442
+   ],
+   "pods": {
+    "wide": 1.484,
+    "mid": 0.941,
+    "control": 1.214,
+    "friends": 1.309
+   },
+   "games": 40000,
+   "note": "Whole deck with Enthusiastic Mechanaut against the same deck with a blank card in its place."
+  },
+  "Etched Oracle": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "(empty seat)",
+   "delta_W": 0.789,
+   "ci99": [
+    0.626,
+    0.951
+   ],
+   "pods": {
+    "wide": 1.239,
+    "mid": 0.614,
+    "control": 0.441,
+    "friends": 0.825
+   },
+   "games": 40000,
+   "note": "Whole deck with Etched Oracle against the same deck with a blank card in its place."
+  },
+  "Etherium Sculptor": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "(empty seat)",
+   "delta_W": 1.073,
+   "ci99": [
+    0.882,
+    1.264
+   ],
+   "pods": {
+    "wide": 1.223,
+    "mid": 0.991,
+    "control": 0.923,
+    "friends": 1.114
+   },
+   "games": 40000,
+   "note": "Whole deck with Etherium Sculptor against the same deck with a blank card in its place."
+  },
+  "Everflowing Chalice": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "(empty seat)",
+   "delta_W": 2.194,
+   "ci99": [
+    1.966,
+    2.422
+   ],
+   "pods": {
+    "wide": 2.225,
+    "mid": 1.852,
+    "control": 1.608,
+    "friends": 2.643
+   },
+   "games": 40000,
+   "note": "Whole deck with Everflowing Chalice against the same deck with a blank card in its place."
+  },
+  "Experimental Augury": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "(empty seat)",
+   "delta_W": 0.897,
+   "ci99": [
+    0.716,
+    1.079
+   ],
+   "pods": {
+    "wide": 1.077,
+    "mid": 0.939,
+    "control": 0.863,
+    "friends": 0.805
+   },
+   "games": 40000,
+   "note": "Whole deck with Experimental Augury against the same deck with a blank card in its place."
+  },
+  "Fateful Absence": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "(empty seat)",
+   "delta_W": 0.019,
+   "ci99": [
+    -0.109,
+    0.146
+   ],
+   "pods": {
+    "wide": 0.136,
+    "mid": -0.072,
+    "control": -0.208,
+    "friends": 0.119
+   },
+   "games": 40000,
+   "note": "Whole deck with Fateful Absence against the same deck with a blank card in its place."
+  },
+  "Gavel of the Righteous": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Zuko, Exiled Prince",
+   "delta_W": 1.797,
+   "ci99": [
+    1.731,
+    1.863
+   ],
+   "pods": {
+    "wide": 1.622,
+    "mid": 1.672,
+    "control": 1.887,
+    "friends": 1.901
+   },
+   "games": 400000,
+   "note": "New card. Returned alone to Zuko, Exiled Prince, the deck changes by -1.80 (+-0.07).",
+   "pilots": "12/12",
+   "under_stress": 1.37,
+   "removal_and_blockers_half_and_more": [
+    1.8,
+    1.59,
+    2.16,
+    1.45
+   ]
+  },
+  "Hangarback Walker": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "(empty seat)",
+   "delta_W": 0.54,
+   "ci99": [
+    0.368,
+    0.713
+   ],
+   "pods": {
+    "wide": 0.573,
+    "mid": 0.347,
+    "control": 0.673,
+    "friends": 0.554
+   },
+   "games": 40000,
+   "note": "Whole deck with Hangarback Walker against the same deck with a blank card in its place."
+  },
+  "Insight Engine": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "(empty seat)",
+   "delta_W": 1.566,
+   "ci99": [
+    1.352,
+    1.78
+   ],
+   "pods": {
+    "wide": 1.606,
+    "mid": 1.823,
+    "control": 1.636,
+    "friends": 1.383
+   },
+   "games": 40000,
+   "note": "Whole deck with Insight Engine against the same deck with a blank card in its place."
+  },
+  "Inspirit, Flagship Vessel": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "(empty seat)",
+   "delta_W": 1.376,
+   "ci99": [
+    1.18,
+    1.572
+   ],
+   "pods": {
+    "wide": 1.645,
+    "mid": 1.127,
+    "control": 0.912,
+    "friends": 1.598
+   },
+   "games": 40000,
+   "note": "Whole deck with Inspirit, Flagship Vessel against the same deck with a blank card in its place."
+  },
+  "Jhoira, Weatherlight Captain": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "(empty seat)",
+   "delta_W": 0.945,
+   "ci99": [
+    0.773,
+    1.117
+   ],
+   "pods": {
+    "wide": 1.491,
+    "mid": 1.223,
+    "control": 0.784,
+    "friends": 0.613
+   },
+   "games": 40000,
+   "note": "Whole deck with Jhoira, Weatherlight Captain against the same deck with a blank card in its place."
+  },
+  "Kappa Cannoneer": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "(empty seat)",
+   "delta_W": 1.179,
+   "ci99": [
+    0.986,
+    1.373
+   ],
+   "pods": {
+    "wide": 1.545,
+    "mid": 0.964,
+    "control": 0.866,
+    "friends": 1.26
+   },
+   "games": 40000,
+   "note": "Whole deck with Kappa Cannoneer against the same deck with a blank card in its place."
+  },
+  "Long-Range Sensor": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "(empty seat)",
+   "delta_W": 2.103,
+   "ci99": [
+    1.876,
+    2.331
+   ],
+   "pods": {
+    "wide": 2.052,
+    "mid": 2.045,
+    "control": 1.759,
+    "friends": 2.33
+   },
+   "games": 40000,
+   "note": "Whole deck with Long-Range Sensor against the same deck with a blank card in its place."
+  },
+  "Loyal Inventor": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Swords to Plowshares",
+   "delta_W": 0.15,
+   "ci99": [
+    -0.07,
+    0.38
+   ],
+   "pods": {
+    "wide": 0.43,
+    "mid": 0.27,
+    "control": 0.31,
+    "friends": -0.12
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Lux Artillery": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "(empty seat)",
+   "delta_W": 2.34,
+   "ci99": [
+    2.128,
+    2.553
+   ],
+   "pods": {
+    "wide": 3.058,
+    "mid": 2.383,
+    "control": 1.653,
+    "friends": 2.304
+   },
+   "games": 40000,
+   "note": "Whole deck with Lux Artillery against the same deck with a blank card in its place."
+  },
+  "Lux Cannon": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "(empty seat)",
+   "delta_W": 0.191,
+   "ci99": [
+    0.071,
+    0.312
+   ],
+   "pods": {
+    "wide": 0.227,
+    "mid": 0.289,
+    "control": 0.006,
+    "friends": 0.217
+   },
+   "games": 40000,
+   "note": "Whole deck with Lux Cannon against the same deck with a blank card in its place."
+  },
+  "Moxite Refinery": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "(empty seat)",
+   "delta_W": 1.48,
+   "ci99": [
+    1.281,
+    1.679
+   ],
+   "pods": {
+    "wide": 1.812,
+    "mid": 1.323,
+    "control": 1.109,
+    "friends": 1.578
+   },
+   "games": 40000,
+   "note": "Whole deck with Moxite Refinery against the same deck with a blank card in its place."
+  },
+  "Negate": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "(empty seat)",
+   "delta_W": 0.427,
+   "ci99": [
+    0.275,
+    0.578
+   ],
+   "pods": {
+    "wide": 0.209,
+    "mid": 0.769,
+    "control": 0.603,
+    "friends": 0.277
+   },
+   "games": 40000,
+   "note": "Whole deck with Negate against the same deck with a blank card in its place."
+  },
+  "Organic Extinction": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "(empty seat)",
+   "delta_W": 0.289,
+   "ci99": [
+    0.185,
+    0.393
+   ],
+   "pods": {
+    "wide": 0.255,
+    "mid": -0.016,
+    "control": 0.058,
+    "friends": 0.574
+   },
+   "games": 40000,
+   "note": "Whole deck with Organic Extinction against the same deck with a blank card in its place."
+  },
+  "Patrolling Peacemaker": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "(empty seat)",
+   "delta_W": 0.901,
+   "ci99": [
+    0.729,
+    1.072
+   ],
+   "pods": {
+    "wide": 1.131,
+    "mid": 1.028,
+    "control": 0.68,
+    "friends": 0.832
+   },
+   "games": 40000,
+   "note": "Whole deck with Patrolling Peacemaker against the same deck with a blank card in its place."
+  },
+  "Pentad Prism": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "(empty seat)",
+   "delta_W": 0.629,
+   "ci99": [
+    0.441,
+    0.817
+   ],
+   "pods": {
+    "wide": 0.647,
+    "mid": 0.509,
+    "control": 0.403,
+    "friends": 0.793
+   },
+   "games": 40000,
+   "note": "Whole deck with Pentad Prism against the same deck with a blank card in its place."
+  },
+  "Phyrexian Metamorph": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "(empty seat)",
+   "delta_W": 0.776,
+   "ci99": [
+    0.606,
+    0.946
+   ],
+   "pods": {
+    "wide": 0.891,
+    "mid": 0.611,
+    "control": 0.745,
+    "friends": 0.816
+   },
+   "games": 40000,
+   "note": "Whole deck with Phyrexian Metamorph against the same deck with a blank card in its place."
+  },
+  "Planetarium of Wan Shi Tong": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Lithoform Engine",
+   "delta_W": 1.123,
+   "ci99": [
+    1.07,
+    1.177
+   ],
+   "pods": {
+    "wide": 1.335,
+    "mid": 1.023,
+    "control": 0.969,
+    "friends": 1.145
+   },
+   "games": 400000,
+   "note": "New card. Returned alone to Lithoform Engine, the deck changes by -1.12 (+-0.05).",
+   "pilots": "12/12",
+   "under_stress": 0.84,
+   "removal_and_blockers_half_and_more": [
+    1.28,
+    0.86,
+    0.98,
+    0.96
+   ]
+  },
+  "Ripples of Potential": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "(empty seat)",
+   "delta_W": 0.192,
+   "ci99": [
+    0.044,
+    0.34
+   ],
+   "pods": {
+    "wide": -0.212,
+    "mid": 0.355,
+    "control": 0.391,
+    "friends": 0.213
+   },
+   "games": 40000,
+   "note": "Whole deck with Ripples of Potential against the same deck with a blank card in its place."
+  },
+  "Sol Ring": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "(empty seat)",
+   "delta_W": 2.319,
+   "ci99": [
+    2.089,
+    2.55
+   ],
+   "pods": {
+    "wide": 2.45,
+    "mid": 2.333,
+    "control": 1.789,
+    "friends": 2.513
+   },
+   "games": 40000,
+   "note": "Whole deck with Sol Ring against the same deck with a blank card in its place."
+  },
+  "Solar Array": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "(empty seat)",
+   "delta_W": 1.469,
+   "ci99": [
+    1.278,
+    1.66
+   ],
+   "pods": {
+    "wide": 1.706,
+    "mid": 1.369,
+    "control": 1.408,
+    "friends": 1.431
+   },
+   "games": 40000,
+   "note": "Whole deck with Solar Array against the same deck with a blank card in its place."
+  },
+  "Soul-Guide Lantern": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "(empty seat)",
+   "delta_W": 0.657,
+   "ci99": [
+    0.489,
+    0.824
+   ],
+   "pods": {
+    "wide": 0.822,
+    "mid": 0.508,
+    "control": 0.525,
+    "friends": 0.714
+   },
+   "games": 40000,
+   "note": "Whole deck with Soul-Guide Lantern against the same deck with a blank card in its place."
+  },
+  "Starfall Invocation": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "(empty seat)",
+   "delta_W": -0.012,
+   "ci99": [
+    -0.097,
+    0.074
+   ],
+   "pods": {
+    "wide": -0.141,
+    "mid": -0.094,
+    "control": -0.045,
+    "friends": 0.111
+   },
+   "games": 40000,
+   "note": "Whole deck with Starfall Invocation against the same deck with a blank card in its place."
+  },
+  "Steel Overseer": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "(empty seat)",
+   "delta_W": 1.277,
+   "ci99": [
+    1.087,
+    1.467
+   ],
+   "pods": {
+    "wide": 1.455,
+    "mid": 1.489,
+    "control": 0.914,
+    "friends": 1.263
+   },
+   "games": 40000,
+   "note": "Whole deck with Steel Overseer against the same deck with a blank card in its place."
+  },
+  "Strionic Resonator": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Tranquilize",
+   "delta_W": 0.42,
+   "ci99": [
+    0.23,
+    0.62
+   ],
+   "pods": {
+    "wide": 0.59,
+    "mid": 0.69,
+    "control": 0.38,
+    "friends": 0.23
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Surge Conductor": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "(empty seat)",
+   "delta_W": 1.241,
+   "ci99": [
+    1.05,
+    1.432
+   ],
+   "pods": {
+    "wide": 1.502,
+    "mid": 1.436,
+    "control": 0.864,
+    "friends": 1.202
+   },
+   "games": 40000,
+   "note": "Whole deck with Surge Conductor against the same deck with a blank card in its place."
+  },
+  "Swords to Plowshares": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Loyal Inventor",
+   "delta_W": -0.15,
+   "ci99": [
+    -0.38,
+    0.07
+   ],
+   "pods": {
+    "wide": -0.43,
+    "mid": -0.27,
+    "control": -0.31,
+    "friends": 0.12
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Tekuthal, Inquiry Dominus": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "(empty seat)",
+   "delta_W": 0.704,
+   "ci99": [
+    0.551,
+    0.858
+   ],
+   "pods": {
+    "wide": 0.884,
+    "mid": 0.567,
+    "control": 0.473,
+    "friends": 0.798
+   },
+   "games": 40000,
+   "note": "Whole deck with Tekuthal, Inquiry Dominus against the same deck with a blank card in its place."
+  },
+  "Tezzeret's Gambit": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "(empty seat)",
+   "delta_W": 0.687,
+   "ci99": [
+    0.524,
+    0.85
+   ],
+   "pods": {
+    "wide": 0.817,
+    "mid": 0.592,
+    "control": 0.594,
+    "friends": 0.716
+   },
+   "games": 40000,
+   "note": "Whole deck with Tezzeret's Gambit against the same deck with a blank card in its place."
+  },
+  "Thirst for Knowledge": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "(empty seat)",
+   "delta_W": 0.758,
+   "ci99": [
+    0.603,
+    0.913
+   ],
+   "pods": {
+    "wide": 0.942,
+    "mid": 0.761,
+    "control": 0.495,
+    "friends": 0.797
+   },
+   "games": 40000,
+   "note": "Whole deck with Thirst for Knowledge against the same deck with a blank card in its place."
+  },
+  "Thought Monitor": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "(empty seat)",
+   "delta_W": 1.279,
+   "ci99": [
+    1.102,
+    1.456
+   ],
+   "pods": {
+    "wide": 1.772,
+    "mid": 1.017,
+    "control": 1.011,
+    "friends": 1.298
+   },
+   "games": 40000,
+   "note": "Whole deck with Thought Monitor against the same deck with a blank card in its place."
+  },
+  "Titan Forge": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Dispatch",
+   "delta_W": 0.19,
+   "ci99": [
+    -0.01,
+    0.39
+   ],
+   "pods": {
+    "wide": 0.49,
+    "mid": 0.09,
+    "control": 0.23,
+    "friends": 0.07
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Tranquilize": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Strionic Resonator",
+   "delta_W": -0.42,
+   "ci99": [
+    -0.62,
+    -0.23
+   ],
+   "pods": {
+    "wide": -0.59,
+    "mid": -0.69,
+    "control": -0.38,
+    "friends": -0.23
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Trophy Mage": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "(empty seat)",
+   "delta_W": 1.09,
+   "ci99": [
+    0.895,
+    1.285
+   ],
+   "pods": {
+    "wide": 1.427,
+    "mid": 1.083,
+    "control": 0.82,
+    "friends": 1.06
+   },
+   "games": 40000,
+   "note": "Whole deck with Trophy Mage against the same deck with a blank card in its place."
+  },
+  "Universal Surveillance": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "(empty seat)",
+   "delta_W": 0.581,
+   "ci99": [
+    0.416,
+    0.746
+   ],
+   "pods": {
+    "wide": 0.728,
+    "mid": 0.358,
+    "control": 0.567,
+    "friends": 0.626
+   },
+   "games": 40000,
+   "note": "Whole deck with Universal Surveillance against the same deck with a blank card in its place."
+  },
+  "Uthros Research Craft": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "(empty seat)",
+   "delta_W": 1.917,
+   "ci99": [
+    1.681,
+    2.154
+   ],
+   "pods": {
+    "wide": 2.366,
+    "mid": 1.783,
+    "control": 1.439,
+    "friends": 2.0
+   },
+   "games": 40000,
+   "note": "Whole deck with Uthros Research Craft against the same deck with a blank card in its place."
+  },
+  "Volt Charge": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "(empty seat)",
+   "delta_W": 0.05,
+   "ci99": [
+    -0.097,
+    0.198
+   ],
+   "pods": {
+    "wide": -0.097,
+    "mid": 0.037,
+    "control": -0.055,
+    "friends": 0.183
+   },
+   "games": 40000,
+   "note": "Whole deck with Volt Charge against the same deck with a blank card in its place."
+  },
+  "Wake the Past": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "(empty seat)",
+   "delta_W": 0.916,
+   "ci99": [
+    0.802,
+    1.03
+   ],
+   "pods": {
+    "wide": 1.008,
+    "mid": 0.967,
+    "control": 0.977,
+    "friends": 0.813
+   },
+   "games": 40000,
+   "note": "Whole deck with Wake the Past against the same deck with a blank card in its place."
+  },
+  "Waterbending Lesson": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "(empty seat)",
+   "delta_W": 0.578,
+   "ci99": [
+    0.42,
+    0.735
+   ],
+   "pods": {
+    "wide": 0.639,
+    "mid": 0.358,
+    "control": 0.606,
+    "friends": 0.642
+   },
+   "games": 40000,
+   "note": "Whole deck with Waterbending Lesson against the same deck with a blank card in its place.",
+   "best_rival_measured": {
+    "card": "Threefold Thunderhulk",
+    "gain_of_the_rival": 0.1422,
+    "ci99": [
+     -0.03,
+     0.314
+    ]
+   }
+  },
+  "Adarkar Wastes": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Airship Engine Room",
+   "delta_W": -0.16,
+   "ci99": [
+    -0.32,
+    -0.0
+   ],
+   "pods": {
+    "wide": -0.29,
+    "mid": -0.05,
+    "control": 0.01,
+    "friends": -0.24
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Ancient Den": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Buried Ruin",
+   "delta_W": -0.03,
+   "ci99": [
+    -0.28,
+    0.23
+   ],
+   "pods": {
+    "wide": 0.14,
+    "mid": -0.42,
+    "control": 0.27,
+    "friends": -0.06
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Cascade Bluffs": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Buried Ruin",
+   "delta_W": 0.18,
+   "ci99": [
+    -0.07,
+    0.43
+   ],
+   "pods": {
+    "wide": 0.04,
+    "mid": -0.1,
+    "control": 0.27,
+    "friends": 0.34
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Clifftop Retreat": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Buried Ruin",
+   "delta_W": 0.04,
+   "ci99": [
+    -0.21,
+    0.28
+   ],
+   "pods": {
+    "wide": -0.19,
+    "mid": 0.06,
+    "control": 0.04,
+    "friends": 0.13
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Command Tower": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Buried Ruin",
+   "delta_W": 0.3,
+   "ci99": [
+    0.03,
+    0.57
+   ],
+   "pods": {
+    "wide": 0.05,
+    "mid": 0.39,
+    "control": 0.35,
+    "friends": 0.37
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Exotic Orchard": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Buried Ruin",
+   "delta_W": 0.16,
+   "ci99": [
+    -0.1,
+    0.43
+   ],
+   "pods": {
+    "wide": 0.03,
+    "mid": 0.14,
+    "control": -0.04,
+    "friends": 0.34
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Glacial Fortress": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Buried Ruin",
+   "delta_W": 0.23,
+   "ci99": [
+    -0.03,
+    0.48
+   ],
+   "pods": {
+    "wide": 0.19,
+    "mid": -0.08,
+    "control": -0.31,
+    "friends": 0.66
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Great Furnace": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Buried Ruin",
+   "delta_W": 0.1,
+   "ci99": [
+    -0.21,
+    0.41
+   ],
+   "pods": {
+    "wide": 0.13,
+    "mid": 0.09,
+    "control": 0.85,
+    "friends": -0.28
+   },
+   "games": 7500,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Karn's Bastion": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Buried Ruin",
+   "delta_W": -0.0,
+   "ci99": [
+    -0.17,
+    0.17
+   ],
+   "pods": {
+    "wide": 0.15,
+    "mid": -0.02,
+    "control": -0.09,
+    "friends": -0.02
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Mystic Monastery": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Buried Ruin",
+   "delta_W": 0.0,
+   "ci99": [
+    -0.28,
+    0.29
+   ],
+   "pods": {
+    "wide": -0.01,
+    "mid": 0.12,
+    "control": -0.16,
+    "friends": 0.03
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Path of Ancestry": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Buried Ruin",
+   "delta_W": -0.07,
+   "ci99": [
+    -0.35,
+    0.22
+   ],
+   "pods": {
+    "wide": -0.21,
+    "mid": -0.17,
+    "control": -0.11,
+    "friends": 0.08
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Radiant Summit": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Buried Ruin",
+   "delta_W": -0.03,
+   "ci99": [
+    -0.28,
+    0.22
+   ],
+   "pods": {
+    "wide": 0.09,
+    "mid": -0.11,
+    "control": 0.03,
+    "friends": -0.07
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Rugged Prairie": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Buried Ruin",
+   "delta_W": -0.02,
+   "ci99": [
+    -0.26,
+    0.22
+   ],
+   "pods": {
+    "wide": -0.31,
+    "mid": -0.08,
+    "control": -0.06,
+    "friends": 0.16
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Rustvale Bridge": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Buried Ruin",
+   "delta_W": 0.08,
+   "ci99": [
+    -0.19,
+    0.36
+   ],
+   "pods": {
+    "wide": 0.47,
+    "mid": -0.06,
+    "control": -0.39,
+    "friends": 0.19
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Seat of the Synod": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Buried Ruin",
+   "delta_W": 0.21,
+   "ci99": [
+    -0.04,
+    0.46
+   ],
+   "pods": {
+    "wide": 0.27,
+    "mid": 0.29,
+    "control": 0.4,
+    "friends": 0.04
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Shivan Reef": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Buried Ruin",
+   "delta_W": -0.02,
+   "ci99": [
+    -0.27,
+    0.24
+   ],
+   "pods": {
+    "wide": 0.28,
+    "mid": -0.27,
+    "control": -0.28,
+    "friends": 0.09
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Spire of Industry": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Buried Ruin",
+   "delta_W": 0.0,
+   "ci99": [
+    -0.28,
+    0.29
+   ],
+   "pods": {
+    "wide": -0.5,
+    "mid": -0.33,
+    "control": -0.16,
+    "friends": 0.5
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Sulfur Falls": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Buried Ruin",
+   "delta_W": 0.23,
+   "ci99": [
+    -0.04,
+    0.49
+   ],
+   "pods": {
+    "wide": 0.17,
+    "mid": 0.01,
+    "control": 0.12,
+    "friends": 0.41
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "The Mycosynth Gardens": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Buried Ruin",
+   "delta_W": 0.15,
+   "ci99": [
+    -0.09,
+    0.39
+   ],
+   "pods": {
+    "wide": 0.14,
+    "mid": 0.09,
+    "control": -0.19,
+    "friends": 0.35
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  }
+ },
+ "strategy_gate": {
+  "proposal": [
+   [
+    "spanish-deck: PASS (0 failures, 2 warnings)",
+    "spanish-deck: PASS (floor 1, target 4, game changers 0, review items 0)"
+   ],
+   [
+    "win route 'Lux Artillery' rests on a single card: one removal spell turns the route off",
+    "14 cards are bad when drawn at some point (maximum 12): cut some or add what they need"
+   ],
+   [
+    "Base functions, counting second tags too: ramp 10, draw 12, removal 9, wipe 2, protection 5."
+   ]
+  ],
+  "protected_version": [
+   [
+    "spanish-deck.hybrid: PASS (0 failures, 2 warnings)",
+    "spanish-deck.hybrid: PASS (floor 1, target 4, game changers 0, review items 0)"
+   ],
+   [
+    "win route 'Lux Artillery' rests on a single card: one removal spell turns the route off",
+    "15 cards are bad when drawn at some point (maximum 12): cut some or add what they need"
+   ],
+   [
+    "Base functions, counting second tags too: ramp 10, draw 12, removal 9, wipe 2, protection 6."
+   ]
+  ]
+ }
+}

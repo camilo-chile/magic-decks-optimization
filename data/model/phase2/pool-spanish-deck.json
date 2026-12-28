@@ -393,9 +393,9 @@
    ],
    "game_changer": false,
    "basic": false,
-   "copies": 1,
+   "copies": 2,
    "by_language": {
-    "es": 1
+    "es": 2
    },
    "held_by": {
     "toph-the-first-metalbender": 1,
@@ -405,6 +405,15 @@
     "es": 0
    },
    "printings": [
+    {
+     "set": "ACR",
+     "number": "138",
+     "finish": "foil",
+     "language": "es",
+     "condition": "near_mint",
+     "quantity": 1,
+     "deck": "free"
+    },
     {
      "set": "ACR",
      "number": "46",
@@ -626,12 +635,11 @@
     "es": 1
    },
    "held_by": {
-    "spanish-deck": 1,
-    "free": 3
+    "free": 4
    },
    "free_by_language": {
     "en": 3,
-    "es": 0
+    "es": 1
    },
    "printings": [
     {
@@ -1049,6 +1057,42 @@
     {
      "set": "TLA",
      "number": "212",
+     "finish": "normal",
+     "language": "es",
+     "condition": "near_mint",
+     "quantity": 1,
+     "deck": "free"
+    }
+   ]
+  },
+  {
+   "name": "Cathartic Reunion",
+   "oracle_id": "0f3c3e5f-6af3-4af2-8703-4ccc8ed8f675",
+   "type": "Sorcery",
+   "cmc": 2.0,
+   "mana_cost": "{1}{R}",
+   "oracle_text": "As an additional cost to cast this spell, discard two cards.\nDraw three cards.",
+   "color_identity": [
+    "R"
+   ],
+   "game_changer": false,
+   "basic": false,
+   "copies": 1,
+   "by_language": {
+    "en": 1,
+    "es": 1
+   },
+   "held_by": {
+    "free": 2
+   },
+   "free_by_language": {
+    "en": 1,
+    "es": 1
+   },
+   "printings": [
+    {
+     "set": "ACR",
+     "number": "94",
      "finish": "normal",
      "language": "es",
      "condition": "near_mint",
@@ -1541,10 +1585,10 @@
     "es": 1
    },
    "held_by": {
-    "free": 1
+    "fire-lord-azula": 1
    },
    "free_by_language": {
-    "es": 1
+    "es": 0
    },
    "printings": [
     {
@@ -1575,10 +1619,10 @@
     "es": 1
    },
    "held_by": {
-    "free": 1
+    "spanish-deck": 1
    },
    "free_by_language": {
-    "es": 1
+    "es": 0
    },
    "printings": [
     {
@@ -1881,10 +1925,10 @@
     "es": 1
    },
    "held_by": {
-    "free": 1
+    "spanish-deck": 1
    },
    "free_by_language": {
-    "es": 1
+    "es": 0
    },
    "printings": [
     {
@@ -1918,14 +1962,14 @@
    "basic": false,
    "copies": 1,
    "by_language": {
-    "en": 3,
+    "en": 4,
     "es": 1
    },
    "held_by": {
-    "free": 4
+    "free": 5
    },
    "free_by_language": {
-    "en": 3,
+    "en": 4,
     "es": 1
    },
    "printings": [
@@ -2111,10 +2155,10 @@
     "es": 1
    },
    "held_by": {
-    "free": 1
+    "toph-the-first-metalbender": 1
    },
    "free_by_language": {
-    "es": 1
+    "es": 0
    },
    "printings": [
     {
@@ -2404,10 +2448,10 @@
     "es": 1
    },
    "held_by": {
-    "free": 1
+    "spanish-deck": 1
    },
    "free_by_language": {
-    "es": 1
+    "es": 0
    },
    "printings": [
     {
@@ -2700,6 +2744,40 @@
     {
      "set": "ACR",
      "number": "55",
+     "finish": "normal",
+     "language": "es",
+     "condition": "near_mint",
+     "quantity": 1,
+     "deck": "free"
+    }
+   ]
+  },
+  {
+   "name": "Fall of the First Civilization",
+   "oracle_id": "dd0494f5-58bf-46ae-ad69-90b063f6f660",
+   "type": "Enchantment — Saga",
+   "cmc": 3.0,
+   "mana_cost": "{2}{W}",
+   "oracle_text": "(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)\nI — You and target opponent each draw two cards.\nII — Exile target artifact an opponent controls.\nIII — Each player chooses three nonland permanents they control. Destroy all other nonland permanents.",
+   "color_identity": [
+    "W"
+   ],
+   "game_changer": false,
+   "basic": false,
+   "copies": 1,
+   "by_language": {
+    "es": 1
+   },
+   "held_by": {
+    "free": 1
+   },
+   "free_by_language": {
+    "es": 1
+   },
+   "printings": [
+    {
+     "set": "ACR",
+     "number": "4",
      "finish": "normal",
      "language": "es",
      "condition": "near_mint",
@@ -3398,15 +3476,15 @@
    ],
    "game_changer": false,
    "basic": false,
-   "copies": 2,
+   "copies": 3,
    "by_language": {
-    "es": 2
+    "es": 3
    },
    "held_by": {
-    "free": 2
+    "free": 3
    },
    "free_by_language": {
-    "es": 2
+    "es": 3
    },
    "printings": [
     {
@@ -3416,6 +3494,15 @@
      "language": "es",
      "condition": "near_mint",
      "quantity": 2,
+     "deck": "free"
+    },
+    {
+     "set": "ACR",
+     "number": "6",
+     "finish": "normal",
+     "language": "es",
+     "condition": "near_mint",
+     "quantity": 1,
      "deck": "free"
     }
    ]
@@ -3624,10 +3711,10 @@
    ],
    "game_changer": false,
    "basic": true,
-   "copies": 11,
+   "copies": 12,
    "by_language": {
-    "en": 42,
-    "es": 11
+    "en": 41,
+    "es": 12
    },
    "held_by": {
     "spanish-deck": 8,
@@ -3636,10 +3723,19 @@
     "free": 35
    },
    "free_by_language": {
-    "en": 32,
-    "es": 3
+    "en": 31,
+    "es": 4
    },
    "printings": [
+    {
+     "set": "ACR",
+     "number": "104",
+     "finish": "normal",
+     "language": "es",
+     "condition": "near_mint",
+     "quantity": 1,
+     "deck": "free"
+    },
     {
      "set": "ACR",
      "number": "303",
@@ -3978,14 +4074,14 @@
    "basic": false,
    "copies": 1,
    "by_language": {
-    "en": 2,
+    "en": 3,
     "es": 1
    },
    "held_by": {
-    "free": 3
+    "free": 4
    },
    "free_by_language": {
-    "en": 2,
+    "en": 3,
     "es": 1
    },
    "printings": [
@@ -4145,6 +4241,43 @@
     "inclusion": 0.5171,
     "num_decks": 10298
    }
+  },
+  {
+   "name": "Loyal Inventor",
+   "oracle_id": "eff22b28-88b8-4251-937f-4c06b6ca7bd2",
+   "type": "Creature — Human Artificer",
+   "cmc": 3.0,
+   "mana_cost": "{2}{U}",
+   "oracle_text": "Vigilance\nWhen this creature enters, you may search your library for an artifact card, reveal it, then shuffle. Put that card into your hand if you control an Assassin. Otherwise, put that card on top of your library.",
+   "color_identity": [
+    "U"
+   ],
+   "game_changer": false,
+   "basic": false,
+   "copies": 1,
+   "by_language": {
+    "en": 2,
+    "es": 1
+   },
+   "held_by": {
+    "spanish-deck": 1,
+    "free": 2
+   },
+   "free_by_language": {
+    "en": 2,
+    "es": 0
+   },
+   "printings": [
+    {
+     "set": "ACR",
+     "number": "21",
+     "finish": "normal",
+     "language": "es",
+     "condition": "near_mint",
+     "quantity": 1,
+     "deck": "free"
+    }
+   ]
   },
   {
    "name": "Lux Artillery",
@@ -4341,10 +4474,10 @@
     "es": 1
    },
    "held_by": {
-    "spanish-deck": 1
+    "free": 1
    },
    "free_by_language": {
-    "es": 0
+    "es": 1
    },
    "printings": [
     {
@@ -4544,23 +4677,32 @@
    ],
    "game_changer": false,
    "basic": true,
-   "copies": 16,
+   "copies": 17,
    "by_language": {
     "en": 44,
-    "es": 16
+    "es": 17
    },
    "held_by": {
     "spanish-deck": 4,
     "toph-the-first-metalbender": 5,
-    "fire-lord-azula": 6,
+    "fire-lord-azula": 5,
     "ezio-auditore-da-firenze": 1,
-    "free": 44
+    "free": 46
    },
    "free_by_language": {
-    "en": 32,
-    "es": 12
+    "en": 33,
+    "es": 13
    },
    "printings": [
+    {
+     "set": "ACR",
+     "number": "107",
+     "finish": "normal",
+     "language": "es",
+     "condition": "near_mint",
+     "quantity": 1,
+     "deck": "free"
+    },
     {
      "set": "ACR",
      "number": "107",
@@ -4806,12 +4948,11 @@
     "es": 1
    },
    "held_by": {
-    "spanish-deck": 1,
-    "free": 2
+    "free": 3
    },
    "free_by_language": {
     "en": 2,
-    "es": 0
+    "es": 1
    },
    "printings": [
     {
@@ -4907,6 +5048,40 @@
    ]
   },
   {
+   "name": "Overpowering Attack",
+   "oracle_id": "e31235f0-1f25-4158-b46e-cacde2f58b7e",
+   "type": "Sorcery",
+   "cmc": 5.0,
+   "mana_cost": "{3}{R}{R}",
+   "oracle_text": "Freerunning {2}{R} (You may cast this spell for its freerunning cost if you dealt combat damage to a player this turn with an Assassin or commander.)\nUntap all creatures you control that attacked this turn. If it's your main phase, there is an additional combat phase after this phase, followed by an additional main phase.",
+   "color_identity": [
+    "R"
+   ],
+   "game_changer": false,
+   "basic": false,
+   "copies": 1,
+   "by_language": {
+    "es": 1
+   },
+   "held_by": {
+    "ezio-auditore-da-firenze": 1
+   },
+   "free_by_language": {
+    "es": 0
+   },
+   "printings": [
+    {
+     "set": "ACR",
+     "number": "37",
+     "finish": "normal",
+     "language": "es",
+     "condition": "near_mint",
+     "quantity": 1,
+     "deck": "free"
+    }
+   ]
+  },
+  {
    "name": "Path of Ancestry",
    "oracle_id": "b473e293-59e3-4e04-acf2-622604aeb25f",
    "type": "Land",
@@ -4923,11 +5098,11 @@
    },
    "held_by": {
     "spanish-deck": 1,
-    "ezio-auditore-da-firenze": 1,
-    "free": 1
+    "fire-lord-azula": 1,
+    "ezio-auditore-da-firenze": 1
    },
    "free_by_language": {
-    "en": 1,
+    "en": 0,
     "es": 0
    },
    "printings": [
@@ -4959,7 +5134,7 @@
     "es": 1
    },
    "held_by": {
-    "toph-the-first-metalbender": 1
+    "ezio-auditore-da-firenze": 1
    },
    "free_by_language": {
     "es": 0
@@ -5114,17 +5289,17 @@
    "basic": true,
    "copies": 14,
    "by_language": {
-    "en": 48,
+    "en": 47,
     "es": 14
    },
    "held_by": {
     "spanish-deck": 6,
     "toph-the-first-metalbender": 6,
     "ezio-auditore-da-firenze": 3,
-    "free": 47
+    "free": 46
    },
    "free_by_language": {
-    "en": 39,
+    "en": 38,
     "es": 8
    },
    "printings": [
@@ -5476,7 +5651,7 @@
     "es": 1
    },
    "held_by": {
-    "spanish-deck": 1
+    "toph-the-first-metalbender": 1
    },
    "free_by_language": {
     "es": 0
@@ -5508,7 +5683,7 @@
     "es": 1
    },
    "held_by": {
-    "spanish-deck": 1
+    "ezio-auditore-da-firenze": 1
    },
    "free_by_language": {
     "es": 0
@@ -5548,10 +5723,10 @@
     "es": 1
    },
    "held_by": {
-    "spanish-deck": 1
+    "free": 1
    },
    "free_by_language": {
-    "es": 0
+    "es": 1
    },
    "printings": [
     {
@@ -6017,6 +6192,43 @@
     "inclusion": 0.4325,
     "num_decks": 8733
    }
+  },
+  {
+   "name": "Sokrates, Athenian Teacher",
+   "oracle_id": "f4a9d567-513b-487e-afed-c6e6513a7862",
+   "type": "Legendary Creature — Human Advisor",
+   "cmc": 3.0,
+   "mana_cost": "{1}{W}{U}",
+   "oracle_text": "Defender\nSokrates has hexproof as long as it's untapped.\nSokratic Dialogue — {T}: Until end of turn, target creature gains \"If this creature would deal combat damage to a player, prevent that damage. This creature's controller and that player each draw half that many cards, rounded down.\"",
+   "color_identity": [
+    "U",
+    "W"
+   ],
+   "game_changer": false,
+   "basic": false,
+   "copies": 1,
+   "by_language": {
+    "en": 1,
+    "es": 1
+   },
+   "held_by": {
+    "free": 2
+   },
+   "free_by_language": {
+    "en": 1,
+    "es": 1
+   },
+   "printings": [
+    {
+     "set": "ACR",
+     "number": "67",
+     "finish": "foil",
+     "language": "es",
+     "condition": "near_mint",
+     "quantity": 1,
+     "deck": "free"
+    }
+   ]
   },
   {
    "name": "Sol Ring",
@@ -7498,10 +7710,10 @@
     "es": 1
    },
    "held_by": {
-    "free": 1
+    "spanish-deck": 1
    },
    "free_by_language": {
-    "es": 1
+    "es": 0
    },
    "printings": [
     {
@@ -7658,11 +7870,12 @@
     "es": 1
    },
    "held_by": {
-    "free": 2
+    "spanish-deck": 1,
+    "free": 1
    },
    "free_by_language": {
     "en": 1,
-    "es": 1
+    "es": 0
    },
    "printings": [
     {

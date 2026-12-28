@@ -1,0 +1,2144 @@
+{
+ "measured_price": "slot and delta_W of measure.json",
+ "cards": {
+  "Abstergo Entertainment": {
+   "job": "Give a land a second use.",
+   "doers": [
+    "Rogue's Passage",
+    "Fire Nation Palace"
+   ],
+   "needed": 0,
+   "needed_from": "no density sweep was run for this job; no function of the plan asks for more, and the number of lands was fixed at 36",
+   "fit": "A colourless land in a mana base that must show double blue and three colours by turn four; its graveyard text matters only against one kind of opponent.",
+   "price": "In the seat of Fire Nation Palace the whole deck changes by +0.27 [+0.19, +0.35] (240,000 games); with the combination off +0.31.",
+   "expert": "out"
+  },
+  "Adéwalé, Breaker of Chains": {
+   "job": "Turn mana into cards, before her attack or copied inside it, so that every combat has spells to copy.",
+   "doers": [
+    "Abandon Attachments",
+    "Archmage Emeritus",
+    "Big Score",
+    "Fact or Fiction",
+    "Fists of Flame",
+    "Glamdring, Foe-hammer // Gleam of Death",
+    "Narset, Parter of Veils",
+    "Pull from Tomorrow",
+    "Solstice Revelations",
+    "Thirst for Knowledge",
+    "Thrill of Possibility",
+    "Tome of Legends"
+   ],
+   "needed": 14,
+   "needed_from": "density sweep 'draw' (12 pieces today; one, two and three more, net of the same number of good cards of other jobs): +1.09/+1.65/+1.81 as measured, +1.23/+1.60/+1.46 with the Reversal combination off; one less for a good card of another job +0.35 / +0.48; the number that helps is 15 as measured and 14 with the combination off, so 14; the list has 12, the minimum of the plan (see seat_test)",
+   "fit": "His search looks for Assassins, Pirates and Vehicles and the list holds none, so he is a plain body that Azula never copies.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.80 [-1.13, -0.46] (24,000 games); with the combination off -0.48.",
+   "expert": "out",
+   "seat_test": "Block of the 2 missing pieces (Escape Detection + Waterbending Lesson) in the seats that nobody defends (Blazing Crescendo, Canyon Slough), whole deck against whole deck: +0.05 W, 99 % interval -0.35 to +0.46, 40,000 games. The sweep would use more, but no open seat pays for them.",
+   "seat_gain": 0.05
+  },
+  "Artful Takedown": {
+   "job": "Take away the creature or permanent that blocks her or threatens us, best at instant speed and copied.",
+   "doers": [
+    "Amphibian Downpour",
+    "Bitter Triumph",
+    "Chaos Warp",
+    "Kolaghan's Command",
+    "Mana Leak",
+    "Narset's Reversal",
+    "Negate",
+    "Snap",
+    "Swan Song",
+    "Terminate"
+   ],
+   "needed": 8,
+   "needed_from": "density sweep 'answers' (14 pieces today; one, two and three more, net of the same number of good cards of other jobs): +0.02/-0.36/-1.04 as measured, +0.07/-0.34/-1.04 with the Reversal combination off; one less for a good card of another job +0.72 / +0.58. The simulator pays this job too little, so the sweep shows no gain from more pieces and cannot prove that fewer would be right; the number is the minimum of the plan, 8",
+   "fit": "Four mana, two of them blue and black that firebending cannot pay, in the combat where the plan wants two or three spells; -2/-4 also leaves the big blockers alive.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.77 [-1.08, -0.46] (24,000 games); with the combination off -0.42.",
+   "expert": "out"
+  },
+  "Azula, On the Hunt": {
+   "job": "Turn mana into cards, before her attack or copied inside it, so that every combat has spells to copy.",
+   "doers": [
+    "Abandon Attachments",
+    "Archmage Emeritus",
+    "Big Score",
+    "Fact or Fiction",
+    "Fists of Flame",
+    "Glamdring, Foe-hammer // Gleam of Death",
+    "Narset, Parter of Veils",
+    "Pull from Tomorrow",
+    "Solstice Revelations",
+    "Thirst for Knowledge",
+    "Thrill of Possibility",
+    "Tome of Legends"
+   ],
+   "needed": 14,
+   "needed_from": "density sweep 'draw' (12 pieces today; one, two and three more, net of the same number of good cards of other jobs): +1.09/+1.65/+1.81 as measured, +1.23/+1.60/+1.46 with the Reversal combination off; one less for a good card of another job +0.35 / +0.48; the number that helps is 15 as measured and 14 with the combination off, so 14; the list has 12, the minimum of the plan (see seat_test)",
+   "fit": "She has to attack and survive to leave a Clue that asks two more mana in the same window; the deck protects one attacker, not two.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.58 [-0.90, -0.27] (24,000 games); with the combination off -0.10.",
+   "expert": "out",
+   "seat_test": "Block of the 2 missing pieces (Escape Detection + Waterbending Lesson) in the seats that nobody defends (Blazing Crescendo, Canyon Slough), whole deck against whole deck: +0.05 W, 99 % interval -0.35 to +0.46, 40,000 games. The sweep would use more, but no open seat pays for them.",
+   "seat_gain": 0.05
+  },
+  "Banefire": {
+   "job": "End the game against three opponents.",
+   "doers": [
+    "Comet Storm",
+    "Electrodominance",
+    "Narset's Reversal",
+    "Dualcaster Mage"
+   ],
+   "needed": 2,
+   "needed_from": "no density sweep was run for this job; the gate asks for two separate win routes, one of them not combat; the number is not measured",
+   "fit": "A sorcery with one target: her attack never copies it, and the loops that make the mana want a finish that reaches all three opponents.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.74 [-1.05, -0.44] (24,000 games); with the combination off -0.48.",
+   "expert": "out"
+  },
+  "Bender's Waterskin": {
+   "job": "Cast Azula on turn 3 or 4 and pay for the turns with several spells.",
+   "doers": [
+    "Arcane Signet",
+    "Chromatic Lantern",
+    "Dimir Signet",
+    "Everflowing Chalice",
+    "Glamdring, Foe-hammer // Gleam of Death",
+    "Izzet Signet",
+    "Mind Stone",
+    "Nightscape Familiar",
+    "Rakdos Signet",
+    "Sol Ring"
+   ],
+   "needed": 10,
+   "needed_from": "density sweep 'ramp' (10 pieces today; one, two and three more, net of the same number of good cards of other jobs): +0.32/+0.01/-1.01 as measured, +0.23/-0.14/-0.69 with the Reversal combination off; one less for a good card of another job +0.26 / +0.22; the number that helps in both conditions is 10, rocks and cost reducers together (11 as measured only); the profile asks for 12 and the plan counts the spells that make or untap mana for the rest",
+   "fit": "It lands on turn three, the turn she should come down, and untaps in every turn after; the gain is real with much mana and small with little.",
+   "price": "In the seat of Chromatic Lantern the whole deck changes by +0.48 [+0.41, +0.55] (240,000 games); with the combination off +0.63.",
+   "expert": "close"
+  },
+  "Blasphemous Act": {
+   "job": "Clear a board that has got ahead, or the wall of blockers, in one card.",
+   "doers": [
+    "Aether Gale",
+    "Ritual of Soot"
+   ],
+   "needed": 2,
+   "needed_from": "density sweep 'answers' (14 pieces today; one, two and three more, net of the same number of good cards of other jobs): +0.02/-0.36/-1.04 as measured, +0.07/-0.34/-1.04 with the Reversal combination off; one less for a good card of another job +0.72 / +0.58. The simulator pays this job too little, so the sweep shows no gain from more pieces and cannot prove that fewer would be right; the number is the minimum of the plan, 2",
+   "fit": "Thirteen damage takes Azula, Storm-Kiln Artist and Electro with the blockers, so the turn after belongs to whoever rebuilds first, and this deck rebuilds slowly.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.62 [-0.96, -0.28] (24,000 games); with the combination off -0.29.",
+   "expert": "in"
+  },
+  "Blazing Crescendo": {
+   "job": "Turn mana into cards, before her attack or copied inside it, so that every combat has spells to copy.",
+   "doers": [
+    "Abandon Attachments",
+    "Archmage Emeritus",
+    "Big Score",
+    "Fact or Fiction",
+    "Fists of Flame",
+    "Glamdring, Foe-hammer // Gleam of Death",
+    "Narset, Parter of Veils",
+    "Pull from Tomorrow",
+    "Solstice Revelations",
+    "Thirst for Knowledge",
+    "Thrill of Possibility",
+    "Tome of Legends"
+   ],
+   "needed": 14,
+   "needed_from": "density sweep 'draw' (12 pieces today; one, two and three more, net of the same number of good cards of other jobs): +1.09/+1.65/+1.81 as measured, +1.23/+1.60/+1.46 with the Reversal combination off; one less for a good card of another job +0.35 / +0.48; the number that helps is 15 as measured and 14 with the combination off, so 14; the list has 12, the minimum of the plan (see seat_test)",
+   "fit": "The card it exiles must be played by the end of the next turn, and a counterspell or a redirect exiled that way is lost.",
+   "price": "In the seat of Electrodominance the whole deck changes by +0.40 [+0.30, +0.50] (240,000 games); with the combination off +0.21.",
+   "expert": "close",
+   "seat_test": "Block of the 2 missing pieces (Escape Detection + Waterbending Lesson) in the seats that nobody defends (Blazing Crescendo, Canyon Slough), whole deck against whole deck: +0.05 W, 99 % interval -0.35 to +0.46, 40,000 games. The sweep would use more, but no open seat pays for them.",
+   "seat_gain": 0.05
+  },
+  "Cathartic Reunion": {
+   "job": "Turn mana into cards, before her attack or copied inside it, so that every combat has spells to copy.",
+   "doers": [
+    "Abandon Attachments",
+    "Archmage Emeritus",
+    "Big Score",
+    "Fact or Fiction",
+    "Fists of Flame",
+    "Glamdring, Foe-hammer // Gleam of Death",
+    "Narset, Parter of Veils",
+    "Pull from Tomorrow",
+    "Solstice Revelations",
+    "Thirst for Knowledge",
+    "Thrill of Possibility",
+    "Tome of Legends"
+   ],
+   "needed": 14,
+   "needed_from": "density sweep 'draw' (12 pieces today; one, two and three more, net of the same number of good cards of other jobs): +1.09/+1.65/+1.81 as measured, +1.23/+1.60/+1.46 with the Reversal combination off; one less for a good card of another job +0.35 / +0.48; the number that helps is 15 as measured and 14 with the combination off, so 14; the list has 12, the minimum of the plan (see seat_test)",
+   "fit": "It is cast before the attack, never copied, and asks for two cards from a hand that may hold the two halves of a line; it is strongest with lands to throw away.",
+   "price": "In the seat of Electrodominance the whole deck changes by +0.65 [+0.53, +0.76] (240,000 games); with the combination off +0.48.",
+   "expert": "out",
+   "seat_test": "Block of the 2 missing pieces (Escape Detection + Waterbending Lesson) in the seats that nobody defends (Blazing Crescendo, Canyon Slough), whole deck against whole deck: +0.05 W, 99 % interval -0.35 to +0.46, 40,000 games. The sweep would use more, but no open seat pays for them.",
+   "seat_gain": 0.05
+  },
+  "Commander's Sphere": {
+   "job": "Cast Azula on turn 3 or 4 and pay for the turns with several spells.",
+   "doers": [
+    "Arcane Signet",
+    "Chromatic Lantern",
+    "Dimir Signet",
+    "Everflowing Chalice",
+    "Glamdring, Foe-hammer // Gleam of Death",
+    "Izzet Signet",
+    "Mind Stone",
+    "Nightscape Familiar",
+    "Rakdos Signet",
+    "Sol Ring"
+   ],
+   "needed": 10,
+   "needed_from": "density sweep 'ramp' (10 pieces today; one, two and three more, net of the same number of good cards of other jobs): +0.32/+0.01/-1.01 as measured, +0.23/-0.14/-0.69 with the Reversal combination off; one less for a good card of another job +0.26 / +0.22; the number that helps in both conditions is 10, rocks and cost reducers together (11 as measured only); the profile asks for 12 and the plan counts the spells that make or untap mana for the rest",
+   "fit": "Three mana on the turn she should be cast; the late card it gives back arrives when the deck already draws.",
+   "price": "In the seat of Chromatic Lantern the whole deck changes by +0.16 [+0.03, +0.29] (80,000 games); with the combination off +0.03.",
+   "expert": "out"
+  },
+  "Goblin Electromancer": {
+   "job": "Make the spells of the deck cost less.",
+   "doers": [
+    "Glamdring, Foe-hammer // Gleam of Death",
+    "Nightscape Familiar"
+   ],
+   "needed": 2,
+   "needed_from": "density sweep 'ramp' (10 pieces today; one, two and three more, net of the same number of good cards of other jobs): +0.32/+0.01/-1.01 as measured, +0.23/-0.14/-0.69 with the Reversal combination off; one less for a good card of another job +0.26 / +0.22 (cost reducers are counted in it); the minimum of the plan is 2",
+   "fit": "He takes off only generic mana, which firebending already pays, and a 2/2 with no protection rarely lives to the turn with several spells.",
+   "price": "In the seat of Rakdos Signet the whole deck changes by -0.49 [-0.81, -0.16] (24,000 games); with the combination off -0.46.",
+   "expert": "in"
+  },
+  "Crystalline Crawler": {
+   "job": "Cast Azula on turn 3 or 4 and pay for the turns with several spells.",
+   "doers": [
+    "Arcane Signet",
+    "Chromatic Lantern",
+    "Dimir Signet",
+    "Everflowing Chalice",
+    "Glamdring, Foe-hammer // Gleam of Death",
+    "Izzet Signet",
+    "Mind Stone",
+    "Nightscape Familiar",
+    "Rakdos Signet",
+    "Sol Ring"
+   ],
+   "needed": 10,
+   "needed_from": "density sweep 'ramp' (10 pieces today; one, two and three more, net of the same number of good cards of other jobs): +0.32/+0.01/-1.01 as measured, +0.23/-0.14/-0.69 with the Reversal combination off; one less for a good card of another job +0.26 / +0.22; the number that helps in both conditions is 10, rocks and cost reducers together (11 as measured only); the profile asks for 12 and the plan counts the spells that make or untap mana for the rest",
+   "fit": "Four mana on her own turn, a creature that dies to every sweeper, and nothing for the combat window.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.29 [-0.62, +0.03] (24,000 games); with the combination off +0.12.",
+   "expert": "out"
+  },
+  "Cursed Recording": {
+   "job": "Reward each spell or copy, or copy once more on top of the commander.",
+   "doers": [
+    "Archmage Emeritus",
+    "Dualcaster Mage",
+    "Electro, Assaulting Battery",
+    "Return the Favor",
+    "Storm-Kiln Artist",
+    "Torrential Gearhulk",
+    "Fire Lord Azula"
+   ],
+   "needed": 6,
+   "needed_from": "density sweep 'payoffs' (9 pieces today; one, two and three more, net of the same number of good cards of other jobs): -0.68/-1.71/-2.18 as measured, -0.51/-1.25/-1.68 with the Reversal combination off; one less for a good card of another job +0.15 / +0.76; the minimum of the plan is 6 with the commander",
+   "fit": "It needs mana on the turn she is cast and hurts us every seventh spell, which one or two good combats reach.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.94 [-1.26, -0.61] (24,000 games); with the combination off -1.22.",
+   "expert": "close"
+  },
+  "Deadeye Navigator": {
+   "job": "Keep Azula alive and attacking, and the win turn safe.",
+   "doers": [
+    "Champion's Helm",
+    "Mana Leak",
+    "Narset's Reversal",
+    "Negate",
+    "Octopus Form",
+    "Propaganda",
+    "Redirect",
+    "Redirect Lightning",
+    "Return the Favor",
+    "Swan Song",
+    "Swiftfoot Boots"
+   ],
+   "needed": 6,
+   "needed_from": "density sweep 'protection' (12 pieces today; one, two and three more, net of the same number of good cards of other jobs): -0.59/-0.82/-1.77 as measured, -0.38/-0.36/-1.36 with the Reversal combination off; one less for a good card of another job +0.68 / +0.69. The simulator pays this job too little, so the sweep shows no gain from more pieces and cannot prove that fewer would be right; the number is the minimum of the plan, 6. Ceiling measured apart: if nothing could remove her in any game, W would rise by 19.35 as measured and 16.19 with the combination off, but the five protection cards together give only 1.85 / 1.74",
+   "fit": "Six mana, a partner in play and two more for each blink; an Azula blinked in combat stops attacking and the window closes.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.84 [-1.15, -0.54] (24,000 games); with the combination off -0.44.",
+   "expert": "out"
+  },
+  "Deadly Derision": {
+   "job": "Take away the creature or permanent that blocks her or threatens us, best at instant speed and copied.",
+   "doers": [
+    "Amphibian Downpour",
+    "Bitter Triumph",
+    "Chaos Warp",
+    "Kolaghan's Command",
+    "Mana Leak",
+    "Narset's Reversal",
+    "Negate",
+    "Snap",
+    "Swan Song",
+    "Terminate"
+   ],
+   "needed": 8,
+   "needed_from": "density sweep 'answers' (14 pieces today; one, two and three more, net of the same number of good cards of other jobs): +0.02/-0.36/-1.04 as measured, +0.07/-0.34/-1.04 with the Reversal combination off; one less for a good card of another job +0.72 / +0.58. The simulator pays this job too little, so the sweep shows no gain from more pieces and cannot prove that fewer would be right; the number is the minimum of the plan, 8",
+   "fit": "Four mana with double black open during her attack leaves no second instant, and the second instant is what the plan is about.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.39 [-0.69, -0.08] (24,000 games); with the combination off +0.06.",
+   "expert": "close"
+  },
+  "Decree of Pain": {
+   "job": "Clear a board that has got ahead, or the wall of blockers, in one card.",
+   "doers": [
+    "Aether Gale",
+    "Ritual of Soot"
+   ],
+   "needed": 2,
+   "needed_from": "density sweep 'answers' (14 pieces today; one, two and three more, net of the same number of good cards of other jobs): +0.02/-0.36/-1.04 as measured, +0.07/-0.34/-1.04 with the Reversal combination off; one less for a good card of another job +0.72 / +0.58. The simulator pays this job too little, so the sweep shows no gain from more pieces and cannot prove that fewer would be right; the number is the minimum of the plan, 2",
+   "fit": "Eight mana in a deck that wins or loses around turn ten; cycled for five it takes only the small creatures.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.29 [-0.62, +0.04] (24,000 games); with the combination off +0.10.",
+   "expert": "out"
+  },
+  "Eagle Vision": {
+   "job": "Turn mana into cards, before her attack or copied inside it, so that every combat has spells to copy.",
+   "doers": [
+    "Abandon Attachments",
+    "Archmage Emeritus",
+    "Big Score",
+    "Fact or Fiction",
+    "Fists of Flame",
+    "Glamdring, Foe-hammer // Gleam of Death",
+    "Narset, Parter of Veils",
+    "Pull from Tomorrow",
+    "Solstice Revelations",
+    "Thirst for Knowledge",
+    "Thrill of Possibility",
+    "Tome of Legends"
+   ],
+   "needed": 14,
+   "needed_from": "density sweep 'draw' (12 pieces today; one, two and three more, net of the same number of good cards of other jobs): +1.09/+1.65/+1.81 as measured, +1.23/+1.60/+1.46 with the Reversal combination off; one less for a good card of another job +0.35 / +0.48; the number that helps is 15 as measured and 14 with the combination off, so 14; the list has 12, the minimum of the plan (see seat_test)",
+   "fit": "It asks for combat damage first and is then cast after combat, so it never sees her copy; it is strong only when she connects.",
+   "price": "In the seat of Electrodominance the whole deck changes by +0.29 [+0.19, +0.39] (240,000 games); with the combination off -0.01.",
+   "expert": "close",
+   "seat_test": "Block of the 2 missing pieces (Escape Detection + Waterbending Lesson) in the seats that nobody defends (Blazing Crescendo, Canyon Slough), whole deck against whole deck: +0.05 W, 99 % interval -0.35 to +0.46, 40,000 games. The sweep would use more, but no open seat pays for them.",
+   "seat_gain": 0.05
+  },
+  "Ember Island Production": {
+   "job": "Reward each spell or copy, or copy once more on top of the commander.",
+   "doers": [
+    "Archmage Emeritus",
+    "Dualcaster Mage",
+    "Electro, Assaulting Battery",
+    "Return the Favor",
+    "Storm-Kiln Artist",
+    "Torrential Gearhulk",
+    "Fire Lord Azula"
+   ],
+   "needed": 6,
+   "needed_from": "density sweep 'payoffs' (9 pieces today; one, two and three more, net of the same number of good cards of other jobs): -0.68/-1.71/-2.18 as measured, -0.51/-1.25/-1.68 with the Reversal combination off; one less for a good card of another job +0.15 / +0.76; the minimum of the plan is 6 with the commander",
+   "fit": "Five mana at sorcery speed for a second body that waits a turn; the simulator finds few good moments for it.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.40 [-0.72, -0.08] (24,000 games); with the combination off +0.64.",
+   "expert": "close"
+  },
+  "Embodiment of Fury": {
+   "job": "Reward each spell or copy, or copy once more on top of the commander.",
+   "doers": [
+    "Archmage Emeritus",
+    "Dualcaster Mage",
+    "Electro, Assaulting Battery",
+    "Return the Favor",
+    "Storm-Kiln Artist",
+    "Torrential Gearhulk",
+    "Fire Lord Azula"
+   ],
+   "needed": 6,
+   "needed_from": "density sweep 'payoffs' (9 pieces today; one, two and three more, net of the same number of good cards of other jobs): -0.68/-1.71/-2.18 as measured, -0.51/-1.25/-1.68 with the Reversal combination off; one less for a good card of another job +0.15 / +0.76; the minimum of the plan is 6 with the commander",
+   "fit": "It rewards land drops, and this deck of 36 lands makes one a turn at most, with no way to put more into play.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.77 [-1.07, -0.46] (24,000 games); with the combination off -0.38.",
+   "expert": "out"
+  },
+  "Escape Detection": {
+   "job": "Turn mana into cards, before her attack or copied inside it, so that every combat has spells to copy.",
+   "doers": [
+    "Abandon Attachments",
+    "Archmage Emeritus",
+    "Big Score",
+    "Fact or Fiction",
+    "Fists of Flame",
+    "Glamdring, Foe-hammer // Gleam of Death",
+    "Narset, Parter of Veils",
+    "Pull from Tomorrow",
+    "Solstice Revelations",
+    "Thirst for Knowledge",
+    "Thrill of Possibility",
+    "Tome of Legends"
+   ],
+   "needed": 14,
+   "needed_from": "density sweep 'draw' (12 pieces today; one, two and three more, net of the same number of good cards of other jobs): +1.09/+1.65/+1.81 as measured, +1.23/+1.60/+1.46 with the Reversal combination off; one less for a good card of another job +0.35 / +0.48; the number that helps is 15 as measured and 14 with the combination off, so 14; the list has 12, the minimum of the plan (see seat_test)",
+   "fit": "Three mana, a bounce and a card, so it is a real spell for her attack; its cheap cost asks for combat damage first and for a blue creature of ours, and the deck has two that qualify.",
+   "price": "In the seat of Electrodominance the whole deck changes by +0.42 [+0.32, +0.53] (240,000 games); with the combination off +0.24.",
+   "expert": "out",
+   "seat_test": "Block of the 2 missing pieces (Escape Detection + Waterbending Lesson) in the seats that nobody defends (Blazing Crescendo, Canyon Slough), whole deck against whole deck: +0.05 W, 99 % interval -0.35 to +0.46, 40,000 games. The sweep would use more, but no open seat pays for them.",
+   "seat_gain": 0.05
+  },
+  "Evie Frye": {
+   "job": "Turn mana into cards, before her attack or copied inside it, so that every combat has spells to copy.",
+   "doers": [
+    "Abandon Attachments",
+    "Archmage Emeritus",
+    "Big Score",
+    "Fact or Fiction",
+    "Fists of Flame",
+    "Glamdring, Foe-hammer // Gleam of Death",
+    "Narset, Parter of Veils",
+    "Pull from Tomorrow",
+    "Solstice Revelations",
+    "Thirst for Knowledge",
+    "Thrill of Possibility",
+    "Tome of Legends"
+   ],
+   "needed": 14,
+   "needed_from": "density sweep 'draw' (12 pieces today; one, two and three more, net of the same number of good cards of other jobs): +1.09/+1.65/+1.81 as measured, +1.23/+1.60/+1.46 with the Reversal combination off; one less for a good card of another job +0.35 / +0.48; the number that helps is 15 as measured and 14 with the combination off, so 14; the list has 12, the minimum of the plan (see seat_test)",
+   "fit": "She swaps one card for one mana each turn, and only a discarded creature turns her evasion on, in a deck with eight of them.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.48 [-0.81, -0.15] (24,000 games); with the combination off -0.36.",
+   "expert": "out",
+   "seat_test": "Block of the 2 missing pieces (Escape Detection + Waterbending Lesson) in the seats that nobody defends (Blazing Crescendo, Canyon Slough), whole deck against whole deck: +0.05 W, 99 % interval -0.35 to +0.46, 40,000 games. The sweep would use more, but no open seat pays for them.",
+   "seat_gain": 0.05
+  },
+  "Evolving Wilds": {
+   "job": "Give two of her three colours from one land.",
+   "doers": [
+    "Canyon Slough",
+    "Cascade Bluffs",
+    "Choked Estuary",
+    "Command Tower",
+    "Darkwater Catacombs",
+    "Dragonskull Summit",
+    "Drowned Catacomb",
+    "Exotic Orchard",
+    "Foreboding Ruins",
+    "Frostboil Snarl",
+    "Path of Ancestry",
+    "Shadowblood Ridge",
+    "Shivan Reef",
+    "Smoldering Marsh",
+    "Sulfur Falls",
+    "Sunken Hollow",
+    "Sunken Ruins"
+   ],
+   "needed": 0,
+   "needed_from": "no density sweep was run for this job; the plan sets the number of lands (36), and a land may only take the seat of a land",
+   "fit": "A tapped land in the early turns that decide whether she lands on turn three or four; what it finds is one colour.",
+   "price": "In the seat of Fire Nation Palace the whole deck changes by +0.18 [+0.07, +0.29] (240,000 games); with the combination off +0.11.",
+   "expert": "out"
+  },
+  "Failed Fording": {
+   "job": "Take away the creature or permanent that blocks her or threatens us, best at instant speed and copied.",
+   "doers": [
+    "Amphibian Downpour",
+    "Bitter Triumph",
+    "Chaos Warp",
+    "Kolaghan's Command",
+    "Mana Leak",
+    "Narset's Reversal",
+    "Negate",
+    "Snap",
+    "Swan Song",
+    "Terminate"
+   ],
+   "needed": 8,
+   "needed_from": "density sweep 'answers' (14 pieces today; one, two and three more, net of the same number of good cards of other jobs): +0.02/-0.36/-1.04 as measured, +0.07/-0.34/-1.04 with the Reversal combination off; one less for a good card of another job +0.72 / +0.58. The simulator pays this job too little, so the sweep shows no gain from more pieces and cannot prove that fewer would be right; the number is the minimum of the plan, 8",
+   "fit": "A bounce that costs its mana and its card; the creature is back in the next turn cycle.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.63 [-0.94, -0.32] (24,000 games); with the combination off -0.15.",
+   "expert": "close"
+  },
+  "Fatal Push": {
+   "job": "Take away the creature or permanent that blocks her or threatens us, best at instant speed and copied.",
+   "doers": [
+    "Amphibian Downpour",
+    "Bitter Triumph",
+    "Chaos Warp",
+    "Kolaghan's Command",
+    "Mana Leak",
+    "Narset's Reversal",
+    "Negate",
+    "Snap",
+    "Swan Song",
+    "Terminate"
+   ],
+   "needed": 8,
+   "needed_from": "density sweep 'answers' (14 pieces today; one, two and three more, net of the same number of good cards of other jobs): +0.02/-0.36/-1.04 as measured, +0.07/-0.34/-1.04 with the Reversal combination off; one less for a good card of another job +0.72 / +0.58. The simulator pays this job too little, so the sweep shows no gain from more pieces and cannot prove that fewer would be right; the number is the minimum of the plan, 8",
+   "fit": "Most creatures that beat Azula in a block cost more than two, and the deck seldom breaks a permanent of its own to reach four.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.70 [-1.01, -0.39] (24,000 games); with the combination off -0.27.",
+   "expert": "close"
+  },
+  "Feed the Swarm": {
+   "job": "Take away the creature or permanent that blocks her or threatens us, best at instant speed and copied.",
+   "doers": [
+    "Amphibian Downpour",
+    "Bitter Triumph",
+    "Chaos Warp",
+    "Kolaghan's Command",
+    "Mana Leak",
+    "Narset's Reversal",
+    "Negate",
+    "Snap",
+    "Swan Song",
+    "Terminate"
+   ],
+   "needed": 8,
+   "needed_from": "density sweep 'answers' (14 pieces today; one, two and three more, net of the same number of good cards of other jobs): +0.02/-0.36/-1.04 as measured, +0.07/-0.34/-1.04 with the Reversal combination off; one less for a good card of another job +0.72 / +0.58. The simulator pays this job too little, so the sweep shows no gain from more pieces and cannot prove that fewer would be right; the number is the minimum of the plan, 8",
+   "fit": "A sorcery that costs life and is never copied by her attack; it is useful against an enchantment, and that is a small part of the games.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.93 [-1.25, -0.60] (24,000 games); with the combination off -0.49.",
+   "expert": "close"
+  },
+  "Fire Nation Attacks": {
+   "job": "Give mana inside her combat, or keep it, for the second and third spell.",
+   "doers": [
+    "Big Score",
+    "Electro, Assaulting Battery",
+    "Fire Nation Palace",
+    "Frantic Search",
+    "Glamdring, Foe-hammer // Gleam of Death",
+    "Horizon Stone",
+    "Ozai, the Phoenix King",
+    "Snap",
+    "Storm-Kiln Artist",
+    "Turnabout"
+   ],
+   "needed": 6,
+   "needed_from": "mana keepers sweep, 0 to 4 keepers with the free seats given to good cards of other jobs: +2.36/+1.83/+1.28/+0.89/+0.30 as measured, +0.60/+0.59/+0.36/+0.53/+0.50 with the combination off; with blanks each keeper adds; the minimum of the plan is 6",
+   "fit": "Five mana for two bodies that wait a turn; it gives nothing to the combat in which it is cast.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.84 [-1.15, -0.53] (24,000 games); with the combination off -0.45.",
+   "expert": "out"
+  },
+  "Firebender Ascension": {
+   "job": "Give mana inside her combat, or keep it, for the second and third spell.",
+   "doers": [
+    "Big Score",
+    "Electro, Assaulting Battery",
+    "Fire Nation Palace",
+    "Frantic Search",
+    "Glamdring, Foe-hammer // Gleam of Death",
+    "Horizon Stone",
+    "Ozai, the Phoenix King",
+    "Snap",
+    "Storm-Kiln Artist",
+    "Turnabout"
+   ],
+   "needed": 6,
+   "needed_from": "mana keepers sweep, 0 to 4 keepers with the free seats given to good cards of other jobs: +2.36/+1.83/+1.28/+0.89/+0.30 as measured, +0.60/+0.59/+0.36/+0.53/+0.50 with the combination off; with blanks each keeper adds; the minimum of the plan is 6",
+   "fit": "It starts to pay on the second or third attack, and she dies more than once a game, so the counters come late.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.72 [-1.05, -0.40] (24,000 games); with the combination off -0.12.",
+   "expert": "close"
+  },
+  "Firebending Lesson": {
+   "job": "Take away the creature or permanent that blocks her or threatens us, best at instant speed and copied.",
+   "doers": [
+    "Amphibian Downpour",
+    "Bitter Triumph",
+    "Chaos Warp",
+    "Kolaghan's Command",
+    "Mana Leak",
+    "Narset's Reversal",
+    "Negate",
+    "Snap",
+    "Swan Song",
+    "Terminate"
+   ],
+   "needed": 8,
+   "needed_from": "density sweep 'answers' (14 pieces today; one, two and three more, net of the same number of good cards of other jobs): +0.02/-0.36/-1.04 as measured, +0.07/-0.34/-1.04 with the Reversal combination off; one less for a good card of another job +0.72 / +0.58. The simulator pays this job too little, so the sweep shows no gain from more pieces and cannot prove that fewer would be right; the number is the minimum of the plan, 8",
+   "fit": "Two damage for one mana kills only small creatures; the version that kills the rest asks five.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.69 [-1.00, -0.38] (24,000 games); with the combination off -0.43.",
+   "expert": "out"
+  },
+  "Get Out": {
+   "job": "Keep Azula alive and attacking, and the win turn safe.",
+   "doers": [
+    "Champion's Helm",
+    "Mana Leak",
+    "Narset's Reversal",
+    "Negate",
+    "Octopus Form",
+    "Propaganda",
+    "Redirect",
+    "Redirect Lightning",
+    "Return the Favor",
+    "Swan Song",
+    "Swiftfoot Boots"
+   ],
+   "needed": 6,
+   "needed_from": "density sweep 'protection' (12 pieces today; one, two and three more, net of the same number of good cards of other jobs): -0.59/-0.82/-1.77 as measured, -0.38/-0.36/-1.36 with the Reversal combination off; one less for a good card of another job +0.68 / +0.69. The simulator pays this job too little, so the sweep shows no gain from more pieces and cannot prove that fewer would be right; the number is the minimum of the plan, 6. Ceiling measured apart: if nothing could remove her in any game, W would rise by 19.35 as measured and 16.19 with the combination off, but the five protection cards together give only 1.85 / 1.74",
+   "fit": "It counters creatures and enchantments only, and what ends her turn is instant removal, sweepers and other counterspells; its other half saves her at the price of casting her again.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.44 [-0.76, -0.13] (24,000 games); with the combination off -0.31.",
+   "expert": "close"
+  },
+  "Go for the Throat": {
+   "job": "Take away the creature or permanent that blocks her or threatens us, best at instant speed and copied.",
+   "doers": [
+    "Amphibian Downpour",
+    "Bitter Triumph",
+    "Chaos Warp",
+    "Kolaghan's Command",
+    "Mana Leak",
+    "Narset's Reversal",
+    "Negate",
+    "Snap",
+    "Swan Song",
+    "Terminate"
+   ],
+   "needed": 8,
+   "needed_from": "density sweep 'answers' (14 pieces today; one, two and three more, net of the same number of good cards of other jobs): +0.02/-0.36/-1.04 as measured, +0.07/-0.34/-1.04 with the Reversal combination off; one less for a good card of another job +0.72 / +0.58. The simulator pays this job too little, so the sweep shows no gain from more pieces and cannot prove that fewer would be right; the number is the minimum of the plan, 8",
+   "fit": "Two mana, any creature that is not an artifact; it is all black, so firebending pays only the generic half, and the number of answers in the deck already covers the plan's minimum.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.61 [-0.92, -0.30] (24,000 games); with the combination off -0.30.",
+   "expert": "close"
+  },
+  "Heartless Act": {
+   "job": "Take away the creature or permanent that blocks her or threatens us, best at instant speed and copied.",
+   "doers": [
+    "Amphibian Downpour",
+    "Bitter Triumph",
+    "Chaos Warp",
+    "Kolaghan's Command",
+    "Mana Leak",
+    "Narset's Reversal",
+    "Negate",
+    "Snap",
+    "Swan Song",
+    "Terminate"
+   ],
+   "needed": 8,
+   "needed_from": "density sweep 'answers' (14 pieces today; one, two and three more, net of the same number of good cards of other jobs): +0.02/-0.36/-1.04 as measured, +0.07/-0.34/-1.04 with the Reversal combination off; one less for a good card of another job +0.72 / +0.58. The simulator pays this job too little, so the sweep shows no gain from more pieces and cannot prove that fewer would be right; the number is the minimum of the plan, 8",
+   "fit": "One more two-mana kill spell. The answers sweep shows no gain from a fifteenth answer, with the warning that the simulator pays answers too little.",
+   "price": "In the seat of Shred Memory the whole deck changes by -1.08 [-1.45, -0.72] (24,000 games); with the combination off -0.01.",
+   "expert": "close"
+  },
+  "Hero's Downfall": {
+   "job": "Take away the creature or permanent that blocks her or threatens us, best at instant speed and copied.",
+   "doers": [
+    "Amphibian Downpour",
+    "Bitter Triumph",
+    "Chaos Warp",
+    "Kolaghan's Command",
+    "Mana Leak",
+    "Narset's Reversal",
+    "Negate",
+    "Snap",
+    "Swan Song",
+    "Terminate"
+   ],
+   "needed": 8,
+   "needed_from": "density sweep 'answers' (14 pieces today; one, two and three more, net of the same number of good cards of other jobs): +0.02/-0.36/-1.04 as measured, +0.07/-0.34/-1.04 with the Reversal combination off; one less for a good card of another job +0.72 / +0.58. The simulator pays this job too little, so the sweep shows no gain from more pieces and cannot prove that fewer would be right; the number is the minimum of the plan, 8",
+   "fit": "Three mana with double black in a deck that keeps double blue open for its lines.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.72 [-1.03, -0.42] (24,000 games); with the combination off -0.32.",
+   "expert": "close"
+  },
+  "Honest Work": {
+   "job": "Take away the creature or permanent that blocks her or threatens us, best at instant speed and copied.",
+   "doers": [
+    "Amphibian Downpour",
+    "Bitter Triumph",
+    "Chaos Warp",
+    "Kolaghan's Command",
+    "Mana Leak",
+    "Narset's Reversal",
+    "Negate",
+    "Snap",
+    "Swan Song",
+    "Terminate"
+   ],
+   "needed": 8,
+   "needed_from": "density sweep 'answers' (14 pieces today; one, two and three more, net of the same number of good cards of other jobs): +0.02/-0.36/-1.04 as measured, +0.07/-0.34/-1.04 with the Reversal combination off; one less for a good card of another job +0.72 / +0.58. The simulator pays this job too little, so the sweep shows no gain from more pieces and cannot prove that fewer would be right; the number is the minimum of the plan, 8",
+   "fit": "An aura cast outside the window; the creature stays as a body that blocks and the commander can be sacrificed and cast again.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.63 [-0.96, -0.31] (24,000 games); with the combination off -0.17.",
+   "expert": "out"
+  },
+  "Imp's Mischief": {
+   "job": "Keep Azula alive and attacking, and the win turn safe.",
+   "doers": [
+    "Champion's Helm",
+    "Mana Leak",
+    "Narset's Reversal",
+    "Negate",
+    "Octopus Form",
+    "Propaganda",
+    "Redirect",
+    "Redirect Lightning",
+    "Return the Favor",
+    "Swan Song",
+    "Swiftfoot Boots"
+   ],
+   "needed": 6,
+   "needed_from": "density sweep 'protection' (12 pieces today; one, two and three more, net of the same number of good cards of other jobs): -0.59/-0.82/-1.77 as measured, -0.38/-0.36/-1.36 with the Reversal combination off; one less for a good card of another job +0.68 / +0.69. The simulator pays this job too little, so the sweep shows no gain from more pieces and cannot prove that fewer would be right; the number is the minimum of the plan, 6. Ceiling measured apart: if nothing could remove her in any game, W would rise by 19.35 as measured and 16.19 with the combination off, but the five protection cards together give only 1.85 / 1.74",
+   "fit": "Two mana with black that firebending cannot give, and life equal to the cost of the spell it turns, on top of the life the deck already pays.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.26 [-0.57, +0.05] (24,000 games); with the combination off -0.13.",
+   "expert": "in"
+  },
+  "Infernal Grasp": {
+   "job": "Take away the creature or permanent that blocks her or threatens us, best at instant speed and copied.",
+   "doers": [
+    "Amphibian Downpour",
+    "Bitter Triumph",
+    "Chaos Warp",
+    "Kolaghan's Command",
+    "Mana Leak",
+    "Narset's Reversal",
+    "Negate",
+    "Snap",
+    "Swan Song",
+    "Terminate"
+   ],
+   "needed": 8,
+   "needed_from": "density sweep 'answers' (14 pieces today; one, two and three more, net of the same number of good cards of other jobs): +0.02/-0.36/-1.04 as measured, +0.07/-0.34/-1.04 with the Reversal combination off; one less for a good card of another job +0.72 / +0.58. The simulator pays this job too little, so the sweep shows no gain from more pieces and cannot prove that fewer would be right; the number is the minimum of the plan, 8",
+   "fit": "Any creature for two mana, at two life for each resolution, copies included; it is all black, so firebending pays only the generic half.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.76 [-1.08, -0.45] (24,000 games); with the combination off -0.53.",
+   "expert": "in"
+  },
+  "Inundate": {
+   "job": "Clear a board that has got ahead, or the wall of blockers, in one card.",
+   "doers": [
+    "Aether Gale",
+    "Ritual of Soot"
+   ],
+   "needed": 2,
+   "needed_from": "density sweep 'answers' (14 pieces today; one, two and three more, net of the same number of good cards of other jobs): +0.02/-0.36/-1.04 as measured, +0.07/-0.34/-1.04 with the Reversal combination off; one less for a good card of another job +0.72 / +0.58. The simulator pays this job too little, so the sweep shows no gain from more pieces and cannot prove that fewer would be right; the number is the minimum of the plan, 2",
+   "fit": "Six mana at sorcery speed that returns our own red creatures too, and leaves every blue creature on the table.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.77 [-1.09, -0.46] (24,000 games); with the combination off -0.41.",
+   "expert": "close"
+  },
+  "It'll Quench Ya!": {
+   "job": "Keep Azula alive and attacking, and the win turn safe.",
+   "doers": [
+    "Champion's Helm",
+    "Mana Leak",
+    "Narset's Reversal",
+    "Negate",
+    "Octopus Form",
+    "Propaganda",
+    "Redirect",
+    "Redirect Lightning",
+    "Return the Favor",
+    "Swan Song",
+    "Swiftfoot Boots"
+   ],
+   "needed": 6,
+   "needed_from": "density sweep 'protection' (12 pieces today; one, two and three more, net of the same number of good cards of other jobs): -0.59/-0.82/-1.77 as measured, -0.38/-0.36/-1.36 with the Reversal combination off; one less for a good card of another job +0.68 / +0.69. The simulator pays this job too little, so the sweep shows no gain from more pieces and cannot prove that fewer would be right; the number is the minimum of the plan, 6. Ceiling measured apart: if nothing could remove her in any game, W would rise by 19.35 as measured and 16.19 with the combination off, but the five protection cards together give only 1.85 / 1.74",
+   "fit": "A tax of two is paid by most opponents from turn six, and the win turn comes after that.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.71 [-1.03, -0.40] (24,000 games); with the combination off -0.32.",
+   "expert": "close"
+  },
+  "Jacob Frye": {
+   "job": "Reward each spell or copy, or copy once more on top of the commander.",
+   "doers": [
+    "Archmage Emeritus",
+    "Dualcaster Mage",
+    "Electro, Assaulting Battery",
+    "Return the Favor",
+    "Storm-Kiln Artist",
+    "Torrential Gearhulk",
+    "Fire Lord Azula"
+   ],
+   "needed": 6,
+   "needed_from": "density sweep 'payoffs' (9 pieces today; one, two and three more, net of the same number of good cards of other jobs): -0.68/-1.71/-2.18 as measured, -0.51/-1.25/-1.68 with the Reversal combination off; one less for a good card of another job +0.15 / +0.76; the minimum of the plan is 6 with the commander",
+   "fit": "His text needs Assassins that connect and freerunning cards in the graveyard; the deck has neither.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.81 [-1.13, -0.49] (24,000 games); with the combination off -0.42.",
+   "expert": "out"
+  },
+  "Karn's Sylex": {
+   "job": "Clear a board that has got ahead, or the wall of blockers, in one card.",
+   "doers": [
+    "Aether Gale",
+    "Ritual of Soot"
+   ],
+   "needed": 2,
+   "needed_from": "density sweep 'answers' (14 pieces today; one, two and three more, net of the same number of good cards of other jobs): +0.02/-0.36/-1.04 as measured, +0.07/-0.34/-1.04 with the Reversal combination off; one less for a good card of another job +0.72 / +0.58. The simulator pays this job too little, so the sweep shows no gain from more pieces and cannot prove that fewer would be right; the number is the minimum of the plan, 2",
+   "fit": "While it is in play we cannot pay life for Bitter Triumph, and with X at two it takes our own rocks and Equipment with the rest.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.76 [-1.06, -0.45] (24,000 games); with the combination off -0.13.",
+   "expert": "out"
+  },
+  "Lightning Axe": {
+   "job": "Take away the creature or permanent that blocks her or threatens us, best at instant speed and copied.",
+   "doers": [
+    "Amphibian Downpour",
+    "Bitter Triumph",
+    "Chaos Warp",
+    "Kolaghan's Command",
+    "Mana Leak",
+    "Narset's Reversal",
+    "Negate",
+    "Snap",
+    "Swan Song",
+    "Terminate"
+   ],
+   "needed": 8,
+   "needed_from": "density sweep 'answers' (14 pieces today; one, two and three more, net of the same number of good cards of other jobs): +0.02/-0.36/-1.04 as measured, +0.07/-0.34/-1.04 with the Reversal combination off; one less for a good card of another job +0.72 / +0.58. The simulator pays this job too little, so the sweep shows no gain from more pieces and cannot prove that fewer would be right; the number is the minimum of the plan, 8",
+   "fit": "It asks for a discard or five more mana, and the deck wants its spare cards for the draw spells that discard.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.68 [-0.99, -0.36] (24,000 games); with the combination off -0.31.",
+   "expert": "close"
+  },
+  "Lightning Strike": {
+   "job": "Take away the creature or permanent that blocks her or threatens us, best at instant speed and copied.",
+   "doers": [
+    "Amphibian Downpour",
+    "Bitter Triumph",
+    "Chaos Warp",
+    "Kolaghan's Command",
+    "Mana Leak",
+    "Narset's Reversal",
+    "Negate",
+    "Snap",
+    "Swan Song",
+    "Terminate"
+   ],
+   "needed": 8,
+   "needed_from": "density sweep 'answers' (14 pieces today; one, two and three more, net of the same number of good cards of other jobs): +0.02/-0.36/-1.04 as measured, +0.07/-0.34/-1.04 with the Reversal combination off; one less for a good card of another job +0.72 / +0.58. The simulator pays this job too little, so the sweep shows no gain from more pieces and cannot prove that fewer would be right; the number is the minimum of the plan, 8",
+   "fit": "Three damage misses the creatures that stop Azula and does not close a game against three players.",
+   "price": "In the seat of Shred Memory the whole deck changes by -0.91 [-1.28, -0.55] (24,000 games); with the combination off -0.04.",
+   "expert": "close"
+  },
+  "Lion Vulture": {
+   "job": "Turn mana into cards, before her attack or copied inside it, so that every combat has spells to copy.",
+   "doers": [
+    "Abandon Attachments",
+    "Archmage Emeritus",
+    "Big Score",
+    "Fact or Fiction",
+    "Fists of Flame",
+    "Glamdring, Foe-hammer // Gleam of Death",
+    "Narset, Parter of Veils",
+    "Pull from Tomorrow",
+    "Solstice Revelations",
+    "Thirst for Knowledge",
+    "Thrill of Possibility",
+    "Tome of Legends"
+   ],
+   "needed": 14,
+   "needed_from": "density sweep 'draw' (12 pieces today; one, two and three more, net of the same number of good cards of other jobs): +1.09/+1.65/+1.81 as measured, +1.23/+1.60/+1.46 with the Reversal combination off; one less for a good card of another job +0.35 / +0.48; the number that helps is 15 as measured and 14 with the combination off, so 14; the list has 12, the minimum of the plan (see seat_test)",
+   "fit": "Four mana on her turn, and it draws only after an opponent lost life in the turn: once a turn, never inside the window.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.35 [-0.67, -0.04] (24,000 games); with the combination off -0.24.",
+   "expert": "out",
+   "seat_test": "Block of the 2 missing pieces (Escape Detection + Waterbending Lesson) in the seats that nobody defends (Blazing Crescendo, Canyon Slough), whole deck against whole deck: +0.05 W, 99 % interval -0.35 to +0.46, 40,000 games. The sweep would use more, but no open seat pays for them.",
+   "seat_gain": 0.05
+  },
+  "Lithoform Engine": {
+   "job": "Reward each spell or copy, or copy once more on top of the commander.",
+   "doers": [
+    "Archmage Emeritus",
+    "Dualcaster Mage",
+    "Electro, Assaulting Battery",
+    "Return the Favor",
+    "Storm-Kiln Artist",
+    "Torrential Gearhulk",
+    "Fire Lord Azula"
+   ],
+   "needed": 6,
+   "needed_from": "density sweep 'payoffs' (9 pieces today; one, two and three more, net of the same number of good cards of other jobs): -0.68/-1.71/-2.18 as measured, -0.51/-1.25/-1.68 with the Reversal combination off; one less for a good card of another job +0.15 / +0.76; the minimum of the plan is 6 with the commander",
+   "fit": "Four mana to land and three more for each copy, taken from the turns that should cast spells.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.92 [-1.24, -0.61] (24,000 games); with the combination off -0.48.",
+   "expert": "close"
+  },
+  "Lost Days": {
+   "job": "Take away the creature or permanent that blocks her or threatens us, best at instant speed and copied.",
+   "doers": [
+    "Amphibian Downpour",
+    "Bitter Triumph",
+    "Chaos Warp",
+    "Kolaghan's Command",
+    "Mana Leak",
+    "Narset's Reversal",
+    "Negate",
+    "Snap",
+    "Swan Song",
+    "Terminate"
+   ],
+   "needed": 8,
+   "needed_from": "density sweep 'answers' (14 pieces today; one, two and three more, net of the same number of good cards of other jobs): +0.02/-0.36/-1.04 as measured, +0.07/-0.34/-1.04 with the Reversal combination off; one less for a good card of another job +0.72 / +0.58. The simulator pays this job too little, so the sweep shows no gain from more pieces and cannot prove that fewer would be right; the number is the minimum of the plan, 8",
+   "fit": "Five mana leaves no second spell in her combat, and the card comes back to its owner two draws later.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.33 [-0.65, -0.02] (24,000 games); with the combination off -0.12.",
+   "expert": "out"
+  },
+  "Loyal Inventor": {
+   "job": "Find a missing piece of a line, or the protection for it.",
+   "doers": [
+    "Entomb",
+    "Mystical Teachings",
+    "Shred Memory",
+    "Solve the Equation"
+   ],
+   "needed": 0,
+   "needed_from": "no density sweep was run for this job; the plan sets no minimum for tutors",
+   "fit": "With no Assassin in the deck the artifact goes to the top of the library, so it costs the next draw.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.80 [-1.15, -0.46] (24,000 games); with the combination off -0.36.",
+   "expert": "out"
+  },
+  "Lydia Frye": {
+   "job": "Turn mana into cards, before her attack or copied inside it, so that every combat has spells to copy.",
+   "doers": [
+    "Abandon Attachments",
+    "Archmage Emeritus",
+    "Big Score",
+    "Fact or Fiction",
+    "Fists of Flame",
+    "Glamdring, Foe-hammer // Gleam of Death",
+    "Narset, Parter of Veils",
+    "Pull from Tomorrow",
+    "Solstice Revelations",
+    "Thirst for Knowledge",
+    "Thrill of Possibility",
+    "Tome of Legends"
+   ],
+   "needed": 14,
+   "needed_from": "density sweep 'draw' (12 pieces today; one, two and three more, net of the same number of good cards of other jobs): +1.09/+1.65/+1.81 as measured, +1.23/+1.60/+1.46 with the Reversal combination off; one less for a good card of another job +0.35 / +0.48; the number that helps is 15 as measured and 14 with the combination off, so 14; the list has 12, the minimum of the plan (see seat_test)",
+   "fit": "She counts tapped Assassins, only herself here, and two small blockers stop her.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.80 [-1.12, -0.48] (24,000 games); with the combination off -0.40.",
+   "expert": "out",
+   "seat_test": "Block of the 2 missing pieces (Escape Detection + Waterbending Lesson) in the seats that nobody defends (Blazing Crescendo, Canyon Slough), whole deck against whole deck: +0.05 W, 99 % interval -0.35 to +0.46, 40,000 games. The sweep would use more, but no open seat pays for them.",
+   "seat_gain": 0.05
+  },
+  "Malcolm, the Eyes": {
+   "job": "Turn mana into cards, before her attack or copied inside it, so that every combat has spells to copy.",
+   "doers": [
+    "Abandon Attachments",
+    "Archmage Emeritus",
+    "Big Score",
+    "Fact or Fiction",
+    "Fists of Flame",
+    "Glamdring, Foe-hammer // Gleam of Death",
+    "Narset, Parter of Veils",
+    "Pull from Tomorrow",
+    "Solstice Revelations",
+    "Thirst for Knowledge",
+    "Thrill of Possibility",
+    "Tome of Legends"
+   ],
+   "needed": 14,
+   "needed_from": "density sweep 'draw' (12 pieces today; one, two and three more, net of the same number of good cards of other jobs): +1.09/+1.65/+1.81 as measured, +1.23/+1.60/+1.46 with the Reversal combination off; one less for a good card of another job +0.35 / +0.48; the number that helps is 15 as measured and 14 with the combination off, so 14; the list has 12, the minimum of the plan (see seat_test)",
+   "fit": "He wants two spells in one turn and two mana for each Clue, the same mana that the copied instants need, and any ping kills him.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.83 [-1.15, -0.51] (24,000 games); with the combination off -0.67.",
+   "expert": "close",
+   "seat_test": "Block of the 2 missing pieces (Escape Detection + Waterbending Lesson) in the seats that nobody defends (Blazing Crescendo, Canyon Slough), whole deck against whole deck: +0.05 W, 99 % interval -0.35 to +0.46, 40,000 games. The sweep would use more, but no open seat pays for them.",
+   "seat_gain": 0.05
+  },
+  "Mask of Griselbrand": {
+   "job": "Open the way for her attack past many or big blockers.",
+   "doers": [
+    "Aether Gale",
+    "Amphibian Downpour",
+    "Comet Storm",
+    "Electrodominance",
+    "Haunted Cloak",
+    "Ozai, the Phoenix King",
+    "Ritual of Soot",
+    "Rogue's Passage",
+    "Turnabout",
+    "Bitter Triumph",
+    "Champion's Helm",
+    "Chaos Warp",
+    "Snap",
+    "Terminate"
+   ],
+   "needed": 10,
+   "needed_from": "density sweep 'team evasion' (3 pieces today; one, two and three more, net of the same number of good cards of other jobs): -0.78/-1.20/no free card as measured, -0.66/-1.22/no free card with the Reversal combination off; one less for a good card of another job +1.15 / +1.21. The simulator pays this job too little, so the sweep shows no gain from more pieces and cannot prove that fewer would be right; the number is the minimum of the plan (through_wide_board, 10). Ceiling measured apart: if she could never be blocked in any game, W would rise by 2.67 as measured and 2.98 with the combination off",
+   "fit": "Three mana with double black and three more every time she returns, and she returns about once a game.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.66 [-0.98, -0.35] (24,000 games); with the combination off -0.27.",
+   "expert": "out"
+  },
+  "Mechanical Glider": {
+   "job": "Open the way for her attack past many or big blockers.",
+   "doers": [
+    "Aether Gale",
+    "Amphibian Downpour",
+    "Comet Storm",
+    "Electrodominance",
+    "Haunted Cloak",
+    "Ozai, the Phoenix King",
+    "Ritual of Soot",
+    "Rogue's Passage",
+    "Turnabout",
+    "Bitter Triumph",
+    "Champion's Helm",
+    "Chaos Warp",
+    "Snap",
+    "Terminate"
+   ],
+   "needed": 10,
+   "needed_from": "density sweep 'team evasion' (3 pieces today; one, two and three more, net of the same number of good cards of other jobs): -0.78/-1.20/no free card as measured, -0.66/-1.22/no free card with the Reversal combination off; one less for a good card of another job +1.15 / +1.21. The simulator pays this job too little, so the sweep shows no gain from more pieces and cannot prove that fewer would be right; the number is the minimum of the plan (through_wide_board, 10). Ceiling measured apart: if she could never be blocked in any game, W would rise by 2.67 as measured and 2.98 with the combination off",
+   "fit": "Flying helps against ground boards only and the equip costs two after each return; in the evasion sweep one more piece makes the whole deck lose.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.68 [-0.99, -0.37] (24,000 games); with the combination off -0.30.",
+   "expert": "out"
+  },
+  "Mephitic Vapors": {
+   "job": "Open the way for her attack past many or big blockers.",
+   "doers": [
+    "Aether Gale",
+    "Amphibian Downpour",
+    "Comet Storm",
+    "Electrodominance",
+    "Haunted Cloak",
+    "Ozai, the Phoenix King",
+    "Ritual of Soot",
+    "Rogue's Passage",
+    "Turnabout",
+    "Bitter Triumph",
+    "Champion's Helm",
+    "Chaos Warp",
+    "Snap",
+    "Terminate"
+   ],
+   "needed": 10,
+   "needed_from": "density sweep 'team evasion' (3 pieces today; one, two and three more, net of the same number of good cards of other jobs): -0.78/-1.20/no free card as measured, -0.66/-1.22/no free card with the Reversal combination off; one less for a good card of another job +1.15 / +1.21. The simulator pays this job too little, so the sweep shows no gain from more pieces and cannot prove that fewer would be right; the number is the minimum of the plan (through_wide_board, 10). Ceiling measured apart: if she could never be blocked in any game, W would rise by 2.67 as measured and 2.98 with the combination off",
+   "fit": "It kills toughness one only, at sorcery speed, and those bodies are the first the opponents rebuild.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.66 [-0.97, -0.35] (24,000 games); with the combination off -0.05.",
+   "expert": "out"
+  },
+  "Merciless Harlequin": {
+   "job": "Turn mana into cards, before her attack or copied inside it, so that every combat has spells to copy.",
+   "doers": [
+    "Abandon Attachments",
+    "Archmage Emeritus",
+    "Big Score",
+    "Fact or Fiction",
+    "Fists of Flame",
+    "Glamdring, Foe-hammer // Gleam of Death",
+    "Narset, Parter of Veils",
+    "Pull from Tomorrow",
+    "Solstice Revelations",
+    "Thirst for Knowledge",
+    "Thrill of Possibility",
+    "Tome of Legends"
+   ],
+   "needed": 14,
+   "needed_from": "density sweep 'draw' (12 pieces today; one, two and three more, net of the same number of good cards of other jobs): +1.09/+1.65/+1.81 as measured, +1.23/+1.60/+1.46 with the Reversal combination off; one less for a good card of another job +0.35 / +0.48; the number that helps is 15 as measured and 14 with the combination off, so 14; the list has 12, the minimum of the plan (see seat_test)",
+   "fit": "One card and a 2/1 that does nothing for a commander who attacks alone.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.33 [-0.65, -0.01] (24,000 games); with the combination off -0.21.",
+   "expert": "out",
+   "seat_test": "Block of the 2 missing pieces (Escape Detection + Waterbending Lesson) in the seats that nobody defends (Blazing Crescendo, Canyon Slough), whole deck against whole deck: +0.05 W, 99 % interval -0.35 to +0.46, 40,000 games. The sweep would use more, but no open seat pays for them.",
+   "seat_gain": 0.05
+  },
+  "Murderous Cut": {
+   "job": "Take away the creature or permanent that blocks her or threatens us, best at instant speed and copied.",
+   "doers": [
+    "Amphibian Downpour",
+    "Bitter Triumph",
+    "Chaos Warp",
+    "Kolaghan's Command",
+    "Mana Leak",
+    "Narset's Reversal",
+    "Negate",
+    "Snap",
+    "Swan Song",
+    "Terminate"
+   ],
+   "needed": 8,
+   "needed_from": "density sweep 'answers' (14 pieces today; one, two and three more, net of the same number of good cards of other jobs): +0.02/-0.36/-1.04 as measured, +0.07/-0.34/-1.04 with the Reversal combination off; one less for a good card of another job +0.72 / +0.58. The simulator pays this job too little, so the sweep shows no gain from more pieces and cannot prove that fewer would be right; the number is the minimum of the plan, 8",
+   "fit": "Delve empties the graveyard that Torrential Gearhulk and Mystical Teachings use, and before turn six it costs four or five.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.68 [-1.00, -0.37] (24,000 games); with the combination off -0.40.",
+   "expert": "out"
+  },
+  "Nebelgast Herald": {
+   "job": "Open the way for her attack past many or big blockers.",
+   "doers": [
+    "Aether Gale",
+    "Amphibian Downpour",
+    "Comet Storm",
+    "Electrodominance",
+    "Haunted Cloak",
+    "Ozai, the Phoenix King",
+    "Ritual of Soot",
+    "Rogue's Passage",
+    "Turnabout",
+    "Bitter Triumph",
+    "Champion's Helm",
+    "Chaos Warp",
+    "Snap",
+    "Terminate"
+   ],
+   "needed": 10,
+   "needed_from": "density sweep 'team evasion' (3 pieces today; one, two and three more, net of the same number of good cards of other jobs): -0.78/-1.20/no free card as measured, -0.66/-1.22/no free card with the Reversal combination off; one less for a good card of another job +1.15 / +1.21. The simulator pays this job too little, so the sweep shows no gain from more pieces and cannot prove that fewer would be right; the number is the minimum of the plan (through_wide_board, 10). Ceiling measured apart: if she could never be blocked in any game, W would rise by 2.67 as measured and 2.98 with the combination off",
+   "fit": "It taps one creature, up to three when she copies it, against boards of six or eight.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.85 [-1.16, -0.54] (24,000 games); with the combination off -0.32.",
+   "expert": "out"
+  },
+  "Overpowering Attack": {
+   "job": "End the game against three opponents.",
+   "doers": [
+    "Comet Storm",
+    "Electrodominance",
+    "Narset's Reversal",
+    "Dualcaster Mage"
+   ],
+   "needed": 2,
+   "needed_from": "no density sweep was run for this job; the gate asks for two separate win routes, one of them not combat; the number is not measured",
+   "fit": "One extra combat: five mana, or three after she has dealt damage and survived, and most games never offer that moment.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.72 [-1.03, -0.42] (24,000 games); with the combination off -0.29.",
+   "expert": "close"
+  },
+  "Ponder": {
+   "job": "Turn mana into cards, before her attack or copied inside it, so that every combat has spells to copy.",
+   "doers": [
+    "Abandon Attachments",
+    "Archmage Emeritus",
+    "Big Score",
+    "Fact or Fiction",
+    "Fists of Flame",
+    "Glamdring, Foe-hammer // Gleam of Death",
+    "Narset, Parter of Veils",
+    "Pull from Tomorrow",
+    "Solstice Revelations",
+    "Thirst for Knowledge",
+    "Thrill of Possibility",
+    "Tome of Legends"
+   ],
+   "needed": 14,
+   "needed_from": "density sweep 'draw' (12 pieces today; one, two and three more, net of the same number of good cards of other jobs): +1.09/+1.65/+1.81 as measured, +1.23/+1.60/+1.46 with the Reversal combination off; one less for a good card of another job +0.35 / +0.48; the number that helps is 15 as measured and 14 with the combination off, so 14; the list has 12, the minimum of the plan (see seat_test)",
+   "fit": "A sorcery: it is cast before combat, for one mana, and it nets no card.",
+   "price": "In the seat of Electrodominance the whole deck changes by +0.44 [+0.32, +0.56] (240,000 games); with the combination off -0.07.",
+   "expert": "in",
+   "seat_test": "Block of the 2 missing pieces (Escape Detection + Waterbending Lesson) in the seats that nobody defends (Blazing Crescendo, Canyon Slough), whole deck against whole deck: +0.05 W, 99 % interval -0.35 to +0.46, 40,000 games. The sweep would use more, but no open seat pays for them.",
+   "seat_gain": 0.05
+  },
+  "Rags // Riches": {
+   "job": "Clear a board that has got ahead, or the wall of blockers, in one card.",
+   "doers": [
+    "Aether Gale",
+    "Ritual of Soot"
+   ],
+   "needed": 2,
+   "needed_from": "density sweep 'answers' (14 pieces today; one, two and three more, net of the same number of good cards of other jobs): +0.02/-0.36/-1.04 as measured, +0.07/-0.34/-1.04 with the Reversal combination off; one less for a good card of another job +0.72 / +0.58. The simulator pays this job too little, so the sweep shows no gain from more pieces and cannot prove that fewer would be right; the number is the minimum of the plan, 2",
+   "fit": "-2/-2 for four mana misses the bodies that matter, and the second half needs seven mana in the late game.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.85 [-1.16, -0.54] (24,000 games); with the combination off -0.11.",
+   "expert": "out"
+  },
+  "Ran and Shaw": {
+   "job": "Give mana inside her combat, or keep it, for the second and third spell.",
+   "doers": [
+    "Big Score",
+    "Electro, Assaulting Battery",
+    "Fire Nation Palace",
+    "Frantic Search",
+    "Glamdring, Foe-hammer // Gleam of Death",
+    "Horizon Stone",
+    "Ozai, the Phoenix King",
+    "Snap",
+    "Storm-Kiln Artist",
+    "Turnabout"
+   ],
+   "needed": 6,
+   "needed_from": "mana keepers sweep, 0 to 4 keepers with the free seats given to good cards of other jobs: +2.36/+1.83/+1.28/+0.89/+0.30 as measured, +0.60/+0.59/+0.36/+0.53/+0.50 with the combination off; with blanks each keeper adds; the minimum of the plan is 6",
+   "fit": "Five mana, a turn of waiting, and three Dragons or Lessons in the graveyard for the second text; the deck has almost none.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.77 [-1.07, -0.46] (24,000 games); with the combination off -0.43.",
+   "expert": "out"
+  },
+  "Reckless Handling": {
+   "job": "Find a missing piece of a line, or the protection for it.",
+   "doers": [
+    "Entomb",
+    "Mystical Teachings",
+    "Shred Memory",
+    "Solve the Equation"
+   ],
+   "needed": 0,
+   "needed_from": "no density sweep was run for this job; the plan sets no minimum for tutors",
+   "fit": "It discards at random after the search, in a deck whose hand holds halves of lines.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.87 [-1.24, -0.50] (24,000 games); with the combination off -0.46.",
+   "expert": "close"
+  },
+  "Roku's Mastery": {
+   "job": "Take away the creature or permanent that blocks her or threatens us, best at instant speed and copied.",
+   "doers": [
+    "Amphibian Downpour",
+    "Bitter Triumph",
+    "Chaos Warp",
+    "Kolaghan's Command",
+    "Mana Leak",
+    "Narset's Reversal",
+    "Negate",
+    "Snap",
+    "Swan Song",
+    "Terminate"
+   ],
+   "needed": 8,
+   "needed_from": "density sweep 'answers' (14 pieces today; one, two and three more, net of the same number of good cards of other jobs): +0.02/-0.36/-1.04 as measured, +0.07/-0.34/-1.04 with the Reversal combination off; one less for a good card of another job +0.72 / +0.58. The simulator pays this job too little, so the sweep shows no gain from more pieces and cannot prove that fewer would be right; the number is the minimum of the plan, 8",
+   "fit": "X must match the creature, so it costs as much as the creature is large, and it never hits a player.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.69 [-0.99, -0.39] (24,000 games); with the combination off -0.35.",
+   "expert": "close"
+  },
+  "Royal Assassin": {
+   "job": "Take away the creature or permanent that blocks her or threatens us, best at instant speed and copied.",
+   "doers": [
+    "Amphibian Downpour",
+    "Bitter Triumph",
+    "Chaos Warp",
+    "Kolaghan's Command",
+    "Mana Leak",
+    "Narset's Reversal",
+    "Negate",
+    "Snap",
+    "Swan Song",
+    "Terminate"
+   ],
+   "needed": 8,
+   "needed_from": "density sweep 'answers' (14 pieces today; one, two and three more, net of the same number of good cards of other jobs): +0.02/-0.36/-1.04 as measured, +0.07/-0.34/-1.04 with the Reversal combination off; one less for a good card of another job +0.72 / +0.58. The simulator pays this job too little, so the sweep shows no gain from more pieces and cannot prove that fewer would be right; the number is the minimum of the plan, 8",
+   "fit": "It kills tapped creatures only, so it never opens the way for her attack, and it waits a turn with one toughness.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.67 [-0.98, -0.36] (24,000 games); with the combination off -0.24.",
+   "expert": "out"
+  },
+  "Run Amok": {
+   "job": "Open the way for her attack past many or big blockers.",
+   "doers": [
+    "Aether Gale",
+    "Amphibian Downpour",
+    "Comet Storm",
+    "Electrodominance",
+    "Haunted Cloak",
+    "Ozai, the Phoenix King",
+    "Ritual of Soot",
+    "Rogue's Passage",
+    "Turnabout",
+    "Bitter Triumph",
+    "Champion's Helm",
+    "Chaos Warp",
+    "Snap",
+    "Terminate"
+   ],
+   "needed": 10,
+   "needed_from": "density sweep 'team evasion' (3 pieces today; one, two and three more, net of the same number of good cards of other jobs): -0.78/-1.20/no free card as measured, -0.66/-1.22/no free card with the Reversal combination off; one less for a good card of another job +1.15 / +1.21. The simulator pays this job too little, so the sweep shows no gain from more pieces and cannot prove that fewer would be right; the number is the minimum of the plan (through_wide_board, 10). Ceiling measured apart: if she could never be blocked in any game, W would rise by 2.67 as measured and 2.98 with the combination off",
+   "fit": "A pump for one attack, dead whenever she is not attacking or has been answered.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.50 [-0.80, -0.21] (24,000 games); with the combination off -0.43.",
+   "expert": "out"
+  },
+  "Soul-Guide Lantern": {
+   "job": "Stop a deck that lives from its graveyard.",
+   "doers": [
+    "Shred Memory"
+   ],
+   "needed": 0,
+   "needed_from": "no density sweep was run for this job; no function of the plan asks for it",
+   "fit": "One card for two mana in the games with no graveyard deck; it answers nothing else.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.12 [-0.45, +0.22] (24,000 games); with the combination off +0.23.",
+   "expert": "out"
+  },
+  "Spell Pierce": {
+   "job": "Keep Azula alive and attacking, and the win turn safe.",
+   "doers": [
+    "Champion's Helm",
+    "Mana Leak",
+    "Narset's Reversal",
+    "Negate",
+    "Octopus Form",
+    "Propaganda",
+    "Redirect",
+    "Redirect Lightning",
+    "Return the Favor",
+    "Swan Song",
+    "Swiftfoot Boots"
+   ],
+   "needed": 6,
+   "needed_from": "density sweep 'protection' (12 pieces today; one, two and three more, net of the same number of good cards of other jobs): -0.59/-0.82/-1.77 as measured, -0.38/-0.36/-1.36 with the Reversal combination off; one less for a good card of another job +0.68 / +0.69. The simulator pays this job too little, so the sweep shows no gain from more pieces and cannot prove that fewer would be right; the number is the minimum of the plan, 6. Ceiling measured apart: if nothing could remove her in any game, W would rise by 19.35 as measured and 16.19 with the combination off, but the five protection cards together give only 1.85 / 1.74",
+   "fit": "Two mana is a tax most players can pay from turn six, when the win turn needs the cover.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.59 [-0.91, -0.27] (24,000 games); with the combination off -0.31.",
+   "expert": "in"
+  },
+  "Stormcatch Mentor": {
+   "job": "Make the spells of the deck cost less.",
+   "doers": [
+    "Glamdring, Foe-hammer // Gleam of Death",
+    "Nightscape Familiar"
+   ],
+   "needed": 2,
+   "needed_from": "density sweep 'ramp' (10 pieces today; one, two and three more, net of the same number of good cards of other jobs): +0.32/+0.01/-1.01 as measured, +0.23/-0.14/-0.69 with the Reversal combination off; one less for a good card of another job +0.26 / +0.22 (cost reducers are counted in it); the minimum of the plan is 2",
+   "fit": "The discount does nothing for Azula herself, and a 1/1 seldom lives to the turn with several spells.",
+   "price": "In the seat of Izzet Signet the whole deck changes by -1.05 [-1.37, -0.72] (24,000 games); with the combination off -0.83.",
+   "expert": "in"
+  },
+  "Strionic Resonator": {
+   "job": "Reward each spell or copy, or copy once more on top of the commander.",
+   "doers": [
+    "Archmage Emeritus",
+    "Dualcaster Mage",
+    "Electro, Assaulting Battery",
+    "Return the Favor",
+    "Storm-Kiln Artist",
+    "Torrential Gearhulk",
+    "Fire Lord Azula"
+   ],
+   "needed": 6,
+   "needed_from": "density sweep 'payoffs' (9 pieces today; one, two and three more, net of the same number of good cards of other jobs): -0.68/-1.71/-2.18 as measured, -0.51/-1.25/-1.68 with the Reversal combination off; one less for a good card of another job +0.15 / +0.76; the minimum of the plan is 6 with the commander",
+   "fit": "Two mana for each extra copy, the same two that firebending makes and that would pay another spell.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.89 [-1.22, -0.56] (24,000 games); with the combination off -0.82.",
+   "expert": "close"
+  },
+  "Terramorphic Expanse": {
+   "job": "Give two of her three colours from one land.",
+   "doers": [
+    "Canyon Slough",
+    "Cascade Bluffs",
+    "Choked Estuary",
+    "Command Tower",
+    "Darkwater Catacombs",
+    "Dragonskull Summit",
+    "Drowned Catacomb",
+    "Exotic Orchard",
+    "Foreboding Ruins",
+    "Frostboil Snarl",
+    "Path of Ancestry",
+    "Shadowblood Ridge",
+    "Shivan Reef",
+    "Smoldering Marsh",
+    "Sulfur Falls",
+    "Sunken Hollow",
+    "Sunken Ruins"
+   ],
+   "needed": 0,
+   "needed_from": "no density sweep was run for this job; the plan sets the number of lands (36), and a land may only take the seat of a land",
+   "fit": "A tapped land in the early turns that decide when she lands, and it finds a single basic colour of the three.",
+   "price": "In the seat of Fire Nation Palace the whole deck changes by +0.18 [+0.07, +0.29] (240,000 games); with the combination off +0.11.",
+   "expert": "out"
+  },
+  "The Last Agni Kai": {
+   "job": "Take away the creature or permanent that blocks her or threatens us, best at instant speed and copied.",
+   "doers": [
+    "Amphibian Downpour",
+    "Bitter Triumph",
+    "Chaos Warp",
+    "Kolaghan's Command",
+    "Mana Leak",
+    "Narset's Reversal",
+    "Negate",
+    "Snap",
+    "Swan Song",
+    "Terminate"
+   ],
+   "needed": 8,
+   "needed_from": "density sweep 'answers' (14 pieces today; one, two and three more, net of the same number of good cards of other jobs): +0.02/-0.36/-1.04 as measured, +0.07/-0.34/-1.04 with the Reversal combination off; one less for a good card of another job +0.72 / +0.58. The simulator pays this job too little, so the sweep shows no gain from more pieces and cannot prove that fewer would be right; the number is the minimum of the plan, 8",
+   "fit": "Azula deals and takes the damage of the fight, so the card puts the piece the deck depends on at risk; the red mana it keeps lasts one turn.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.45 [-0.75, -0.14] (24,000 games); with the combination off -0.08.",
+   "expert": "close"
+  },
+  "The Revelations of Ezio": {
+   "job": "Take away the creature or permanent that blocks her or threatens us, best at instant speed and copied.",
+   "doers": [
+    "Amphibian Downpour",
+    "Bitter Triumph",
+    "Chaos Warp",
+    "Kolaghan's Command",
+    "Mana Leak",
+    "Narset's Reversal",
+    "Negate",
+    "Snap",
+    "Swan Song",
+    "Terminate"
+   ],
+   "needed": 8,
+   "needed_from": "density sweep 'answers' (14 pieces today; one, two and three more, net of the same number of good cards of other jobs): +0.02/-0.36/-1.04 as measured, +0.07/-0.34/-1.04 with the Reversal combination off; one less for a good card of another job +0.72 / +0.58. The simulator pays this job too little, so the sweep shows no gain from more pieces and cannot prove that fewer would be right; the number is the minimum of the plan, 8",
+   "fit": "The first chapter needs a tapped creature and the other two need Assassins; the deck has none.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.76 [-1.07, -0.45] (24,000 games); with the combination off -0.35.",
+   "expert": "out"
+  },
+  "The Stasis Coffin": {
+   "job": "Hold the attacks back while Azula is tapped.",
+   "doers": [
+    "Nightscape Familiar",
+    "Octopus Form",
+    "Propaganda",
+    "Torrential Gearhulk"
+   ],
+   "needed": 4,
+   "needed_from": "no density sweep was run for this job; the support line of the plan asks for 4",
+   "fit": "Five mana in all to protect us once, and never Azula, whose deaths are the largest loss of this deck.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.83 [-1.14, -0.51] (24,000 games); with the combination off -0.24.",
+   "expert": "out"
+  },
+  "Thorn of the Black Rose": {
+   "job": "Turn mana into cards, before her attack or copied inside it, so that every combat has spells to copy.",
+   "doers": [
+    "Abandon Attachments",
+    "Archmage Emeritus",
+    "Big Score",
+    "Fact or Fiction",
+    "Fists of Flame",
+    "Glamdring, Foe-hammer // Gleam of Death",
+    "Narset, Parter of Veils",
+    "Pull from Tomorrow",
+    "Solstice Revelations",
+    "Thirst for Knowledge",
+    "Thrill of Possibility",
+    "Tome of Legends"
+   ],
+   "needed": 14,
+   "needed_from": "density sweep 'draw' (12 pieces today; one, two and three more, net of the same number of good cards of other jobs): +1.09/+1.65/+1.81 as measured, +1.23/+1.60/+1.46 with the Reversal combination off; one less for a good card of another job +0.35 / +0.48; the number that helps is 15 as measured and 14 with the combination off, so 14; the list has 12, the minimum of the plan (see seat_test)",
+   "fit": "The monarchy goes to the first opponent whose creature connects while Azula is tapped after her attack.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.14 [-0.46, +0.18] (24,000 games); with the combination off -0.23.",
+   "expert": "out",
+   "seat_test": "Block of the 2 missing pieces (Escape Detection + Waterbending Lesson) in the seats that nobody defends (Blazing Crescendo, Canyon Slough), whole deck against whole deck: +0.05 W, 99 % interval -0.35 to +0.46, 40,000 games. The sweep would use more, but no open seat pays for them.",
+   "seat_gain": 0.05
+  },
+  "Ultimate Price": {
+   "job": "Take away the creature or permanent that blocks her or threatens us, best at instant speed and copied.",
+   "doers": [
+    "Amphibian Downpour",
+    "Bitter Triumph",
+    "Chaos Warp",
+    "Kolaghan's Command",
+    "Mana Leak",
+    "Narset's Reversal",
+    "Negate",
+    "Snap",
+    "Swan Song",
+    "Terminate"
+   ],
+   "needed": 8,
+   "needed_from": "density sweep 'answers' (14 pieces today; one, two and three more, net of the same number of good cards of other jobs): +0.02/-0.36/-1.04 as measured, +0.07/-0.34/-1.04 with the Reversal combination off; one less for a good card of another job +0.72 / +0.58. The simulator pays this job too little, so the sweep shows no gain from more pieces and cannot prove that fewer would be right; the number is the minimum of the plan, 8",
+   "fit": "It misses multicoloured commanders, three of the owner's four friends among them.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.71 [-1.03, -0.39] (24,000 games); with the combination off -0.25.",
+   "expert": "close"
+  },
+  "Unable to Scream": {
+   "job": "Take away the creature or permanent that blocks her or threatens us, best at instant speed and copied.",
+   "doers": [
+    "Amphibian Downpour",
+    "Bitter Triumph",
+    "Chaos Warp",
+    "Kolaghan's Command",
+    "Mana Leak",
+    "Narset's Reversal",
+    "Negate",
+    "Snap",
+    "Swan Song",
+    "Terminate"
+   ],
+   "needed": 8,
+   "needed_from": "density sweep 'answers' (14 pieces today; one, two and three more, net of the same number of good cards of other jobs): +0.02/-0.36/-1.04 as measured, +0.07/-0.34/-1.04 with the Reversal combination off; one less for a good card of another job +0.72 / +0.58. The simulator pays this job too little, so the sweep shows no gain from more pieces and cannot prove that fewer would be right; the number is the minimum of the plan, 8",
+   "fit": "An aura at sorcery speed that leaves a 0/2 to block with and a commander that can be sacrificed and cast again.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.65 [-0.98, -0.33] (24,000 games); with the combination off -0.17.",
+   "expert": "out"
+  },
+  "Undying Malice": {
+   "job": "Keep Azula alive and attacking, and the win turn safe.",
+   "doers": [
+    "Champion's Helm",
+    "Mana Leak",
+    "Narset's Reversal",
+    "Negate",
+    "Octopus Form",
+    "Propaganda",
+    "Redirect",
+    "Redirect Lightning",
+    "Return the Favor",
+    "Swan Song",
+    "Swiftfoot Boots"
+   ],
+   "needed": 6,
+   "needed_from": "density sweep 'protection' (12 pieces today; one, two and three more, net of the same number of good cards of other jobs): -0.59/-0.82/-1.77 as measured, -0.38/-0.36/-1.36 with the Reversal combination off; one less for a good card of another job +0.68 / +0.69. The simulator pays this job too little, so the sweep shows no gain from more pieces and cannot prove that fewer would be right; the number is the minimum of the plan, 6. Ceiling measured apart: if nothing could remove her in any game, W would rise by 19.35 as measured and 16.19 with the combination off, but the five protection cards together give only 1.85 / 1.74",
+   "fit": "She returns tapped and out of combat, and exile and bounce ignore it; it gains a loop only with two other cards in play.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.08 [-0.39, +0.24] (24,000 games); with the combination off +0.06.",
+   "expert": "close"
+  },
+  "Unleash Fury": {
+   "job": "End the game against three opponents.",
+   "doers": [
+    "Comet Storm",
+    "Electrodominance",
+    "Narset's Reversal",
+    "Dualcaster Mage"
+   ],
+   "needed": 2,
+   "needed_from": "no density sweep was run for this job; the gate asks for two separate win routes, one of them not combat; the number is not measured",
+   "fit": "It doubles her power for one player. It takes out an opponent in about half of the times it is cast, but it is cast in one game in four and waits in hand in the others.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.75 [-1.05, -0.44] (24,000 games); with the combination off -0.51.",
+   "expert": "out"
+  },
+  "Venser, Shaper Savant": {
+   "job": "Take away the creature or permanent that blocks her or threatens us, best at instant speed and copied.",
+   "doers": [
+    "Amphibian Downpour",
+    "Bitter Triumph",
+    "Chaos Warp",
+    "Kolaghan's Command",
+    "Mana Leak",
+    "Narset's Reversal",
+    "Negate",
+    "Snap",
+    "Swan Song",
+    "Terminate"
+   ],
+   "needed": 8,
+   "needed_from": "density sweep 'answers' (14 pieces today; one, two and three more, net of the same number of good cards of other jobs): +0.02/-0.36/-1.04 as measured, +0.07/-0.34/-1.04 with the Reversal combination off; one less for a good card of another job +0.72 / +0.58. The simulator pays this job too little, so the sweep shows no gain from more pieces and cannot prove that fewer would be right; the number is the minimum of the plan, 8",
+   "fit": "Four mana with double blue, which firebending does not pay, for one bounce.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.66 [-0.98, -0.35] (24,000 games); with the combination off -0.35.",
+   "expert": "in"
+  },
+  "Vibrant Cityscape": {
+   "job": "Give two of her three colours from one land.",
+   "doers": [
+    "Canyon Slough",
+    "Cascade Bluffs",
+    "Choked Estuary",
+    "Command Tower",
+    "Darkwater Catacombs",
+    "Dragonskull Summit",
+    "Drowned Catacomb",
+    "Exotic Orchard",
+    "Foreboding Ruins",
+    "Frostboil Snarl",
+    "Path of Ancestry",
+    "Shadowblood Ridge",
+    "Shivan Reef",
+    "Smoldering Marsh",
+    "Sulfur Falls",
+    "Sunken Hollow",
+    "Sunken Ruins"
+   ],
+   "needed": 0,
+   "needed_from": "no density sweep was run for this job; the plan sets the number of lands (36), and a land may only take the seat of a land",
+   "fit": "Its basic enters tapped, a turn late in the curve that puts her in play on turn four, and it gives one colour only.",
+   "price": "In the seat of Fire Nation Palace the whole deck changes by +0.18 [+0.07, +0.29] (240,000 games); with the combination off +0.11.",
+   "expert": "out"
+  },
+  "Waterbender Ascension": {
+   "job": "Open the way for her attack past many or big blockers.",
+   "doers": [
+    "Aether Gale",
+    "Amphibian Downpour",
+    "Comet Storm",
+    "Electrodominance",
+    "Haunted Cloak",
+    "Ozai, the Phoenix King",
+    "Ritual of Soot",
+    "Rogue's Passage",
+    "Turnabout",
+    "Bitter Triumph",
+    "Champion's Helm",
+    "Chaos Warp",
+    "Snap",
+    "Terminate"
+   ],
+   "needed": 10,
+   "needed_from": "density sweep 'team evasion' (3 pieces today; one, two and three more, net of the same number of good cards of other jobs): -0.78/-1.20/no free card as measured, -0.66/-1.22/no free card with the Reversal combination off; one less for a good card of another job +1.15 / +1.21. The simulator pays this job too little, so the sweep shows no gain from more pieces and cannot prove that fewer would be right; the number is the minimum of the plan (through_wide_board, 10). Ceiling measured apart: if she could never be blocked in any game, W would rise by 2.67 as measured and 2.98 with the combination off",
+   "fit": "It draws from the fourth hit and pays four mana to make her unblockable; she attacks about two and a half times a game.",
+   "price": "In the seat of Shred Memory the whole deck changes by -1.35 [-1.70, -0.99] (24,000 games); with the combination off -0.18.",
+   "expert": "out"
+  },
+  "Waterbending Lesson": {
+   "job": "Turn mana into cards, before her attack or copied inside it, so that every combat has spells to copy.",
+   "doers": [
+    "Abandon Attachments",
+    "Archmage Emeritus",
+    "Big Score",
+    "Fact or Fiction",
+    "Fists of Flame",
+    "Glamdring, Foe-hammer // Gleam of Death",
+    "Narset, Parter of Veils",
+    "Pull from Tomorrow",
+    "Solstice Revelations",
+    "Thirst for Knowledge",
+    "Thrill of Possibility",
+    "Tome of Legends"
+   ],
+   "needed": 14,
+   "needed_from": "density sweep 'draw' (12 pieces today; one, two and three more, net of the same number of good cards of other jobs): +1.09/+1.65/+1.81 as measured, +1.23/+1.60/+1.46 with the Reversal combination off; one less for a good card of another job +0.35 / +0.48; the number that helps is 15 as measured and 14 with the combination off, so 14; the list has 12, the minimum of the plan (see seat_test)",
+   "fit": "Four mana at sorcery speed for three cards minus one: it is cast before the attack and takes the turn's mana from the window.",
+   "price": "In the seat of Electrodominance the whole deck changes by +0.40 [+0.27, +0.52] (240,000 games); with the combination off -0.34.",
+   "expert": "out",
+   "seat_test": "Block of the 2 missing pieces (Escape Detection + Waterbending Lesson) in the seats that nobody defends (Blazing Crescendo, Canyon Slough), whole deck against whole deck: +0.05 W, 99 % interval -0.35 to +0.46, 40,000 games. The sweep would use more, but no open seat pays for them.",
+   "seat_gain": 0.05
+  },
+  "Yue, the Moon Spirit": {
+   "job": "Reward each spell or copy, or copy once more on top of the commander.",
+   "doers": [
+    "Archmage Emeritus",
+    "Dualcaster Mage",
+    "Electro, Assaulting Battery",
+    "Return the Favor",
+    "Storm-Kiln Artist",
+    "Torrential Gearhulk",
+    "Fire Lord Azula"
+   ],
+   "needed": 6,
+   "needed_from": "density sweep 'payoffs' (9 pieces today; one, two and three more, net of the same number of good cards of other jobs): -0.68/-1.71/-2.18 as measured, -0.51/-1.25/-1.68 with the Reversal combination off; one less for a good card of another job +0.15 / +0.76; the minimum of the plan is 6 with the commander",
+   "fit": "Four mana, a turn of waiting and five more to cast one spell free, in a deck whose spells cost under three.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.86 [-1.17, -0.55] (24,000 games); with the combination off -0.40.",
+   "expert": "out"
+  },
+  "Zuko, Exiled Prince": {
+   "job": "Turn mana into cards, before her attack or copied inside it, so that every combat has spells to copy.",
+   "doers": [
+    "Abandon Attachments",
+    "Archmage Emeritus",
+    "Big Score",
+    "Fact or Fiction",
+    "Fists of Flame",
+    "Glamdring, Foe-hammer // Gleam of Death",
+    "Narset, Parter of Veils",
+    "Pull from Tomorrow",
+    "Solstice Revelations",
+    "Thirst for Knowledge",
+    "Thrill of Possibility",
+    "Tome of Legends"
+   ],
+   "needed": 14,
+   "needed_from": "density sweep 'draw' (12 pieces today; one, two and three more, net of the same number of good cards of other jobs): +1.09/+1.65/+1.81 as measured, +1.23/+1.60/+1.46 with the Reversal combination off; one less for a good card of another job +0.35 / +0.48; the number that helps is 15 as measured and 14 with the combination off, so 14; the list has 12, the minimum of the plan (see seat_test)",
+   "fit": "Three mana for each card, which is lost if it is not played that turn, and his own mana comes only when a 4/3 attacks and lives.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.64 [-0.96, -0.33] (24,000 games); with the combination off -0.20.",
+   "expert": "out",
+   "seat_test": "Block of the 2 missing pieces (Escape Detection + Waterbending Lesson) in the seats that nobody defends (Blazing Crescendo, Canyon Slough), whole deck against whole deck: +0.05 W, 99 % interval -0.35 to +0.46, 40,000 games. The sweep would use more, but no open seat pays for them.",
+   "seat_gain": 0.05
+  },
+  "Cruel Administrator": {
+   "job": "Give mana inside her combat, or keep it, for the second and third spell.",
+   "doers": [
+    "Big Score",
+    "Electro, Assaulting Battery",
+    "Fire Nation Palace",
+    "Frantic Search",
+    "Glamdring, Foe-hammer // Gleam of Death",
+    "Horizon Stone",
+    "Ozai, the Phoenix King",
+    "Snap",
+    "Storm-Kiln Artist",
+    "Turnabout"
+   ],
+   "needed": 6,
+   "needed_from": "mana keepers sweep, 0 to 4 keepers with the free seats given to good cards of other jobs: +2.36/+1.83/+1.28/+0.89/+0.30 as measured, +0.60/+0.59/+0.36/+0.53/+0.50 with the combination off; with blanks each keeper adds; the minimum of the plan is 6",
+   "fit": "Five mana for a body whose first Soldier comes a turn later and brings one red.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.84 [-1.15, -0.54] (24,000 games); with the combination off -0.40.",
+   "expert": "out"
+  },
+  "Dragonfly Swarm": {
+   "job": "Open the way for her attack past many or big blockers.",
+   "doers": [
+    "Aether Gale",
+    "Amphibian Downpour",
+    "Comet Storm",
+    "Electrodominance",
+    "Haunted Cloak",
+    "Ozai, the Phoenix King",
+    "Ritual of Soot",
+    "Rogue's Passage",
+    "Turnabout",
+    "Bitter Triumph",
+    "Champion's Helm",
+    "Chaos Warp",
+    "Snap",
+    "Terminate"
+   ],
+   "needed": 10,
+   "needed_from": "density sweep 'team evasion' (3 pieces today; one, two and three more, net of the same number of good cards of other jobs): -0.78/-1.20/no free card as measured, -0.66/-1.22/no free card with the Reversal combination off; one less for a good card of another job +1.15 / +1.21. The simulator pays this job too little, so the sweep shows no gain from more pieces and cannot prove that fewer would be right; the number is the minimum of the plan (through_wide_board, 10). Ceiling measured apart: if she could never be blocked in any game, W would rise by 2.67 as measured and 2.98 with the combination off",
+   "fit": "One more attacker for one player at a time, with nothing for the turn she attacks.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.76 [-1.07, -0.44] (24,000 games); with the combination off -0.31.",
+   "expert": "out"
+  },
+  "Goblin Bombardment": {
+   "job": "End the game against three opponents.",
+   "doers": [
+    "Comet Storm",
+    "Electrodominance",
+    "Narset's Reversal",
+    "Dualcaster Mage"
+   ],
+   "needed": 2,
+   "needed_from": "no density sweep was run for this job; the gate asks for two separate win routes, one of them not combat; the number is not measured",
+   "fit": "Few creatures and few tokens to throw, one damage each; its loop needs two other cards in hand.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.83 [-1.14, -0.52] (24,000 games); with the combination off -0.27.",
+   "expert": "out"
+  },
+  "Moraug, Fury of Akoum": {
+   "job": "End the game against three opponents.",
+   "doers": [
+    "Comet Storm",
+    "Electrodominance",
+    "Narset's Reversal",
+    "Dualcaster Mage"
+   ],
+   "needed": 2,
+   "needed_from": "no density sweep was run for this job; the gate asks for two separate win routes, one of them not combat; the number is not measured",
+   "fit": "Six mana for one more combat, and only with a land kept for the turn, in a deck that wins inside a single combat.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.78 [-1.09, -0.48] (24,000 games); with the combination off -0.47.",
+   "expert": "out"
+  },
+  "Ty Lee, Chi Blocker": {
+   "job": "Take away the creature or permanent that blocks her or threatens us, best at instant speed and copied.",
+   "doers": [
+    "Amphibian Downpour",
+    "Bitter Triumph",
+    "Chaos Warp",
+    "Kolaghan's Command",
+    "Mana Leak",
+    "Narset's Reversal",
+    "Negate",
+    "Snap",
+    "Swan Song",
+    "Terminate"
+   ],
+   "needed": 8,
+   "needed_from": "density sweep 'answers' (14 pieces today; one, two and three more, net of the same number of good cards of other jobs): +0.02/-0.36/-1.04 as measured, +0.07/-0.34/-1.04 with the Reversal combination off; one less for a good card of another job +0.72 / +0.58. The simulator pays this job too little, so the sweep shows no gain from more pieces and cannot prove that fewer would be right; the number is the minimum of the plan, 8",
+   "fit": "A body that must stay in play to hold one creature; the legend rule keeps a single one when she copies the spell.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.79 [-1.10, -0.48] (24,000 games); with the combination off -0.28.",
+   "expert": "out"
+  },
+  "Coastal Piracy": {
+   "job": "Turn mana into cards, before her attack or copied inside it, so that every combat has spells to copy.",
+   "doers": [
+    "Abandon Attachments",
+    "Archmage Emeritus",
+    "Big Score",
+    "Fact or Fiction",
+    "Fists of Flame",
+    "Glamdring, Foe-hammer // Gleam of Death",
+    "Narset, Parter of Veils",
+    "Pull from Tomorrow",
+    "Solstice Revelations",
+    "Thirst for Knowledge",
+    "Thrill of Possibility",
+    "Tome of Legends"
+   ],
+   "needed": 14,
+   "needed_from": "density sweep 'draw' (12 pieces today; one, two and three more, net of the same number of good cards of other jobs): +1.09/+1.65/+1.81 as measured, +1.23/+1.60/+1.46 with the Reversal combination off; one less for a good card of another job +0.35 / +0.48; the number that helps is 15 as measured and 14 with the combination off, so 14; the list has 12, the minimum of the plan (see seat_test)",
+   "fit": "Four mana on her own turn, and then one card only when our single attacker connects, which the plan does not need her to do.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.52 [-0.83, -0.21] (24,000 games); with the combination off -0.34.",
+   "expert": "out",
+   "seat_test": "Block of the 2 missing pieces (Escape Detection + Waterbending Lesson) in the seats that nobody defends (Blazing Crescendo, Canyon Slough), whole deck against whole deck: +0.05 W, 99 % interval -0.35 to +0.46, 40,000 games. The sweep would use more, but no open seat pays for them.",
+   "seat_gain": 0.05
+  },
+  "Zuko's Exile": {
+   "job": "Take away the creature or permanent that blocks her or threatens us, best at instant speed and copied.",
+   "doers": [
+    "Amphibian Downpour",
+    "Bitter Triumph",
+    "Chaos Warp",
+    "Kolaghan's Command",
+    "Mana Leak",
+    "Narset's Reversal",
+    "Negate",
+    "Snap",
+    "Swan Song",
+    "Terminate"
+   ],
+   "needed": 8,
+   "needed_from": "density sweep 'answers' (14 pieces today; one, two and three more, net of the same number of good cards of other jobs): +0.02/-0.36/-1.04 as measured, +0.07/-0.34/-1.04 with the Reversal combination off; one less for a good card of another job +0.72 / +0.58. The simulator pays this job too little, so the sweep shows no gain from more pieces and cannot prove that fewer would be right; the number is the minimum of the plan, 8",
+   "fit": "Five mana, so no second instant in her combat, and its owner gets a Clue.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.60 [-0.90, -0.30] (24,000 games); with the combination off -0.45.",
+   "expert": "out"
+  },
+  "Professor Zei, Anthropologist": {
+   "job": "Turn mana into cards, before her attack or copied inside it, so that every combat has spells to copy.",
+   "doers": [
+    "Abandon Attachments",
+    "Archmage Emeritus",
+    "Big Score",
+    "Fact or Fiction",
+    "Fists of Flame",
+    "Glamdring, Foe-hammer // Gleam of Death",
+    "Narset, Parter of Veils",
+    "Pull from Tomorrow",
+    "Solstice Revelations",
+    "Thirst for Knowledge",
+    "Thrill of Possibility",
+    "Tome of Legends"
+   ],
+   "needed": 14,
+   "needed_from": "density sweep 'draw' (12 pieces today; one, two and three more, net of the same number of good cards of other jobs): +1.09/+1.65/+1.81 as measured, +1.23/+1.60/+1.46 with the Reversal combination off; one less for a good card of another job +0.35 / +0.48; the number that helps is 15 as measured and 14 with the combination off, so 14; the list has 12, the minimum of the plan (see seat_test)",
+   "fit": "Cards one for one from the turn after he lands, and a single spell bought back for his own body.",
+   "price": "In the seat of Electrodominance the whole deck changes by +0.00 [-0.33, +0.33] (24,000 games); with the combination off +0.17.",
+   "expert": "close",
+   "seat_test": "Block of the 2 missing pieces (Escape Detection + Waterbending Lesson) in the seats that nobody defends (Blazing Crescendo, Canyon Slough), whole deck against whole deck: +0.05 W, 99 % interval -0.35 to +0.46, 40,000 games. The sweep would use more, but no open seat pays for them.",
+   "seat_gain": 0.05
+  },
+  "Jhoira, Weatherlight Captain": {
+   "job": "Turn mana into cards, before her attack or copied inside it, so that every combat has spells to copy.",
+   "doers": [
+    "Abandon Attachments",
+    "Archmage Emeritus",
+    "Big Score",
+    "Fact or Fiction",
+    "Fists of Flame",
+    "Glamdring, Foe-hammer // Gleam of Death",
+    "Narset, Parter of Veils",
+    "Pull from Tomorrow",
+    "Solstice Revelations",
+    "Thirst for Knowledge",
+    "Thrill of Possibility",
+    "Tome of Legends"
+   ],
+   "needed": 14,
+   "needed_from": "density sweep 'draw' (12 pieces today; one, two and three more, net of the same number of good cards of other jobs): +1.09/+1.65/+1.81 as measured, +1.23/+1.60/+1.46 with the Reversal combination off; one less for a good card of another job +0.35 / +0.48; the number that helps is 15 as measured and 14 with the combination off, so 14; the list has 12, the minimum of the plan (see seat_test)",
+   "fit": "Most historic cards of the deck are rocks and Equipment cast before she would land, and no instant draws with her.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.66 [-0.97, -0.34] (24,000 games); with the combination off -0.20.",
+   "expert": "out",
+   "seat_test": "Block of the 2 missing pieces (Escape Detection + Waterbending Lesson) in the seats that nobody defends (Blazing Crescendo, Canyon Slough), whole deck against whole deck: +0.05 W, 99 % interval -0.35 to +0.46, 40,000 games. The sweep would use more, but no open seat pays for them.",
+   "seat_gain": 0.05
+  },
+  "Lo and Li, Twin Tutors": {
+   "job": "Find a missing piece of a line, or the protection for it.",
+   "doers": [
+    "Entomb",
+    "Mystical Teachings",
+    "Shred Memory",
+    "Solve the Equation"
+   ],
+   "needed": 0,
+   "needed_from": "no density sweep was run for this job; the plan sets no minimum for tutors",
+   "fit": "Five mana, and the Nobles and Lessons they find are no part of a line.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.52 [-0.84, -0.20] (24,000 games); with the combination off -0.21.",
+   "expert": "out"
+  },
+  "Mindslaver": {
+   "job": "End the game against three opponents.",
+   "doers": [
+    "Comet Storm",
+    "Electrodominance",
+    "Narset's Reversal",
+    "Dualcaster Mage"
+   ],
+   "needed": 2,
+   "needed_from": "no density sweep was run for this job; the gate asks for two separate win routes, one of them not combat; the number is not measured",
+   "fit": "Ten mana for one turn of one player leaves two who answer. The owner played it and disliked it: the table turns against him, a cost the simulator does not see. His choice.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.74 [-1.05, -0.43] (24,000 games); with the combination off -0.27.",
+   "expert": "out"
+  },
+  "Fellwar Stone": {
+   "job": "Cast Azula on turn 3 or 4 and pay for the turns with several spells.",
+   "doers": [
+    "Arcane Signet",
+    "Chromatic Lantern",
+    "Dimir Signet",
+    "Everflowing Chalice",
+    "Glamdring, Foe-hammer // Gleam of Death",
+    "Izzet Signet",
+    "Mind Stone",
+    "Nightscape Familiar",
+    "Rakdos Signet",
+    "Sol Ring"
+   ],
+   "needed": 10,
+   "needed_from": "density sweep 'ramp' (10 pieces today; one, two and three more, net of the same number of good cards of other jobs): +0.32/+0.01/-1.01 as measured, +0.23/-0.14/-0.69 with the Reversal combination off; one less for a good card of another job +0.26 / +0.22; the number that helps in both conditions is 10, rocks and cost reducers together (11 as measured only); the profile asks for 12 and the plan counts the spells that make or untap mana for the rest",
+   "fit": "A rock at two mana whose colour depends on the lands of the opponents.",
+   "price": "In the seat of Izzet Signet the whole deck changes by +0.26 [+0.14, +0.38] (80,000 games); with the combination off +0.06.",
+   "expert": "in"
+  },
+  "Insight Engine": {
+   "job": "Turn mana into cards, before her attack or copied inside it, so that every combat has spells to copy.",
+   "doers": [
+    "Abandon Attachments",
+    "Archmage Emeritus",
+    "Big Score",
+    "Fact or Fiction",
+    "Fists of Flame",
+    "Glamdring, Foe-hammer // Gleam of Death",
+    "Narset, Parter of Veils",
+    "Pull from Tomorrow",
+    "Solstice Revelations",
+    "Thirst for Knowledge",
+    "Thrill of Possibility",
+    "Tome of Legends"
+   ],
+   "needed": 14,
+   "needed_from": "density sweep 'draw' (12 pieces today; one, two and three more, net of the same number of good cards of other jobs): +1.09/+1.65/+1.81 as measured, +1.23/+1.60/+1.46 with the Reversal combination off; one less for a good card of another job +0.35 / +0.48; the number that helps is 15 as measured and 14 with the combination off, so 14; the list has 12, the minimum of the plan (see seat_test)",
+   "fit": "Two mana in every turn, taken from the copied instants, and its first card comes a turn after it lands.",
+   "price": "In the seat of Electrodominance the whole deck changes by +0.33 [+0.22, +0.44] (240,000 games); with the combination off +0.20.",
+   "expert": "out",
+   "seat_test": "Block of the 2 missing pieces (Escape Detection + Waterbending Lesson) in the seats that nobody defends (Blazing Crescendo, Canyon Slough), whole deck against whole deck: +0.05 W, 99 % interval -0.35 to +0.46, 40,000 games. The sweep would use more, but no open seat pays for them.",
+   "seat_gain": 0.05
+  },
+  "Diabolic Tutor": {
+   "job": "Find a missing piece of a line, or the protection for it.",
+   "doers": [
+    "Entomb",
+    "Mystical Teachings",
+    "Shred Memory",
+    "Solve the Equation"
+   ],
+   "needed": 0,
+   "needed_from": "no density sweep was run for this job; the plan sets no minimum for tutors",
+   "fit": "Four mana at sorcery speed for one card: the turn it is cast has no window.",
+   "price": "In the seat of Electrodominance the whole deck changes by +0.72 [+0.59, +0.84] (240,000 games); with the combination off +0.12.",
+   "expert": "in"
+  },
+  "Frostcliff Siege": {
+   "job": "Let her attack the turn she lands or comes back.",
+   "doers": [
+    "Expedite",
+    "Haunted Cloak",
+    "Swiftfoot Boots"
+   ],
+   "needed": 4,
+   "needed_from": "density sweep 'haste' (4 pieces today; one, two and three more, net of the same number of good cards of other jobs): no free card/no free card/no free card as measured, no free card/no free card/no free card with the Reversal combination off; one less for a good card of another job +0.89 / +0.81. The simulator pays this job too little, so the sweep shows no gain from more pieces and cannot prove that fewer would be right; the number is the minimum of the plan, 4. Ceiling measured apart: free haste for her in every game is worth +0.73 as measured and +0.42 with the combination off",
+   "fit": "It must choose between haste and cards as it enters; free haste for her in every game is worth less than one point of W to this deck.",
+   "price": "In the seat of Hidden Footblade the whole deck changes by -0.33 [-0.56, -0.10] (24,000 games); with the combination off +0.03.",
+   "expert": "in",
+   "seat_test": "Block of the 1 missing piece (Hidden Footblade) in the seat that nobody defends (Blazing Crescendo), whole deck against whole deck: -1.01 W, 99 % interval -1.26 to -0.76, 40,000 games. The sweep would use more, but no open seat pays for them.",
+   "seat_gain": -1.01
+  },
+  "Cover of Darkness": {
+   "job": "Open the way for her attack past many or big blockers.",
+   "doers": [
+    "Aether Gale",
+    "Amphibian Downpour",
+    "Comet Storm",
+    "Electrodominance",
+    "Haunted Cloak",
+    "Ozai, the Phoenix King",
+    "Ritual of Soot",
+    "Rogue's Passage",
+    "Turnabout",
+    "Bitter Triumph",
+    "Champion's Helm",
+    "Chaos Warp",
+    "Snap",
+    "Terminate"
+   ],
+   "needed": 10,
+   "needed_from": "density sweep 'team evasion' (3 pieces today; one, two and three more, net of the same number of good cards of other jobs): -0.78/-1.20/no free card as measured, -0.66/-1.22/no free card with the Reversal combination off; one less for a good card of another job +1.15 / +1.21. The simulator pays this job too little, so the sweep shows no gain from more pieces and cannot prove that fewer would be right; the number is the minimum of the plan (through_wide_board, 10). Ceiling measured apart: if she could never be blocked in any game, W would rise by 2.67 as measured and 2.98 with the combination off",
+   "fit": "Fear for one creature, with black and artifact creatures still able to block; making her unblockable in every game is worth about three points of W, so a part of it is a small part of that.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.87 [-1.19, -0.55] (24,000 games); with the combination off -0.33.",
+   "expert": "out"
+  },
+  "Day of Black Sun": {
+   "job": "Clear a board that has got ahead, or the wall of blockers, in one card.",
+   "doers": [
+    "Aether Gale",
+    "Ritual of Soot"
+   ],
+   "needed": 2,
+   "needed_from": "density sweep 'answers' (14 pieces today; one, two and three more, net of the same number of good cards of other jobs): +0.02/-0.36/-1.04 as measured, +0.07/-0.34/-1.04 with the Reversal combination off; one less for a good card of another job +0.72 / +0.58. The simulator pays this job too little, so the sweep shows no gain from more pieces and cannot prove that fewer would be right; the number is the minimum of the plan, 2",
+   "fit": "With X high enough for the big creatures it also destroys Azula and our own board.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.75 [-1.07, -0.42] (24,000 games); with the combination off -0.29.",
+   "expert": "in"
+  },
+  "Thermo-Alchemist": {
+   "job": "Reward each spell or copy, or copy once more on top of the commander.",
+   "doers": [
+    "Archmage Emeritus",
+    "Dualcaster Mage",
+    "Electro, Assaulting Battery",
+    "Return the Favor",
+    "Storm-Kiln Artist",
+    "Torrential Gearhulk",
+    "Fire Lord Azula"
+   ],
+   "needed": 6,
+   "needed_from": "density sweep 'payoffs' (9 pieces today; one, two and three more, net of the same number of good cards of other jobs): -0.68/-1.71/-2.18 as measured, -0.51/-1.25/-1.68 with the Reversal combination off; one less for a good card of another job +0.15 / +0.76; the minimum of the plan is 6 with the commander",
+   "fit": "One damage to each opponent for each spell, not for the copies, and any ping kills it.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.54 [-0.86, -0.22] (24,000 games); with the combination off -0.29.",
+   "expert": "in"
+  },
+  "Black Market Connections": {
+   "job": "Turn mana into cards, before her attack or copied inside it, so that every combat has spells to copy.",
+   "doers": [
+    "Abandon Attachments",
+    "Archmage Emeritus",
+    "Big Score",
+    "Fact or Fiction",
+    "Fists of Flame",
+    "Glamdring, Foe-hammer // Gleam of Death",
+    "Narset, Parter of Veils",
+    "Pull from Tomorrow",
+    "Solstice Revelations",
+    "Thirst for Knowledge",
+    "Thrill of Possibility",
+    "Tome of Legends"
+   ],
+   "needed": 14,
+   "needed_from": "density sweep 'draw' (12 pieces today; one, two and three more, net of the same number of good cards of other jobs): +1.09/+1.65/+1.81 as measured, +1.23/+1.60/+1.46 with the Reversal combination off; one less for a good card of another job +0.35 / +0.48; the number that helps is 15 as measured and 14 with the combination off, so 14; the list has 12, the minimum of the plan (see seat_test)",
+   "fit": "Cards and mana every turn for life every turn, at three mana in the turn before Azula.",
+   "price": "In the seat of Electrodominance the whole deck changes by +0.72 [+0.60, +0.84] (240,000 games); with the combination off +0.90.",
+   "expert": "in",
+   "seat_test": "Block of the 2 missing pieces (Escape Detection + Waterbending Lesson) in the seats that nobody defends (Blazing Crescendo, Canyon Slough), whole deck against whole deck: +0.05 W, 99 % interval -0.35 to +0.46, 40,000 games. The sweep would use more, but no open seat pays for them.",
+   "seat_gain": 0.05
+  },
+  "Deflecting Swat": {
+   "job": "Keep Azula alive and attacking, and the win turn safe.",
+   "doers": [
+    "Champion's Helm",
+    "Mana Leak",
+    "Narset's Reversal",
+    "Negate",
+    "Octopus Form",
+    "Propaganda",
+    "Redirect",
+    "Redirect Lightning",
+    "Return the Favor",
+    "Swan Song",
+    "Swiftfoot Boots"
+   ],
+   "needed": 6,
+   "needed_from": "density sweep 'protection' (12 pieces today; one, two and three more, net of the same number of good cards of other jobs): -0.59/-0.82/-1.77 as measured, -0.38/-0.36/-1.36 with the Reversal combination off; one less for a good card of another job +0.68 / +0.69. The simulator pays this job too little, so the sweep shows no gain from more pieces and cannot prove that fewer would be right; the number is the minimum of the plan, 6. Ceiling measured apart: if nothing could remove her in any game, W would rise by 19.35 as measured and 16.19 with the combination off, but the five protection cards together give only 1.85 / 1.74",
+   "fit": "Free while Azula is in play, so it keeps the mana of the window; it would be welcome here, and only the shared copies decide it.",
+   "price": "In the seat of Shred Memory the whole deck changes by +0.03 [-0.18, +0.23] (80,000 games); with the combination off +1.08.",
+   "expert": "in"
+  },
+  "Underground River": {
+   "job": "Give two of her three colours from one land.",
+   "doers": [
+    "Canyon Slough",
+    "Cascade Bluffs",
+    "Choked Estuary",
+    "Command Tower",
+    "Darkwater Catacombs",
+    "Dragonskull Summit",
+    "Drowned Catacomb",
+    "Exotic Orchard",
+    "Foreboding Ruins",
+    "Frostboil Snarl",
+    "Path of Ancestry",
+    "Shadowblood Ridge",
+    "Shivan Reef",
+    "Smoldering Marsh",
+    "Sulfur Falls",
+    "Sunken Hollow",
+    "Sunken Ruins"
+   ],
+   "needed": 0,
+   "needed_from": "no density sweep was run for this job; the plan sets the number of lands (36), and a land may only take the seat of a land",
+   "fit": "An untapped blue and black land for one damage each time; it would be welcome in the mana base, and the shared copies decide it.",
+   "price": "In the seat of Fire Nation Palace the whole deck changes by +0.38 [+0.29, +0.46] (240,000 games); with the combination off +0.07.",
+   "expert": "in"
+  },
+  "Sulfurous Springs": {
+   "job": "Give two of her three colours from one land.",
+   "doers": [
+    "Canyon Slough",
+    "Cascade Bluffs",
+    "Choked Estuary",
+    "Command Tower",
+    "Darkwater Catacombs",
+    "Dragonskull Summit",
+    "Drowned Catacomb",
+    "Exotic Orchard",
+    "Foreboding Ruins",
+    "Frostboil Snarl",
+    "Path of Ancestry",
+    "Shadowblood Ridge",
+    "Shivan Reef",
+    "Smoldering Marsh",
+    "Sulfur Falls",
+    "Sunken Hollow",
+    "Sunken Ruins"
+   ],
+   "needed": 0,
+   "needed_from": "no density sweep was run for this job; the plan sets the number of lands (36), and a land may only take the seat of a land",
+   "fit": "An untapped black and red land for one damage each time; blue, the colour that the lines need twice, is not in it.",
+   "price": "In the seat of Fire Nation Palace the whole deck changes by +0.05 [-0.08, +0.17] (80,000 games); with the combination off +0.15.",
+   "expert": "in"
+  },
+  "Abrade": {
+   "job": "Take away the creature or permanent that blocks her or threatens us, best at instant speed and copied.",
+   "doers": [
+    "Amphibian Downpour",
+    "Bitter Triumph",
+    "Chaos Warp",
+    "Kolaghan's Command",
+    "Mana Leak",
+    "Narset's Reversal",
+    "Negate",
+    "Snap",
+    "Swan Song",
+    "Terminate"
+   ],
+   "needed": 8,
+   "needed_from": "density sweep 'answers' (14 pieces today; one, two and three more, net of the same number of good cards of other jobs): +0.02/-0.36/-1.04 as measured, +0.07/-0.34/-1.04 with the Reversal combination off; one less for a good card of another job +0.72 / +0.58. The simulator pays this job too little, so the sweep shows no gain from more pieces and cannot prove that fewer would be right; the number is the minimum of the plan, 8",
+   "fit": "Three damage stops at creatures that already lose to Azula in combat; the artifact half matters against rocks and Equipment.",
+   "price": "In the seat of Shred Memory the whole deck changes by -1.00 [-1.37, -0.64] (24,000 games); with the combination off +0.02.",
+   "expert": "in"
+  },
+  "Theater of Horrors": {
+   "job": "Turn mana into cards, before her attack or copied inside it, so that every combat has spells to copy.",
+   "doers": [
+    "Abandon Attachments",
+    "Archmage Emeritus",
+    "Big Score",
+    "Fact or Fiction",
+    "Fists of Flame",
+    "Glamdring, Foe-hammer // Gleam of Death",
+    "Narset, Parter of Veils",
+    "Pull from Tomorrow",
+    "Solstice Revelations",
+    "Thirst for Knowledge",
+    "Thrill of Possibility",
+    "Tome of Legends"
+   ],
+   "needed": 14,
+   "needed_from": "density sweep 'draw' (12 pieces today; one, two and three more, net of the same number of good cards of other jobs): +1.09/+1.65/+1.81 as measured, +1.23/+1.60/+1.46 with the Reversal combination off; one less for a good card of another job +0.35 / +0.48; the number that helps is 15 as measured and 14 with the combination off, so 14; the list has 12, the minimum of the plan (see seat_test)",
+   "fit": "Its cards can be played only in our own turn, and only after an opponent lost life in it, so the counterspells and redirects it exiles are lost to the deck; it brings one card a turn from the turn after it lands, and nothing inside her combat.",
+   "price": "In the seat of Electrodominance the whole deck changes by -0.49 [-0.82, -0.17] (24,000 games); with the combination off -0.51.",
+   "expert": "close",
+   "seat_test": "Block of the 2 missing pieces (Escape Detection + Waterbending Lesson) in the seats that nobody defends (Blazing Crescendo, Canyon Slough), whole deck against whole deck: +0.05 W, 99 % interval -0.35 to +0.46, 40,000 games. The sweep would use more, but no open seat pays for them.",
+   "seat_gain": 0.05
+  },
+  "Godo, Bandit Warlord": {
+   "doers": [
+    "Comet Storm",
+    "Electrodominance",
+    "Narset's Reversal",
+    "Dualcaster Mage"
+   ],
+   "needed": 2,
+   "needed_from": "no density sweep was run for this job; the gate asks for two separate win routes, one of them not combat; the number is not measured",
+   "job": "A second way to win that does not need the commander",
+   "fit": "The pair gives this deck nothing in the first six turns and puts two cards in hands that want instants to copy; the plan asks for two routes to win and the list has them, so the two seats go to spells."
+  },
+  "Helm of the Host": {
+   "doers": [
+    "Comet Storm",
+    "Electrodominance",
+    "Narset's Reversal",
+    "Dualcaster Mage"
+   ],
+   "needed": 2,
+   "needed_from": "no density sweep was run for this job; the gate asks for two separate win routes, one of them not combat; the number is not measured",
+   "job": "A payoff that doubles the commander",
+   "fit": "The deck wins with cheap instants in one attack; a permanent that costs nine mana before it acts comes after the turns that decide the game, and the routes to win that the plan asks for are already there."
+  },
+  "Hidden Footblade": {
+   "doers": [
+    "Expedite",
+    "Haunted Cloak",
+    "Swiftfoot Boots"
+   ],
+   "needed": 4,
+   "needed_from": "density sweep 'haste' (4 pieces today; one, two and three more, net of the same number of good cards of other jobs): no free card/no free card/no free card as measured, no free card/no free card/no free card with the Reversal combination off; one less for a good card of another job +0.89 / +0.81. The simulator pays this job too little, so the sweep shows no gain from more pieces and cannot prove that fewer would be right; the number is the minimum of the plan, 4. Ceiling measured apart: free haste for her in every game is worth +0.73 as measured and +0.42 with the combination off",
+   "job": "Haste for Azula on the turn she lands",
+   "fit": "Haste matters on one turn of the game; the pieces kept also protect her or get her through, so they still work on the other turns.",
+   "seat_test": "Block of the 1 missing piece (Hidden Footblade) in the seat that nobody defends (Blazing Crescendo), whole deck against whole deck: -1.01 W, 99 % interval -1.26 to -0.76, 40,000 games. The sweep would use more, but no open seat pays for them.",
+   "seat_gain": -1.01
+  },
+  "Imprisoned in the Moon": {
+   "doers": [
+    "Amphibian Downpour",
+    "Bitter Triumph",
+    "Chaos Warp",
+    "Kolaghan's Command",
+    "Mana Leak",
+    "Narset's Reversal",
+    "Negate",
+    "Snap",
+    "Swan Song",
+    "Terminate"
+   ],
+   "needed": 8,
+   "needed_from": "density sweep 'answers' (14 pieces today; one, two and three more, net of the same number of good cards of other jobs): +0.02/-0.36/-1.04 as measured, +0.07/-0.34/-1.04 with the Reversal combination off; one less for a good card of another job +0.72 / +0.58. The simulator pays this job too little, so the sweep shows no gain from more pieces and cannot prove that fewer would be right; the number is the minimum of the plan, 8",
+   "job": "Answer to a commander or a key permanent",
+   "fit": "The plan pays for answers that are copied in combat. This one is cast alone, before combat, with the mana of a card spell; the deck keeps its count of answers without it."
+  },
+  "Raven Eagle": {
+   "doers": [
+    "Aether Gale",
+    "Amphibian Downpour",
+    "Comet Storm",
+    "Electrodominance",
+    "Haunted Cloak",
+    "Ozai, the Phoenix King",
+    "Ritual of Soot",
+    "Rogue's Passage",
+    "Turnabout",
+    "Bitter Triumph",
+    "Champion's Helm",
+    "Chaos Warp",
+    "Snap",
+    "Terminate"
+   ],
+   "needed": 10,
+   "needed_from": "density sweep 'team evasion' (3 pieces today; one, two and three more, net of the same number of good cards of other jobs): -0.78/-1.20/no free card as measured, -0.66/-1.22/no free card with the Reversal combination off; one less for a good card of another job +1.15 / +1.21. The simulator pays this job too little, so the sweep shows no gain from more pieces and cannot prove that fewer would be right; the number is the minimum of the plan (through_wide_board, 10). Ceiling measured apart: if she could never be blocked in any game, W would rise by 2.67 as measured and 2.98 with the combination off",
+   "job": "A second evasive attacker",
+   "fit": "It is a permanent cast before combat in a deck that wants instants during it; one small flyer does not change how the deck wins or defends."
+  }
+ }
+}

@@ -19,7 +19,7 @@
     "artifact_density"
    ],
    "beats": "Mind Stone",
-   "why": "Two mana for one on turn 1 puts Kilo on turn 2 or an engine beside him on turn 3; Mind Stone costs twice as much for half the mana."
+   "why": "Two mana on turn 1 puts Kilo on turn 2 or an engine beside him on turn 3; every turn the deck gains early is one more round of counters."
   },
   "Arcane Signet": {
    "functions": [
@@ -54,7 +54,7 @@
     "artifact_density"
    ],
    "beats": "Cloud Key",
-   "why": "Thirty-odd artifact spells cost one less from turn 2; Cloud Key does it for three mana and is not an artifact creature for Steel Overseer, Alibou and the alpha strikes. Its price: a reducer takes a color away from sunburst and converge, so cast Pentad Prism and Etched Oracle first when possible."
+   "why": "Thirty-odd artifact spells of the deck cost one less from turn 2, and the body is an artifact creature for Steel Overseer and Alibou. Its price: a reducer takes a color away from sunburst and converge, so cast Pentad Prism and Etched Oracle first when possible."
   },
   "Enthusiastic Mechanaut": {
    "functions": [
@@ -65,15 +65,6 @@
    ],
    "beats": "Cloud Key",
    "why": "The same discount on a 2/2 flyer that attacks safely, so it charges Long-Range Sensor and triggers Alibou; Cloud Key only sits there."
-  },
-  "Commander's Sphere": {
-   "functions": [
-    "ramp",
-    "draw",
-    "artifact_density"
-   ],
-   "beats": "Mind Stone",
-   "why": "Any of the three colors, found by Trophy Mage, and a free card in response to removal. One mana dearer than Mind Stone, but it casts Kilo from a hand that misses a color: 75.4 % by turn 4 against 74.1 % in my model."
   },
   "Solar Array": {
    "functions": [
@@ -183,24 +174,6 @@
    "beats": "Golem Foundry",
    "why": "Each of 38 noncreature spells leaves an artifact token with that many +1/+1 counters, which every proliferate and Lux Artillery see, on a 2/4 flying blocker; Golem Foundry gives a 3/3 every third artifact."
   },
-  "Strionic Resonator": {
-   "functions": [
-    "counter_doublers",
-    "engine",
-    "artifact_density"
-   ],
-   "beats": "Helm of the Host",
-   "why": "For two mana a turn it copies Kilo's proliferate, Alibou's shot or Lux Artillery's 10 damage; Helm of the Host spends nine mana before its first copy."
-  },
-  "Lithoform Engine": {
-   "functions": [
-    "counter_doublers",
-    "engine",
-    "artifact_density"
-   ],
-   "beats": "Helm of the Host",
-   "why": "Copies Insight Engine's draw or Kilo's trigger for two mana from the turn it lands, and a permanent spell late; Helm of the Host asks for five more mana and a creature that lives."
-  },
   "Phyrexian Metamorph": {
    "functions": [
     "engine",
@@ -280,15 +253,6 @@
    "beats": "Teo, Spirited Glider",
    "why": "Each attack on a player charges it and proliferate doubles that, so most turns it casts a free card of mana value 4 or less for one mana; Teo only replaces a card."
   },
-  "Zuko, Exiled Prince": {
-   "functions": [
-    "draw",
-    "engine",
-    "ramp"
-   ],
-   "beats": "Planetarium of Wan Shi Tong",
-   "why": "{3} exiles the top card to be played that turn, as many times as the mana allows, and the rocks give 8 to 14 mana from turn 7. Attacking adds RRR for one more card. Planetarium costs six and gives one card a turn at most."
-  },
   "Tezzeret's Gambit": {
    "functions": [
     "proliferate",
@@ -335,14 +299,6 @@
    ],
    "beats": "Solve the Equation",
    "why": "Finds Insight Engine, Uthros, Inspirit, Surge Conductor, Solar Array or Titan Forge (nine targets) and leaves a 2/2; Solve the Equation finds an answer, never an engine or a closer."
-  },
-  "Loyal Inventor": {
-   "functions": [
-    "tutor",
-    "creature_body"
-   ],
-   "beats": "Solve the Equation",
-   "why": "The deck had no way to look for a closer. She puts any artifact on top: Darksteel Reactor, Depthshaker Titan, Lux Artillery, Insight Engine. The next draw is that card, and Etched Oracle or Jhoira draws it at once. Solve the Equation cannot find one of them."
   },
   "Swords to Plowshares": {
    "functions": [
@@ -654,24 +610,6 @@
    "beats": "Terramorphic Expanse",
    "why": "All three colors of Kilo in one land; Terramorphic Expanse fixes a single one for the same tapped turn."
   },
-  "Contentious Plan": {
-   "functions": [
-    "proliferate",
-    "draw"
-   ],
-   "beats": "Thrummingbird",
-   "why": "Two mana for a proliferate and a card: on turn 2 or 3 it is permanent mana with Chalice or Prism out, on turn 9 one more counter on everything and a fresh card. The Thrummingbird must connect with a 1/1 before it does anything."
-  },
-  "Titan Forge": {
-   "functions": [
-    "counter_sources",
-    "counter_payoffs",
-    "finisher",
-    "artifact_density"
-   ],
-   "beats": "Golem Foundry",
-   "why": "Three mana, and every proliferate brings the next 9/9 closer; the Golems block the two big creatures that a wide table sends, and the Forge survives creature wipes. The Foundry asks for three artifact spells for a 3/3."
-  },
   "Hangarback Walker": {
    "functions": [
     "counter_sources",
@@ -697,6 +635,61 @@
    ],
    "beats": "Mind Stone",
    "why": "One mana for an artifact, a color and a card: it feeds Surge Conductor, Jhoira and Uthros, and with Emry it is a card each turn. Mind Stone costs more in all for its card and gives no color in a three-color deck."
+  },
+  "Arbaaz Mir": {
+   "functions": [
+    "payoff",
+    "artifact_payoffs",
+    "through_wide_board",
+    "lifegain"
+   ],
+   "why": "Almost every spell of the deck is an artifact, so each one is a point to every opponent and a point of life for us; it ends the table without attacking and feeds on the plan the deck already follows."
+  },
+  "Gavel of the Righteous": {
+   "functions": [
+    "counter_sources",
+    "artifact_density"
+   ],
+   "why": "It grows by itself every combat and every proliferate of Kilo adds to it; with four counters the carrier has double strike. The closer sweep is steep and this is the piece that pays the most of it."
+  },
+  "Golem Foundry": {
+   "functions": [
+    "counter_sources",
+    "counter_payoffs",
+    "artifact_density"
+   ],
+   "why": "With this many artifact spells it makes a 3/3 every three casts, and Kilo's proliferate counts as a cast; the deck gets bodies that block early and that Steel Overseer and Alibou use later."
+  },
+  "Mindless Automaton": {
+   "functions": [
+    "counter_sources",
+    "draw",
+    "artifact_density"
+   ],
+   "why": "Enters with counters that Kilo multiplies, and two of them are a card at no mana at any moment: draw that uses the plan of the deck, where the sweep still pays for more draw."
+  },
+  "Planetarium of Wan Shi Tong": {
+   "functions": [
+    "draw",
+    "engine"
+   ],
+   "why": "Each scry or surveil can cast the top card for free once a turn, and the Planetarium scries by itself for one mana; late in the game it is a spell more every turn. Most of the gain of the draw sweep comes from this card."
+  },
+  "Resourceful Defense": {
+   "functions": [
+    "protection",
+    "wipe_insurance",
+    "counter_payoffs"
+   ],
+   "why": "The counters of anything that dies go to another permanent, so a removal spell or a wipe does not undo the turns of proliferate; the deck keeps all its value in counters and had no other insurance for them."
+  },
+  "Threefold Thunderhulk": {
+   "functions": [
+    "finisher",
+    "counter_payoffs",
+    "artifact_density"
+   ],
+   "why": "Makes Gnomes equal to its power on entry and on each attack, and proliferate raises that power; one card rebuilds the board after a wipe and gives artifacts to Alibou and Steel Overseer."
   }
  },
  "out": {
@@ -761,20 +754,6 @@
    ],
    "why": "Chaos Warp answers any permanent for three mana at instant speed, and the Angel asks seven for two artifacts or enchantments only. As a flyer she is one body where Cyberdrive Awakener lifts the whole board for six.",
    "for_it": "Never dead: plainscycling for {2} early, and Wake the Past or Emry brings the 5/7 flyer back. In my model she only ties the weakest slots."
-  },
-  "Arbaaz Mir": {
-   "class": "serious",
-   "functions": [
-    "payoff",
-    "artifact_payoffs",
-    "through_wide_board",
-    "lifegain"
-   ],
-   "better": [
-    "Alibou, Ancient Witness"
-   ],
-   "why": "One damage to each opponent for each nontoken artifact or legend: 3 to 5 in a whole game. Alibou, Ancient Witness deals as much at any target in one attack and gives haste to the artifact creatures. In Volt Charge's place Arbaaz gained one game in a hundred in my model, which gives Volt Charge's removal no credit.",
-   "for_it": "He also counts legends such as Jhoira, Tekuthal and each recast of Kilo, and gains life every time."
   },
   "Assassin Gauntlet": {
    "class": "serious",
@@ -1017,18 +996,6 @@
    "why": "Starfall Invocation costs the same, kills the same creatures and returns my best one; Fumigate returns life. Organic Extinction does not even touch mine.",
    "for_it": "Against a wide goblin board it gains ten or more life on the turn I am closest to dying."
   },
-  "Gavel of the Righteous": {
-   "class": "serious",
-   "functions": [
-    "counter_sources",
-    "artifact_density"
-   ],
-   "better": [
-    "Steel Overseer"
-   ],
-   "why": "It grows a single attacker that then has to get through. Steel Overseer grows all fifteen artifact creatures and Kilo, and Kappa Cannoneer is large and unblockable by itself.",
-   "for_it": "Two mana, a counter every combat, and with four counters a double-striking Cannoneer or flyer ends one player fast."
-  },
   "Geyser Leaper": {
    "class": "serious",
    "functions": [
@@ -1067,20 +1034,6 @@
    "why": "Clifftop Retreat and Rugged Prairie make red or white on the turn they are played with one more land; the Massif always enters tapped, and cycling it for {2} is a late bonus of one card.",
    "for_it": "Its Mountain and Plains types turn on three check lands, and it is a card when I flood."
   },
-  "Golem Foundry": {
-   "class": "serious",
-   "functions": [
-    "counter_sources",
-    "counter_payoffs",
-    "artifact_density"
-   ],
-   "better": [
-    "Chrome Host Seedshark",
-    "Coretapper"
-   ],
-   "why": "Chrome Host Seedshark leaves an artifact token on every noncreature spell and flies; Coretapper puts a counter each turn where it is worth most. The Foundry made fewer than one Golem by turn 9 in my model, since three counters are spent on each.",
-   "for_it": "No mana after the first three, survives creature wipes, and with two proliferates a round it is a 3/3 nearly every turn."
-  },
   "Helm of the Host": {
    "class": "serious",
    "functions": [
@@ -1089,8 +1042,7 @@
     "proliferate"
    ],
    "better": [
-    "Depthshaker Titan",
-    "Lithoform Engine"
+    "Depthshaker Titan"
    ],
    "why": "Nine mana before the first token and it needs a creature that survives; Depthshaker Titan wins or nearly wins on the turn it lands for seven, and Lithoform Engine copies Kilo's trigger for two mana at once.",
    "for_it": "Untouched for two turns it wins: a second hasty Kilo each combat, or Alibou, Skate or Trophy Mage every turn."
@@ -1146,19 +1098,6 @@
    "why": "Ripples of Potential costs one less, protects rocks and engines too, also against exile and artifact wipes, and proliferates when nothing is wrong. Make a Stand saves creatures only, and only from destruction and damage.",
    "for_it": "It saves Kilo with no counter on him, which Ripples cannot, and pumps an alpha strike."
   },
-  "Mindless Automaton": {
-   "class": "serious",
-   "functions": [
-    "counter_sources",
-    "draw",
-    "artifact_density"
-   ],
-   "better": [
-    "Etched Oracle"
-   ],
-   "why": "Etched Oracle turns four counters into three cards, the Automaton into two, for the same four mana. Counters are my fuel, so the exchange rate decides.",
-   "for_it": "Turns dead late rocks into counters at instant speed and draws in small steps with no mana."
-  },
   "Misthios's Fury": {
    "class": "serious",
    "functions": [
@@ -1191,7 +1130,6 @@
     "removal"
    ],
    "better": [
-    "Strionic Resonator",
     "Uthros Research Craft"
    ],
    "why": "Untapping Kilo is worth a proliferate only if a second outlet is free that turn, and the Patrol must survive a turn first. Strionic Resonator gets the extra proliferate for {2} the turn it lands, and Uthros Research Craft already uses the one tap Kilo has.",
@@ -1259,20 +1197,6 @@
    "why": "Adarkar Wastes makes both colors untapped and Seat of the Synod is the untapped blue artifact land. Adding this Bridge for a basic did not raise Kilo's odds in my model and cost tempo.",
    "for_it": "An indestructible artifact with both colors for affinity, metalcraft and the Awakener."
   },
-  "Resourceful Defense": {
-   "class": "serious",
-   "functions": [
-    "protection",
-    "wipe_insurance",
-    "counter_payoffs"
-   ],
-   "better": [
-    "Wake the Past",
-    "Hangarback Walker"
-   ],
-   "why": "Both are cards for the turn after a wipe. Wake the Past returns all the artifacts with haste and also works in a normal game with milled and spent ones; Defense saves the counters only if another permanent is left to take them. In Wake's place it loses about three points by turn 14 in my model.",
-   "for_it": "When an artifact wipe resolves, all the counters jump to the indestructible Reactor and may win on the spot; no other card here does that."
-  },
   "Rowdy Snowballers": {
    "class": "serious",
    "functions": [
@@ -1332,7 +1256,6 @@
     "tutor"
    ],
    "better": [
-    "Loyal Inventor",
     "Trophy Mage"
    ],
    "why": "Loyal Inventor finds the closer or the engine, any artifact, and Trophy Mage finds nine cards; both leave a body. Solve the Equation finds one of 18 instants and sorceries, none of which wins the game.",
@@ -1382,7 +1305,6 @@
     "evasion"
    ],
    "better": [
-    "Zuko, Exiled Prince",
     "Thought Monitor"
    ],
    "why": "Teo swaps a card for a card when a flyer attacks. Zuko costs the same and adds a card for each {3}, and Thought Monitor draws two outright.",
@@ -1399,19 +1321,6 @@
    ],
    "why": "Exotic Orchard is untapped with several colors, and Mystic Monastery makes all three after its tapped turn; a searched basic makes one color a turn late.",
    "for_it": "It always finds the color the hand lacks."
-  },
-  "Threefold Thunderhulk": {
-   "class": "serious",
-   "functions": [
-    "finisher",
-    "counter_payoffs",
-    "artifact_density"
-   ],
-   "better": [
-    "Depthshaker Titan"
-   ],
-   "why": "Same seven mana: Depthshaker Titan attacks at once with everything, about 47 trample damage on a normal turn 8 board before blocks, while the Hulk leaves four small bodies and has to survive a round.",
-   "for_it": "If it lives it makes four, then five or more Gnomes each turn, and proliferate makes them more."
   },
   "Thrummingbird": {
    "class": "serious",
@@ -1459,7 +1368,6 @@
     "artifact_density"
    ],
    "better": [
-    "Commander's Sphere",
     "Enthusiastic Mechanaut"
    ],
    "why": "Enthusiastic Mechanaut is the two-mana accelerant with a flying body, and Commander's Sphere makes the missing color. With twelve mana cards the deck runs short of cards before it runs short of mana: in my model the Stone in place of Zuko or the Sphere gave fewer wins or a later Kilo.",
@@ -1492,19 +1400,6 @@
    ],
    "why": "Its loop with Lux Artillery and Crystalline Crawler needs three named cards and a cost reducer breaks its mana: it came up in about 2 % of my model games. Depthshaker Titan alone is a finishing turn, and Wake the Past is the recursion that works after a wipe.",
    "for_it": "The only infinite in the pool, and {2}{W} rebuys Trophy Mage, Loyal Inventor or Deepglow Skate each turn in a long game."
-  },
-  "Planetarium of Wan Shi Tong": {
-   "class": "serious",
-   "functions": [
-    "draw",
-    "engine"
-   ],
-   "better": [
-    "Zuko, Exiled Prince",
-    "Jhoira, Weatherlight Captain"
-   ],
-   "why": "The first pass misread it: each turn costs only {1}, and then a card is free. But it costs six before the first card and gives at most one a turn. Zuko does it for four with no limit but mana, on a body, and Jhoira draws with every historic spell.",
-   "for_it": "Six mana, and from that same turn a free spell each turn of any cost; Alibou's scry starts it as well. It tied the weakest cards of the list in my model."
   },
   "Goblin Bombardment": {
    "class": "serious",
@@ -1577,7 +1472,6 @@
     "kilo_tap"
    ],
    "better": [
-    "Zuko, Exiled Prince",
     "Waterbending Lesson"
    ],
    "why": "Her card asks for six taps or mana; Zuko asks for three. Waterbending Lesson turns one tap of Kilo and one of an artifact into three cards.",
@@ -1590,8 +1484,7 @@
     "draw"
    ],
    "better": [
-    "Insight Engine",
-    "Loyal Inventor"
+    "Insight Engine"
    ],
    "why": "Five mana for a wall that draws one card on turns when two creatures attack. Insight Engine draws more for two mana without any attack, and the 2/3 Loyal Inventor finds a closer for three.",
    "for_it": "A 3/5 reach blocker that holds the ground, and the alpha strike turn gains power and a card."
@@ -1629,7 +1522,6 @@
     "creature_body"
    ],
    "better": [
-    "Strionic Resonator",
     "Trophy Mage"
    ],
    "why": "Kilo's own trigger can fill the quest when attacking taps him, but it needs four such attacks, and he works from home. Strionic Resonator copies the proliferate from the turn it lands.",
@@ -1741,7 +1633,12 @@
     "draw"
    ],
    "compared_as": "combat_trick",
-   "better": [],
+   "better": [
+    "Uthros Research Craft",
+    "Insight Engine",
+    "Jhoira, Weatherlight Captain",
+    "Thought Monitor"
+   ],
    "why": "A temporary +3/+1 plus a Clue to pay for later; it places no counter, taps nothing and wins no game for this plan."
   },
   "Deserter's Disciple": {
@@ -1785,7 +1682,6 @@
     "artifact_density"
    ],
    "better": [
-    "Contentious Plan",
     "Chromatic Star"
    ],
    "why": "Level in the model with Contentious Plan (32 games of a hundred each), which proliferates every counter on the table as it draws. Chromatic Star is the same artifact with a card for one mana less and gives the color that a hand lacks.",
@@ -2174,6 +2070,109 @@
    ],
    "why": "The only copy gives Ezio a mana for each of about twenty legends. Kilo can tap at home every turn without it: Uthros Research Craft turns the same tap into a card for each artifact spell, and Inspirit into charge counters. Without the Relic and Path he still wins 30 games of a hundred by turn 14 against 25 in iteration 3.",
    "for_it": "The only outlet that taps him at instant speed the turn he lands, for a mana back."
+  },
+  "Commander's Sphere": {
+   "class": "serious",
+   "functions": [
+    "ramp",
+    "artifact_density"
+   ],
+   "better": [
+    "Sol Ring",
+    "Arcane Signet",
+    "Everflowing Chalice",
+    "Pentad Prism"
+   ],
+   "why": "Three mana for one a turn, and nothing on it for proliferate to raise; the deck keeps the rocks that cost two or that grow with counters.",
+   "for_it": "Any color, and a card when it is no longer needed."
+  },
+  "Contentious Plan": {
+   "class": "serious",
+   "functions": [
+    "proliferate",
+    "draw"
+   ],
+   "better": [
+    "Uthros Research Craft",
+    "Surge Conductor",
+    "Patrolling Peacemaker",
+    "Insight Engine"
+   ],
+   "why": "One proliferate and one card, once, at sorcery speed; Kilo gives a proliferate every time he taps, so the deck gains more from permanents that hold counters or draw every turn.",
+   "for_it": "Two mana, it replaces itself and never sits dead."
+  },
+  "Lithoform Engine": {
+   "class": "serious",
+   "functions": [
+    "counter_doublers",
+    "engine"
+   ],
+   "better": [
+    "Tekuthal, Inquiry Dominus",
+    "Phyrexian Metamorph",
+    "Deepglow Skate",
+    "Moxite Refinery"
+   ],
+   "why": "Four mana and then two more each turn to copy something that must already be in play; when Kilo is removed it copies very little, and the deck spends that mana better on its own artifacts.",
+   "for_it": "It copies any trigger, any spell and any permanent."
+  },
+  "Loyal Inventor": {
+   "class": "serious",
+   "functions": [
+    "tutor",
+    "creature_body"
+   ],
+   "better": [
+    "Trophy Mage",
+    "Hangarback Walker"
+   ],
+   "why": "Without an Assassin the artifact goes to the top of the library, so three mana replace the next draw instead of adding a card; only a few cards of the list are worth that turn.",
+   "for_it": "It finds the best artifact of the deck and leaves a body."
+  },
+  "Strionic Resonator": {
+   "class": "serious",
+   "functions": [
+    "counter_doublers",
+    "engine"
+   ],
+   "better": [
+    "Tekuthal, Inquiry Dominus",
+    "Phyrexian Metamorph",
+    "Deepglow Skate",
+    "Moxite Refinery"
+   ],
+   "why": "Two mana every turn to double one trigger of Kilo, and nothing at all without a trigger to copy; it adds no counter, body or card of its own when he is gone.",
+   "for_it": "Cheap, and each turn it doubles a proliferate."
+  },
+  "Titan Forge": {
+   "class": "serious",
+   "functions": [
+    "finisher",
+    "artifact_density"
+   ],
+   "better": [
+    "Sol Ring",
+    "Arcane Signet",
+    "Everflowing Chalice",
+    "Pentad Prism"
+   ],
+   "why": "Three mana to cast and three more for each counter before the first 9/9; even with proliferate the first body comes after the turns in which the deck needs a board.",
+   "for_it": "A 9/9 for no more cards, again and again in a long game."
+  },
+  "Zuko, Exiled Prince": {
+   "class": "serious",
+   "functions": [
+    "creature_body",
+    "draw"
+   ],
+   "better": [
+    "Uthros Research Craft",
+    "Insight Engine",
+    "Jhoira, Weatherlight Captain",
+    "Thought Monitor"
+   ],
+   "why": "Not an artifact and no counters on it, so neither proliferate nor the artifact payoffs touch him; his mana lasts only through combat, and this deck plays its cards before it.",
+   "for_it": "Firebending 3 and three mana for a card every turn."
   }
  },
  "floors": {
@@ -2190,8 +2189,8 @@
    "why": "Three mana for three damage to any target and one proliferate at instant speed: the dearest single proliferate of the list, and it still removes something."
   },
   "counter_doublers": {
-   "card": "Lithoform Engine",
-   "why": "Copies Kilo's trigger, or the Engine's draw, for two mana a turn; slower than Tekuthal but any trigger and any spell work."
+   "card": "Deepglow Skate",
+   "why": "Five mana to double every counter on the table once; a doubler has to match that in the turn it lands."
   },
   "counter_payoffs": {
    "card": "Moxite Refinery",
@@ -2222,8 +2221,8 @@
    "why": "Two mana held up save every permanent that got a counter from a wipe, tokens and Kilo without counters excepted; when nothing is wrong it is a plain proliferate."
   },
   "ramp": {
-   "card": "Commander's Sphere",
-   "why": "Three mana for any of the three colors and a card when it is no longer needed; the slowest colored rock of the list with no growth."
+   "card": "Solar Array",
+   "why": "Three mana for one of any color each turn and sunburst for the next artifact spell; the slowest rock kept, and it adds counters."
   },
   "draw": {
    "card": "Experimental Augury",
@@ -2258,8 +2257,8 @@
    "why": "Wins at twenty counters, about six turns after it lands on a normal board, whatever the opponents have on the table."
   },
   "engine": {
-   "card": "Lithoform Engine",
-   "why": "Two mana a turn to copy a trigger; it needs another permanent worth copying, which is why it is the lowest engine."
+   "card": "Moxite Refinery",
+   "why": "Moves all the counters of one permanent where they win the game; the weakest engine kept, because it needs counters first."
   },
   "payoff": {
    "card": "Alibou, Ancient Witness",
@@ -2290,8 +2289,8 @@
    "why": "The deck attacks with evasion or with the whole team, and most of its creatures work from home. A pump for one combat leaves no counter and no artifact behind."
   },
   "lifegain": {
-   "card": null,
-   "why": "Life buys no turn against the closers of other decks; wipes, exile and counterspells do that job here, and no card is played for life."
+   "card": "Arbaaz Mir",
+   "why": "One life and one damage to each opponent for every artifact that enters, in a deck made of artifacts; a card that only gains life has to do more than that."
   },
   "tax_defense": {
    "card": null,
@@ -2306,34 +2305,52 @@
    "why": "Barrels never makes more mana than it takes; Sculptor saves one on each of more than thirty artifact spells from turn 3 and is a body for Overseer, Alibou and the alpha strikes."
   },
   {
-   "out": "North Pole Patrol",
-   "in": "Loyal Inventor",
-   "margin": "clear",
-   "why": "The Patrol had to survive a turn and find a second outlet to be worth a proliferate. The Inventor brings any closer or engine: the list goes from no way to look for a closer to one. Plus 2.9 points at turn 14 in the model."
-  },
-  {
    "out": "Meticulous Excavation",
    "in": "Depthshaker Titan",
    "margin": "clear",
    "why": "Excavation's infinite needs three named cards and came up in about 2 % of games; alone it rebuys a card for three mana. Depthshaker ends games from a normal board with one card. Plus 2.6 points at turn 14 in the model."
   },
   {
-   "out": "Resourceful Defense",
-   "in": "Wake the Past",
-   "margin": "slight",
-   "why": "Both are cards for the turn after a wipe. Wake returns all the artifacts with haste and also works in a normal game with milled and spent ones; Defense saves the counters only if another permanent is left to take them. It gives up the Reactor surprise win."
+   "out": "Commander's Sphere",
+   "in": "Arbaaz Mir",
+   "margin": "clear",
+   "why": "In: Almost every spell of the deck is an artifact, so each one is a point to every opponent and a point of life for us; it ends the table without attacking and feeds on the plan the deck already follows. Out: Three mana for one a turn, and nothing on it for proliferate to raise; the deck keeps the rocks that cost two or that grow with counters."
+  },
+  {
+   "out": "Lithoform Engine",
+   "in": "Gavel of the Righteous",
+   "margin": "clear",
+   "why": "In: It grows by itself every combat and every proliferate of Kilo adds to it; with four counters the carrier has double strike. The closer sweep is steep and this is the piece that pays the most of it. Out: Four mana and then two more each turn to copy something that must already be in play; when Kilo is removed it copies very little, and the deck spends that mana better on its own artifacts."
+  },
+  {
+   "out": "North Pole Patrol",
+   "in": "Golem Foundry",
+   "margin": "clear",
+   "why": "In: With this many artifact spells it makes a 3/3 every three casts, and Kilo's proliferate counts as a cast; the deck gets bodies that block early and that Steel Overseer and Alibou use later. Out: Untapping Kilo is worth a proliferate only if a second outlet is free that turn, and the Patrol must survive a turn first. Strionic Resonator gets the extra proliferate for {2} the turn it lands, and Uthros Research Craft already uses the one tap Kilo has."
   },
   {
    "out": "Reckless Fireweaver",
-   "in": "Contentious Plan",
-   "margin": "slight",
-   "why": "Level in the model by turn 14 (41.0 each): one damage per artifact gives way to a proliferate and a card for the same two mana, never dead and with nothing for a sweeper to take. It gives up a 1/3 blocker and about five damage to each opponent."
+   "in": "Mindless Automaton",
+   "margin": "clear",
+   "why": "In: Enters with counters that Kilo multiplies, and two of them are a card at no mana at any moment: draw that uses the plan of the deck, where the sweep still pays for more draw. Out: One damage for each artifact is about five to each opponent by turn 9, from a list that casts one or two artifacts a turn. Alibou, Ancient Witness shoots 3 to 5 at any target in each attack, and Cyberdrive Awakener ends the game over any wall. With Contentious Plan in its place the model stays level (41.0 against 41.0 by turn 14)."
   },
   {
    "out": "Relic of Legends",
-   "in": "Zuko, Exiled Prince",
-   "margin": "slight",
-   "why": "One tap of Kilo for a mana gives way to a card for every {3}, in a deck that makes about ten mana on turn 8, with a 4/3 body. The stations keep tapping Kilo each turn. The Relic moves to Ezio, where it gives a mana for each legend."
+   "in": "Planetarium of Wan Shi Tong",
+   "margin": "clear",
+   "why": "In: Each scry or surveil can cast the top card for free once a turn, and the Planetarium scries by itself for one mana; late in the game it is a spell more every turn. Most of the gain of the draw sweep comes from this card. Out: The only copy gives Ezio a mana for each of about twenty legends. Kilo can tap at home every turn without it: Uthros Research Craft turns the same tap into a card for each artifact spell, and Inspirit into charge counters. Without the Relic and Path he still wins 30 games of a hundred by turn 14 against 25 in iteration 3."
+  },
+  {
+   "out": "Strionic Resonator",
+   "in": "Threefold Thunderhulk",
+   "margin": "clear",
+   "why": "In: Makes Gnomes equal to its power on entry and on each attack, and proliferate raises that power; one card rebuilds the board after a wipe and gives artifacts to Alibou and Steel Overseer. Out: Two mana every turn to double one trigger of Kilo, and nothing at all without a trigger to copy; it adds no counter, body or card of its own when he is gone."
+  },
+  {
+   "out": "Titan Forge",
+   "in": "Wake the Past",
+   "margin": "clear",
+   "why": "In: After an artifact or creature wipe all my artifacts return with haste, and in a normal game it brings back milled, spent and destroyed ones. Resourceful Defense keeps the counters but loses the permanents. Out: Three mana to cast and three more for each counter before the first 9/9; even with proliferate the first body comes after the turns in which the deck needs a board."
   }
  ]
 }

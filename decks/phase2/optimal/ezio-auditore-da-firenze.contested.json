@@ -1,0 +1,1813 @@
+{
+ "note": "Gain: W of the final list with the card minus W of the final list. Loss: W of the final list minus W with the best free card (or a blank) in its seat.",
+ "gain_here_if_it_came": {
+  "Adarkar Wastes": {
+   "holders": [
+    "spanish"
+   ],
+   "slot": "Battlefield Forge",
+   "delta_W": 0.09,
+   "ci99": [
+    -0.05,
+    0.24
+   ]
+  },
+  "Aether Gale": {
+   "holders": [
+    "fire"
+   ],
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.22,
+   "ci99": [
+    -0.43,
+    -0.01
+   ]
+  },
+  "Amphibian Downpour": {
+   "holders": [
+    "fire"
+   ],
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.19,
+   "ci99": [
+    -0.37,
+    -0.01
+   ]
+  },
+  "Annie Joins Up": {
+   "holders": [
+    "toph"
+   ],
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.38,
+   "ci99": [
+    -0.58,
+    -0.18
+   ]
+  },
+  "Beast Within": {
+   "holders": [
+    "toph"
+   ],
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.41,
+   "ci99": [
+    -0.58,
+    -0.24
+   ]
+  },
+  "Big Score": {
+   "holders": [
+    "fire"
+   ],
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.0,
+   "ci99": [
+    -0.2,
+    0.19
+   ]
+  },
+  "Bitter Triumph": {
+   "holders": [
+    "fire"
+   ],
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.32,
+   "ci99": [
+    -0.5,
+    -0.15
+   ]
+  },
+  "Canyon Slough": {
+   "holders": [
+    "fire"
+   ],
+   "slot": "Battlefield Forge",
+   "delta_W": 0.07,
+   "ci99": [
+    -0.14,
+    0.29
+   ]
+  },
+  "Champion's Helm": {
+   "holders": [
+    "fire"
+   ],
+   "slot": "Swiftfoot Boots",
+   "delta_W": -0.06,
+   "ci99": [
+    -0.27,
+    0.14
+   ]
+  },
+  "Choked Estuary": {
+   "holders": [
+    "fire"
+   ],
+   "slot": "Battlefield Forge",
+   "delta_W": 0.17,
+   "ci99": [
+    0.08,
+    0.26
+   ]
+  },
+  "Consider": {
+   "holders": [
+    "fire"
+   ],
+   "slot": "Brotherhood Spy",
+   "delta_W": 0.11,
+   "ci99": [
+    -0.08,
+    0.3
+   ]
+  },
+  "Crop Rotation": {
+   "holders": [
+    "toph"
+   ],
+   "slot": "Golgari Signet",
+   "delta_W": -0.29,
+   "ci99": [
+    -0.52,
+    -0.05
+   ]
+  },
+  "Crystalline Crawler": {
+   "holders": [
+    "spanish"
+   ],
+   "slot": "Golgari Signet",
+   "delta_W": -0.22,
+   "ci99": [
+    -0.41,
+    -0.02
+   ]
+  },
+  "Darkwater Catacombs": {
+   "holders": [
+    "fire"
+   ],
+   "slot": "Battlefield Forge",
+   "delta_W": -0.05,
+   "ci99": [
+    -0.24,
+    0.15
+   ]
+  },
+  "Dimir Signet": {
+   "holders": [
+    "fire"
+   ],
+   "slot": "Golgari Signet",
+   "delta_W": 0.18,
+   "ci99": [
+    0.05,
+    0.32
+   ]
+  },
+  "Drannith Magistrate": {
+   "holders": [
+    "toph"
+   ],
+   "slot": "Swiftfoot Boots",
+   "delta_W": 0.19,
+   "ci99": [
+    0.1,
+    0.28
+   ]
+  },
+  "Expedite": {
+   "holders": [
+    "fire"
+   ],
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.03,
+   "ci99": [
+    -0.22,
+    0.15
+   ]
+  },
+  "Fact or Fiction": {
+   "holders": [
+    "fire"
+   ],
+   "slot": "Brotherhood Spy",
+   "delta_W": 0.38,
+   "ci99": [
+    0.29,
+    0.47
+   ]
+  },
+  "Fateful Absence": {
+   "holders": [
+    "toph",
+    "spanish"
+   ],
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.23,
+   "ci99": [
+    -0.4,
+    -0.06
+   ]
+  },
+  "Foreboding Ruins": {
+   "holders": [
+    "fire"
+   ],
+   "slot": "Battlefield Forge",
+   "delta_W": 0.17,
+   "ci99": [
+    -0.02,
+    0.37
+   ]
+  },
+  "Frantic Search": {
+   "holders": [
+    "fire"
+   ],
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.07,
+   "ci99": [
+    -0.25,
+    0.11
+   ]
+  },
+  "Godo, Bandit Warlord": {
+   "holders": [
+    "fire"
+   ],
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.2,
+   "ci99": [
+    -0.41,
+    0.0
+   ]
+  },
+  "Great Divide Guide": {
+   "holders": [
+    "toph"
+   ],
+   "slot": "Golgari Signet",
+   "delta_W": 0.05,
+   "ci99": [
+    -0.15,
+    0.25
+   ]
+  },
+  "Helm of the Host": {
+   "holders": [
+    "fire"
+   ],
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.36,
+   "ci99": [
+    -0.53,
+    -0.18
+   ]
+  },
+  "Imprisoned in the Moon": {
+   "holders": [
+    "fire"
+   ],
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.24,
+   "ci99": [
+    -0.42,
+    -0.06
+   ]
+  },
+  "Jhoira, Weatherlight Captain": {
+   "holders": [
+    "spanish"
+   ],
+   "slot": "Brotherhood Spy",
+   "delta_W": 0.04,
+   "ci99": [
+    -0.16,
+    0.24
+   ]
+  },
+  "Justice Strike": {
+   "holders": [
+    "toph"
+   ],
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.34,
+   "ci99": [
+    -0.5,
+    -0.17
+   ]
+  },
+  "Kappa Cannoneer": {
+   "holders": [
+    "spanish"
+   ],
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.25,
+   "ci99": [
+    -0.43,
+    -0.07
+   ]
+  },
+  "Kolaghan's Command": {
+   "holders": [
+    "fire"
+   ],
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.39,
+   "ci99": [
+    -0.59,
+    -0.19
+   ]
+  },
+  "Lithoform Engine": {
+   "holders": [
+    "spanish"
+   ],
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.37,
+   "ci99": [
+    -0.55,
+    -0.19
+   ]
+  },
+  "Long-Range Sensor": {
+   "holders": [
+    "spanish"
+   ],
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.25,
+   "ci99": [
+    -0.43,
+    -0.08
+   ]
+  },
+  "Make a Stand": {
+   "holders": [
+    "toph"
+   ],
+   "slot": "Swiftfoot Boots",
+   "delta_W": -0.02,
+   "ci99": [
+    -0.23,
+    0.19
+   ]
+  },
+  "Mind Stone": {
+   "holders": [
+    "fire"
+   ],
+   "slot": "Golgari Signet",
+   "delta_W": 0.24,
+   "ci99": [
+    0.08,
+    0.39
+   ]
+  },
+  "Mishra's Bauble": {
+   "holders": [
+    "toph"
+   ],
+   "slot": "Brotherhood Spy",
+   "delta_W": 0.56,
+   "ci99": [
+    0.47,
+    0.65
+   ]
+  },
+  "Narset's Reversal": {
+   "holders": [
+    "fire"
+   ],
+   "slot": "Swiftfoot Boots",
+   "delta_W": 0.11,
+   "ci99": [
+    -0.09,
+    0.3
+   ]
+  },
+  "Narset, Parter of Veils": {
+   "holders": [
+    "fire"
+   ],
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.02,
+   "ci99": [
+    -0.23,
+    0.19
+   ]
+  },
+  "Negate": {
+   "holders": [
+    "fire",
+    "spanish"
+   ],
+   "slot": "Swiftfoot Boots",
+   "delta_W": 0.24,
+   "ci99": [
+    0.15,
+    0.33
+   ]
+  },
+  "Opt": {
+   "holders": [
+    "fire"
+   ],
+   "slot": "Brotherhood Spy",
+   "delta_W": 0.11,
+   "ci99": [
+    -0.08,
+    0.3
+   ]
+  },
+  "Ozai, the Phoenix King": {
+   "holders": [
+    "fire"
+   ],
+   "slot": "Brotherhood Spy",
+   "delta_W": 0.68,
+   "ci99": [
+    0.58,
+    0.77
+   ]
+  },
+  "Pentad Prism": {
+   "holders": [
+    "spanish"
+   ],
+   "slot": "Golgari Signet",
+   "delta_W": 0.06,
+   "ci99": [
+    -0.14,
+    0.25
+   ]
+  },
+  "Phyrexian Metamorph": {
+   "holders": [
+    "spanish"
+   ],
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.15,
+   "ci99": [
+    -0.34,
+    0.05
+   ]
+  },
+  "Rakdos Signet": {
+   "holders": [
+    "fire"
+   ],
+   "slot": "Golgari Signet",
+   "delta_W": -0.05,
+   "ci99": [
+    -0.16,
+    0.05
+   ]
+  },
+  "Reckless Fireweaver": {
+   "holders": [
+    "toph"
+   ],
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.32,
+   "ci99": [
+    -0.48,
+    -0.17
+   ]
+  },
+  "Redirect": {
+   "holders": [
+    "fire"
+   ],
+   "slot": "Swiftfoot Boots",
+   "delta_W": 0.01,
+   "ci99": [
+    -0.18,
+    0.2
+   ]
+  },
+  "Redirect Lightning": {
+   "holders": [
+    "toph",
+    "fire"
+   ],
+   "slot": "Swiftfoot Boots",
+   "delta_W": 0.21,
+   "ci99": [
+    0.11,
+    0.3
+   ]
+  },
+  "Return the Favor": {
+   "holders": [
+    "fire"
+   ],
+   "slot": "Swiftfoot Boots",
+   "delta_W": -0.03,
+   "ci99": [
+    -0.24,
+    0.17
+   ]
+  },
+  "Shadowblood Ridge": {
+   "holders": [
+    "fire"
+   ],
+   "slot": "Battlefield Forge",
+   "delta_W": -0.15,
+   "ci99": [
+    -0.34,
+    0.04
+   ]
+  },
+  "Shivan Reef": {
+   "holders": [
+    "fire",
+    "spanish"
+   ],
+   "slot": "Battlefield Forge",
+   "delta_W": -0.04,
+   "ci99": [
+    -0.19,
+    0.11
+   ]
+  },
+  "Shred Memory": {
+   "holders": [
+    "fire"
+   ],
+   "slot": "Brotherhood Spy",
+   "delta_W": 0.0,
+   "ci99": [
+    -0.2,
+    0.2
+   ]
+  },
+  "Snap": {
+   "holders": [
+    "fire"
+   ],
+   "slot": "Swiftfoot Boots",
+   "delta_W": 0.14,
+   "ci99": [
+    -0.06,
+    0.33
+   ]
+  },
+  "Solve the Equation": {
+   "holders": [
+    "fire"
+   ],
+   "slot": "Brotherhood Spy",
+   "delta_W": 0.09,
+   "ci99": [
+    -0.11,
+    0.29
+   ]
+  },
+  "Soul-Guide Lantern": {
+   "holders": [
+    "toph",
+    "spanish"
+   ],
+   "slot": "Brotherhood Spy",
+   "delta_W": 0.2,
+   "ci99": [
+    0.0,
+    0.39
+   ]
+  },
+  "Spire of Industry": {
+   "holders": [
+    "spanish"
+   ],
+   "slot": "Battlefield Forge",
+   "delta_W": 0.11,
+   "ci99": [
+    -0.06,
+    0.27
+   ]
+  },
+  "Starfall Invocation": {
+   "holders": [
+    "spanish"
+   ],
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.35,
+   "ci99": [
+    -0.54,
+    -0.16
+   ]
+  },
+  "Strionic Resonator": {
+   "holders": [
+    "spanish"
+   ],
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.42,
+   "ci99": [
+    -0.59,
+    -0.26
+   ]
+  },
+  "Sunken Ruins": {
+   "holders": [
+    "fire"
+   ],
+   "slot": "Battlefield Forge",
+   "delta_W": 0.17,
+   "ci99": [
+    0.09,
+    0.26
+   ]
+  },
+  "Swan Song": {
+   "holders": [
+    "fire"
+   ],
+   "slot": "Swiftfoot Boots",
+   "delta_W": 0.33,
+   "ci99": [
+    0.24,
+    0.42
+   ]
+  },
+  "Talisman of Conviction": {
+   "holders": [
+    "toph"
+   ],
+   "slot": "Golgari Signet",
+   "delta_W": 0.11,
+   "ci99": [
+    -0.05,
+    0.27
+   ]
+  },
+  "Tezzeret's Gambit": {
+   "holders": [
+    "spanish"
+   ],
+   "slot": "Brotherhood Spy",
+   "delta_W": 0.01,
+   "ci99": [
+    -0.19,
+    0.21
+   ]
+  },
+  "The Mycosynth Gardens": {
+   "holders": [
+    "spanish"
+   ],
+   "slot": "Battlefield Forge",
+   "delta_W": 0.03,
+   "ci99": [
+    -0.14,
+    0.2
+   ]
+  },
+  "The Stasis Coffin": {
+   "holders": [
+    "toph"
+   ],
+   "slot": "Swiftfoot Boots",
+   "delta_W": -0.09,
+   "ci99": [
+    -0.29,
+    0.11
+   ]
+  },
+  "Theater of Horrors": {
+   "holders": [
+    "fire"
+   ],
+   "slot": "Brotherhood Spy",
+   "delta_W": 0.03,
+   "ci99": [
+    -0.17,
+    0.22
+   ]
+  },
+  "Thirst for Knowledge": {
+   "holders": [
+    "fire",
+    "spanish"
+   ],
+   "slot": "Brotherhood Spy",
+   "delta_W": 0.15,
+   "ci99": [
+    -0.04,
+    0.35
+   ]
+  },
+  "Tome of Legends": {
+   "holders": [
+    "fire"
+   ],
+   "slot": "Brotherhood Spy",
+   "delta_W": 0.62,
+   "ci99": [
+    0.53,
+    0.71
+   ]
+  },
+  "Turnabout": {
+   "holders": [
+    "fire"
+   ],
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.18,
+   "ci99": [
+    -0.36,
+    0.0
+   ]
+  },
+  "Urza's Cave": {
+   "holders": [
+    "toph"
+   ],
+   "slot": "Battlefield Forge",
+   "delta_W": -0.01,
+   "ci99": [
+    -0.18,
+    0.15
+   ]
+  },
+  "Valakut Exploration": {
+   "holders": [
+    "toph"
+   ],
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.03,
+   "ci99": [
+    -0.21,
+    0.15
+   ]
+  },
+  "Wayfarer's Bauble": {
+   "holders": [
+    "toph"
+   ],
+   "slot": "Golgari Signet",
+   "delta_W": 0.23,
+   "ci99": [
+    0.14,
+    0.33
+   ]
+  },
+  "Wrenn and Realmbreaker": {
+   "holders": [
+    "toph"
+   ],
+   "slot": "Golgari Signet",
+   "delta_W": 0.41,
+   "ci99": [
+    0.31,
+    0.5
+   ]
+  },
+  "Alibou, Ancient Witness": {
+   "holders": [
+    "spanish"
+   ],
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.32,
+   "ci99": [
+    -0.49,
+    -0.14
+   ]
+  },
+  "Blossoming Tortoise": {
+   "holders": [
+    "toph"
+   ],
+   "slot": "Golgari Signet",
+   "delta_W": -0.11,
+   "ci99": [
+    -0.33,
+    0.11
+   ]
+  },
+  "Chord of Calling": {
+   "holders": [
+    "toph"
+   ],
+   "slot": "Brotherhood Spy",
+   "delta_W": 0.38,
+   "ci99": [
+    0.29,
+    0.47
+   ]
+  },
+  "Collective Resistance": {
+   "holders": [
+    "toph"
+   ],
+   "slot": "Swiftfoot Boots",
+   "delta_W": -0.03,
+   "ci99": [
+    -0.22,
+    0.17
+   ]
+  },
+  "Comet Storm": {
+   "holders": [
+    "fire"
+   ],
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.41,
+   "ci99": [
+    -0.6,
+    -0.23
+   ]
+  },
+  "Hardened Scales": {
+   "holders": [
+    "toph"
+   ],
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.41,
+   "ci99": [
+    -0.58,
+    -0.23
+   ]
+  },
+  "Harrow": {
+   "holders": [
+    "toph"
+   ],
+   "slot": "Golgari Signet",
+   "delta_W": -0.25,
+   "ci99": [
+    -0.46,
+    -0.04
+   ]
+  },
+  "Haywire Mite": {
+   "holders": [
+    "toph"
+   ],
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.06,
+   "ci99": [
+    -0.24,
+    0.13
+   ]
+  },
+  "Horizon Stone": {
+   "holders": [
+    "fire"
+   ],
+   "slot": "Golgari Signet",
+   "delta_W": -0.22,
+   "ci99": [
+    -0.42,
+    -0.02
+   ]
+  },
+  "Izzet Signet": {
+   "holders": [
+    "fire"
+   ],
+   "slot": "Golgari Signet",
+   "delta_W": 0.05,
+   "ci99": [
+    -0.11,
+    0.21
+   ]
+  },
+  "Lotus Cobra": {
+   "holders": [
+    "toph"
+   ],
+   "slot": "Golgari Signet",
+   "delta_W": -0.1,
+   "ci99": [
+    -0.3,
+    0.1
+   ]
+  },
+  "Sakura-Tribe Elder": {
+   "holders": [
+    "toph"
+   ],
+   "slot": "Golgari Signet",
+   "delta_W": -0.01,
+   "ci99": [
+    -0.22,
+    0.21
+   ]
+  },
+  "Seismic Tutelage": {
+   "holders": [
+    "toph"
+   ],
+   "slot": "Brotherhood Spy",
+   "delta_W": 0.35,
+   "ci99": [
+    0.25,
+    0.45
+   ]
+  },
+  "Shared Roots": {
+   "holders": [
+    "toph"
+   ],
+   "slot": "Golgari Signet",
+   "delta_W": -0.12,
+   "ci99": [
+    -0.33,
+    0.09
+   ]
+  },
+  "Talisman of Impulse": {
+   "holders": [
+    "toph"
+   ],
+   "slot": "Golgari Signet",
+   "delta_W": 0.09,
+   "ci99": [
+    -0.06,
+    0.24
+   ]
+  },
+  "The Earth King": {
+   "holders": [
+    "toph"
+   ],
+   "slot": "Golgari Signet",
+   "delta_W": 0.07,
+   "ci99": [
+    -0.17,
+    0.31
+   ]
+  },
+  "Torrential Gearhulk": {
+   "holders": [
+    "fire"
+   ],
+   "slot": "Brotherhood Spy",
+   "delta_W": -0.29,
+   "ci99": [
+    -0.47,
+    -0.1
+   ]
+  },
+  "Cascade Bluffs": {
+   "holders": [
+    "fire",
+    "spanish"
+   ],
+   "slot": "Battlefield Forge",
+   "delta_W": 0.01,
+   "ci99": [
+    -0.16,
+    0.17
+   ]
+  },
+  "Furycalm Snarl": {
+   "holders": [
+    "toph"
+   ],
+   "slot": "Battlefield Forge",
+   "delta_W": -0.25,
+   "ci99": [
+    -0.41,
+    -0.1
+   ]
+  },
+  "Rootbound Crag": {
+   "holders": [
+    "toph"
+   ],
+   "slot": "Battlefield Forge",
+   "delta_W": -0.32,
+   "ci99": [
+    -0.5,
+    -0.15
+   ]
+  },
+  "Rugged Prairie": {
+   "holders": [
+    "toph",
+    "spanish"
+   ],
+   "slot": "Battlefield Forge",
+   "delta_W": 0.01,
+   "ci99": [
+    -0.13,
+    0.16
+   ]
+  },
+  "Sunpetal Grove": {
+   "holders": [
+    "toph"
+   ],
+   "slot": "Battlefield Forge",
+   "delta_W": -0.37,
+   "ci99": [
+    -0.54,
+    -0.2
+   ]
+  },
+  "Moraug, Fury of Akoum": {
+   "holders": [
+    "toph (its optimality list)"
+   ],
+   "slot": "Golgari Signet",
+   "delta_W": 1.04,
+   "ci99": [
+    0.94,
+    1.14
+   ],
+   "pods": {
+    "wide": 1.46,
+    "mid": 1.03,
+    "control": 0.97,
+    "friends": 0.88
+   },
+   "games": 125000
+  }
+ },
+ "loss_here_if_it_left": {
+  "Abstergo Entertainment": {
+   "delta_W": 0.04,
+   "ci99": [
+    -0.11,
+    0.2
+   ],
+   "against": "Swamp",
+   "against_blank": null
+  },
+  "Altaïr Ibn-La'Ahad": {
+   "delta_W": 0.78,
+   "ci99": [
+    0.56,
+    1.01
+   ],
+   "against": "Adrestia",
+   "against_blank": 1.78
+  },
+  "Arbaaz Mir": {
+   "against": "Rakdos, the Muscle",
+   "delta_W": -0.46,
+   "ci99": [
+    -0.56,
+    -0.35
+   ],
+   "pods": {
+    "wide": -0.53,
+    "mid": -0.19,
+    "control": -0.4,
+    "friends": -0.58
+   },
+   "games": 125000,
+   "against_blank": 0.38,
+   "others": {
+    "Mechanical Glider": 0.14,
+    "Adrestia": 0.37,
+    "Rakdos, the Muscle": 0.46,
+    "Origin of the Hidden Ones": 0.42,
+    "Raven Eagle": 0.39,
+    "Lion Vulture": 0.27,
+    "Combustion Man": 0.24,
+    "Aveline de Grandpré": 0.18,
+    "Seismic Sense": 0.36
+   }
+  },
+  "Arcane Signet": {
+   "delta_W": -0.06,
+   "ci99": [
+    -0.29,
+    0.17
+   ],
+   "against": "Adrestia",
+   "against_blank": 0.88
+  },
+  "Arno Dorian": {
+   "delta_W": -0.36,
+   "ci99": [
+    -0.58,
+    -0.14
+   ],
+   "against": "Adrestia",
+   "against_blank": 0.56
+  },
+  "Assassin Gauntlet": {
+   "delta_W": -0.44,
+   "ci99": [
+    -0.67,
+    -0.22
+   ],
+   "against": "Adrestia",
+   "against_blank": 0.47
+  },
+  "Assassin's Trophy": {
+   "delta_W": -0.92,
+   "ci99": [
+    -1.12,
+    -0.72
+   ],
+   "against": "Adrestia",
+   "against_blank": 0.07
+  },
+  "Aya of Alexandria": {
+   "delta_W": 0.49,
+   "ci99": [
+    0.29,
+    0.7
+   ],
+   "against": "Adrestia",
+   "against_blank": 1.45
+  },
+  "Basim Ibn Ishaq": {
+   "delta_W": 0.76,
+   "ci99": [
+    0.53,
+    0.99
+   ],
+   "against": "Adrestia",
+   "against_blank": 1.66
+  },
+  "Battlefield Forge": {
+   "delta_W": -0.24,
+   "ci99": [
+    -0.42,
+    -0.05
+   ],
+   "against": "Swamp",
+   "against_blank": null
+  },
+  "Bayek of Siwa": {
+   "delta_W": 1.2,
+   "ci99": [
+    0.96,
+    1.43
+   ],
+   "against": "Adrestia",
+   "against_blank": 2.02
+  },
+  "Relic of Legends": {
+   "delta_W": -0.11,
+   "ci99": [
+    -0.29,
+    0.08
+   ],
+   "against": "Adrestia",
+   "against_blank": 0.67
+  },
+  "Brotherhood Headquarters": {
+   "delta_W": 0.1,
+   "ci99": [
+    -0.05,
+    0.24
+   ],
+   "against": "Swamp",
+   "against_blank": null
+  },
+  "Brotherhood Spy": {
+   "delta_W": -0.58,
+   "ci99": [
+    -0.78,
+    -0.38
+   ],
+   "against": "Adrestia",
+   "against_blank": 0.28
+  },
+  "Chromatic Lantern": {
+   "delta_W": -0.45,
+   "ci99": [
+    -0.65,
+    -0.26
+   ],
+   "against": "Adrestia",
+   "against_blank": 0.55
+  },
+  "Coastal Piracy": {
+   "delta_W": -0.29,
+   "ci99": [
+    -0.45,
+    -0.12
+   ],
+   "against": "Adrestia",
+   "against_blank": 0.36
+  },
+  "Command Tower": {
+   "delta_W": 0.27,
+   "ci99": [
+    0.08,
+    0.45
+   ],
+   "against": "Swamp",
+   "against_blank": null
+  },
+  "Commander's Sphere": {
+   "delta_W": -0.55,
+   "ci99": [
+    -0.73,
+    -0.38
+   ],
+   "against": "Adrestia",
+   "against_blank": 0.22
+  },
+  "Concealed Courtyard": {
+   "delta_W": -0.02,
+   "ci99": [
+    -0.17,
+    0.13
+   ],
+   "against": "Swamp",
+   "against_blank": null
+  },
+  "Cover of Darkness": {
+   "delta_W": 0.31,
+   "ci99": [
+    0.07,
+    0.54
+   ],
+   "against": "Adrestia",
+   "against_blank": 1.37
+  },
+  "Day of Black Sun": {
+   "delta_W": -0.76,
+   "ci99": [
+    -0.97,
+    -0.55
+   ],
+   "against": "Adrestia",
+   "against_blank": 0.1
+  },
+  "Desmond Miles": {
+   "delta_W": 0.27,
+   "ci99": [
+    0.05,
+    0.48
+   ],
+   "against": "Adrestia",
+   "against_blank": 1.05
+  },
+  "Diabolic Tutor": {
+   "delta_W": 1.23,
+   "ci99": [
+    1.0,
+    1.45
+   ],
+   "against": "Adrestia",
+   "against_blank": 2.04
+  },
+  "Dragonskull Summit": {
+   "delta_W": 0.04,
+   "ci99": [
+    -0.1,
+    0.17
+   ],
+   "against": "Swamp",
+   "against_blank": null
+  },
+  "Drowned Catacomb": {
+   "delta_W": 0.06,
+   "ci99": [
+    -0.09,
+    0.21
+   ],
+   "against": "Swamp",
+   "against_blank": null
+  },
+  "Eagle Vision": {
+   "delta_W": -0.01,
+   "ci99": [
+    -0.22,
+    0.2
+   ],
+   "against": "Adrestia",
+   "against_blank": 0.83
+  },
+  "Enter the Avatar State": {
+   "delta_W": -0.33,
+   "ci99": [
+    -0.53,
+    -0.12
+   ],
+   "against": "Adrestia",
+   "against_blank": 0.43
+  },
+  "Entomb": {
+   "delta_W": 0.37,
+   "ci99": [
+    0.13,
+    0.6
+   ],
+   "against": "Adrestia",
+   "against_blank": 1.24
+  },
+  "Etrata, Deadly Fugitive": {
+   "delta_W": 0.18,
+   "ci99": [
+    -0.02,
+    0.38
+   ],
+   "against": "Adrestia",
+   "against_blank": 0.99
+  },
+  "Etrata, the Silencer": {
+   "delta_W": -0.87,
+   "ci99": [
+    -1.08,
+    -0.67
+   ],
+   "against": "Adrestia",
+   "against_blank": 0.0
+  },
+  "Evie Frye": {
+   "delta_W": -0.38,
+   "ci99": [
+    -0.54,
+    -0.23
+   ],
+   "against": "Adrestia",
+   "against_blank": 0.5
+  },
+  "Exotic Orchard": {
+   "delta_W": 0.36,
+   "ci99": [
+    0.17,
+    0.55
+   ],
+   "against": "Swamp",
+   "against_blank": null
+  },
+  "Ezio, Blade of Vengeance": {
+   "delta_W": 1.44,
+   "ci99": [
+    1.21,
+    1.67
+   ],
+   "against": "Adrestia",
+   "against_blank": 2.29
+  },
+  "Fellwar Stone": {
+   "delta_W": -0.2,
+   "ci99": [
+    -0.42,
+    0.03
+   ],
+   "against": "Adrestia",
+   "against_blank": 0.72
+  },
+  "Frostcliff Siege": {
+   "delta_W": 0.41,
+   "ci99": [
+    0.2,
+    0.62
+   ],
+   "against": "Adrestia",
+   "against_blank": 1.21
+  },
+  "Path to Exile": {
+   "delta_W": -0.57,
+   "ci99": [
+    -0.77,
+    -0.37
+   ],
+   "against": "Adrestia",
+   "against_blank": 0.22
+  },
+  "Ghostly Prison": {
+   "delta_W": -0.6,
+   "ci99": [
+    -0.77,
+    -0.42
+   ],
+   "against": "Adrestia",
+   "against_blank": 0.3
+  },
+  "Go for the Throat": {
+   "delta_W": -0.75,
+   "ci99": [
+    -0.94,
+    -0.55
+   ],
+   "against": "Adrestia",
+   "against_blank": 0.12
+  },
+  "Gold-Forged Thopteryx": {
+   "delta_W": -0.5,
+   "ci99": [
+    -0.69,
+    -0.3
+   ],
+   "against": "Adrestia",
+   "against_blank": 0.34
+  },
+  "Golgari Signet": {
+   "delta_W": -0.55,
+   "ci99": [
+    -0.76,
+    -0.35
+   ],
+   "against": "Adrestia",
+   "against_blank": 0.25
+  },
+  "Hakoda, Selfless Commander": {
+   "delta_W": -0.35,
+   "ci99": [
+    -0.52,
+    -0.19
+   ],
+   "against": "Adrestia",
+   "against_blank": 0.53
+  },
+  "Thorn of the Black Rose": {
+   "delta_W": 0.11,
+   "ci99": [
+    -0.08,
+    0.3
+   ],
+   "against": "Adrestia",
+   "against_blank": 1.06
+  },
+  "Adéwalé, Breaker of Chains": {
+   "delta_W": 0.16,
+   "ci99": [
+    -0.06,
+    0.38
+   ],
+   "against": "Adrestia",
+   "against_blank": 1.0
+  },
+  "Underground River": {
+   "delta_W": -0.05,
+   "ci99": [
+    -0.2,
+    0.11
+   ],
+   "against": "Swamp",
+   "against_blank": null
+  },
+  "Hookblade Veteran": {
+   "delta_W": -0.57,
+   "ci99": [
+    -0.78,
+    -0.36
+   ],
+   "against": "Adrestia",
+   "against_blank": 0.27
+  },
+  "Deflecting Swat": {
+   "delta_W": 0.12,
+   "ci99": [
+    -0.07,
+    0.31
+   ],
+   "against": "Adrestia",
+   "against_blank": 0.83
+  },
+  "Infernal Grasp": {
+   "delta_W": -0.78,
+   "ci99": [
+    -0.98,
+    -0.59
+   ],
+   "against": "Adrestia",
+   "against_blank": 0.1
+  },
+  "Isolated Chapel": {
+   "delta_W": 0.06,
+   "ci99": [
+    -0.08,
+    0.21
+   ],
+   "against": "Swamp",
+   "against_blank": null
+  },
+  "Jacob Frye": {
+   "delta_W": -0.14,
+   "ci99": [
+    -0.47,
+    0.2
+   ],
+   "against": "Adrestia",
+   "against_blank": 0.77
+  },
+  "Layla Hassan": {
+   "delta_W": 0.32,
+   "ci99": [
+    0.12,
+    0.52
+   ],
+   "against": "Adrestia",
+   "against_blank": 1.21
+  },
+  "Magister Sphinx": {
+   "delta_W": -0.01,
+   "ci99": [
+    -0.23,
+    0.22
+   ],
+   "against": "Adrestia",
+   "against_blank": 0.81
+  },
+  "Mana Leak": {
+   "delta_W": -0.7,
+   "ci99": [
+    -0.89,
+    -0.51
+   ],
+   "against": "Adrestia",
+   "against_blank": 0.13
+  },
+  "Eivor, Wolf-Kissed": {
+   "delta_W": 2.34,
+   "ci99": [
+    2.24,
+    2.44
+   ],
+   "against": "Mechanical Glider",
+   "against_blank": null
+  },
+  "Mortify": {
+   "delta_W": -0.75,
+   "ci99": [
+    -0.93,
+    -0.58
+   ],
+   "against": "Adrestia",
+   "against_blank": 0.01
+  },
+  "Overpowering Attack": {
+   "delta_W": 0.12,
+   "ci99": [
+    -0.07,
+    0.3
+   ],
+   "against": "Adrestia",
+   "against_blank": 0.91
+  },
+  "Path of Ancestry": {
+   "delta_W": 0.02,
+   "ci99": [
+    -0.18,
+    0.23
+   ],
+   "against": "Swamp",
+   "against_blank": null
+  },
+  "Propaganda": {
+   "delta_W": -0.34,
+   "ci99": [
+    -0.51,
+    -0.17
+   ],
+   "against": "Adrestia",
+   "against_blank": 0.36
+  },
+  "Queen Marchesa": {
+   "delta_W": 0.34,
+   "ci99": [
+    0.12,
+    0.55
+   ],
+   "against": "Adrestia",
+   "against_blank": 1.25
+  },
+  "Ramses, Assassin Lord": {
+   "delta_W": 8.57,
+   "ci99": [
+    8.17,
+    8.97
+   ],
+   "against": "Adrestia",
+   "against_blank": 9.37
+  },
+  "Ratonhnhaké꞉ton": {
+   "delta_W": -0.28,
+   "ci99": [
+    -0.47,
+    -0.09
+   ],
+   "against": "Adrestia",
+   "against_blank": 0.65
+  },
+  "Ravenloft Adventurer": {
+   "delta_W": 0.7,
+   "ci99": [
+    0.47,
+    0.94
+   ],
+   "against": "Adrestia",
+   "against_blank": 1.52
+  },
+  "Restart Sequence": {
+   "delta_W": 0.01,
+   "ci99": [
+    -0.19,
+    0.22
+   ],
+   "against": "Adrestia",
+   "against_blank": 0.83
+  },
+  "Royal Assassin": {
+   "delta_W": -0.59,
+   "ci99": [
+    -0.76,
+    -0.42
+   ],
+   "against": "Adrestia",
+   "against_blank": 0.27
+  },
+  "Secret Tunnel": {
+   "delta_W": 0.07,
+   "ci99": [
+    -0.1,
+    0.24
+   ],
+   "against": "Swamp",
+   "against_blank": null
+  },
+  "Shao Jun": {
+   "delta_W": -0.43,
+   "ci99": [
+    -0.61,
+    -0.26
+   ],
+   "against": "Adrestia",
+   "against_blank": 0.33
+  },
+  "Smoldering Marsh": {
+   "delta_W": -0.1,
+   "ci99": [
+    -0.25,
+    0.04
+   ],
+   "against": "Swamp",
+   "against_blank": null
+  },
+  "Sol Ring": {
+   "delta_W": 0.7,
+   "ci99": [
+    0.46,
+    0.94
+   ],
+   "against": "Adrestia",
+   "against_blank": 1.55
+  },
+  "Sunken Hollow": {
+   "delta_W": 0.18,
+   "ci99": [
+    0.03,
+    0.34
+   ],
+   "against": "Swamp",
+   "against_blank": null
+  },
+  "Swiftfoot Boots": {
+   "delta_W": -0.54,
+   "ci99": [
+    -0.75,
+    -0.33
+   ],
+   "against": "Adrestia",
+   "against_blank": 0.31
+  },
+  "Swords to Plowshares": {
+   "delta_W": -0.69,
+   "ci99": [
+    -0.89,
+    -0.49
+   ],
+   "against": "Adrestia",
+   "against_blank": 0.06
+  },
+  "Terminate": {
+   "delta_W": -0.72,
+   "ci99": [
+    -0.92,
+    -0.53
+   ],
+   "against": "Adrestia",
+   "against_blank": 0.05
+  },
+  "The Revelations of Ezio": {
+   "delta_W": 0.53,
+   "ci99": [
+    0.31,
+    0.74
+   ],
+   "against": "Adrestia",
+   "against_blank": 1.36
+  },
+  "Black Market Connections": {
+   "delta_W": 0.38,
+   "ci99": [
+    0.17,
+    0.59
+   ],
+   "against": "Adrestia",
+   "against_blank": 1.3
+  },
+  "Unstoppable Slasher": {
+   "delta_W": -0.28,
+   "ci99": [
+    -0.49,
+    -0.07
+   ],
+   "against": "Adrestia",
+   "against_blank": 0.54
+  },
+  "Utter End": {
+   "delta_W": -0.9,
+   "ci99": [
+    -1.06,
+    -0.73
+   ],
+   "against": "Adrestia",
+   "against_blank": -0.0
+  },
+  "Viewpoint Synchronization": {
+   "delta_W": -0.39,
+   "ci99": [
+    -0.57,
+    -0.2
+   ],
+   "against": "Adrestia",
+   "against_blank": 0.34
+  },
+  "Waterbender Ascension": {
+   "delta_W": 0.03,
+   "ci99": [
+    -0.16,
+    0.22
+   ],
+   "against": "Adrestia",
+   "against_blank": 0.81
+  },
+  "Woodland Cemetery": {
+   "delta_W": 0.01,
+   "ci99": [
+    -0.12,
+    0.14
+   ],
+   "against": "Swamp",
+   "against_blank": null
+  },
+  "Sulfurous Springs": {
+   "delta_W": -0.04,
+   "ci99": [
+    -0.17,
+    0.1
+   ],
+   "against": "Swamp",
+   "against_blank": null
+  }
+ },
+ "packages": {
+  "Godo + Helm of the Host <- Golgari Signet + Commander's Sphere": {
+   "holders": {
+    "Godo, Bandit Warlord": [
+     "fire"
+    ],
+    "Helm of the Host": [
+     "fire"
+    ]
+   },
+   "delta_W": 3.29,
+   "ci99": [
+    3.13,
+    3.46
+   ],
+   "pods": {
+    "wide": 3.87,
+    "mid": 3.6,
+    "control": 2.7,
+    "friends": 3.15
+   },
+   "games": 125000
+  },
+  "Godo + Helm of the Host <- Thorn of the Black Rose + Waterbender Ascension": {
+   "holders": {
+    "Godo, Bandit Warlord": [
+     "fire"
+    ],
+    "Helm of the Host": [
+     "fire"
+    ]
+   },
+   "delta_W": 2.06,
+   "ci99": [
+    1.9,
+    2.22
+   ],
+   "pods": {
+    "wide": 2.12,
+    "mid": 2.12,
+    "control": 1.53,
+    "friends": 2.27
+   },
+   "games": 125000
+  },
+  "Godo + Helm in legal seats, stress": {
+   "thr1.5 blk1.5": 2.53,
+   "rem1.5": 1.88
+  }
+ }
+}

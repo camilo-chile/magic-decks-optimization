@@ -53,7 +53,7 @@
     "draw"
    ],
    "beats": "Commander's Sphere",
-   "why": "The same rock that later cashes in for a card, one mana cheaper: it lands on turn 2 and helps to cast Azula on turn 3, when the Sphere is still being paid for. The model gives the Stone 1.2 points of wins by turn 8."
+   "why": "It lands on turn 2 and helps the deck cast Azula on turn 3, and in the late turns it is a card for one mana; without it the deck loses 1.2 points of wins by turn 8 in the model."
   },
   "Nightscape Familiar": {
    "functions": [
@@ -319,23 +319,6 @@
    "beats": "Yue, the Moon Spirit",
    "why": "Instant damage paid with red, and each resolution casts a card from hand free, sorceries and creatures included, which Azula copies again. Yue needs five more mana and a turn to do it once."
   },
-  "Godo, Bandit Warlord": {
-   "functions": [
-    "tutor",
-    "win_line",
-    "creature_body"
-   ],
-   "beats": "Loyal Inventor",
-   "why": "Fetches Helm of the Host straight onto the battlefield and wins with unlimited combats the next turn without Azula or any spell, the route that survives her removal; or fetches Boots or Glamdring."
-  },
-  "Helm of the Host": {
-   "functions": [
-    "win_line",
-    "spell_payoffs"
-   ],
-   "beats": "Lithoform Engine",
-   "why": "Godo's half of the late win. On Azula each combat adds a hasty, nonlegendary Azula: one more copy of every spell and two more red, for good."
-  },
   "Ozai, the Phoenix King": {
    "functions": [
     "window_mana",
@@ -358,7 +341,7 @@
     "protection"
    ],
    "beats": "Undying Malice",
-   "why": "The second permanent hexproof, and a 6/6 Azula wins most blocks and needs four hits instead of six. Malice covers one death and nothing against exile."
+   "why": "The deck puts everything on one attacker, and this gives her hexproof for good and +2/+2: she wins most blocks and needs four hits instead of six. Without it the deck depends on open mana to keep her alive."
   },
   "Octopus Form": {
    "functions": [
@@ -455,13 +438,6 @@
    ],
    "beats": "Unable to Scream",
    "why": "Flash with storm: after two spells in her combat it turns four or more creatures or commanders into 1/1 Frogs without sending them to the command zone. Unable to Scream does one, in a main phase."
-  },
-  "Imprisoned in the Moon": {
-   "functions": [
-    "removal"
-   ],
-   "beats": "Honest Work",
-   "why": "A commander becomes a land and stays there: it cannot block, attack or be thrown in front of a creature to return to the command zone, as the 1/1 that Honest Work leaves can."
   },
   "Aether Gale": {
    "functions": [
@@ -606,14 +582,6 @@
    "beats": "Mechanical Glider",
    "why": "Haste, trample and vigilance for {1} after every recast: chump blockers no longer stop her four power, and she is still untapped to block. The Glider gives flying only and any flyer or reach creature answers it."
   },
-  "Hidden Footblade": {
-   "functions": [
-    "haste",
-    "combat_trick"
-   ],
-   "beats": "Unleash Fury",
-   "why": "One red and she attacks the turn she lands, five mana in all; it stays on the table and hastes the recast for {2}, and flashed in after blocks it gives first strike. Fury does nothing until she already connects."
-  },
   "Ritual of Soot": {
    "functions": [
     "wipe"
@@ -643,21 +611,13 @@
    "beats": "Blazing Crescendo",
    "why": "Two mana paid in full by firebending: copied, it discards up to two and draws up to four, starts a loop, feeds Storm-Kiln Artist and Archmage Emeritus, and Torrential Gearhulk casts it again. The two cards of Blazing Crescendo must be played by the end of the next turn, which wastes a counterspell."
   },
-  "Theater of Horrors": {
-   "functions": [
-    "draw",
-    "engine"
-   ],
-   "beats": "Insight Engine",
-   "why": "A card set aside every upkeep, lands included, with no more mana and with Azula gone; any damage to an opponent opens the pile, and {3}{R} does it alone. Insight Engine asks two mana again for each use and draws one card the first time. The weak side: instants there can be cast only on our own turn."
-  },
   "Redirect": {
    "functions": [
     "protection",
     "spell_density"
    ],
    "beats": "Spell Pierce",
-   "why": "Two blue mana send any removal spell or counterspell to other targets, however much mana its owner has left, and it chooses every target of a spell with several. Spell Pierce is one mana cheaper, misses creature spells and fails when two mana are open. In the model they are level."
+   "why": "Two blue mana send any removal spell or counterspell somewhere else, however much mana its owner has left; the deck needs protection that does not get worse in the late turns when the taxes are easy to pay."
   },
   "Choked Estuary": {
    "functions": [
@@ -680,6 +640,41 @@
    ],
    "beats": "Diabolic Tutor",
    "why": "One mana puts Mystical Teachings in the graveyard; its flashback, partly paid by firebending and copied in her combat, takes two instants to hand, a whole loop. In place of Abrade it wins 2.4 more games of a hundred by turn 8 against normal opponents and 1.3 against hard ones; Diabolic Tutor in the same slot gave 0.5. Late it also loads Torrential Gearhulk."
+  },
+  "Bender's Waterskin": {
+   "functions": [
+    "ramp",
+    "window_mana"
+   ],
+   "why": "It untaps in each other player's untap step, so the deck has mana for a counterspell or a copy spell in every turn of the table, not only in ours; without it the list holds answers it cannot pay for after Azula's own turn."
+  },
+  "Blazing Crescendo": {
+   "functions": [
+    "draw",
+    "combat_trick",
+    "spell_density"
+   ],
+   "why": "Cast in her attack it is doubled: two cards exiled that stay playable until the end of our next turn, and +6/+2 on the attacker. The draw sweep asks for more draw than the list had, and this one also raises the damage."
+  },
+  "Faithless Looting": {
+   "functions": [
+    "draw"
+   ],
+   "why": "One red mana sees two cards on turn 1 and again from the graveyard later, and it turns extra lands and dead late rocks into spells to copy. The draw sweep asks for 14 or 15 pieces and the list was short of them."
+  },
+  "Ponder": {
+   "functions": [
+    "draw",
+    "spell_density"
+   ],
+   "why": "One blue mana looks at three cards, or at a new library, before Azula lands: the deck needs its third land, a rock and her protection on time, and the draw sweep still pays for more pieces."
+  },
+  "Solstice Revelations": {
+   "functions": [
+    "draw",
+    "spell_density"
+   ],
+   "why": "An instant that always turns into a spell, two when Azula copies it, castable in combat with firebending mana, and again from the graveyard late. It fills the draw job, where the sweep still pays for more pieces."
   }
  },
  "out": {
@@ -750,19 +745,6 @@
    "why": "A sorcery she never copies without Electrodominance, which would set X to zero, and it hits one target; Comet Storm is copied and names all three opponents.",
    "for_it": "For X of five or more nobody can counter or prevent it, which beats a blue player on the last turn."
   },
-  "Bender's Waterskin": {
-   "class": "serious",
-   "functions": [
-    "ramp",
-    "window_mana"
-   ],
-   "better": [
-    "Everflowing Chalice",
-    "Rakdos Signet"
-   ],
-   "why": "Three mana on the turn Azula should land. Everflowing Chalice and Rakdos Signet come a turn earlier: the list casts her by turn 3 in 39 percent of the simulated games, the deck as built in 34.",
-   "for_it": "It untaps for each opponent, so it holds Swan Song or pays for a copied trick every turn, and with Horizon Stone each of those mana is kept."
-  },
   "Blasphemous Act": {
    "class": "serious",
    "functions": [
@@ -774,20 +756,6 @@
    ],
    "why": "Thirteen damage to everything kills Azula, Storm-Kiln Artist and Archmage too, so the deck loses its engine with the table. Aether Gale spares our side and leaves the opponents open to the attack; Ritual of Soot stops at mana value three.",
    "for_it": "Often one to three mana, and the best card in the pool when we are far behind against several big creatures with nothing of our own to lose."
-  },
-  "Blazing Crescendo": {
-   "class": "serious",
-   "functions": [
-    "draw",
-    "combat_trick",
-    "spell_density"
-   ],
-   "better": [
-    "Abandon Attachments",
-    "Thrill of Possibility"
-   ],
-   "why": "The two exiled cards must be played by the end of the next turn, and instants held as protection do not like a deadline. Abandon Attachments copied puts up to four cards in hand for the same two firebending mana, and Thrill of Possibility four for one discard.",
-   "for_it": "Firebending pays it whole; copied it gives +6/+2 and two cards, so she wins the block and the hand does not shrink. It is one of the first cards back in."
   },
   "Cathartic Reunion": {
    "class": "serious",
@@ -846,8 +814,7 @@
     "spell_payoffs"
    ],
    "better": [
-    "Return the Favor",
-    "Helm of the Host"
+    "Return the Favor"
    ],
    "why": "Every seventh instant or sorcery deals 20 damage to us, and one good combat casts four. Return the Favor copies at the moment we choose and starts a loop; Helm of the Host repeats copies with no bill.",
    "for_it": "It copies a spell every turn with no mana, main phase tutors included, which works even while Azula is dead."
@@ -911,7 +878,6 @@
     "win_line"
    ],
    "better": [
-    "Helm of the Host",
     "Dualcaster Mage"
    ],
    "why": "A five-mana sorcery: one more Azula that must wait a turn to attack. Helm of the Host makes a hasty one every combat, and Dualcaster Mage is a win line with Snap at instant speed.",
@@ -1103,7 +1069,6 @@
     "through_big_creatures"
    ],
    "better": [
-    "Imprisoned in the Moon",
     "Amphibian Downpour"
    ],
    "why": "The creature stays as a 1/1 that chump blocks or is sacrificed, and a commander then returns to the command zone; it also hands its owner a mana each turn. Imprisoned in the Moon leaves only a land, and Amphibian Downpour comes at instant speed for several creatures.",
@@ -1157,7 +1122,7 @@
    "better": [
     "Mana Leak"
    ],
-   "why": "The same card as Mana Leak with a tax of two instead of three, and that one mana is what a player on turn 6 usually has left.",
+   "why": "A tax of two is what a player on turn 6 usually has left, and those are the turns when the deck needs its protection; it holds enough counterspells that still work then.",
    "for_it": "Two mana for any spell in the early turns, and copied it asks for four."
   },
   "Jacob Frye": {
@@ -1218,8 +1183,7 @@
     "creature_body"
    ],
    "better": [
-    "Archmage Emeritus",
-    "Theater of Horrors"
+    "Archmage Emeritus"
    ],
    "why": "Four mana on the turn Archmage Emeritus or Azula wants, and it draws only when an opponent lost life that turn; the owner met that condition two or three times in his games. Theater of Horrors sets a card aside every turn for one mana less and opens the whole pile with one hit.",
    "for_it": "A flyer that grows and draws every turn she connects, so it is both the evasive body and the engine."
@@ -1231,8 +1195,7 @@
     "window_mana"
    ],
    "better": [
-    "Return the Favor",
-    "Helm of the Host"
+    "Return the Favor"
    ],
    "why": "Four mana to install and three for each extra spell copy, on the turns that should cast spells. Return the Favor copies for three from hand and loops with a magecraft card, and Helm of the Host copies for free once equipped.",
    "for_it": "For two mana it copies any trigger, firebending and Gearhulk's included, and for three any spell, each turn, with every color of deck behind it."
@@ -1243,8 +1206,7 @@
     "removal"
    ],
    "better": [
-    "Chaos Warp",
-    "Imprisoned in the Moon"
+    "Chaos Warp"
    ],
    "why": "Five mana for a creature or an enchantment that may come back as the second draw. Chaos Warp costs three and hits everything, and Imprisoned in the Moon keeps a commander off the game for good.",
    "for_it": "Instant answer to an enchantment that also leaves a Clue, and copied it tucks two permanents."
@@ -1256,7 +1218,6 @@
     "creature_body"
    ],
    "better": [
-    "Godo, Bandit Warlord",
     "Mystical Teachings"
    ],
    "why": "With no Assassin the artifact goes on top of the library, so it costs the next draw. Godo, Bandit Warlord puts the Equipment directly into play, and Mystical Teachings finds the halves of the loops, which are not artifacts.",
@@ -1282,8 +1243,7 @@
     "creature_body"
    ],
    "better": [
-    "Tome of Legends",
-    "Theater of Horrors"
+    "Tome of Legends"
    ],
    "why": "He needs two casts in one turn and two mana for each Clue, and any ping kills him. Tome of Legends draws for one mana from the attack alone, and Theater of Horrors gives its card with nothing cast; the solitaire model finds no gain from him.",
    "for_it": "Two mana for a hasty 2/2 flyer that turns every busy turn, opponents' turns included, into one more card."
@@ -1375,24 +1335,13 @@
     "win_line"
    ],
    "better": [
-    "Godo, Bandit Warlord",
-    "Helm of the Host"
+    "Storm-Kiln Artist",
+    "Electro, Assaulting Battery",
+    "Turnabout",
+    "Snap"
    ],
    "why": "It costs three only if Azula already dealt combat damage, waits for the second main phase, and gives one combat. Godo, Bandit Warlord with Helm of the Host gives unlimited ones and needs no damage first.",
    "for_it": "One more combat is two more red and every instant copied again, and Azula untaps to block afterwards."
-  },
-  "Ponder": {
-   "class": "serious",
-   "functions": [
-    "draw",
-    "spell_density"
-   ],
-   "better": [
-    "Consider",
-    "Brainstorm"
-   ],
-   "why": "A sorcery: three cards seen and one drawn, never doubled. Consider and Brainstorm are cast while she attacks and give two and four extra cards of value for the same blue mana.",
-   "for_it": "On turn 1 it is the best of the cantrips: it finds the land or the rock and can shuffle a bad top away."
   },
   "Rags // Riches": {
    "class": "serious",
@@ -1470,19 +1419,6 @@
    ],
    "why": "It costs a card and only works on an attacker. Fists of Flame gives trample and about as much power for the same mana and draws two cards, and Octopus Form saves her from blockers and removal for one.",
    "for_it": "Firebending pays it: copied, Azula is a 10/10 trampler after blocks, so the block kills the blocker and still hurts the player."
-  },
-  "Solstice Revelations": {
-   "class": "serious",
-   "functions": [
-    "draw",
-    "spell_density"
-   ],
-   "better": [
-    "Thirst for Knowledge",
-    "Fact or Fiction"
-   ],
-   "why": "With seven Mountain types in the list it rarely casts the card free, so it is one random spell for three mana, two when copied. Thirst for Knowledge chooses among six cards for the same mana, Fact or Fiction among ten for four.",
-   "for_it": "It never finds a land, firebending pays two of the three mana, and a cheap instant it hits is cast at once and copied again."
   },
   "Soul-Guide Lantern": {
    "class": "serious",
@@ -1567,8 +1503,7 @@
     "removal"
    ],
    "better": [
-    "Terminate",
-    "Imprisoned in the Moon"
+    "Terminate"
    ],
    "why": "The first chapter needs a tapped creature and the other two need Assassins, which this list does not have. Terminate kills any creature at instant speed for less, and Imprisoned in the Moon answers a commander for the same three mana.",
    "for_it": "It punishes a player who just attacked, and in a deck with Assassins it returns one from the graveyard."
@@ -1593,7 +1528,6 @@
     "creature_body"
    ],
    "better": [
-    "Theater of Horrors",
     "Tome of Legends"
    ],
    "why": "The monarch goes to the first opponent whose creature connects, and with Azula tapped we have few blockers; then it draws for them. Theater of Horrors and Tome of Legends give a card a turn, cost less and cannot be stolen by an attack.",
@@ -1619,8 +1553,7 @@
     "through_big_creatures"
    ],
    "better": [
-    "Amphibian Downpour",
-    "Imprisoned in the Moon"
+    "Amphibian Downpour"
    ],
    "why": "The creature stays as an artifact 0/2 that can chump block or be sacrificed, so a commander finds its way back. Amphibian Downpour makes several Frogs at instant speed, and Imprisoned in the Moon leaves no creature at all.",
    "for_it": "One blue mana to blank any commander or giant blocker for the rest of the game, with nothing given back to its owner."
@@ -1726,8 +1659,7 @@
     "creature_body"
    ],
    "better": [
-    "Ozai, the Phoenix King",
-    "Theater of Horrors"
+    "Ozai, the Phoenix King"
    ],
    "why": "He must attack and survive as a plain 4/3, and the exiled card is lost if it is not played that turn. Theater of Horrors keeps every card it exiles, and Ozai, the Phoenix King attacks at once with evasion.",
    "for_it": "Three red on every attack pay for one more card each turn, and beside Azula an instant found that way is copied."
@@ -1741,7 +1673,7 @@
    "better": [
     "Ozai, the Phoenix King"
    ],
-   "why": "Five mana, and the first Soldier appears only when it attacks a turn later. Ozai, the Phoenix King costs one more, attacks the same turn for seven and brings four red instead of one per token.",
+   "why": "Five mana, and the first Soldier appears only when it attacks a turn later, so the deck gets no spell and no mana in the turn it is cast; the plan has its attackers with firebending that act at once.",
    "for_it": "A 6/5 after a raid that adds a tapped-and-later-attacking firebender each turn, so it builds a board and red mana without Azula."
   },
   "Dragonfly Swarm": {
@@ -1777,7 +1709,6 @@
     "creature_body"
    ],
    "better": [
-    "Godo, Bandit Warlord",
     "Ozai, the Phoenix King"
    ],
    "why": "Six mana, then one extra combat per land drop, and only with the land kept for later. Godo, Bandit Warlord makes the extra combats unlimited with the card he fetches himself, and Ozai, the Phoenix King hits the same turn.",
@@ -1803,8 +1734,7 @@
     "draw"
    ],
    "better": [
-    "Archmage Emeritus",
-    "Theater of Horrors"
+    "Archmage Emeritus"
    ],
    "why": "Four mana to draw one card when Azula connects, usually our single attacker. Archmage Emeritus costs the same and draws for every spell, blocked or not, and Theater of Horrors gives the card for three with no attack of its own.",
    "for_it": "Constant draw that no creature removal touches; it drew a lot for the owner in the Ezio deck, which attacks with many creatures."
@@ -1855,8 +1785,7 @@
     "creature_body"
    ],
    "better": [
-    "Mystical Teachings",
-    "Godo, Bandit Warlord"
+    "Mystical Teachings"
    ],
    "why": "Five mana to find Ozai or one of two Lessons, none of them part of a loop. Mystical Teachings finds the card that wins for one mana less, and Godo, Bandit Warlord is the creature that wins with what he fetches.",
    "for_it": "Azula and Ozai are Nobles, so they gain lifelink, a real defense for a deck that attacks and stays tapped."
@@ -1973,7 +1902,10 @@
    ],
    "compared_as": "win_line",
    "better": [
-    "Helm of the Host"
+    "Storm-Kiln Artist",
+    "Electro, Assaulting Battery",
+    "Turnabout",
+    "Snap"
    ],
    "why": "Treasures trigger it, so it does end the Storm-Kiln Artist loop, but outside that line about a dozen artifacts deal one damage each; Comet Storm ends the same loop and is removal before."
   },
@@ -2951,7 +2883,10 @@
    ],
    "compared_as": "win_line",
    "better": [
-    "Helm of the Host"
+    "Storm-Kiln Artist",
+    "Electro, Assaulting Battery",
+    "Turnabout",
+    "Snap"
    ],
    "why": "Needs twenty upkeeps of charge counters to win, far beyond a normal game."
   },
@@ -3314,17 +3249,6 @@
    ],
    "why": "Draws only off Assassins that connect, and there is no Assassin plan."
   },
-  "Faithless Looting": {
-   "class": "no",
-   "functions": [
-    "draw"
-   ],
-   "compared_as": "draw",
-   "better": [
-    "Consider"
-   ],
-   "why": "Sorcery looting that nets no cards unless flashed back, and rarely copied."
-  },
   "Fatal Fissure": {
    "class": "no",
    "functions": [
@@ -3365,7 +3289,10 @@
    ],
    "compared_as": "win_line",
    "better": [
-    "Helm of the Host"
+    "Storm-Kiln Artist",
+    "Electro, Assaulting Battery",
+    "Turnabout",
+    "Snap"
    ],
    "why": "Five mana per activation for two damage each, a slow sink compared with X spells."
   },
@@ -3944,7 +3871,12 @@
     "draw"
    ],
    "compared_as": "other",
-   "better": [],
+   "better": [
+    "Mind Stone",
+    "Frantic Search",
+    "Big Score",
+    "Archmage Emeritus"
+   ],
    "why": "Sorcery threaten with a Clue, never copied without flash."
   },
   "Joo Dee, One of Many": {
@@ -4170,7 +4102,10 @@
    ],
    "compared_as": "win_line",
    "better": [
-    "Helm of the Host"
+    "Storm-Kiln Artist",
+    "Electro, Assaulting Battery",
+    "Turnabout",
+    "Snap"
    ],
    "why": "Ten-damage alternate win that needs thirty counters on board."
   },
@@ -4272,7 +4207,6 @@
     "engine"
    ],
    "better": [
-    "Godo, Bandit Warlord",
     "Comet Storm"
    ],
    "why": "Ten mana for one turn of one player out of three; nothing here brings it back, and the other two answer the player who took a turn hostage, which is what happened to the owner. Godo, Bandit Warlord turns eleven mana into unlimited combats against all three, and Comet Storm is copied and kills the whole table; the artifact is never copied, because it is cast outside her combat.",
@@ -4423,7 +4357,12 @@
     "creature_body"
    ],
    "compared_as": "other",
-   "better": [],
+   "better": [
+    "Electro, Assaulting Battery",
+    "Dualcaster Mage",
+    "Torrential Gearhulk",
+    "Ozai, the Phoenix King"
+   ],
    "why": "Untaps or taps one permanent per tap, slow and fragile support."
   },
   "Northern Air Temple": {
@@ -4433,7 +4372,10 @@
    ],
    "compared_as": "win_line",
    "better": [
-    "Helm of the Host"
+    "Storm-Kiln Artist",
+    "Electro, Assaulting Battery",
+    "Turnabout",
+    "Snap"
    ],
    "why": "A Shrine drain worth one life with no other Shrines."
   },
@@ -4627,7 +4569,10 @@
    ],
    "compared_as": "win_line",
    "better": [
-    "Helm of the Host"
+    "Storm-Kiln Artist",
+    "Electro, Assaulting Battery",
+    "Turnabout",
+    "Snap"
    ],
    "why": "A sorcery mill-and-gain that does not win without huge mana and no pressure."
   },
@@ -4660,7 +4605,10 @@
    ],
    "compared_as": "win_line",
    "better": [
-    "Helm of the Host"
+    "Storm-Kiln Artist",
+    "Electro, Assaulting Battery",
+    "Turnabout",
+    "Snap"
    ],
    "why": "Alternate win that requires Assassin attackers the deck does not have."
   },
@@ -4682,7 +4630,10 @@
    ],
    "compared_as": "win_line",
    "better": [
-    "Helm of the Host"
+    "Storm-Kiln Artist",
+    "Electro, Assaulting Battery",
+    "Turnabout",
+    "Snap"
    ],
    "why": "Six-mana sorcery making tapped zombies, slow to kill and never copied without flash."
   },
@@ -4773,7 +4724,10 @@
    ],
    "compared_as": "win_line",
    "better": [
-    "Helm of the Host"
+    "Storm-Kiln Artist",
+    "Electro, Assaulting Battery",
+    "Turnabout",
+    "Snap"
    ],
    "why": "Landfall ping of one per land drop, too slow without extra land drops."
   },
@@ -5330,7 +5284,12 @@
     "win_line"
    ],
    "compared_as": "other",
-   "better": [],
+   "better": [
+    "Storm-Kiln Artist",
+    "Electro, Assaulting Battery",
+    "Turnabout",
+    "Snap"
+   ],
    "why": "One damage and one discard per opponent at sorcery speed."
   },
   "Vindictive Warden": {
@@ -5341,7 +5300,10 @@
    ],
    "compared_as": "win_line",
    "better": [
-    "Helm of the Host"
+    "Izzet Signet",
+    "Dimir Signet",
+    "Rakdos Signet",
+    "Storm-Kiln Artist"
    ],
    "why": "Three mana buys only one damage per opponent, on a small body that adds one red."
   },
@@ -5622,7 +5584,6 @@
     "engine"
    ],
    "better": [
-    "Theater of Horrors",
     "Archmage Emeritus"
    ],
    "why": "Three mana, then two more before the first single card. Theater of Horrors gives a card every turn for no more mana, and Archmage Emeritus draws for each spell and for each copy, two cards per instant in her combat.",
@@ -5649,8 +5610,7 @@
     "engine"
    ],
    "better": [
-    "Haunted Cloak",
-    "Theater of Horrors"
+    "Haunted Cloak"
    ],
    "why": "It chooses one of its two jobs for good as it enters. For a deck with one real attacker Haunted Cloak gives the same haste and trample and also vigilance, so she can block; Theater of Horrors gives a card a turn also when she is held back.",
    "for_it": "For three mana it hastes every recast with no equip to pay, or it is a card for each player hit; an enchantment is harder to remove than an Equipment."
@@ -5702,7 +5662,6 @@
     "engine"
    ],
    "better": [
-    "Theater of Horrors",
     "Tome of Legends"
    ],
    "held_by": [
@@ -5769,6 +5728,96 @@
    ],
    "why": "Kolaghan's Command also destroys an artifact at instant speed and brings a second effect each time, and Terminate kills a creature of any size for the same two mana. Its slot went to Entomb, which wins more games in the three tables of the model (33.0 against 30.6 of a hundred by turn 8 with normal opponents).",
    "for_it": "Firebending pays it in full, so in her combat it kills two artifacts or two small blockers for nothing. It is the first card back if his table plays many artifacts."
+  },
+  "Godo, Bandit Warlord": {
+   "class": "serious",
+   "functions": [
+    "win_line",
+    "tutor",
+    "creature_body"
+   ],
+   "better": [
+    "Storm-Kiln Artist",
+    "Electro, Assaulting Battery",
+    "Turnabout",
+    "Snap"
+   ],
+   "why": "Six mana that is not an instant and only wins with Helm of the Host; the pair takes two seats from the spells that Azula copies, and the deck already has two separate routes to win.",
+   "for_it": "A win that needs neither Azula nor a spell, and any tutor starts it."
+  },
+  "Helm of the Host": {
+   "class": "serious",
+   "functions": [
+    "win_line",
+    "spell_payoffs"
+   ],
+   "better": [
+    "Storm-Kiln Artist",
+    "Electro, Assaulting Battery",
+    "Turnabout",
+    "Snap"
+   ],
+   "why": "Nine mana to copy Azula once, in turns when that mana should be open for instants; without Godo in the deck it is one more slow card that a single artifact removal answers.",
+   "for_it": "A second Azula every combat means one more copy of each spell."
+  },
+  "Hidden Footblade": {
+   "class": "serious",
+   "functions": [
+    "haste",
+    "combat_trick"
+   ],
+   "better": [
+    "Fists of Flame",
+    "Expedite",
+    "Swiftfoot Boots",
+    "Haunted Cloak"
+   ],
+   "why": "One mana for haste once and then an Equipment of +1/+0; the deck keeps the haste sources that also protect her or make her hard to block, and the seat gives more as a spell to copy.",
+   "for_it": "Azula attacks the turn she lands for one mana, at instant speed."
+  },
+  "Imprisoned in the Moon": {
+   "class": "serious",
+   "functions": [
+    "removal"
+   ],
+   "better": [
+    "Snap",
+    "Narset's Reversal",
+    "Comet Storm",
+    "Electrodominance"
+   ],
+   "why": "A sorcery-speed Aura: Azula never copies it, and it is the only answer of the deck that cannot be cast in her attack. The answers left are above the number the plan asks for.",
+   "for_it": "It takes a commander out of the game without sending it back to the command zone."
+  },
+  "Raven Eagle": {
+   "class": "serious",
+   "functions": [
+    "evasion",
+    "creature_body"
+   ],
+   "better": [
+    "Electro, Assaulting Battery",
+    "Dualcaster Mage",
+    "Torrential Gearhulk",
+    "Ozai, the Phoenix King"
+   ],
+   "why": "Three mana for a 2/3 flyer that no trigger of Azula touches; the deck wins with spells and one attacker and does not count graveyard creatures.",
+   "for_it": "A flyer that draws through Clues and cleans graveyards."
+  },
+  "Theater of Horrors": {
+   "class": "serious",
+   "functions": [
+    "draw",
+    "engine"
+   ],
+   "better": [
+    "Mind Stone",
+    "Frantic Search",
+    "Big Score",
+    "Archmage Emeritus"
+   ],
+   "why": "Its cards can be played only in our own turn and only after an opponent lost life, so the counterspells and redirects it exiles are lost to the deck; the draw it gives arrives slowly from turn 4.",
+   "for_it": "A card every upkeep without more mana."
   }
  },
  "floors": {
@@ -5797,8 +5846,8 @@
    "why": "Cards whose job this plan never uses: nothing in the list does it, because the deck wins through copied spells and one attack a turn."
   },
   "win_line": {
-   "card": "Helm of the Host",
-   "why": "Half of the Godo line and a second attacker each turn when it is drawn alone; the weakest finisher kept."
+   "card": "Comet Storm",
+   "why": "The deck's plainest finisher: an instant for as much mana as the attack leaves, doubled in her attack. A finisher has to win from that same turn."
   },
   "ramp": {
    "card": "Rakdos Signet",
@@ -5879,12 +5928,6 @@
  },
  "changes": [
   {
-   "out": "Bender's Waterskin",
-   "in": "Rakdos Signet",
-   "margin": "slight",
-   "why": "Turn 2 instead of turn 3: with it, and the Lantern and the Chalice kept, Azula is castable on turn 3 in 38 games of a hundred against 34, and it turns firebending red into black. In games won the two are level."
-  },
-  {
    "out": "Heartless Act",
    "in": "Entomb",
    "margin": "clear",
@@ -5943,6 +5986,36 @@
    "in": "Canyon Slough",
    "margin": "slight",
    "why": "The same two colors, tapped, but with both basic types for the check lands and a cycling mode late. Measured with the change above: level by turn 4, better by turn 3."
+  },
+  {
+   "out": "Godo, Bandit Warlord",
+   "in": "Blazing Crescendo",
+   "margin": "clear",
+   "why": "In: Cast in her attack it is doubled: two cards exiled that stay playable until the end of our next turn, and +6/+2 on the attacker. The draw sweep asks for more draw than the list had, and this one also raises the damage. Out: Six mana that is not an instant and only wins with Helm of the Host; the pair takes two seats from the spells that Azula copies, and the deck already has two separate routes to win."
+  },
+  {
+   "out": "Helm of the Host",
+   "in": "Faithless Looting",
+   "margin": "clear",
+   "why": "In: One red mana sees two cards on turn 1 and again from the graveyard later, and it turns extra lands and dead late rocks into spells to copy. The draw sweep asks for 14 or 15 pieces and the list was short of them. Out: Nine mana to copy Azula once, in turns when that mana should be open for instants; without Godo in the deck it is one more slow card that a single artifact removal answers."
+  },
+  {
+   "out": "Hidden Footblade",
+   "in": "Ponder",
+   "margin": "clear",
+   "why": "In: One blue mana looks at three cards, or at a new library, before Azula lands: the deck needs its third land, a rock and her protection on time, and the draw sweep still pays for more pieces. Out: One mana for haste once and then an Equipment of +1/+0; the deck keeps the haste sources that also protect her or make her hard to block, and the seat gives more as a spell to copy."
+  },
+  {
+   "out": "Imprisoned in the Moon",
+   "in": "Rakdos Signet",
+   "margin": "clear",
+   "why": "In: A turn-2 play that turns firebending red into the black of Terminate or Bitter Triumph; the Waterskin costs the turn Azula wants. Out: A sorcery-speed Aura: Azula never copies it, and it is the only answer of the deck that cannot be cast in her attack. The answers left are above the number the plan asks for."
+  },
+  {
+   "out": "Theater of Horrors",
+   "in": "Solstice Revelations",
+   "margin": "clear",
+   "why": "In: An instant that always turns into a spell, two when Azula copies it, castable in combat with firebending mana, and again from the graveyard late. It fills the draw job, where the sweep still pays for more pieces. Out: Its cards can be played only in our own turn and only after an opponent lost life, so the counterspells and redirects it exiles are lost to the deck; the draw it gives arrives slowly from turn 4."
   }
  ]
 }

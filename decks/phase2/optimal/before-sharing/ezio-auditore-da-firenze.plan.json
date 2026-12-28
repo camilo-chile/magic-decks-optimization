@@ -1,0 +1,345 @@
+{
+ "plan": "Assassin tempo that ends the table: Ezio lands on turn 2, Ezio and cheap evasive Assassins connect from turn 3, every Assassin then costs {B}{B} for the rest of the turn and every hit draws or makes a body; Cover of Darkness, Assassin Gauntlet, Frostcliff Siege and the unblockable or flying Assassins carry the team past any wall of blockers onto ONE player until he has 10 or less life, where Ezio's {W}{U}{B}{R}{G} trigger (or plain damage) removes him, and with Ramses on the battlefield that first elimination wins the whole game.",
+ "backup": "Without Ezio or Ramses the same Assassins keep connecting (any Assassin's hit turns the printed freerunning cards on) and kill by damage under Arno, Bayek and Overpowering Attack, Arbaaz Mir and Shao Jun lower all three opponents without combat, the taxes and Royal Assassin hold the counterattack, and Restart Sequence, Layla, Jacob, Altaïr and The Revelations of Ezio rebuild after a wipe.",
+ "archetype": "combat_attackers",
+ "secondary": "alternate_kill",
+ "secondary_role": "plan",
+ "commander_dependence": "attack_engine",
+ "commander_mv": 2,
+ "win_routes": {
+  "One elimination, made a table win by Ramses": {
+   "cards": [
+    "Ramses, Assassin Lord",
+    "Unstoppable Slasher",
+    "Magister Sphinx"
+   ],
+   "axis": "combat",
+   "vs_three": "With Ramses out, any opponent who loses the game in a turn in which an Assassin of mine attacked him makes me win at once, so ONE elimination beats all three. The elimination: Ezio connects with a player at 10 or less and I pay {W}{U}{B}{R}{G}, or damage does it. Magister Sphinx sets a life total to 10, Unstoppable Slasher halves one. Without Ramses the route repeats once per opponent. Ramses is found by Diabolic Tutor, or by Entomb with Restart Sequence, Layla, Jacob, Altaïr or The Revelations of Ezio."
+  },
+  "Assassin team beatdown": {
+   "cards": [
+    "Arno Dorian",
+    "Bayek of Siwa",
+    "Overpowering Attack"
+   ],
+   "axis": "combat",
+   "vs_three": "The whole team hits every combat: Arno gives each other Assassin +2/+0, Bayek gives the historic attackers double strike, Overpowering Attack untaps the attackers for a second combat with every trigger again. The damage can be split over three opponents or put on one after another; each kill by damage also counts for Ramses."
+  },
+  "Noncombat damage to each opponent": {
+   "cards": [
+    "Arbaaz Mir",
+    "Shao Jun"
+   ],
+   "axis": "noncombat",
+   "vs_three": "Both hit EACH opponent and no blocker matters: Arbaaz Mir deals 1 to each opponent for every nontoken legend, artifact or Saga that enters, Shao Jun deals 1 to each opponent for every two untapped artifacts I tap. They bring all three opponents toward 10 at the same time."
+  }
+ },
+ "functions": {
+  "attackers": {
+   "needed_by": "early",
+   "cards": [
+    "Ezio Auditore da Firenze",
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy",
+    "Arbaaz Mir",
+    "Jacob Frye",
+    "Unstoppable Slasher",
+    "Ratonhnhaké꞉ton",
+    "Shao Jun",
+    "Altaïr Ibn-La'Ahad",
+    "Ramses, Assassin Lord",
+    "Arno Dorian",
+    "Queen Marchesa",
+    "Etrata, the Silencer",
+    "Aya of Alexandria",
+    "Layla Hassan",
+    "Ravenloft Adventurer",
+    "Ezio, Blade of Vengeance",
+    "Bayek of Siwa",
+    "Magister Sphinx",
+    "Adéwalé, Breaker of Chains",
+    "Thorn of the Black Rose",
+    "Eivor, Wolf-Kissed"
+   ]
+  },
+  "through_wide_board": {
+   "needed_by": "early",
+   "cards": [
+    "Cover of Darkness",
+    "Assassin Gauntlet",
+    "Day of Black Sun",
+    "Frostcliff Siege",
+    "Hookblade Veteran",
+    "Basim Ibn Ishaq",
+    "Brotherhood Spy",
+    "Shao Jun",
+    "Ratonhnhaké꞉ton",
+    "Etrata, the Silencer",
+    "Enter the Avatar State",
+    "Waterbender Ascension",
+    "Evie Frye",
+    "Arbaaz Mir",
+    "Magister Sphinx"
+   ]
+  },
+  "through_big_creatures": {
+   "needed_by": "early",
+   "cards": [
+    "Swords to Plowshares",
+    "Infernal Grasp",
+    "Terminate",
+    "Assassin's Trophy",
+    "Mortify",
+    "Utter End",
+    "Thorn of the Black Rose",
+    "Royal Assassin",
+    "Etrata, the Silencer",
+    "The Revelations of Ezio",
+    "Ramses, Assassin Lord",
+    "Arno Dorian",
+    "Queen Marchesa",
+    "Unstoppable Slasher",
+    "Ezio, Blade of Vengeance",
+    "Go for the Throat",
+    "Path to Exile"
+   ]
+  },
+  "condition_enablers": {
+   "needed_by": "early",
+   "cards": [
+    "Ezio Auditore da Firenze",
+    "Arbaaz Mir",
+    "Shao Jun",
+    "Arno Dorian",
+    "Bayek of Siwa",
+    "Ramses, Assassin Lord",
+    "Overpowering Attack",
+    "Frostcliff Siege",
+    "Aya of Alexandria",
+    "Altaïr Ibn-La'Ahad",
+    "Queen Marchesa",
+    "Ravenloft Adventurer",
+    "Unstoppable Slasher",
+    "Magister Sphinx",
+    "Basim Ibn Ishaq",
+    "Desmond Miles",
+    "Brotherhood Spy",
+    "Ratonhnhaké꞉ton",
+    "Eivor, Wolf-Kissed"
+   ]
+  },
+  "team_finishers": {
+   "needed_by": "late",
+   "cards": [
+    "Ramses, Assassin Lord",
+    "Arno Dorian",
+    "Bayek of Siwa",
+    "Overpowering Attack",
+    "Shao Jun",
+    "Arbaaz Mir"
+   ]
+  }
+ },
+ "support": {
+  "haste": [
+   "Swiftfoot Boots",
+   "Frostcliff Siege",
+   "Queen Marchesa",
+   "Eivor, Wolf-Kissed"
+  ],
+  "team_evasion": [
+   "Cover of Darkness",
+   "Assassin Gauntlet",
+   "Frostcliff Siege",
+   "Day of Black Sun",
+   "Secret Tunnel"
+  ],
+  "defense_while_tapped": [
+   "Propaganda",
+   "Ghostly Prison",
+   "Royal Assassin",
+   "Etrata, Deadly Fugitive",
+   "Hakoda, Selfless Commander",
+   "Gold-Forged Thopteryx",
+   "Thorn of the Black Rose"
+  ],
+  "combat_draw": [
+   "Ezio, Blade of Vengeance",
+   "Coastal Piracy",
+   "Waterbender Ascension",
+   "Etrata, Deadly Fugitive",
+   "Eagle Vision",
+   "Jacob Frye",
+   "Layla Hassan"
+  ],
+  "wipe_insurance": [
+   "Hakoda, Selfless Commander",
+   "Mana Leak",
+   "Restart Sequence",
+   "Layla Hassan",
+   "Jacob Frye",
+   "Altaïr Ibn-La'Ahad",
+   "Unstoppable Slasher",
+   "The Revelations of Ezio"
+  ],
+  "payment_enablers": [
+   "Command Tower",
+   "Exotic Orchard",
+   "Path of Ancestry",
+   "Abstergo Entertainment",
+   "Arcane Signet",
+   "Fellwar Stone",
+   "Chromatic Lantern",
+   "Commander's Sphere",
+   "Viewpoint Synchronization",
+   "Golgari Signet",
+   "Black Market Connections",
+   "Relic of Legends"
+  ]
+ },
+ "tutors": {
+  "Diabolic Tutor": [
+   "attackers",
+   "through_wide_board",
+   "through_big_creatures",
+   "condition_enablers",
+   "team_finishers"
+  ],
+  "Entomb": [
+   "condition_enablers"
+  ]
+ },
+ "tags": {
+  "Hookblade Veteran": "engine",
+  "Desmond Miles": "engine",
+  "Brotherhood Spy": "engine",
+  "Jacob Frye": "engine",
+  "Ratonhnhaké꞉ton": "engine",
+  "Altaïr Ibn-La'Ahad": "engine",
+  "Aya of Alexandria": "engine",
+  "Layla Hassan": "engine",
+  "Cover of Darkness": "engine",
+  "Assassin Gauntlet": "engine",
+  "Propaganda": "engine",
+  "Ghostly Prison": "engine",
+  "Ravenloft Adventurer": "engine",
+  "Basim Ibn Ishaq": [
+   "engine",
+   "draw"
+  ],
+  "Evie Frye": [
+   "engine",
+   "draw"
+  ],
+  "Queen Marchesa": [
+   "engine",
+   "draw"
+  ],
+  "Etrata, Deadly Fugitive": [
+   "engine",
+   "draw"
+  ],
+  "Ezio, Blade of Vengeance": [
+   "draw",
+   "engine"
+  ],
+  "Waterbender Ascension": [
+   "draw",
+   "engine"
+  ],
+  "Frostcliff Siege": "engine",
+  "Coastal Piracy": "draw",
+  "Eagle Vision": "draw",
+  "Arbaaz Mir": "payoff",
+  "Shao Jun": "payoff",
+  "Unstoppable Slasher": "payoff",
+  "Ramses, Assassin Lord": "payoff",
+  "Arno Dorian": "payoff",
+  "Bayek of Siwa": "payoff",
+  "Magister Sphinx": "payoff",
+  "Overpowering Attack": "payoff",
+  "Royal Assassin": "removal",
+  "Etrata, the Silencer": [
+   "engine",
+   "removal"
+  ],
+  "Hakoda, Selfless Commander": "protection",
+  "Gold-Forged Thopteryx": "protection",
+  "Swiftfoot Boots": "protection",
+  "Enter the Avatar State": "protection",
+  "Mana Leak": [
+   "protection",
+   "removal"
+  ],
+  "Swords to Plowshares": "removal",
+  "Infernal Grasp": "removal",
+  "Terminate": "removal",
+  "Assassin's Trophy": "removal",
+  "Mortify": "removal",
+  "Utter End": "removal",
+  "Day of Black Sun": "wipe",
+  "Entomb": "tutor",
+  "Diabolic Tutor": "tutor",
+  "Restart Sequence": "backup",
+  "The Revelations of Ezio": [
+   "backup",
+   "removal"
+  ],
+  "Sol Ring": "ramp",
+  "Arcane Signet": "ramp",
+  "Fellwar Stone": "ramp",
+  "Chromatic Lantern": "ramp",
+  "Commander's Sphere": "ramp",
+  "Viewpoint Synchronization": "ramp",
+  "Command Tower": "land",
+  "Exotic Orchard": "land",
+  "Path of Ancestry": "land",
+  "Brotherhood Headquarters": "land",
+  "Abstergo Entertainment": "land",
+  "Secret Tunnel": "land",
+  "Drowned Catacomb": "land",
+  "Dragonskull Summit": "land",
+  "Isolated Chapel": "land",
+  "Woodland Cemetery": "land",
+  "Sunken Hollow": "land",
+  "Smoldering Marsh": "land",
+  "Concealed Courtyard": "land",
+  "Battlefield Forge": "land",
+  "Golgari Signet": "ramp",
+  "Go for the Throat": "removal",
+  "Black Market Connections": [
+   "draw",
+   "ramp"
+  ],
+  "Deflecting Swat": "protection",
+  "Path to Exile": "removal",
+  "Relic of Legends": "ramp",
+  "Underground River": "land",
+  "Sulfurous Springs": "land",
+  "Adéwalé, Breaker of Chains": [
+   "draw",
+   "engine"
+  ],
+  "Thorn of the Black Rose": [
+   "draw",
+   "engine"
+  ],
+  "Eivor, Wolf-Kissed": "payoff"
+ },
+ "bad_when_drawn": {
+  "Magister Sphinx": "early",
+  "Overpowering Attack": "early",
+  "Restart Sequence": "early",
+  "Entomb": "early",
+  "Diabolic Tutor": "early",
+  "Altaïr Ibn-La'Ahad": "early",
+  "Utter End": "early",
+  "Hookblade Veteran": "late",
+  "Mana Leak": "late",
+  "Viewpoint Synchronization": "late",
+  "Waterbender Ascension": "late",
+  "Eivor, Wolf-Kissed": "early"
+ }
+}

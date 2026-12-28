@@ -1,0 +1,9127 @@
+{
+ "W": {
+  "definition": "0.6 x mean(wide, mid, control) + 0.4 x friends; each pod: mean of P(won by turn t), t = 8 to 15, per hundred games",
+  "levels": {
+   "with Moraug": {
+    "W": 35.9,
+    "won_by_10": 30.4,
+    "won_by_12": 43.2,
+    "won_by_15": 50.0,
+    "dies_first": 46.2,
+    "pods_W": {
+     "wide": 51.0,
+     "mid": 28.7,
+     "control": 17.5,
+     "friends": 41.1
+    }
+   },
+   "without Moraug": {
+    "W": 34.5,
+    "won_by_10": 28.7,
+    "won_by_12": 41.9,
+    "won_by_15": 49.1,
+    "dies_first": 46.9,
+    "pods_W": {
+     "wide": 49.6,
+     "mid": 27.8,
+     "control": 16.1,
+     "friends": 39.6
+    }
+   },
+   "today": {
+    "W": 31.7,
+    "won_by_10": 26.0,
+    "won_by_12": 38.3,
+    "won_by_15": 45.7,
+    "dies_first": 49.4,
+    "pods_W": {
+     "wide": 46.3,
+     "mid": 25.5,
+     "control": 14.6,
+     "friends": 36.2
+    }
+   },
+   "base": {
+    "W": 18.8,
+    "won_by_10": 10.9,
+    "won_by_12": 23.6,
+    "won_by_15": 32.9,
+    "dies_first": 61.8,
+    "pods_W": {
+     "wide": 27.6,
+     "mid": 13.6,
+     "control": 9.3,
+     "friends": 21.7
+    }
+   },
+   "iter1": {
+    "W": 23.2,
+    "won_by_10": 17.8,
+    "won_by_12": 27.8,
+    "won_by_15": 35.2,
+    "dies_first": 57.6,
+    "pods_W": {
+     "wide": 34.9,
+     "mid": 19.2,
+     "control": 10.0,
+     "friends": 26.0
+    }
+   },
+   "iter2": {
+    "W": 27.3,
+    "won_by_10": 21.5,
+    "won_by_12": 32.8,
+    "won_by_15": 39.9,
+    "dies_first": 54.7,
+    "pods_W": {
+     "wide": 39.6,
+     "mid": 22.6,
+     "control": 13.3,
+     "friends": 30.4
+    }
+   },
+   "iter3": {
+    "W": 28.7,
+    "won_by_10": 22.1,
+    "won_by_12": 34.8,
+    "won_by_15": 42.7,
+    "dies_first": 52.2,
+    "pods_W": {
+     "wide": 41.9,
+     "mid": 23.5,
+     "control": 13.5,
+     "friends": 32.2
+    }
+   },
+   "iter35": {
+    "W": 32.1,
+    "won_by_10": 26.2,
+    "won_by_12": 38.9,
+    "won_by_15": 46.2,
+    "dies_first": 49.1,
+    "pods_W": {
+     "wide": 46.3,
+     "mid": 26.3,
+     "control": 14.9,
+     "friends": 36.5
+    }
+   }
+  },
+  "against": {
+   "with Moraug (toph-the-first-metalbender.txt)": {
+    "today": {
+     "delta_W": 4.25,
+     "ci99": [
+      4.11,
+      4.39
+     ],
+     "pods": {
+      "wide": 4.65,
+      "mid": 3.24,
+      "control": 2.9,
+      "friends": 5.23,
+      "krenko seated": 5.26
+     },
+     "pilots": "12/12",
+     "stress": {
+      "threats x1.5": 3.6,
+      "one turn faster": 3.24,
+      "both": 2.54
+     },
+     "fails": []
+    },
+    "base": {
+     "delta_W": 17.36,
+     "ci99": [
+      17.12,
+      17.59
+     ],
+     "pods": {
+      "wide": 23.34,
+      "mid": 15.71,
+      "control": 8.71,
+      "friends": 19.51,
+      "krenko seated": 20.21
+     },
+     "pilots": "12/12",
+     "stress": {
+      "threats x1.5": 15.72,
+      "one turn faster": 13.53,
+      "both": 11.31
+     },
+     "fails": []
+    },
+    "iter1": {
+     "delta_W": 12.91,
+     "ci99": [
+      12.67,
+      13.14
+     ],
+     "pods": {
+      "wide": 16.06,
+      "mid": 9.98,
+      "control": 7.4,
+      "friends": 15.55,
+      "krenko seated": 15.54
+     },
+     "pilots": "12/12",
+     "stress": {
+      "threats x1.5": 10.98,
+      "one turn faster": 9.56,
+      "both": 7.44
+     },
+     "fails": []
+    },
+    "iter2": {
+     "delta_W": 9.11,
+     "ci99": [
+      8.91,
+      9.32
+     ],
+     "pods": {
+      "wide": 11.64,
+      "mid": 7.45,
+      "control": 4.96,
+      "friends": 10.76,
+      "krenko seated": 10.95
+     },
+     "pilots": "12/12",
+     "stress": {
+      "threats x1.5": 7.9,
+      "one turn faster": 7.03,
+      "both": 5.5
+     },
+     "fails": []
+    },
+    "iter3": {
+     "delta_W": 7.52,
+     "ci99": [
+      7.33,
+      7.71
+     ],
+     "pods": {
+      "wide": 9.21,
+      "mid": 5.86,
+      "control": 4.43,
+      "friends": 9.04,
+      "krenko seated": 9.19
+     },
+     "pilots": "12/12",
+     "stress": {
+      "threats x1.5": 6.67,
+      "one turn faster": 5.66,
+      "both": 4.64
+     },
+     "fails": []
+    },
+    "iter35": {
+     "delta_W": 4.23,
+     "ci99": [
+      4.09,
+      4.38
+     ],
+     "pods": {
+      "wide": 4.67,
+      "mid": 3.24,
+      "control": 2.92,
+      "friends": 5.17,
+      "krenko seated": 5.11
+     },
+     "pilots": "12/12",
+     "stress": {
+      "threats x1.5": 3.65,
+      "one turn faster": 3.29,
+      "both": 2.52
+     },
+     "fails": []
+    }
+   },
+   "without Moraug (toph-the-first-metalbender.no-moraug.txt)": {
+    "today": {
+     "delta_W": 2.8,
+     "ci99": [
+      2.67,
+      2.93
+     ],
+     "pods": {
+      "wide": 3.28,
+      "mid": 2.11,
+      "control": 1.43,
+      "friends": 3.58,
+      "krenko seated": 3.63
+     },
+     "pilots": "12/12",
+     "stress": {
+      "threats x1.5": 2.36,
+      "one turn faster": 2.04,
+      "both": 1.65
+     },
+     "fails": []
+    },
+    "base": {
+     "delta_W": 16.19,
+     "ci99": [
+      15.96,
+      16.42
+     ],
+     "pods": {
+      "wide": 22.14,
+      "mid": 14.98,
+      "control": 7.28,
+      "friends": 18.27,
+      "krenko seated": 18.53
+     },
+     "pilots": "12/12",
+     "stress": {
+      "threats x1.5": 15.09,
+      "one turn faster": 12.7,
+      "both": 10.63
+     },
+     "fails": []
+    },
+    "iter1": {
+     "delta_W": 11.83,
+     "ci99": [
+      11.6,
+      12.06
+     ],
+     "pods": {
+      "wide": 14.8,
+      "mid": 9.15,
+      "control": 6.41,
+      "friends": 14.39,
+      "krenko seated": 13.83
+     },
+     "pilots": "12/12",
+     "stress": {
+      "threats x1.5": 10.09,
+      "one turn faster": 8.92,
+      "both": 6.75
+     },
+     "fails": []
+    },
+    "iter2": {
+     "delta_W": 7.9,
+     "ci99": [
+      7.7,
+      8.1
+     ],
+     "pods": {
+      "wide": 10.76,
+      "mid": 6.4,
+      "control": 3.75,
+      "friends": 9.3,
+      "krenko seated": 9.08
+     },
+     "pilots": "12/12",
+     "stress": {
+      "threats x1.5": 6.74,
+      "one turn faster": 6.11,
+      "both": 4.71
+     },
+     "fails": []
+    },
+    "iter3": {
+     "delta_W": 6.19,
+     "ci99": [
+      6.0,
+      6.37
+     ],
+     "pods": {
+      "wide": 7.97,
+      "mid": 4.84,
+      "control": 3.12,
+      "friends": 7.5,
+      "krenko seated": 7.12
+     },
+     "pilots": "12/12",
+     "stress": {
+      "threats x1.5": 5.42,
+      "one turn faster": 4.83,
+      "both": 3.64
+     },
+     "fails": []
+    },
+    "iter35": {
+     "delta_W": 2.91,
+     "ci99": [
+      2.78,
+      3.04
+     ],
+     "pods": {
+      "wide": 3.43,
+      "mid": 2.43,
+      "control": 1.45,
+      "friends": 3.61,
+      "krenko seated": 3.26
+     },
+     "pilots": "12/12",
+     "stress": {
+      "threats x1.5": 2.37,
+      "one turn faster": 2.2,
+      "both": 1.55
+     },
+     "fails": []
+    }
+   },
+   "with Moraug minus without": {
+    "delta_W": 1.37,
+    "ci99": [
+     1.28,
+     1.46
+    ],
+    "pods": {
+     "wide": 1.44,
+     "mid": 1.07,
+     "control": 1.26,
+     "friends": 1.54,
+     "krenko seated": 1.46
+    },
+    "pilots": "12/12",
+    "stress": {
+     "threats x1.5": 1.21,
+     "one turn faster": 1.14,
+     "both": 0.89
+    },
+    "fails": []
+   }
+  },
+  "changes": {
+   "with Moraug": {
+    "Glorious Sunrise for Wood Elves": {
+     "delta_W": 0.66,
+     "ci99": [
+      0.58,
+      0.73
+     ],
+     "pods": {
+      "wide": 0.78,
+      "mid": 0.5,
+      "control": 0.32,
+      "friends": 0.84,
+      "krenko seated": 0.81
+     },
+     "pilots": "12/12",
+     "stress": {
+      "threats x1.5": 0.54,
+      "one turn faster": 0.43,
+      "both": 0.31
+     },
+     "fails": []
+    },
+    "Omnath, Locus of Rage for Arbaaz Mir": {
+     "delta_W": 0.83,
+     "ci99": [
+      0.75,
+      0.92
+     ],
+     "pods": {
+      "wide": 0.64,
+      "mid": 0.76,
+      "control": 0.43,
+      "friends": 1.17,
+      "krenko seated": 0.95
+     },
+     "pilots": "12/12",
+     "stress": {
+      "threats x1.5": 0.63,
+      "one turn faster": 0.64,
+      "both": 0.45
+     },
+     "fails": []
+    },
+    "Moraug, Fury of Akoum for Ragost, Deft Gastronaut": {
+     "delta_W": 2.71,
+     "ci99": [
+      2.62,
+      2.81
+     ],
+     "pods": {
+      "wide": 3.05,
+      "mid": 2.17,
+      "control": 2.01,
+      "friends": 3.17,
+      "krenko seated": 3.16
+     },
+     "pilots": "12/12",
+     "stress": {
+      "threats x1.5": 2.35,
+      "one turn faster": 2.15,
+      "both": 1.69
+     },
+     "fails": []
+    }
+   },
+   "without Moraug": {
+    "Glorious Sunrise for Wood Elves": {
+     "delta_W": 0.51,
+     "ci99": [
+      0.43,
+      0.58
+     ],
+     "pods": {
+      "wide": 0.6,
+      "mid": 0.33,
+      "control": 0.29,
+      "friends": 0.66,
+      "krenko seated": 0.48
+     },
+     "pilots": "12/12",
+     "stress": {
+      "threats x1.5": 0.36,
+      "one turn faster": 0.3,
+      "both": 0.16
+     },
+     "fails": []
+    },
+    "Omnath, Locus of Rage for Arbaaz Mir": {
+     "delta_W": 1.19,
+     "ci99": [
+      1.1,
+      1.28
+     ],
+     "pods": {
+      "wide": 1.19,
+      "mid": 1.1,
+      "control": 0.69,
+      "friends": 1.48,
+      "krenko seated": 1.25
+     },
+     "pilots": "12/12",
+     "stress": {
+      "threats x1.5": 0.9,
+      "one turn faster": 0.89,
+      "both": 0.62
+     },
+     "fails": []
+    },
+    "Garruk's Uprising for Ragost, Deft Gastronaut": {
+     "delta_W": 1.28,
+     "ci99": [
+      1.21,
+      1.36
+     ],
+     "pods": {
+      "wide": 1.72,
+      "mid": 0.95,
+      "control": 0.59,
+      "friends": 1.58,
+      "krenko seated": 1.57
+     },
+     "pilots": "12/12",
+     "stress": {
+      "threats x1.5": 1.14,
+      "one turn faster": 1.02,
+      "both": 0.85
+     },
+     "fails": []
+    }
+   }
+  }
+ },
+ "gates": {
+  "note": "engine 9 on today's list; delta against today's list. FAILS the strict removal gate: removal turned into random good cards should lose and does not, so numbers against answers prove nothing",
+  "generic": [
+   "current W 29.41 (46.7 25.8 15.7)",
+   "no removal, dead cards                  -2.68 [-3.2, -2.16] pods [-3.41, -2.49, -2.13] each [-2.7]",
+   "no removal, random serious cards        +1.41 [0.91, 1.91] pods [2.33, 1.74, 0.15] each [1.4, 1.7, 0.9, 0.7, 1.7, 2.1]",
+   "no protection, dead cards               -1.41 [-1.77, -1.05] pods [-1.76, -1.24, -1.24] each [-1.4]",
+   "no protection, random serious cards     +0.12 [-0.23, 0.46] pods [0.24, 0.47, -0.36] each [0.2, 0.5, 0.1, 0.3, -0.0, -0.4]",
+   "no draw, dead cards                    -18.18 [-18.96, -17.39] pods [-28.09, -16.74, -9.7] each [-18.2]",
+   "no draw, random serious cards          -14.17 [-14.87, -13.46] pods [-21.6, -13.2, -7.7] each [-14.4, -15.1, -13.7, -14.4, -13.2, -14.2]",
+   "6 lands more                            -2.51 [-3.0, -2.03] pods [-4.07, -1.9, -1.57] each [-0.3, 0.3, -0.7, -5.6, -2.2, -6.6]",
+   "6 lands fewer                           -3.27 [-3.89, -2.65] pods [-4.22, -2.65, -2.95] each [-3.7, -3.5, -3.8, -1.3, -3.9, -3.4]",
+   "ten random pool cards                  -10.10 [-10.64, -9.56] pods [-14.67, -9.49, -6.14] each [-11.7, -11.5, -11.0, -7.5, -8.6, -10.3]",
+   "iteration 3                             -2.68 [-3.3, -2.06] pods [-4.32, -1.81, -1.92] each [-2.7]"
+  ],
+  "friends": [
+   "current W 36.33 (36.3)",
+   "no removal, dead cards                  -4.33 [-5.06, -3.6] pods [-4.33] each [-4.3]",
+   "no removal, random serious cards        +0.53 [-0.15, 1.2] pods [0.53] each [1.0, 0.6, -0.1, -0.6, 1.2, 1.0]",
+   "no protection, dead cards               -1.84 [-2.34, -1.34] pods [-1.84] each [-1.8]",
+   "no protection, random serious cards     -0.22 [-0.7, 0.27] pods [-0.22] each [-0.8, 0.3, -0.0, -0.3, -0.2, -0.2]",
+   "no draw, dead cards                    -22.70 [-23.78, -21.61] pods [-22.7] each [-22.7]",
+   "no draw, random serious cards          -17.93 [-18.89, -16.97] pods [-17.93] each [-18.9, -18.7, -16.8, -17.5, -17.4, -18.4]",
+   "6 lands more                            -3.69 [-4.37, -3.01] pods [-3.69] each [-1.0, -0.5, -2.7, -6.9, -2.2, -8.9]",
+   "6 lands fewer                           -4.16 [-5.01, -3.31] pods [-4.16] each [-4.7, -4.8, -4.8, -1.3, -4.8, -4.7]",
+   "ten random pool cards                  -12.59 [-13.34, -11.84] pods [-12.59] each [-14.7, -13.1, -14.5, -8.7, -10.5, -14.0]",
+   "iteration 3                             -3.97 [-4.84, -3.1] pods [-3.97] each [-4.0]"
+  ]
+ },
+ "blind_cards": [
+  "Heartbeat of Spring",
+  "Zuko, Exiled Prince",
+  "Senu, Keen-Eyed Protector",
+  "Abstergo Entertainment",
+  "Fire Nation Palace",
+  "Glittering Massif",
+  "Jasmine Dragon Tea Shop",
+  "Avatar Destiny",
+  "Apple of Eden, Isu Relic",
+  "Cursed Recording"
+ ],
+ "draw_blocks": {
+  "two": [
+   {
+    "enter": [
+     "Garruk's Uprising",
+     "Explore"
+    ],
+    "out": [
+     "Shared Roots",
+     "Blossoming Tortoise"
+    ],
+    "ramp": 19,
+    "draw": 15,
+    "delta_W": 0.46,
+    "ci99": [
+     -0.02,
+     0.94
+    ],
+    "pods": {
+     "wide": 0.57,
+     "mid": 0.57,
+     "control": 0.02,
+     "friends": 0.58
+    },
+    "games": 12000
+   },
+   {
+    "enter": [
+     "Garruk's Uprising",
+     "Mycosynth Wellspring"
+    ],
+    "out": [
+     "Shared Roots",
+     "Blossoming Tortoise"
+    ],
+    "ramp": 18,
+    "draw": 15,
+    "delta_W": 0.45,
+    "ci99": [
+     -0.02,
+     0.93
+    ],
+    "pods": {
+     "wide": 0.53,
+     "mid": 0.59,
+     "control": -0.14,
+     "friends": 0.65
+    },
+    "games": 12000
+   },
+   {
+    "enter": [
+     "Garruk's Uprising",
+     "Wrenn's Resolve"
+    ],
+    "out": [
+     "Shared Roots",
+     "Blossoming Tortoise"
+    ],
+    "ramp": 18,
+    "draw": 15,
+    "delta_W": 0.38,
+    "ci99": [
+     -0.09,
+     0.85
+    ],
+    "pods": {
+     "wide": 0.39,
+     "mid": 0.69,
+     "control": -0.11,
+     "friends": 0.47
+    },
+    "games": 12000
+   },
+   {
+    "enter": [
+     "Garruk's Uprising",
+     "Nutrient Block"
+    ],
+    "out": [
+     "Shared Roots",
+     "Blossoming Tortoise"
+    ],
+    "ramp": 18,
+    "draw": 15,
+    "delta_W": 0.33,
+    "ci99": [
+     -0.13,
+     0.8
+    ],
+    "pods": {
+     "wide": 0.44,
+     "mid": 0.33,
+     "control": -0.1,
+     "friends": 0.5
+    },
+    "games": 12000
+   },
+   {
+    "enter": [
+     "Garruk's Uprising",
+     "Ulvenwald Mysteries"
+    ],
+    "out": [
+     "Shared Roots",
+     "Blossoming Tortoise"
+    ],
+    "ramp": 18,
+    "draw": 15,
+    "delta_W": 0.28,
+    "ci99": [
+     -0.18,
+     0.74
+    ],
+    "pods": {
+     "wide": 0.22,
+     "mid": 0.21,
+     "control": -0.16,
+     "friends": 0.56
+    },
+    "games": 12000
+   },
+   {
+    "enter": [
+     "Garruk's Uprising",
+     "Bitter Work"
+    ],
+    "out": [
+     "Shared Roots",
+     "Blossoming Tortoise"
+    ],
+    "ramp": 18,
+    "draw": 15,
+    "delta_W": 0.21,
+    "ci99": [
+     -0.25,
+     0.68
+    ],
+    "pods": {
+     "wide": 0.15,
+     "mid": 0.02,
+     "control": -0.3,
+     "friends": 0.6
+    },
+    "games": 12000
+   },
+   {
+    "enter": [
+     "Garruk's Uprising",
+     "Cathartic Reunion"
+    ],
+    "out": [
+     "Shared Roots",
+     "Blossoming Tortoise"
+    ],
+    "ramp": 18,
+    "draw": 15,
+    "delta_W": 0.14,
+    "ci99": [
+     -0.32,
+     0.61
+    ],
+    "pods": {
+     "wide": 0.03,
+     "mid": 0.03,
+     "control": -0.17,
+     "friends": 0.42
+    },
+    "games": 12000
+   },
+   {
+    "enter": [
+     "Garruk's Uprising",
+     "Explore"
+    ],
+    "out": [
+     "Rampant Growth",
+     "Blossoming Tortoise"
+    ],
+    "ramp": 19,
+    "draw": 15,
+    "delta_W": 0.14,
+    "ci99": [
+     -0.36,
+     0.63
+    ],
+    "pods": {
+     "wide": 0.61,
+     "mid": 0.1,
+     "control": -0.4,
+     "friends": 0.19
+    },
+    "games": 12000
+   },
+   {
+    "enter": [
+     "Garruk's Uprising",
+     "Wrenn's Resolve"
+    ],
+    "out": [
+     "Rampant Growth",
+     "Shared Roots"
+    ],
+    "ramp": 18,
+    "draw": 15,
+    "delta_W": 0.1,
+    "ci99": [
+     -0.36,
+     0.56
+    ],
+    "pods": {
+     "wide": 0.97,
+     "mid": -0.57,
+     "control": -0.48,
+     "friends": 0.29
+    },
+    "games": 12000
+   },
+   {
+    "enter": [
+     "Garruk's Uprising",
+     "Mycosynth Wellspring"
+    ],
+    "out": [
+     "Rampant Growth",
+     "Shared Roots"
+    ],
+    "ramp": 18,
+    "draw": 15,
+    "delta_W": 0.07,
+    "ci99": [
+     -0.39,
+     0.52
+    ],
+    "pods": {
+     "wide": 0.82,
+     "mid": -0.17,
+     "control": -0.75,
+     "friends": 0.22
+    },
+    "games": 12000
+   },
+   {
+    "enter": [
+     "Garruk's Uprising",
+     "Energybending"
+    ],
+    "out": [
+     "Shared Roots",
+     "Blossoming Tortoise"
+    ],
+    "ramp": 19,
+    "draw": 15,
+    "delta_W": 0.07,
+    "ci99": [
+     -0.4,
+     0.54
+    ],
+    "pods": {
+     "wide": 0.08,
+     "mid": 0.07,
+     "control": -0.24,
+     "friends": 0.22
+    },
+    "games": 12000
+   },
+   {
+    "enter": [
+     "Garruk's Uprising",
+     "Explore"
+    ],
+    "out": [
+     "Rampant Growth",
+     "Shared Roots"
+    ],
+    "ramp": 19,
+    "draw": 15,
+    "delta_W": 0.06,
+    "ci99": [
+     -0.39,
+     0.5
+    ],
+    "pods": {
+     "wide": 0.96,
+     "mid": 0.01,
+     "control": -0.87,
+     "friends": 0.09
+    },
+    "games": 12000
+   }
+  ],
+  "three": [
+   {
+    "enter": [
+     "Garruk's Uprising",
+     "Explore",
+     "Mycosynth Wellspring"
+    ],
+    "out": [
+     "Shared Roots",
+     "Blossoming Tortoise",
+     "Rampant Growth"
+    ],
+    "ramp": 18,
+    "draw": 16,
+    "delta_W": 0.58,
+    "ci99": [
+     0.02,
+     1.13
+    ],
+    "pods": {
+     "wide": 1.12,
+     "mid": 0.76,
+     "control": -0.24,
+     "friends": 0.62
+    },
+    "games": 12000
+   },
+   {
+    "enter": [
+     "Garruk's Uprising",
+     "Explore",
+     "Wrenn's Resolve"
+    ],
+    "out": [
+     "Shared Roots",
+     "Blossoming Tortoise",
+     "Rampant Growth"
+    ],
+    "ramp": 18,
+    "draw": 16,
+    "delta_W": 0.4,
+    "ci99": [
+     -0.17,
+     0.96
+    ],
+    "pods": {
+     "wide": 0.9,
+     "mid": 0.46,
+     "control": -0.21,
+     "friends": 0.42
+    },
+    "games": 12000
+   },
+   {
+    "enter": [
+     "Garruk's Uprising",
+     "Mycosynth Wellspring",
+     "Wrenn's Resolve"
+    ],
+    "out": [
+     "Shared Roots",
+     "Blossoming Tortoise",
+     "Stocking the Pantry"
+    ],
+    "ramp": 18,
+    "draw": 15,
+    "delta_W": 0.34,
+    "ci99": [
+     -0.25,
+     0.92
+    ],
+    "pods": {
+     "wide": 0.07,
+     "mid": 1.07,
+     "control": -0.07,
+     "friends": 0.31
+    },
+    "games": 12000
+   },
+   {
+    "enter": [
+     "Garruk's Uprising",
+     "Explore",
+     "Wrenn's Resolve"
+    ],
+    "out": [
+     "Shared Roots",
+     "Blossoming Tortoise",
+     "Stocking the Pantry"
+    ],
+    "ramp": 19,
+    "draw": 15,
+    "delta_W": 0.24,
+    "ci99": [
+     -0.34,
+     0.82
+    ],
+    "pods": {
+     "wide": -0.24,
+     "mid": 0.75,
+     "control": -0.09,
+     "friends": 0.4
+    },
+    "games": 12000
+   },
+   {
+    "enter": [
+     "Garruk's Uprising",
+     "Explore",
+     "Mycosynth Wellspring"
+    ],
+    "out": [
+     "Shared Roots",
+     "Blossoming Tortoise",
+     "Stocking the Pantry"
+    ],
+    "ramp": 19,
+    "draw": 15,
+    "delta_W": 0.19,
+    "ci99": [
+     -0.39,
+     0.78
+    ],
+    "pods": {
+     "wide": -0.71,
+     "mid": 0.83,
+     "control": -0.17,
+     "friends": 0.51
+    },
+    "games": 12000
+   },
+   {
+    "enter": [
+     "Garruk's Uprising",
+     "Mycosynth Wellspring",
+     "Wrenn's Resolve"
+    ],
+    "out": [
+     "Shared Roots",
+     "Blossoming Tortoise",
+     "Mishra's Bauble"
+    ],
+    "ramp": 18,
+    "draw": 15,
+    "delta_W": 0.1,
+    "ci99": [
+     -0.48,
+     0.67
+    ],
+    "pods": {
+     "wide": 0.26,
+     "mid": 0.68,
+     "control": -0.2,
+     "friends": -0.13
+    },
+    "games": 12000
+   },
+   {
+    "enter": [
+     "Garruk's Uprising",
+     "Explore",
+     "Mycosynth Wellspring"
+    ],
+    "out": [
+     "Shared Roots",
+     "Blossoming Tortoise",
+     "Mishra's Bauble"
+    ],
+    "ramp": 19,
+    "draw": 15,
+    "delta_W": -0.03,
+    "ci99": [
+     -0.6,
+     0.54
+    ],
+    "pods": {
+     "wide": 0.01,
+     "mid": 0.65,
+     "control": -0.33,
+     "friends": -0.23
+    },
+    "games": 12000
+   },
+   {
+    "enter": [
+     "Garruk's Uprising",
+     "Explore",
+     "Wrenn's Resolve"
+    ],
+    "out": [
+     "Shared Roots",
+     "Blossoming Tortoise",
+     "Mishra's Bauble"
+    ],
+    "ramp": 19,
+    "draw": 15,
+    "delta_W": -0.05,
+    "ci99": [
+     -0.63,
+     0.53
+    ],
+    "pods": {
+     "wide": -0.16,
+     "mid": 0.46,
+     "control": -0.27,
+     "friends": -0.14
+    },
+    "games": 12000
+   },
+   {
+    "enter": [
+     "Garruk's Uprising",
+     "Mycosynth Wellspring",
+     "Wrenn's Resolve"
+    ],
+    "out": [
+     "Shared Roots",
+     "Blossoming Tortoise",
+     "Brightglass Gearhulk"
+    ],
+    "ramp": 18,
+    "draw": 15,
+    "delta_W": -0.18,
+    "ci99": [
+     -0.74,
+     0.39
+    ],
+    "pods": {
+     "wide": 0.04,
+     "mid": 0.54,
+     "control": -0.61,
+     "friends": -0.42
+    },
+    "games": 12000
+   },
+   {
+    "enter": [
+     "Garruk's Uprising",
+     "Explore",
+     "Wrenn's Resolve"
+    ],
+    "out": [
+     "Shared Roots",
+     "Blossoming Tortoise",
+     "Brightglass Gearhulk"
+    ],
+    "ramp": 19,
+    "draw": 15,
+    "delta_W": -0.19,
+    "ci99": [
+     -0.75,
+     0.38
+    ],
+    "pods": {
+     "wide": -0.17,
+     "mid": 0.78,
+     "control": -0.76,
+     "friends": -0.39
+    },
+    "games": 12000
+   },
+   {
+    "enter": [
+     "Garruk's Uprising",
+     "Explore",
+     "Mycosynth Wellspring"
+    ],
+    "out": [
+     "Shared Roots",
+     "Blossoming Tortoise",
+     "Brightglass Gearhulk"
+    ],
+    "ramp": 19,
+    "draw": 15,
+    "delta_W": -0.24,
+    "ci99": [
+     -0.81,
+     0.32
+    ],
+    "pods": {
+     "wide": 0.06,
+     "mid": 0.21,
+     "control": -0.62,
+     "friends": -0.43
+    },
+    "games": 12000
+   },
+   {
+    "enter": [
+     "Garruk's Uprising",
+     "Explore",
+     "Mycosynth Wellspring"
+    ],
+    "out": [
+     "Shared Roots",
+     "Blossoming Tortoise",
+     "Elsewhere Flask"
+    ],
+    "ramp": 19,
+    "draw": 15,
+    "delta_W": -0.32,
+    "ci99": [
+     -0.89,
+     0.24
+    ],
+    "pods": {
+     "wide": -0.83,
+     "mid": 0.09,
+     "control": -0.73,
+     "friends": -0.07
+    },
+    "games": 12000
+   }
+  ],
+  "two with Cycle": [
+   {
+    "enter": [
+     "Garruk's Uprising",
+     "Explore"
+    ],
+    "out": [
+     "Cycle of Renewal",
+     "Shared Roots"
+    ],
+    "ramp": 19,
+    "draw": 15,
+    "delta_W": 1.23,
+    "ci99": [
+     0.81,
+     1.64
+    ],
+    "pods": {
+     "wide": 2.26,
+     "mid": 0.98,
+     "control": 0.34,
+     "friends": 1.28
+    },
+    "games": 12000
+   },
+   {
+    "enter": [
+     "Garruk's Uprising",
+     "Wrenn's Resolve"
+    ],
+    "out": [
+     "Cycle of Renewal",
+     "Shared Roots"
+    ],
+    "ramp": 18,
+    "draw": 15,
+    "delta_W": 1.13,
+    "ci99": [
+     0.69,
+     1.57
+    ],
+    "pods": {
+     "wide": 2.03,
+     "mid": 1.14,
+     "control": 0.27,
+     "friends": 1.11
+    },
+    "games": 12000
+   },
+   {
+    "enter": [
+     "Garruk's Uprising",
+     "Explore"
+    ],
+    "out": [
+     "Cycle of Renewal",
+     "Blossoming Tortoise"
+    ],
+    "ramp": 19,
+    "draw": 15,
+    "delta_W": 1.12,
+    "ci99": [
+     0.65,
+     1.59
+    ],
+    "pods": {
+     "wide": 1.9,
+     "mid": 1.51,
+     "control": 0.15,
+     "friends": 1.01
+    },
+    "games": 12000
+   },
+   {
+    "enter": [
+     "Garruk's Uprising",
+     "Mycosynth Wellspring"
+    ],
+    "out": [
+     "Cycle of Renewal",
+     "Shared Roots"
+    ],
+    "ramp": 18,
+    "draw": 15,
+    "delta_W": 1.1,
+    "ci99": [
+     0.68,
+     1.51
+    ],
+    "pods": {
+     "wide": 2.2,
+     "mid": 0.81,
+     "control": 0.29,
+     "friends": 1.09
+    },
+    "games": 12000
+   },
+   {
+    "enter": [
+     "Garruk's Uprising",
+     "Explore"
+    ],
+    "out": [
+     "Cycle of Renewal",
+     "Rampant Growth"
+    ],
+    "ramp": 19,
+    "draw": 15,
+    "delta_W": 0.96,
+    "ci99": [
+     0.54,
+     1.38
+    ],
+    "pods": {
+     "wide": 1.9,
+     "mid": 0.55,
+     "control": 0.04,
+     "friends": 1.15
+    },
+    "games": 12000
+   },
+   {
+    "enter": [
+     "Garruk's Uprising",
+     "Mycosynth Wellspring"
+    ],
+    "out": [
+     "Cycle of Renewal",
+     "Rampant Growth"
+    ],
+    "ramp": 18,
+    "draw": 15,
+    "delta_W": 0.91,
+    "ci99": [
+     0.49,
+     1.33
+    ],
+    "pods": {
+     "wide": 1.93,
+     "mid": 0.87,
+     "control": -0.39,
+     "friends": 1.06
+    },
+    "games": 12000
+   },
+   {
+    "enter": [
+     "Garruk's Uprising",
+     "Wrenn's Resolve"
+    ],
+    "out": [
+     "Cycle of Renewal",
+     "Blossoming Tortoise"
+    ],
+    "ramp": 18,
+    "draw": 15,
+    "delta_W": 0.85,
+    "ci99": [
+     0.39,
+     1.31
+    ],
+    "pods": {
+     "wide": 1.73,
+     "mid": 1.46,
+     "control": -0.27,
+     "friends": 0.66
+    },
+    "games": 12000
+   },
+   {
+    "enter": [
+     "Garruk's Uprising",
+     "Mycosynth Wellspring"
+    ],
+    "out": [
+     "Cycle of Renewal",
+     "Blossoming Tortoise"
+    ],
+    "ramp": 18,
+    "draw": 15,
+    "delta_W": 0.76,
+    "ci99": [
+     0.3,
+     1.22
+    ],
+    "pods": {
+     "wide": 1.51,
+     "mid": 1.27,
+     "control": -0.29,
+     "friends": 0.65
+    },
+    "games": 12000
+   },
+   {
+    "enter": [
+     "Garruk's Uprising",
+     "Wrenn's Resolve"
+    ],
+    "out": [
+     "Cycle of Renewal",
+     "Rampant Growth"
+    ],
+    "ramp": 18,
+    "draw": 15,
+    "delta_W": 0.72,
+    "ci99": [
+     0.26,
+     1.17
+    ],
+    "pods": {
+     "wide": 1.71,
+     "mid": 0.19,
+     "control": -0.18,
+     "friends": 0.93
+    },
+    "games": 12000
+   }
+  ],
+  "one, no Moraug": [
+   {
+    "enter": [
+     "Explore"
+    ],
+    "out": [
+     "Rampant Growth"
+    ],
+    "ramp": 20,
+    "draw": 15,
+    "delta_W": 0.18,
+    "ci99": [
+     -0.13,
+     0.49
+    ],
+    "pods": {
+     "wide": 0.23,
+     "mid": 0.21,
+     "control": 0.14,
+     "friends": 0.15
+    },
+    "games": 12000
+   },
+   {
+    "enter": [
+     "Explore"
+    ],
+    "out": [
+     "Shared Roots"
+    ],
+    "ramp": 20,
+    "draw": 15,
+    "delta_W": 0.18,
+    "ci99": [
+     -0.12,
+     0.48
+    ],
+    "pods": {
+     "wide": 0.3,
+     "mid": 0.19,
+     "control": -0.31,
+     "friends": 0.36
+    },
+    "games": 12000
+   },
+   {
+    "enter": [
+     "Wrenn's Resolve"
+    ],
+    "out": [
+     "Rampant Growth"
+    ],
+    "ramp": 19,
+    "draw": 15,
+    "delta_W": 0.0,
+    "ci99": [
+     -0.34,
+     0.34
+    ],
+    "pods": {
+     "wide": 0.18,
+     "mid": 0.01,
+     "control": 0.1,
+     "friends": -0.14
+    },
+    "games": 12000
+   },
+   {
+    "enter": [
+     "Explore"
+    ],
+    "out": [
+     "Blossoming Tortoise"
+    ],
+    "ramp": 20,
+    "draw": 15,
+    "delta_W": -0.03,
+    "ci99": [
+     -0.39,
+     0.33
+    ],
+    "pods": {
+     "wide": -0.44,
+     "mid": 0.42,
+     "control": -0.18,
+     "friends": 0.02
+    },
+    "games": 12000
+   },
+   {
+    "enter": [
+     "Wrenn's Resolve"
+    ],
+    "out": [
+     "Shared Roots"
+    ],
+    "ramp": 19,
+    "draw": 15,
+    "delta_W": -0.04,
+    "ci99": [
+     -0.37,
+     0.3
+    ],
+    "pods": {
+     "wide": -0.27,
+     "mid": -0.04,
+     "control": -0.53,
+     "friends": 0.33
+    },
+    "games": 12000
+   },
+   {
+    "enter": [
+     "Mycosynth Wellspring"
+    ],
+    "out": [
+     "Rampant Growth"
+    ],
+    "ramp": 19,
+    "draw": 15,
+    "delta_W": -0.08,
+    "ci99": [
+     -0.38,
+     0.22
+    ],
+    "pods": {
+     "wide": -0.18,
+     "mid": 0.37,
+     "control": 0.1,
+     "friends": -0.35
+    },
+    "games": 12000
+   },
+   {
+    "enter": [
+     "Nutrient Block"
+    ],
+    "out": [
+     "Rampant Growth"
+    ],
+    "ramp": 19,
+    "draw": 15,
+    "delta_W": -0.1,
+    "ci99": [
+     -0.43,
+     0.23
+    ],
+    "pods": {
+     "wide": 0.17,
+     "mid": 0.04,
+     "control": 0.34,
+     "friends": -0.54
+    },
+    "games": 12000
+   },
+   {
+    "enter": [
+     "Wrenn's Resolve"
+    ],
+    "out": [
+     "Blossoming Tortoise"
+    ],
+    "ramp": 19,
+    "draw": 15,
+    "delta_W": -0.1,
+    "ci99": [
+     -0.44,
+     0.25
+    ],
+    "pods": {
+     "wide": -0.53,
+     "mid": 0.12,
+     "control": -0.26,
+     "friends": 0.09
+    },
+    "games": 12000
+   },
+   {
+    "enter": [
+     "Ulvenwald Mysteries"
+    ],
+    "out": [
+     "Rampant Growth"
+    ],
+    "ramp": 19,
+    "draw": 15,
+    "delta_W": -0.14,
+    "ci99": [
+     -0.47,
+     0.19
+    ],
+    "pods": {
+     "wide": -0.08,
+     "mid": 0.01,
+     "control": 0.13,
+     "friends": -0.37
+    },
+    "games": 12000
+   },
+   {
+    "enter": [
+     "Ulvenwald Mysteries"
+    ],
+    "out": [
+     "Shared Roots"
+    ],
+    "ramp": 19,
+    "draw": 15,
+    "delta_W": -0.14,
+    "ci99": [
+     -0.46,
+     0.18
+    ],
+    "pods": {
+     "wide": -0.01,
+     "mid": -0.18,
+     "control": -0.49,
+     "friends": -0.01
+    },
+    "games": 12000
+   },
+   {
+    "enter": [
+     "Bitter Work"
+    ],
+    "out": [
+     "Rampant Growth"
+    ],
+    "ramp": 19,
+    "draw": 15,
+    "delta_W": -0.17,
+    "ci99": [
+     -0.51,
+     0.17
+    ],
+    "pods": {
+     "wide": -0.18,
+     "mid": -0.15,
+     "control": -0.08,
+     "friends": -0.22
+    },
+    "games": 12000
+   },
+   {
+    "enter": [
+     "Mycosynth Wellspring"
+    ],
+    "out": [
+     "Blossoming Tortoise"
+    ],
+    "ramp": 19,
+    "draw": 15,
+    "delta_W": -0.2,
+    "ci99": [
+     -0.55,
+     0.15
+    ],
+    "pods": {
+     "wide": -0.7,
+     "mid": 0.09,
+     "control": -0.32,
+     "friends": -0.04
+    },
+    "games": 12000
+   }
+  ],
+  "one, no Moraug, Cycle": [
+   {
+    "enter": [
+     "Ulvenwald Mysteries"
+    ],
+    "out": [
+     "Cycle of Renewal"
+    ],
+    "ramp": 19,
+    "draw": 15,
+    "delta_W": 0.3,
+    "ci99": [
+     0.0,
+     0.59
+    ],
+    "pods": {
+     "wide": 0.23,
+     "mid": 0.3,
+     "control": 0.2,
+     "friends": 0.37
+    },
+    "games": 12000
+   },
+   {
+    "enter": [
+     "Wrenn's Resolve"
+    ],
+    "out": [
+     "Cycle of Renewal"
+    ],
+    "ramp": 19,
+    "draw": 15,
+    "delta_W": 0.29,
+    "ci99": [
+     -0.03,
+     0.62
+    ],
+    "pods": {
+     "wide": 0.41,
+     "mid": 0.11,
+     "control": 0.15,
+     "friends": 0.4
+    },
+    "games": 12000
+   },
+   {
+    "enter": [
+     "Nutrient Block"
+    ],
+    "out": [
+     "Cycle of Renewal"
+    ],
+    "ramp": 19,
+    "draw": 15,
+    "delta_W": 0.25,
+    "ci99": [
+     -0.07,
+     0.56
+    ],
+    "pods": {
+     "wide": 0.55,
+     "mid": 0.46,
+     "control": 0.46,
+     "friends": -0.12
+    },
+    "games": 12000
+   },
+   {
+    "enter": [
+     "Explore"
+    ],
+    "out": [
+     "Cycle of Renewal"
+    ],
+    "ramp": 20,
+    "draw": 15,
+    "delta_W": 0.25,
+    "ci99": [
+     -0.07,
+     0.57
+    ],
+    "pods": {
+     "wide": 0.57,
+     "mid": 0.14,
+     "control": 0.08,
+     "friends": 0.22
+    },
+    "games": 12000
+   },
+   {
+    "enter": [
+     "Mycosynth Wellspring"
+    ],
+    "out": [
+     "Cycle of Renewal"
+    ],
+    "ramp": 19,
+    "draw": 15,
+    "delta_W": 0.17,
+    "ci99": [
+     -0.11,
+     0.45
+    ],
+    "pods": {
+     "wide": 0.12,
+     "mid": 0.27,
+     "control": 0.2,
+     "friends": 0.12
+    },
+    "games": 12000
+   },
+   {
+    "enter": [
+     "Bitter Work"
+    ],
+    "out": [
+     "Cycle of Renewal"
+    ],
+    "ramp": 19,
+    "draw": 15,
+    "delta_W": 0.15,
+    "ci99": [
+     -0.14,
+     0.45
+    ],
+    "pods": {
+     "wide": 0.08,
+     "mid": 0.55,
+     "control": 0.12,
+     "friends": 0.01
+    },
+    "games": 12000
+   },
+   {
+    "enter": [
+     "Cathartic Reunion"
+    ],
+    "out": [
+     "Cycle of Renewal"
+    ],
+    "ramp": 19,
+    "draw": 15,
+    "delta_W": 0.02,
+    "ci99": [
+     -0.28,
+     0.32
+    ],
+    "pods": {
+     "wide": 0.27,
+     "mid": -0.01,
+     "control": 0.05,
+     "friends": -0.11
+    },
+    "games": 12000
+   },
+   {
+    "enter": [
+     "Energybending"
+    ],
+    "out": [
+     "Cycle of Renewal"
+    ],
+    "ramp": 20,
+    "draw": 15,
+    "delta_W": -0.07,
+    "ci99": [
+     -0.38,
+     0.24
+    ],
+    "pods": {
+     "wide": 0.06,
+     "mid": -0.33,
+     "control": 0.17,
+     "friends": -0.11
+    },
+    "games": 12000
+   },
+   {
+    "enter": [
+     "Brainstone"
+    ],
+    "out": [
+     "Cycle of Renewal"
+    ],
+    "ramp": 19,
+    "draw": 15,
+    "delta_W": -0.11,
+    "ci99": [
+     -0.4,
+     0.19
+    ],
+    "pods": {
+     "wide": -0.02,
+     "mid": 0.08,
+     "control": 0.24,
+     "friends": -0.42
+    },
+    "games": 12000
+   },
+   {
+    "enter": [
+     "Zuko, Exiled Prince"
+    ],
+    "out": [
+     "Cycle of Renewal"
+    ],
+    "ramp": 19,
+    "draw": 15,
+    "delta_W": -0.41,
+    "ci99": [
+     -0.73,
+     -0.1
+    ],
+    "pods": {
+     "wide": -0.32,
+     "mid": -0.21,
+     "control": -0.33,
+     "friends": -0.6
+    },
+    "games": 12000
+   }
+  ],
+  "conf two": {
+   "enter": [
+    "Garruk's Uprising",
+    "Explore"
+   ],
+   "out": [
+    "Shared Roots",
+    "Blossoming Tortoise"
+   ],
+   "ramp": 19,
+   "draw": 15,
+   "as measured": {
+    "delta_W": 0.37,
+    "ci99": [
+     0.25,
+     0.49
+    ],
+    "pods": {
+     "wide": 0.66,
+     "mid": 0.29,
+     "control": -0.05,
+     "friends": 0.48,
+     "krenko seated": 0.4
+    },
+    "krenko_ci": [
+     0.11,
+     0.68
+    ],
+    "games": 200000
+   },
+   "threats x1.5": {
+    "delta_W": 0.33,
+    "ci99": [
+     0.15,
+     0.52
+    ],
+    "pods": {
+     "wide": 0.77,
+     "mid": 0.11,
+     "control": -0.02,
+     "friends": 0.4,
+     "krenko seated": 0.38
+    },
+    "krenko_ci": [
+     -0.09,
+     0.85
+    ],
+    "games": 80000
+   },
+   "one turn faster": {
+    "delta_W": 0.22,
+    "ci99": [
+     0.04,
+     0.4
+    ],
+    "pods": {
+     "wide": 0.39,
+     "mid": 0.1,
+     "control": -0.24,
+     "friends": 0.43,
+     "krenko seated": 0.27
+    },
+    "krenko_ci": [
+     -0.19,
+     0.72
+    ],
+    "games": 80000
+   },
+   "both": {
+    "delta_W": 0.23,
+    "ci99": [
+     0.06,
+     0.4
+    ],
+    "pods": {
+     "wide": 0.38,
+     "mid": 0.15,
+     "control": -0.07,
+     "friends": 0.35,
+     "krenko seated": 0.13
+    },
+    "krenko_ci": [
+     -0.32,
+     0.57
+    ],
+    "games": 80000
+   },
+   "pilots": "12/12",
+   "rates": {
+    "rem0.5": 0.91,
+    "rem1.5": 0.54,
+    "blk0.5": 0.55,
+    "blk1.5": 0.62
+   },
+   "fails": [
+    "under 0.50"
+   ]
+  },
+  "conf three": {
+   "enter": [
+    "Garruk's Uprising",
+    "Explore",
+    "Mycosynth Wellspring"
+   ],
+   "out": [
+    "Shared Roots",
+    "Blossoming Tortoise",
+    "Rampant Growth"
+   ],
+   "ramp": 18,
+   "draw": 16,
+   "as measured": {
+    "delta_W": 0.39,
+    "ci99": [
+     0.25,
+     0.52
+    ],
+    "pods": {
+     "wide": 0.75,
+     "mid": 0.36,
+     "control": -0.07,
+     "friends": 0.45,
+     "krenko seated": 0.41
+    },
+    "krenko_ci": [
+     0.09,
+     0.74
+    ],
+    "games": 200000
+   },
+   "threats x1.5": {
+    "delta_W": 0.23,
+    "ci99": [
+     0.02,
+     0.45
+    ],
+    "pods": {
+     "wide": 0.59,
+     "mid": -0.01,
+     "control": -0.07,
+     "friends": 0.33,
+     "krenko seated": 0.35
+    },
+    "krenko_ci": [
+     -0.19,
+     0.88
+    ],
+    "games": 80000
+   },
+   "one turn faster": {
+    "delta_W": 0.21,
+    "ci99": [
+     -0.0,
+     0.42
+    ],
+    "pods": {
+     "wide": 0.26,
+     "mid": 0.14,
+     "control": -0.17,
+     "friends": 0.41,
+     "krenko seated": 0.32
+    },
+    "krenko_ci": [
+     -0.2,
+     0.84
+    ],
+    "games": 80000
+   },
+   "both": {
+    "delta_W": 0.24,
+    "ci99": [
+     0.04,
+     0.44
+    ],
+    "pods": {
+     "wide": 0.38,
+     "mid": 0.11,
+     "control": 0.02,
+     "friends": 0.35,
+     "krenko seated": 0.18
+    },
+    "krenko_ci": [
+     -0.33,
+     0.69
+    ],
+    "games": 80000
+   },
+   "pilots": "12/12",
+   "rates": {
+    "rem0.5": 1.13,
+    "rem1.5": 0.71,
+    "blk0.5": 0.61,
+    "blk1.5": 0.74
+   },
+   "fails": [
+    "under 0.50",
+    "one turn faster"
+   ]
+  },
+  "conf two with Cycle": {
+   "enter": [
+    "Garruk's Uprising",
+    "Explore"
+   ],
+   "out": [
+    "Cycle of Renewal",
+    "Shared Roots"
+   ],
+   "ramp": 19,
+   "draw": 15,
+   "as measured": {
+    "delta_W": 0.62,
+    "ci99": [
+     0.51,
+     0.72
+    ],
+    "pods": {
+     "wide": 1.15,
+     "mid": 0.23,
+     "control": 0.06,
+     "friends": 0.82,
+     "krenko seated": 0.77
+    },
+    "krenko_ci": [
+     0.52,
+     1.02
+    ],
+    "games": 200000
+   },
+   "threats x1.5": {
+    "delta_W": 0.51,
+    "ci99": [
+     0.34,
+     0.67
+    ],
+    "pods": {
+     "wide": 1.09,
+     "mid": 0.01,
+     "control": -0.08,
+     "friends": 0.76,
+     "krenko seated": 0.85
+    },
+    "krenko_ci": [
+     0.44,
+     1.26
+    ],
+    "games": 80000
+   },
+   "one turn faster": {
+    "delta_W": 0.41,
+    "ci99": [
+     0.25,
+     0.57
+    ],
+    "pods": {
+     "wide": 0.7,
+     "mid": 0.11,
+     "control": -0.01,
+     "friends": 0.63,
+     "krenko seated": 0.59
+    },
+    "krenko_ci": [
+     0.21,
+     0.98
+    ],
+    "games": 80000
+   },
+   "both": {
+    "delta_W": 0.38,
+    "ci99": [
+     0.23,
+     0.53
+    ],
+    "pods": {
+     "wide": 0.81,
+     "mid": 0.03,
+     "control": 0.04,
+     "friends": 0.5,
+     "krenko seated": 0.45
+    },
+    "krenko_ci": [
+     0.06,
+     0.84
+    ],
+    "games": 80000
+   },
+   "pilots": "12/12",
+   "rates": {
+    "rem0.5": 0.76,
+    "rem1.5": 0.54,
+    "blk0.5": 0.47,
+    "blk1.5": 0.52
+   },
+   "fails": [],
+   "back": [
+    {
+     "card": "Garruk's Uprising",
+     "returns": "Cycle of Renewal",
+     "delta_W": 0.58,
+     "ci99": [
+      0.41,
+      0.75
+     ]
+    },
+    {
+     "card": "Garruk's Uprising",
+     "returns": "Shared Roots",
+     "delta_W": 0.32,
+     "ci99": [
+      0.08,
+      0.57
+     ]
+    },
+    {
+     "card": "Explore",
+     "returns": "Cycle of Renewal",
+     "delta_W": 0.28,
+     "ci99": [
+      0.03,
+      0.53
+     ]
+    },
+    {
+     "card": "Explore",
+     "returns": "Shared Roots",
+     "delta_W": 0.1,
+     "ci99": [
+      -0.07,
+      0.27
+     ]
+    }
+   ]
+  },
+  "conf one, no Moraug": {
+   "enter": [
+    "Explore"
+   ],
+   "out": [
+    "Rampant Growth"
+   ],
+   "ramp": 20,
+   "draw": 15,
+   "as measured": {
+    "delta_W": 0.11,
+    "ci99": [
+     0.04,
+     0.18
+    ],
+    "pods": {
+     "wide": 0.13,
+     "mid": 0.1,
+     "control": -0.03,
+     "friends": 0.17,
+     "krenko seated": 0.21
+    },
+    "krenko_ci": [
+     0.03,
+     0.39
+    ],
+    "games": 200000
+   },
+   "threats x1.5": {
+    "delta_W": 0.15,
+    "ci99": [
+     0.03,
+     0.27
+    ],
+    "pods": {
+     "wide": 0.17,
+     "mid": 0.13,
+     "control": 0.1,
+     "friends": 0.18,
+     "krenko seated": 0.28
+    },
+    "krenko_ci": [
+     -0.02,
+     0.57
+    ],
+    "games": 80000
+   },
+   "one turn faster": {
+    "delta_W": 0.09,
+    "ci99": [
+     -0.03,
+     0.2
+    ],
+    "pods": {
+     "wide": 0.19,
+     "mid": 0.1,
+     "control": -0.04,
+     "friends": 0.09,
+     "krenko seated": 0.07
+    },
+    "krenko_ci": [
+     -0.21,
+     0.34
+    ],
+    "games": 80000
+   },
+   "both": {
+    "delta_W": 0.02,
+    "ci99": [
+     -0.09,
+     0.13
+    ],
+    "pods": {
+     "wide": 0.08,
+     "mid": 0.07,
+     "control": 0.03,
+     "friends": -0.04,
+     "krenko seated": -0.07
+    },
+    "krenko_ci": [
+     -0.34,
+     0.21
+    ],
+    "games": 80000
+   },
+   "pilots": "11/12",
+   "rates": {
+    "rem0.5": 0.06,
+    "rem1.5": 0.15,
+    "blk0.5": 0.15,
+    "blk1.5": 0.13
+   },
+   "fails": [
+    "under 0.50",
+    "one turn faster",
+    "both"
+   ]
+  }
+ },
+ "commander_on_time": {
+  "today": {
+   "same_games_as_frozen": true,
+   "cast_by": {
+    "3": 32.6,
+    "4": 74.3,
+    "5": 88.9,
+    "6": 94.7
+   },
+   "not cast by turn 4": {
+    "percent_of_games": 25.7,
+    "causes": {
+     "could be cast, another play was chosen": 24.4,
+     "taxed by an opponent": 13.8,
+     "not enough mana, colours right": 12.8,
+     "enough mana, no white": 10.5,
+     "enough mana, no red": 9.9,
+     "enough mana, two colours from one source": 5.9,
+     "enough mana, no green": 4.4,
+     "not enough mana, and two colours from one source": 3.9,
+     "not enough mana, and no red": 3.4,
+     "not enough mana, and no white": 3.3,
+     "not enough mana, and no green": 2.7,
+     "enough mana, no white and no red": 2.6,
+     "not enough mana, and no white and no red": 1.6,
+     "not enough mana, and no white and no green": 0.2,
+     "not enough mana, and no red and no green": 0.2,
+     "not enough mana, and no white and no red and no green": 0.1,
+     "enough mana, no red and no green": 0.1
+    },
+    "colour absent, in % of the late games": {
+     "white": 18.4,
+     "red": 17.9,
+     "green": 7.7
+    }
+   },
+   "not cast by turn 5": {
+    "percent_of_games": 11.1,
+    "causes": {
+     "could be cast, another play was chosen": 24.8,
+     "enough mana, no red": 13.4,
+     "enough mana, no white": 13.0,
+     "taxed by an opponent": 9.9,
+     "not enough mana, colours right": 8.0,
+     "enough mana, no green": 8.0,
+     "enough mana, two colours from one source": 6.6,
+     "not enough mana, and no green": 3.6,
+     "not enough mana, and no red": 3.1,
+     "not enough mana, and two colours from one source": 3.0,
+     "not enough mana, and no white": 2.7,
+     "enough mana, no white and no red": 2.4,
+     "not enough mana, and no white and no red": 0.9,
+     "not enough mana, and no red and no green": 0.3,
+     "not enough mana, and no white and no green": 0.3,
+     "not enough mana, and no white and no red and no green": 0.1,
+     "enough mana, no red and no green": 0.1,
+     "enough mana, no white and no green": 0.0
+    },
+    "colour absent, in % of the late games": {
+     "white": 19.3,
+     "red": 20.3,
+     "green": 12.3
+    }
+   },
+   "untapped sources": {
+    "2": {
+     "green": 1.15,
+     "red": 0.74,
+     "white": 0.77,
+     "all": 1.89
+    },
+    "3": {
+     "green": 1.98,
+     "red": 1.49,
+     "white": 1.5,
+     "all": 3.28
+    },
+    "4": {
+     "green": 2.6,
+     "red": 1.97,
+     "white": 1.97,
+     "all": 4.37
+    }
+   }
+  },
+  "with Moraug": {
+   "same_games_as_frozen": true,
+   "cast_by": {
+    "3": 33.0,
+    "4": 75.3,
+    "5": 89.2,
+    "6": 94.8
+   },
+   "not cast by turn 4": {
+    "percent_of_games": 24.7,
+    "causes": {
+     "could be cast, another play was chosen": 23.9,
+     "taxed by an opponent": 14.5,
+     "not enough mana, colours right": 12.9,
+     "enough mana, no white": 10.2,
+     "enough mana, no red": 9.6,
+     "enough mana, two colours from one source": 5.9,
+     "enough mana, no green": 4.6,
+     "not enough mana, and two colours from one source": 4.0,
+     "not enough mana, and no red": 3.5,
+     "not enough mana, and no white": 3.4,
+     "not enough mana, and no green": 2.8,
+     "enough mana, no white and no red": 2.5,
+     "not enough mana, and no white and no red": 1.6,
+     "not enough mana, and no white and no green": 0.3,
+     "not enough mana, and no red and no green": 0.2,
+     "not enough mana, and no white and no red and no green": 0.1,
+     "enough mana, no red and no green": 0.1
+    },
+    "colour absent, in % of the late games": {
+     "white": 18.0,
+     "red": 17.6,
+     "green": 8.0
+    }
+   },
+   "not cast by turn 5": {
+    "percent_of_games": 10.8,
+    "causes": {
+     "could be cast, another play was chosen": 22.8,
+     "enough mana, no red": 13.2,
+     "enough mana, no white": 12.4,
+     "taxed by an opponent": 10.2,
+     "not enough mana, colours right": 8.8,
+     "enough mana, no green": 8.3,
+     "enough mana, two colours from one source": 6.8,
+     "not enough mana, and no green": 3.7,
+     "not enough mana, and no red": 3.5,
+     "not enough mana, and two colours from one source": 3.1,
+     "not enough mana, and no white": 3.0,
+     "enough mana, no white and no red": 2.3,
+     "not enough mana, and no white and no red": 1.0,
+     "not enough mana, and no red and no green": 0.3,
+     "not enough mana, and no white and no green": 0.3,
+     "not enough mana, and no white and no red and no green": 0.1,
+     "enough mana, no red and no green": 0.1,
+     "enough mana, no white and no green": 0.0
+    },
+    "colour absent, in % of the late games": {
+     "white": 19.1,
+     "red": 20.5,
+     "green": 12.8
+    }
+   },
+   "untapped sources": {
+    "2": {
+     "green": 1.15,
+     "red": 0.73,
+     "white": 0.77,
+     "all": 1.89
+    },
+    "3": {
+     "green": 1.98,
+     "red": 1.5,
+     "white": 1.5,
+     "all": 3.28
+    },
+    "4": {
+     "green": 2.59,
+     "red": 1.98,
+     "white": 1.98,
+     "all": 4.37
+    }
+   }
+  },
+  "without Moraug": {
+   "same_games_as_frozen": true,
+   "cast_by": {
+    "3": 33.0,
+    "4": 75.2,
+    "5": 89.2,
+    "6": 94.8
+   },
+   "not cast by turn 4": {
+    "percent_of_games": 24.8,
+    "causes": {
+     "could be cast, another play was chosen": 23.6,
+     "taxed by an opponent": 14.4,
+     "not enough mana, colours right": 12.9,
+     "enough mana, no white": 10.4,
+     "enough mana, no red": 9.6,
+     "enough mana, two colours from one source": 6.0,
+     "enough mana, no green": 4.6,
+     "not enough mana, and two colours from one source": 3.9,
+     "not enough mana, and no red": 3.6,
+     "not enough mana, and no white": 3.5,
+     "not enough mana, and no green": 2.8,
+     "enough mana, no white and no red": 2.5,
+     "not enough mana, and no white and no red": 1.6,
+     "not enough mana, and no white and no green": 0.3,
+     "not enough mana, and no red and no green": 0.2,
+     "not enough mana, and no white and no red and no green": 0.1,
+     "enough mana, no red and no green": 0.1
+    },
+    "colour absent, in % of the late games": {
+     "white": 18.2,
+     "red": 17.6,
+     "green": 8.0
+    }
+   },
+   "not cast by turn 5": {
+    "percent_of_games": 10.8,
+    "causes": {
+     "could be cast, another play was chosen": 22.8,
+     "enough mana, no red": 13.1,
+     "enough mana, no white": 12.7,
+     "taxed by an opponent": 10.3,
+     "not enough mana, colours right": 8.7,
+     "enough mana, no green": 8.3,
+     "enough mana, two colours from one source": 6.6,
+     "not enough mana, and no green": 3.7,
+     "not enough mana, and no red": 3.5,
+     "not enough mana, and two colours from one source": 3.1,
+     "not enough mana, and no white": 3.0,
+     "enough mana, no white and no red": 2.4,
+     "not enough mana, and no white and no red": 1.0,
+     "not enough mana, and no red and no green": 0.3,
+     "not enough mana, and no white and no green": 0.3,
+     "not enough mana, and no white and no red and no green": 0.1,
+     "enough mana, no red and no green": 0.1,
+     "enough mana, no white and no green": 0.0
+    },
+    "colour absent, in % of the late games": {
+     "white": 19.5,
+     "red": 20.5,
+     "green": 12.8
+    }
+   },
+   "untapped sources": {
+    "2": {
+     "green": 1.15,
+     "red": 0.73,
+     "white": 0.77,
+     "all": 1.88
+    },
+    "3": {
+     "green": 1.98,
+     "red": 1.5,
+     "white": 1.5,
+     "all": 3.29
+    },
+    "4": {
+     "green": 2.59,
+     "red": 1.98,
+     "white": 1.98,
+     "all": 4.36
+    }
+   }
+  }
+ },
+ "garruks_uprising_seats": {
+  "with Moraug": {
+   "Rampant Growth": {
+    "breaks": "ramp 19 (floor 20)",
+    "delta_W": 0.42,
+    "ci99": [
+     0.23,
+     0.61
+    ],
+    "pods": {
+     "wide": 0.86,
+     "mid": 0.21,
+     "control": 0.0,
+     "friends": 0.51
+    },
+    "games": 40000
+   },
+   "Shared Roots": {
+    "breaks": "ramp 19 (floor 20)",
+    "delta_W": 0.45,
+    "ci99": [
+     0.26,
+     0.64
+    ],
+    "pods": {
+     "wide": 0.92,
+     "mid": 0.15,
+     "control": 0.01,
+     "friends": 0.58
+    },
+    "games": 40000
+   },
+   "Cycle of Renewal": {
+    "breaks": "ramp 19 (floor 20)",
+    "delta_W": 0.7,
+    "ci99": [
+     0.53,
+     0.87
+    ],
+    "pods": {
+     "wide": 1.1,
+     "mid": 0.54,
+     "control": 0.23,
+     "friends": 0.82
+    },
+    "games": 40000
+   },
+   "Glorious Sunrise": {
+    "breaks": "ramp 19 (floor 20)",
+    "delta_W": 0.29,
+    "ci99": [
+     0.15,
+     0.44
+    ],
+    "pods": {
+     "wide": 0.82,
+     "mid": -0.03,
+     "control": 0.13,
+     "friends": 0.28
+    },
+    "games": 40000
+   },
+   "Wrenn and Realmbreaker": {
+    "breaks": "ramp 19 (floor 20)",
+    "delta_W": -0.0,
+    "ci99": [
+     -0.17,
+     0.16
+    ],
+    "pods": {
+     "wide": 0.2,
+     "mid": -0.33,
+     "control": -0.07,
+     "friends": 0.09
+    },
+    "games": 40000
+   },
+   "Blossoming Tortoise": {
+    "breaks": "ramp 19 (floor 20)",
+    "delta_W": 0.33,
+    "ci99": [
+     0.14,
+     0.52
+    ],
+    "pods": {
+     "wide": 0.74,
+     "mid": 0.2,
+     "control": -0.07,
+     "friends": 0.39
+    },
+    "games": 40000
+   },
+   "Mishra's Bauble": {
+    "breaks": "",
+    "delta_W": -0.07,
+    "ci99": [
+     -0.27,
+     0.13
+    ],
+    "pods": {
+     "wide": 0.21,
+     "mid": -0.12,
+     "control": -0.37,
+     "friends": -0.03
+    },
+    "games": 40000
+   },
+   "Stocking the Pantry": {
+    "breaks": "",
+    "delta_W": 0.32,
+    "ci99": [
+     0.12,
+     0.51
+    ],
+    "pods": {
+     "wide": 0.39,
+     "mid": 0.31,
+     "control": 0.24,
+     "friends": 0.33
+    },
+    "games": 40000
+   },
+   "Omnath, Locus of Rage": {
+    "breaks": "",
+    "delta_W": -0.42,
+    "ci99": [
+     -0.62,
+     -0.23
+    ],
+    "pods": {
+     "wide": -0.11,
+     "mid": -0.8,
+     "control": -0.23,
+     "friends": -0.49
+    },
+    "games": 40000
+   },
+   "Moraug, Fury of Akoum": {
+    "breaks": "",
+    "delta_W": -1.32,
+    "ci99": [
+     -1.53,
+     -1.12
+    ],
+    "pods": {
+     "wide": -1.22,
+     "mid": -1.01,
+     "control": -1.37,
+     "friends": -1.51
+    },
+    "games": 40000
+   },
+   "Elsewhere Flask": {
+    "breaks": "",
+    "delta_W": -0.42,
+    "ci99": [
+     -0.6,
+     -0.24
+    ],
+    "pods": {
+     "wide": -0.57,
+     "mid": -0.58,
+     "control": -0.34,
+     "friends": -0.3
+    },
+    "games": 40000
+   },
+   "Brightglass Gearhulk": {
+    "breaks": "",
+    "delta_W": -0.2,
+    "ci99": [
+     -0.37,
+     -0.03
+    ],
+    "pods": {
+     "wide": -0.09,
+     "mid": -0.41,
+     "control": -0.1,
+     "friends": -0.2
+    },
+    "games": 40000
+   }
+  },
+  "without Moraug": {
+   "Rampant Growth": {
+    "breaks": "ramp 19 (floor 20)",
+    "delta_W": 0.43,
+    "ci99": [
+     0.24,
+     0.61
+    ],
+    "pods": {
+     "wide": 0.82,
+     "mid": 0.26,
+     "control": 0.14,
+     "friends": 0.45
+    },
+    "games": 40000
+   },
+   "Shared Roots": {
+    "breaks": "ramp 19 (floor 20)",
+    "delta_W": 0.42,
+    "ci99": [
+     0.23,
+     0.61
+    ],
+    "pods": {
+     "wide": 0.9,
+     "mid": 0.08,
+     "control": 0.03,
+     "friends": 0.55
+    },
+    "games": 40000
+   },
+   "Cycle of Renewal": {
+    "breaks": "ramp 19 (floor 20)",
+    "delta_W": 0.74,
+    "ci99": [
+     0.57,
+     0.91
+    ],
+    "pods": {
+     "wide": 1.03,
+     "mid": 0.44,
+     "control": 0.25,
+     "friends": 0.99
+    },
+    "games": 40000
+   },
+   "Glorious Sunrise": {
+    "breaks": "ramp 19 (floor 20)",
+    "delta_W": 0.3,
+    "ci99": [
+     0.15,
+     0.45
+    ],
+    "pods": {
+     "wide": 0.86,
+     "mid": 0.06,
+     "control": 0.1,
+     "friends": 0.24
+    },
+    "games": 40000
+   },
+   "Wrenn and Realmbreaker": {
+    "breaks": "ramp 19 (floor 20)",
+    "delta_W": -0.05,
+    "ci99": [
+     -0.21,
+     0.12
+    ],
+    "pods": {
+     "wide": 0.22,
+     "mid": -0.39,
+     "control": -0.14,
+     "friends": 0.03
+    },
+    "games": 40000
+   },
+   "Blossoming Tortoise": {
+    "breaks": "ramp 19 (floor 20)",
+    "delta_W": 0.38,
+    "ci99": [
+     0.19,
+     0.57
+    ],
+    "pods": {
+     "wide": 0.78,
+     "mid": 0.08,
+     "control": -0.06,
+     "friends": 0.55
+    },
+    "games": 40000
+   },
+   "Mishra's Bauble": {
+    "breaks": "",
+    "delta_W": -0.08,
+    "ci99": [
+     -0.28,
+     0.12
+    ],
+    "pods": {
+     "wide": 0.04,
+     "mid": -0.35,
+     "control": -0.24,
+     "friends": 0.07
+    },
+    "games": 40000
+   },
+   "Stocking the Pantry": {
+    "breaks": "",
+    "delta_W": 0.28,
+    "ci99": [
+     0.09,
+     0.48
+    ],
+    "pods": {
+     "wide": 0.41,
+     "mid": 0.15,
+     "control": 0.14,
+     "friends": 0.36
+    },
+    "games": 40000
+   },
+   "Omnath, Locus of Rage": {
+    "breaks": "",
+    "delta_W": -0.71,
+    "ci99": [
+     -0.9,
+     -0.51
+    ],
+    "pods": {
+     "wide": -0.55,
+     "mid": -1.08,
+     "control": -0.28,
+     "friends": -0.81
+    },
+    "games": 40000
+   },
+   "Ragost, Deft Gastronaut": {
+    "breaks": "",
+    "delta_W": 1.26,
+    "ci99": [
+     1.08,
+     1.44
+    ],
+    "pods": {
+     "wide": 1.71,
+     "mid": 0.84,
+     "control": 0.55,
+     "friends": 1.59
+    },
+    "games": 40000
+   },
+   "Elsewhere Flask": {
+    "breaks": "",
+    "delta_W": -0.45,
+    "ci99": [
+     -0.63,
+     -0.27
+    ],
+    "pods": {
+     "wide": -0.48,
+     "mid": -0.69,
+     "control": -0.26,
+     "friends": -0.42
+    },
+    "games": 40000
+   },
+   "Brightglass Gearhulk": {
+    "breaks": "",
+    "delta_W": -0.22,
+    "ci99": [
+     -0.39,
+     -0.05
+    ],
+    "pods": {
+     "wide": -0.13,
+     "mid": -0.4,
+     "control": -0.2,
+     "friends": -0.19
+    },
+    "games": 40000
+   }
+  }
+ },
+ "density_sweeps": {
+  "draw_with_Moraug": {
+   "enter": [
+    "Garruk's Uprising",
+    "Explore"
+   ],
+   "out": [
+    "Reckless Fireweaver",
+    "Liquimetal Coating"
+   ],
+   "gross": [
+    0.82,
+    1.34
+   ],
+   "fill": [
+    0.03,
+    -0.06
+   ],
+   "net": [
+    0.79,
+    1.4
+   ],
+   "ci": [
+    0.62,
+    1.03
+   ]
+  },
+  "final_shape_without_Moraug": {
+   "landfall payoffs": {
+    "now": 10,
+    "members": [
+     "Lotus Cobra",
+     "Tireless Provisioner",
+     "Earthbender Ascension",
+     "Tireless Tracker",
+     "Valakut Exploration",
+     "Tannuk, Memorial Ensign",
+     "Sabotender",
+     "Omnath, Locus of Rage",
+     "Springheart Nantuko",
+     "Rampaging Baloths"
+    ],
+    "enter": [
+     "Titania, Protector of Argoth",
+     "Druid Class",
+     "Embodiment of Insight"
+    ],
+    "out": [
+     "Reckless Fireweaver",
+     "Liquimetal Coating",
+     "Great Divide Guide"
+    ],
+    "gross": [
+     0.51,
+     0.58,
+     -0.18
+    ],
+    "fill": [
+     0.14,
+     0.24,
+     -0.05
+    ],
+    "net": [
+     0.37,
+     0.34,
+     -0.13
+    ],
+    "ci": 0.42,
+    "one_less": {
+     "card": "Sabotender",
+     "W": -0.29
+    },
+    "odds": {
+     "9": [
+      67,
+      73
+     ],
+     "10": [
+      71,
+      77
+     ],
+     "11": [
+      75,
+      81
+     ],
+     "12": [
+      78,
+      83
+     ],
+     "13": [
+      81,
+      86
+     ]
+    }
+   },
+   "land entries and ramp": {
+    "now": 19,
+    "members": [
+     "Sol Ring",
+     "Arcane Signet",
+     "Talisman of Impulse",
+     "Talisman of Conviction",
+     "Lotus Cobra",
+     "Great Divide Guide",
+     "Sakura-Tribe Elder",
+     "Rampant Growth",
+     "Shared Roots",
+     "Wayfarer's Bauble",
+     "Harrow",
+     "Cycle of Renewal",
+     "Heaped Harvest",
+     "Tireless Provisioner",
+     "Wrenn and Realmbreaker",
+     "Earthbender Ascension",
+     "The Earth King",
+     "Crop Rotation",
+     "Blossoming Tortoise"
+    ],
+    "enter": [
+     "Explore",
+     "Solemn Simulacrum",
+     "Selesnya Signet"
+    ],
+    "out": [
+     "Reckless Fireweaver",
+     "Liquimetal Coating",
+     "Soul-Guide Lantern"
+    ],
+    "gross": [
+     0.46,
+     0.96,
+     0.9
+    ],
+    "fill": [
+     0.13,
+     0.15,
+     -0.09
+    ],
+    "net": [
+     0.33,
+     0.81,
+     0.99
+    ],
+    "ci": 0.41,
+    "one_less": {
+     "card": "Great Divide Guide",
+     "W": -0.44
+    },
+    "odds": {
+     "18": [
+      90,
+      94
+     ],
+     "19": [
+      92,
+      95
+     ],
+     "20": [
+      93,
+      96
+     ],
+     "21": [
+      94,
+      96
+     ],
+     "22": [
+      95,
+      97
+     ]
+    }
+   },
+   "earthbend and counters": {
+    "now": 7,
+    "members": [
+     "Earthbender Ascension",
+     "Terrasymbiosis",
+     "Bumi, Unleashed",
+     "Toph, Hardheaded Teacher",
+     "Annie Joins Up",
+     "Seismic Tutelage",
+     "Hardened Scales"
+    ],
+    "enter": [
+     "Bitter Work",
+     "Badgermole",
+     "Bumi, Eclectic Earthbender"
+    ],
+    "out": [
+     "Reckless Fireweaver",
+     "Liquimetal Coating",
+     "Great Divide Guide"
+    ],
+    "gross": [
+     0.13,
+     0.33,
+     -0.34
+    ],
+    "fill": [
+     0.06,
+     0.16,
+     -0.24
+    ],
+    "net": [
+     0.07,
+     0.17,
+     -0.1
+    ],
+    "ci": 0.41,
+    "one_less": {
+     "card": "Toph, Hardheaded Teacher",
+     "W": -0.57
+    },
+    "odds": {
+     "6": [
+      52,
+      58
+     ],
+     "7": [
+      57,
+      64
+     ],
+     "8": [
+      62,
+      69
+     ],
+     "9": [
+      67,
+      73
+     ],
+     "10": [
+      71,
+      77
+     ]
+    }
+   },
+   "wipe insurance": {
+    "now": 2,
+    "members": [
+     "Make a Stand",
+     "The Stasis Coffin"
+    ],
+    "enter": [
+     "True Ancestry",
+     "Say Its Name",
+     "Earth Kingdom Protectors"
+    ],
+    "out": [
+     "Reckless Fireweaver",
+     "Liquimetal Coating",
+     "Great Divide Guide"
+    ],
+    "gross": [
+     0.29,
+     0.63,
+     -0.05
+    ],
+    "fill": [
+     0.19,
+     0.26,
+     -0.17
+    ],
+    "net": [
+     0.1,
+     0.37,
+     0.12
+    ],
+    "ci": 0.41,
+    "one_less": {
+     "card": "Make a Stand",
+     "W": 0.38
+    },
+    "odds": {
+     "1": [
+      11,
+      13
+     ],
+     "2": [
+      21,
+      25
+     ],
+     "3": [
+      30,
+      35
+     ],
+     "4": [
+      38,
+      44
+     ],
+     "5": [
+      45,
+      51
+     ]
+    }
+   },
+   "land recursion": {
+    "now": 1,
+    "members": [
+     "Blossoming Tortoise"
+    ],
+    "enter": [
+     "True Ancestry",
+     "Titania, Protector of Argoth",
+     "Say Its Name"
+    ],
+    "out": [
+     "Reckless Fireweaver",
+     "Liquimetal Coating",
+     "Great Divide Guide"
+    ],
+    "gross": [
+     0.29,
+     0.69,
+     0.31
+    ],
+    "fill": [
+     0.12,
+     0.21,
+     -0.34
+    ],
+    "net": [
+     0.17,
+     0.48,
+     0.65
+    ],
+    "ci": 0.42,
+    "one_less": {
+     "card": "Blossoming Tortoise",
+     "W": -0.12
+    },
+    "odds": {
+     "1": [
+      11,
+      13
+     ],
+     "2": [
+      21,
+      25
+     ],
+     "3": [
+      30,
+      35
+     ],
+     "4": [
+      38,
+      44
+     ]
+    }
+   },
+   "draw": {
+    "now": 13,
+    "members": [
+     "Glorious Sunrise",
+     "Wrenn and Realmbreaker",
+     "Terrasymbiosis",
+     "Tireless Tracker",
+     "Valakut Exploration",
+     "Tannuk, Memorial Ensign",
+     "Ichor Wellspring",
+     "Mishra's Bauble",
+     "Stocking the Pantry",
+     "Soul-Guide Lantern",
+     "Garruk's Uprising",
+     "Elsewhere Flask",
+     "Seismic Sense"
+    ],
+    "enter": [
+     "Explore",
+     "Mindless Automaton",
+     "Wrenn's Resolve"
+    ],
+    "out": [
+     "Reckless Fireweaver",
+     "Liquimetal Coating",
+     "Great Divide Guide"
+    ],
+    "gross": [
+     0.46,
+     0.62,
+     0.27
+    ],
+    "fill": [
+     -0.03,
+     0.04,
+     -0.51
+    ],
+    "net": [
+     0.49,
+     0.58,
+     0.78
+    ],
+    "ci": 0.41,
+    "one_less": {
+     "card": "Soul-Guide Lantern",
+     "W": -0.25
+    },
+    "odds": {
+     "12": [
+      78,
+      83
+     ],
+     "13": [
+      81,
+      86
+     ],
+     "14": [
+      83,
+      88
+     ],
+     "15": [
+      85,
+      90
+     ],
+     "16": [
+      87,
+      91
+     ]
+    }
+   },
+   "lands": {
+    "now": 38,
+    "members": [
+     "Command Tower",
+     "Exotic Orchard",
+     "Rootbound Crag",
+     "Sunpetal Grove",
+     "Clifftop Retreat",
+     "Game Trail",
+     "Fortified Village",
+     "Furycalm Snarl",
+     "Rugged Prairie",
+     "Battlefield Forge",
+     "Evolving Wilds",
+     "Terramorphic Expanse",
+     "Vibrant Cityscape",
+     "Ba Sing Se",
+     "Secret Tunnel",
+     "Urza's Cave",
+     "Gruul Turf",
+     "Forest",
+     "Mountain",
+     "Plains"
+    ],
+    "enter": [
+     "Rumble Arena",
+     "Cabaretti Courtyard",
+     "Jungle Shrine"
+    ],
+    "out": [
+     "Reckless Fireweaver",
+     "Liquimetal Coating",
+     "Great Divide Guide"
+    ],
+    "gross": [
+     0.53,
+     0.85,
+     0.67
+    ],
+    "fill": [
+     0.17,
+     0.23,
+     -0.22
+    ],
+    "net": [
+     0.36,
+     0.62,
+     0.89
+    ],
+    "ci": 0.44,
+    "one_less": {
+     "card": "Urza's Cave",
+     "W": -0.08
+    },
+    "odds": {
+     "37": [
+      100,
+      100
+     ],
+     "38": [
+      100,
+      100
+     ],
+     "39": [
+      100,
+      100
+     ],
+     "40": [
+      100,
+      100
+     ],
+     "41": [
+      100,
+      100
+     ]
+    }
+   },
+   "removal": {
+    "now": 10,
+    "members": [
+     "Justice Strike",
+     "Annie Joins Up",
+     "Swords to Plowshares",
+     "Stroke of Midnight",
+     "Fateful Absence",
+     "Beast Within",
+     "Haywire Mite",
+     "Origin of Metalbending",
+     "Collective Resistance",
+     "Chaos Warp"
+    ],
+    "enter": [
+     "Fall of the First Civilization",
+     "Hunter's Bow",
+     "Barrels of Blasting Jelly"
+    ],
+    "out": [
+     "Reckless Fireweaver",
+     "Liquimetal Coating",
+     "Great Divide Guide"
+    ],
+    "gross": [
+     0.06,
+     -0.15,
+     -0.99
+    ],
+    "fill": [
+     0.17,
+     0.23,
+     -0.22
+    ],
+    "net": [
+     -0.11,
+     -0.38,
+     -0.77
+    ],
+    "ci": 0.41,
+    "one_less": {
+     "card": "Fateful Absence",
+     "W": 0.38
+    },
+    "odds": {
+     "9": [
+      67,
+      73
+     ],
+     "10": [
+      71,
+      77
+     ],
+     "11": [
+      75,
+      81
+     ],
+     "12": [
+      78,
+      83
+     ],
+     "13": [
+      81,
+      86
+     ]
+    }
+   },
+   "wipe": {
+    "now": 1,
+    "members": [
+     "Planar Outburst"
+    ],
+    "enter": [
+     "Fall of the First Civilization",
+     "Blasphemous Act",
+     "Boompile"
+    ],
+    "out": [
+     "Reckless Fireweaver",
+     "Liquimetal Coating",
+     "Great Divide Guide"
+    ],
+    "gross": [
+     0.06,
+     -0.13,
+     -1.09
+    ],
+    "fill": [
+     0.17,
+     0.23,
+     -0.22
+    ],
+    "net": [
+     -0.11,
+     -0.36,
+     -0.87
+    ],
+    "ci": 0.41,
+    "one_less": {
+     "card": "Planar Outburst",
+     "W": 0.22
+    },
+    "odds": {
+     "1": [
+      11,
+      13
+     ],
+     "2": [
+      21,
+      25
+     ],
+     "3": [
+      30,
+      35
+     ],
+     "4": [
+      38,
+      44
+     ]
+    }
+   },
+   "protection": {
+    "now": 6,
+    "members": [
+     "Origin of Metalbending",
+     "Collective Resistance",
+     "Drannith Magistrate",
+     "Make a Stand",
+     "Redirect Lightning",
+     "The Stasis Coffin"
+    ],
+    "enter": [
+     "Haystack",
+     "Earth Kingdom Protectors",
+     "Meticulous Excavation"
+    ],
+    "out": [
+     "Reckless Fireweaver",
+     "Liquimetal Coating",
+     "Great Divide Guide"
+    ],
+    "gross": [
+     -0.32,
+     -0.42,
+     -1.49
+    ],
+    "fill": [
+     0.17,
+     0.23,
+     -0.22
+    ],
+    "net": [
+     -0.49,
+     -0.65,
+     -1.27
+    ],
+    "ci": 0.41,
+    "one_less": {
+     "card": "Make a Stand",
+     "W": 0.34
+    },
+    "odds": {
+     "5": [
+      45,
+      51
+     ],
+     "6": [
+      52,
+      58
+     ],
+     "7": [
+      57,
+      64
+     ],
+     "8": [
+      62,
+      69
+     ],
+     "9": [
+      67,
+      73
+     ]
+    }
+   },
+   "tutors": {
+    "now": 4,
+    "members": [
+     "Crop Rotation",
+     "Brightglass Gearhulk",
+     "Chord of Calling",
+     "Seismic Sense"
+    ],
+    "enter": [
+     "Reckless Handling",
+     "The Cave of Two Lovers"
+    ],
+    "out": [
+     "Reckless Fireweaver",
+     "Liquimetal Coating",
+     "Great Divide Guide"
+    ],
+    "gross": [
+     -0.14,
+     -0.23
+    ],
+    "fill": [
+     0.24,
+     0.31
+    ],
+    "net": [
+     -0.38,
+     -0.54
+    ],
+    "ci": 0.33,
+    "one_less": {
+     "card": "Crop Rotation",
+     "W": -0.0
+    },
+    "odds": {
+     "3": [
+      30,
+      35
+     ],
+     "4": [
+      38,
+      44
+     ],
+     "5": [
+      45,
+      51
+     ],
+     "6": [
+      52,
+      58
+     ],
+     "7": [
+      57,
+      64
+     ]
+    }
+   },
+   "evasion": {
+    "now": 4,
+    "members": [
+     "Glorious Sunrise",
+     "Earthbender Ascension",
+     "Garruk's Uprising",
+     "Secret Tunnel"
+    ],
+    "enter": [
+     "Ghalta and Mavren",
+     "Haunted Cloak",
+     "Towering Viewpoint"
+    ],
+    "out": [
+     "Reckless Fireweaver",
+     "Liquimetal Coating",
+     "Great Divide Guide"
+    ],
+    "gross": [
+     0.22,
+     0.22,
+     -0.42
+    ],
+    "fill": [
+     0.14,
+     0.19,
+     -0.26
+    ],
+    "net": [
+     0.08,
+     0.03,
+     -0.16
+    ],
+    "ci": 0.41,
+    "one_less": {
+     "card": "Glorious Sunrise",
+     "W": -0.41
+    },
+    "odds": {
+     "3": [
+      30,
+      35
+     ],
+     "4": [
+      38,
+      44
+     ],
+     "5": [
+      45,
+      51
+     ],
+     "6": [
+      52,
+      58
+     ],
+     "7": [
+      57,
+      64
+     ]
+    }
+   }
+  },
+  "today_without_Moraug": {
+   "landfall payoffs | Ragost and Coating leave first": {
+    "today": 9,
+    "enter": [
+     "Omnath, Locus of Rage",
+     "Titania, Protector of Argoth",
+     "Titania, Nature's Force"
+    ],
+    "out": [
+     "Ragost, Deft Gastronaut",
+     "Liquimetal Coating",
+     "Cycle of Renewal"
+    ],
+    "gross": [
+     1.75,
+     2.17,
+     1.82
+    ],
+    "fill": [
+     0.62,
+     0.57,
+     0.56
+    ],
+    "net": [
+     1.13,
+     1.6,
+     1.26
+    ],
+    "one_less": {
+     "card": "Sabotender",
+     "W": -0.3,
+     "net": -0.92
+    },
+    "odds": {
+     "8": [
+      62,
+      69
+     ],
+     "9": [
+      67,
+      73
+     ],
+     "10": [
+      71,
+      77
+     ],
+     "11": [
+      75,
+      81
+     ],
+     "12": [
+      78,
+      83
+     ]
+    }
+   },
+   "draw | Ragost and Coating leave first": {
+    "today": 10,
+    "enter": [
+     "Garruk's Uprising",
+     "Glorious Sunrise",
+     "Explore"
+    ],
+    "out": [
+     "Ragost, Deft Gastronaut",
+     "Liquimetal Coating",
+     "Cycle of Renewal"
+    ],
+    "gross": [
+     1.05,
+     1.66,
+     2.04
+    ],
+    "fill": [
+     0.57,
+     0.49,
+     0.72
+    ],
+    "net": [
+     0.48,
+     1.17,
+     1.32
+    ],
+    "one_less": {
+     "card": "Soul-Guide Lantern",
+     "W": 0.0,
+     "net": -0.57
+    },
+    "odds": {
+     "9": [
+      67,
+      73
+     ],
+     "10": [
+      71,
+      77
+     ],
+     "11": [
+      75,
+      81
+     ],
+     "12": [
+      78,
+      83
+     ],
+     "13": [
+      81,
+      86
+     ]
+    }
+   },
+   "land entries and ramp | Ragost and Coating leave first": {
+    "today": 20,
+    "enter": [
+     "Explore",
+     "Solemn Simulacrum",
+     "Selesnya Signet"
+    ],
+    "out": [
+     "Ragost, Deft Gastronaut",
+     "Liquimetal Coating",
+     "Soul-Guide Lantern"
+    ],
+    "gross": [
+     0.77,
+     1.24,
+     1.15
+    ],
+    "fill": [
+     0.56,
+     1.05,
+     1.12
+    ],
+    "net": [
+     0.21,
+     0.19,
+     0.03
+    ],
+    "one_less": {
+     "card": "Cycle of Renewal",
+     "W": 0.13,
+     "net": -0.43
+    },
+    "odds": {
+     "19": [
+      92,
+      95
+     ],
+     "20": [
+      93,
+      96
+     ],
+     "21": [
+      94,
+      96
+     ],
+     "22": [
+      95,
+      97
+     ],
+     "23": [
+      95,
+      98
+     ]
+    }
+   },
+   "landfall payoffs | Ragost and Coating stay": {
+    "today": 9,
+    "enter": [
+     "Omnath, Locus of Rage",
+     "Titania, Protector of Argoth",
+     "Titania, Nature's Force"
+    ],
+    "out": [
+     "Cycle of Renewal",
+     "Wood Elves",
+     "Rampant Growth"
+    ],
+    "gross": [
+     1.36,
+     1.77,
+     1.17
+    ],
+    "fill": [
+     0.22,
+     0.19,
+     -0.11
+    ],
+    "net": [
+     1.14,
+     1.58,
+     1.28
+    ],
+    "one_less": {
+     "card": "Sabotender",
+     "W": -0.3,
+     "net": -0.52
+    },
+    "odds": {
+     "8": [
+      62,
+      69
+     ],
+     "9": [
+      67,
+      73
+     ],
+     "10": [
+      71,
+      77
+     ],
+     "11": [
+      75,
+      81
+     ],
+     "12": [
+      78,
+      83
+     ]
+    }
+   },
+   "draw | Ragost and Coating stay": {
+    "today": 10,
+    "enter": [
+     "Garruk's Uprising",
+     "Glorious Sunrise",
+     "Explore"
+    ],
+    "out": [
+     "Cycle of Renewal",
+     "Wood Elves",
+     "Rampant Growth"
+    ],
+    "gross": [
+     0.65,
+     1.17,
+     1.29
+    ],
+    "fill": [
+     0.14,
+     0.11,
+     0.02
+    ],
+    "net": [
+     0.51,
+     1.06,
+     1.27
+    ],
+    "one_less": {
+     "card": "Soul-Guide Lantern",
+     "W": 0.0,
+     "net": -0.14
+    },
+    "odds": {
+     "9": [
+      67,
+      73
+     ],
+     "10": [
+      71,
+      77
+     ],
+     "11": [
+      75,
+      81
+     ],
+     "12": [
+      78,
+      83
+     ],
+     "13": [
+      81,
+      86
+     ]
+    }
+   },
+   "land entries and ramp | Ragost and Coating stay": {
+    "today": 20,
+    "enter": [
+     "Explore",
+     "Solemn Simulacrum",
+     "Selesnya Signet"
+    ],
+    "out": [
+     "Soul-Guide Lantern",
+     "Reckless Fireweaver",
+     "Arbaaz Mir"
+    ],
+    "gross": [
+     0.19,
+     0.35,
+     0.04
+    ],
+    "fill": [
+     0.04,
+     0.21,
+     -0.1
+    ],
+    "net": [
+     0.15,
+     0.14,
+     0.14
+    ],
+    "one_less": {
+     "card": "Cycle of Renewal",
+     "W": 0.13,
+     "net": 0.09
+    },
+    "odds": {
+     "19": [
+      92,
+      95
+     ],
+     "20": [
+      93,
+      96
+     ],
+     "21": [
+      94,
+      96
+     ],
+     "22": [
+      95,
+      97
+     ],
+     "23": [
+      95,
+      98
+     ]
+    }
+   }
+  }
+ },
+ "cards": {
+  "Alibou, Ancient Witness": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Haywire Mite",
+   "delta_W": -0.09,
+   "ci99": [
+    -0.3,
+    0.11
+   ],
+   "pods": {
+    "wide": -0.23,
+    "mid": -0.27,
+    "control": -0.26,
+    "friends": 0.15
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Allies at Last": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.28,
+   "ci99": [
+    0.09,
+    0.47
+   ],
+   "pods": {
+    "wide": 0.44,
+    "mid": 0.48,
+    "control": 0.09,
+    "friends": 0.19
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Close Encounter": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.17,
+   "ci99": [
+    -0.02,
+    0.35
+   ],
+   "pods": {
+    "wide": 0.36,
+    "mid": 0.32,
+    "control": -0.07,
+    "friends": 0.11
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Earth Kingdom Jailer": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.23,
+   "ci99": [
+    0.04,
+    0.43
+   ],
+   "pods": {
+    "wide": 0.64,
+    "mid": 0.18,
+    "control": -0.16,
+    "friends": 0.26
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Hookblade": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.44,
+   "ci99": [
+    0.25,
+    0.63
+   ],
+   "pods": {
+    "wide": 0.58,
+    "mid": 0.57,
+    "control": 0.06,
+    "friends": 0.48
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Horizon Stone": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Haywire Mite",
+   "delta_W": -0.12,
+   "ci99": [
+    -0.31,
+    0.08
+   ],
+   "pods": {
+    "wide": -0.32,
+    "mid": -0.45,
+    "control": -0.11,
+    "friends": 0.16
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Karn's Bastion": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Urza's Cave",
+   "delta_W": 0.21,
+   "ci99": [
+    0.04,
+    0.39
+   ],
+   "pods": {
+    "wide": 0.24,
+    "mid": 0.14,
+    "control": -0.06,
+    "friends": 0.37
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Lightning Axe": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": -0.3,
+   "ci99": [
+    -0.5,
+    -0.1
+   ],
+   "pods": {
+    "wide": -0.09,
+    "mid": -0.41,
+    "control": -0.17,
+    "friends": -0.41
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Master's Rebuke": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.17,
+   "ci99": [
+    -0.02,
+    0.35
+   ],
+   "pods": {
+    "wide": 0.36,
+    "mid": 0.32,
+    "control": -0.07,
+    "friends": 0.11
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Patrolling Peacemaker": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.37,
+   "ci99": [
+    0.18,
+    0.56
+   ],
+   "pods": {
+    "wide": 0.62,
+    "mid": 0.41,
+    "control": 0.02,
+    "friends": 0.4
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Reconstruct History": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Haywire Mite",
+   "delta_W": 0.24,
+   "ci99": [
+    0.04,
+    0.45
+   ],
+   "pods": {
+    "wide": -0.07,
+    "mid": -0.02,
+    "control": 0.22,
+    "friends": 0.55
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Senu, Keen-Eyed Protector": {
+   "side": "out",
+   "evidence": "declared_blind",
+   "slot": "Cycle of Renewal",
+   "delta_W": -0.55,
+   "ci99": [
+    -0.78,
+    -0.32
+   ],
+   "pods": {
+    "wide": -0.73,
+    "mid": -0.47,
+    "control": -0.41,
+    "friends": -0.57
+   },
+   "games": 20000,
+   "note": "Declared blind before measuring: the return from exile with an attacking legend is not modelled. The number shown proves nothing; its place is judged in reasons.json by its job."
+  },
+  "Steel Overseer": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.1,
+   "ci99": [
+    -0.09,
+    0.28
+   ],
+   "pods": {
+    "wide": 0.45,
+    "mid": 0.17,
+    "control": -0.25,
+    "friends": 0.06
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Storm-Kiln Artist": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": -0.03,
+   "ci99": [
+    -0.21,
+    0.16
+   ],
+   "pods": {
+    "wide": 0.29,
+    "mid": 0.04,
+    "control": -0.03,
+    "friends": -0.22
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Sun-Blessed Peak": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Urza's Cave",
+   "delta_W": -0.14,
+   "ci99": [
+    -0.32,
+    0.04
+   ],
+   "pods": {
+    "wide": -0.11,
+    "mid": -0.36,
+    "control": -0.2,
+    "friends": -0.01
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Surge Conductor": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.15,
+   "ci99": [
+    -0.04,
+    0.34
+   ],
+   "pods": {
+    "wide": 0.62,
+    "mid": 0.16,
+    "control": -0.08,
+    "friends": 0.03
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "United Front": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.26,
+   "ci99": [
+    0.07,
+    0.45
+   ],
+   "pods": {
+    "wide": 0.6,
+    "mid": 0.26,
+    "control": -0.15,
+    "friends": 0.29
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Unleash Fury": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": -0.0,
+   "ci99": [
+    -0.18,
+    0.17
+   ],
+   "pods": {
+    "wide": 0.17,
+    "mid": 0.07,
+    "control": -0.05,
+    "friends": -0.1
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Aang's Iceberg": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.12,
+   "ci99": [
+    -0.06,
+    0.31
+   ],
+   "pods": {
+    "wide": 0.29,
+    "mid": 0.25,
+    "control": -0.08,
+    "friends": 0.07
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Aang, Air Nomad": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Cycle of Renewal",
+   "delta_W": -0.06,
+   "ci99": [
+    -0.29,
+    0.17
+   ],
+   "pods": {
+    "wide": -0.1,
+    "mid": -0.1,
+    "control": -0.4,
+    "friends": 0.15
+   },
+   "games": 20000,
+   "note": "The most favorable seat found, Cycle of Renewal; leaving it would even break the ramp count of 20, and the deck still gains nothing worth the mark."
+  },
+  "Abrade": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.17,
+   "ci99": [
+    -0.02,
+    0.35
+   ],
+   "pods": {
+    "wide": 0.37,
+    "mid": 0.3,
+    "control": -0.04,
+    "friends": 0.1
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Abstergo Entertainment": {
+   "side": "out",
+   "evidence": "declared_blind",
+   "slot": "Rugged Prairie",
+   "delta_W": -0.01,
+   "ci99": [
+    -0.13,
+    0.12
+   ],
+   "pods": {
+    "wide": 0.05,
+    "mid": -0.07,
+    "control": -0.17,
+    "friends": 0.08
+   },
+   "games": 40000,
+   "note": "Declared blind before measuring: its return of a historic card is not modelled. The number shown proves nothing; its place is judged in reasons.json by its job."
+  },
+  "Abundant Growth": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.78,
+   "ci99": [
+    0.57,
+    0.99
+   ],
+   "pods": {
+    "wide": 0.94,
+    "mid": 0.86,
+    "control": 0.17,
+    "friends": 0.96
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Airbender's Reversal": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Cycle of Renewal",
+   "delta_W": -0.5,
+   "ci99": [
+    -0.73,
+    -0.28
+   ],
+   "pods": {
+    "wide": -0.73,
+    "mid": -0.37,
+    "control": -0.34,
+    "friends": -0.54
+   },
+   "games": 20000,
+   "note": "The most favorable seat found, Cycle of Renewal; leaving it would even break the ramp count of 20, and the deck still gains nothing worth the mark."
+  },
+  "Altanak, the Thrice-Called": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.42,
+   "ci99": [
+    0.21,
+    0.62
+   ],
+   "pods": {
+    "wide": 0.56,
+    "mid": 0.65,
+    "control": 0.27,
+    "friends": 0.31
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Ancient Den": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Urza's Cave",
+   "delta_W": 0.11,
+   "ci99": [
+    -0.07,
+    0.29
+   ],
+   "pods": {
+    "wide": 0.06,
+    "mid": 0.12,
+    "control": -0.18,
+    "friends": 0.27
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Angel of the Ruins": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Cycle of Renewal",
+   "delta_W": -0.16,
+   "ci99": [
+    -0.39,
+    0.07
+   ],
+   "pods": {
+    "wide": -0.18,
+    "mid": -0.14,
+    "control": -0.42,
+    "friends": -0.03
+   },
+   "games": 20000,
+   "note": "The most favorable seat found, Cycle of Renewal; leaving it would even break the ramp count of 20, and the deck still gains nothing worth the mark."
+  },
+  "Angelic Intervention": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Cycle of Renewal",
+   "delta_W": -0.38,
+   "ci99": [
+    -0.6,
+    -0.16
+   ],
+   "pods": {
+    "wide": -0.62,
+    "mid": -0.25,
+    "control": -0.14,
+    "friends": -0.44
+   },
+   "games": 20000,
+   "note": "The most favorable seat found, Cycle of Renewal; leaving it would even break the ramp count of 20, and the deck still gains nothing worth the mark."
+  },
+  "Appa, Steadfast Guardian": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Haywire Mite",
+   "delta_W": -0.21,
+   "ci99": [
+    -0.4,
+    -0.02
+   ],
+   "pods": {
+    "wide": -0.44,
+    "mid": -0.54,
+    "control": -0.31,
+    "friends": 0.13
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Apple of Eden, Isu Relic": {
+   "side": "out",
+   "evidence": "declared_blind",
+   "slot": "Cycle of Renewal",
+   "delta_W": -0.46,
+   "ci99": [
+    -0.68,
+    -0.24
+   ],
+   "pods": {
+    "wide": -0.6,
+    "mid": -0.39,
+    "control": -0.37,
+    "friends": -0.48
+   },
+   "games": 20000,
+   "note": "Declared blind before measuring: the card is not modelled beyond a cheap artifact. The number shown proves nothing; its place is judged in reasons.json by its job."
+  },
+  "Astral Cornucopia": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Haywire Mite",
+   "delta_W": 0.33,
+   "ci99": [
+    0.13,
+    0.54
+   ],
+   "pods": {
+    "wide": 0.28,
+    "mid": 0.05,
+    "control": 0.01,
+    "friends": 0.66
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Avatar Destiny": {
+   "side": "out",
+   "evidence": "declared_blind",
+   "slot": "Cycle of Renewal",
+   "delta_W": -0.62,
+   "ci99": [
+    -0.85,
+    -0.4
+   ],
+   "pods": {
+    "wide": -0.78,
+    "mid": -0.53,
+    "control": -0.51,
+    "friends": -0.65
+   },
+   "games": 20000,
+   "note": "Declared blind before measuring: the card is not modelled beyond its cost. The number shown proves nothing; its place is judged in reasons.json by its job."
+  },
+  "Awakening of Vitu-Ghazi": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Haywire Mite",
+   "delta_W": 0.02,
+   "ci99": [
+    -0.18,
+    0.22
+   ],
+   "pods": {
+    "wide": -0.25,
+    "mid": -0.17,
+    "control": -0.08,
+    "friends": 0.31
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Badgermole": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.38,
+   "ci99": [
+    0.18,
+    0.58
+   ],
+   "pods": {
+    "wide": 0.84,
+    "mid": 0.28,
+    "control": 0.01,
+    "friends": 0.39
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Banefire": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": -0.18,
+   "ci99": [
+    -0.36,
+    0.0
+   ],
+   "pods": {
+    "wide": -0.04,
+    "mid": 0.03,
+    "control": -0.07,
+    "friends": -0.41
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Barrels of Blasting Jelly": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Haywire Mite",
+   "delta_W": 0.16,
+   "ci99": [
+    -0.03,
+    0.35
+   ],
+   "pods": {
+    "wide": 0.29,
+    "mid": -0.21,
+    "control": -0.05,
+    "friends": 0.37
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Bender's Waterskin": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Haywire Mite",
+   "delta_W": 0.33,
+   "ci99": [
+    0.12,
+    0.54
+   ],
+   "pods": {
+    "wide": 0.31,
+    "mid": -0.02,
+    "control": 0.07,
+    "friends": 0.64
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Big Score": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mishra's Bauble",
+   "delta_W": -0.58,
+   "ci99": [
+    -0.77,
+    -0.4
+   ],
+   "pods": {
+    "wide": -0.68,
+    "mid": -0.48,
+    "control": -0.52,
+    "friends": -0.62
+   },
+   "games": 40000,
+   "note": "Best of the seats that keep every rule of the deck (floors, answers, proven cards, cards that the expert calls in): Mishra's Bauble.",
+   "contested": "Azula"
+  },
+  "Bitter Work": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.58,
+   "ci99": [
+    0.38,
+    0.78
+   ],
+   "pods": {
+    "wide": 0.87,
+    "mid": 0.43,
+    "control": 0.24,
+    "friends": 0.68
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Blasphemous Act": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Haywire Mite",
+   "delta_W": 0.1,
+   "ci99": [
+    -0.1,
+    0.29
+   ],
+   "pods": {
+    "wide": -0.01,
+    "mid": -0.27,
+    "control": -0.28,
+    "friends": 0.52
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Boompile": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Haywire Mite",
+   "delta_W": -0.08,
+   "ci99": [
+    -0.28,
+    0.11
+   ],
+   "pods": {
+    "wide": -0.25,
+    "mid": -0.49,
+    "control": -0.12,
+    "friends": 0.22
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Boros Locket": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.19,
+   "ci99": [
+    -0.02,
+    0.39
+   ],
+   "pods": {
+    "wide": 0.56,
+    "mid": 0.19,
+    "control": -0.05,
+    "friends": 0.12
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Brainstone": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Haywire Mite",
+   "delta_W": 0.12,
+   "ci99": [
+    -0.07,
+    0.3
+   ],
+   "pods": {
+    "wide": 0.15,
+    "mid": -0.11,
+    "control": -0.08,
+    "friends": 0.32
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Bumi Bash": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Haywire Mite",
+   "delta_W": -0.09,
+   "ci99": [
+    -0.28,
+    0.1
+   ],
+   "pods": {
+    "wide": -0.36,
+    "mid": -0.4,
+    "control": -0.17,
+    "friends": 0.23
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Bumi, Eclectic Earthbender": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Haywire Mite",
+   "delta_W": 0.23,
+   "ci99": [
+    0.02,
+    0.44
+   ],
+   "pods": {
+    "wide": 0.08,
+    "mid": -0.12,
+    "control": 0.04,
+    "friends": 0.58
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Buried Ruin": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Urza's Cave",
+   "delta_W": 0.12,
+   "ci99": [
+    -0.04,
+    0.27
+   ],
+   "pods": {
+    "wide": 0.22,
+    "mid": -0.04,
+    "control": -0.07,
+    "friends": 0.24
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Burnished Hart": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": -0.12,
+   "ci99": [
+    -0.34,
+    0.1
+   ],
+   "pods": {
+    "wide": 0.35,
+    "mid": -0.09,
+    "control": -0.21,
+    "friends": -0.32
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Cabaretti Courtyard": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Urza's Cave",
+   "delta_W": 0.48,
+   "ci99": [
+    0.27,
+    0.68
+   ],
+   "pods": {
+    "wide": 0.53,
+    "mid": 0.57,
+    "control": 0.07,
+    "friends": 0.61
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Cathartic Reunion": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.41,
+   "ci99": [
+    0.21,
+    0.61
+   ],
+   "pods": {
+    "wide": 0.64,
+    "mid": 0.56,
+    "control": 0.2,
+    "friends": 0.33
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Chain Reaction": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Haywire Mite",
+   "delta_W": -0.09,
+   "ci99": [
+    -0.28,
+    0.1
+   ],
+   "pods": {
+    "wide": -0.31,
+    "mid": -0.45,
+    "control": -0.24,
+    "friends": 0.27
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Champion's Helm": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.26,
+   "ci99": [
+    0.07,
+    0.45
+   ],
+   "pods": {
+    "wide": 0.29,
+    "mid": 0.11,
+    "control": 0.01,
+    "friends": 0.45
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Chromatic Lantern": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Haywire Mite",
+   "delta_W": 0.45,
+   "ci99": [
+    0.23,
+    0.66
+   ],
+   "pods": {
+    "wide": 0.35,
+    "mid": 0.2,
+    "control": 0.04,
+    "friends": 0.82
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Chromatic Star": {
+   "side": "out",
+   "evidence": "gate",
+   "slot": "Haywire Mite",
+   "delta_W": 0.89,
+   "ci99": [
+    0.69,
+    1.09
+   ],
+   "pods": {
+    "wide": 1.09,
+    "mid": 0.69,
+    "control": 0.43,
+    "friends": 1.13
+   },
+   "games": 30000,
+   "note": "Copies: the owner's only copy plays in Kilo, where the joint sharing step placed it; here it would add +0.89 W. Second copies are weighed in next-purchase.md."
+  },
+  "Citanul Hierophants": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Cycle of Renewal",
+   "delta_W": -0.44,
+   "ci99": [
+    -0.66,
+    -0.21
+   ],
+   "pods": {
+    "wide": -0.41,
+    "mid": -0.43,
+    "control": -0.5,
+    "friends": -0.41
+   },
+   "games": 20000,
+   "note": "The most favorable seat found, Cycle of Renewal; leaving it would even break the ramp count of 20, and the deck still gains nothing worth the mark."
+  },
+  "Cloud Key": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Cycle of Renewal",
+   "delta_W": -0.36,
+   "ci99": [
+    -0.57,
+    -0.14
+   ],
+   "pods": {
+    "wide": -0.57,
+    "mid": -0.44,
+    "control": -0.34,
+    "friends": -0.22
+   },
+   "games": 20000,
+   "note": "The most favorable seat found, Cycle of Renewal; leaving it would even break the ramp count of 20, and the deck still gains nothing worth the mark."
+  },
+  "Comet Storm": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Haywire Mite",
+   "delta_W": 0.0,
+   "ci99": [
+    -0.19,
+    0.19
+   ],
+   "pods": {
+    "wide": -0.19,
+    "mid": -0.29,
+    "control": -0.13,
+    "friends": 0.31
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Commander's Sphere": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Solemn Simulacrum",
+   "delta_W": 0.35,
+   "ci99": [
+    0.01,
+    0.69
+   ],
+   "pods": {
+    "wide": 0.56,
+    "mid": 0.38,
+    "control": 0.41,
+    "friends": 0.2
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Crystalline Crawler": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.02,
+   "ci99": [
+    -0.18,
+    0.22
+   ],
+   "pods": {
+    "wide": 0.25,
+    "mid": 0.14,
+    "control": -0.23,
+    "friends": -0.02
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Curious Farm Animals": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Cycle of Renewal",
+   "delta_W": -0.46,
+   "ci99": [
+    -0.7,
+    -0.22
+   ],
+   "pods": {
+    "wide": -0.59,
+    "mid": -0.39,
+    "control": -0.35,
+    "friends": -0.48
+   },
+   "games": 20000,
+   "note": "The most favorable seat found, Cycle of Renewal; leaving it would even break the ramp count of 20, and the deck still gains nothing worth the mark."
+  },
+  "Cursed Recording": {
+   "side": "out",
+   "evidence": "declared_blind",
+   "slot": "Cycle of Renewal",
+   "delta_W": -0.49,
+   "ci99": [
+    -0.71,
+    -0.27
+   ],
+   "pods": {
+    "wide": -0.66,
+    "mid": -0.43,
+    "control": -0.4,
+    "friends": -0.48
+   },
+   "games": 20000,
+   "note": "Declared blind before measuring: the card is not modelled beyond an artifact. The number shown proves nothing; its place is judged in reasons.json by its job."
+  },
+  "Darksteel Citadel": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Urza's Cave",
+   "delta_W": 0.11,
+   "ci99": [
+    -0.06,
+    0.29
+   ],
+   "pods": {
+    "wide": 0.17,
+    "mid": 0.05,
+    "control": -0.0,
+    "friends": 0.17
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Deflecting Swat": {
+   "side": "out",
+   "evidence": "illegal",
+   "slot": "Blossoming Tortoise",
+   "delta_W": 0.62,
+   "ci99": [
+    0.48,
+    0.76
+   ],
+   "pods": {
+    "wide": 0.07,
+    "mid": 1.03,
+    "control": 0.63,
+    "friends": 0.69
+   },
+   "games": 80000,
+   "note": "Best nonland seat that nobody defends in the final list.",
+   "contested": "Ezio",
+   "joint": "The only copy plays in Ezio. Toph gains +0.62 W here; Ezio, which needs 3 protection cards, loses 0.44 to 0.50 W with its best free protection card (Octopus Form, Imp's Mischief), and 0.24 with a card of another job. The net gain of the two decks stays under the +0.50 mark, so the copy does not move."
+  },
+  "Dispatch": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.16,
+   "ci99": [
+    -0.02,
+    0.33
+   ],
+   "pods": {
+    "wide": 0.29,
+    "mid": 0.37,
+    "control": -0.06,
+    "friends": 0.09
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Drill Too Deep": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Cycle of Renewal",
+   "delta_W": -0.46,
+   "ci99": [
+    -0.68,
+    -0.23
+   ],
+   "pods": {
+    "wide": -0.72,
+    "mid": -0.39,
+    "control": -0.32,
+    "friends": -0.43
+   },
+   "games": 20000,
+   "note": "The most favorable seat found, Cycle of Renewal; leaving it would even break the ramp count of 20, and the deck still gains nothing worth the mark."
+  },
+  "Druid Class": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Haywire Mite",
+   "delta_W": 0.19,
+   "ci99": [
+    -0.01,
+    0.4
+   ],
+   "pods": {
+    "wide": -0.09,
+    "mid": 0.18,
+    "control": -0.07,
+    "friends": 0.47
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Dualcaster Mage": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": -0.08,
+   "ci99": [
+    -0.26,
+    0.1
+   ],
+   "pods": {
+    "wide": 0.18,
+    "mid": -0.06,
+    "control": -0.15,
+    "friends": -0.18
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Earth Kingdom General": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Haywire Mite",
+   "delta_W": 0.23,
+   "ci99": [
+    0.02,
+    0.43
+   ],
+   "pods": {
+    "wide": 0.16,
+    "mid": -0.07,
+    "control": -0.12,
+    "friends": 0.58
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Earth Kingdom Protectors": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Cycle of Renewal",
+   "delta_W": -0.22,
+   "ci99": [
+    -0.47,
+    0.03
+   ],
+   "pods": {
+    "wide": -0.39,
+    "mid": -0.13,
+    "control": -0.35,
+    "friends": -0.11
+   },
+   "games": 20000,
+   "note": "The most favorable seat found, Cycle of Renewal; leaving it would even break the ramp count of 20, and the deck still gains nothing worth the mark."
+  },
+  "Earth Rumble": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Cycle of Renewal",
+   "delta_W": -0.32,
+   "ci99": [
+    -0.55,
+    -0.1
+   ],
+   "pods": {
+    "wide": -0.43,
+    "mid": -0.34,
+    "control": -0.2,
+    "friends": -0.33
+   },
+   "games": 20000,
+   "note": "The most favorable seat found, Cycle of Renewal; leaving it would even break the ramp count of 20, and the deck still gains nothing worth the mark."
+  },
+  "Earthbending Lesson": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Haywire Mite",
+   "delta_W": -0.07,
+   "ci99": [
+    -0.27,
+    0.13
+   ],
+   "pods": {
+    "wide": -0.37,
+    "mid": -0.45,
+    "control": -0.05,
+    "friends": 0.27
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Electrodominance": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Cycle of Renewal",
+   "delta_W": -0.59,
+   "ci99": [
+    -0.81,
+    -0.36
+   ],
+   "pods": {
+    "wide": -0.66,
+    "mid": -0.58,
+    "control": -0.51,
+    "friends": -0.6
+   },
+   "games": 20000,
+   "note": "The most favorable seat found, Cycle of Renewal; leaving it would even break the ramp count of 20, and the deck still gains nothing worth the mark.",
+   "contested": "Azula"
+  },
+  "Elemental Teachings": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Haywire Mite",
+   "delta_W": 0.34,
+   "ci99": [
+    0.13,
+    0.55
+   ],
+   "pods": {
+    "wide": 0.2,
+    "mid": -0.18,
+    "control": 0.09,
+    "friends": 0.8
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Embodiment of Fury": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": -0.14,
+   "ci99": [
+    -0.35,
+    0.07
+   ],
+   "pods": {
+    "wide": 0.33,
+    "mid": -0.3,
+    "control": -0.27,
+    "friends": -0.23
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Embodiment of Insight": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.1,
+   "ci99": [
+    -0.1,
+    0.3
+   ],
+   "pods": {
+    "wide": 0.43,
+    "mid": 0.05,
+    "control": -0.02,
+    "friends": 0.03
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Empowered Autogenerator": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Cycle of Renewal",
+   "delta_W": -0.24,
+   "ci99": [
+    -0.46,
+    -0.01
+   ],
+   "pods": {
+    "wide": -0.4,
+    "mid": -0.29,
+    "control": -0.16,
+    "friends": -0.17
+   },
+   "games": 20000,
+   "note": "The most favorable seat found, Cycle of Renewal; leaving it would even break the ramp count of 20, and the deck still gains nothing worth the mark.",
+   "contested": "the Spanish deck"
+  },
+  "Energybending": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Haywire Mite",
+   "delta_W": 0.25,
+   "ci99": [
+    0.04,
+    0.46
+   ],
+   "pods": {
+    "wide": 0.18,
+    "mid": -0.04,
+    "control": -0.01,
+    "friends": 0.56
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Enter the Avatar State": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.34,
+   "ci99": [
+    0.16,
+    0.51
+   ],
+   "pods": {
+    "wide": 0.4,
+    "mid": 0.48,
+    "control": 0.14,
+    "friends": 0.33
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Escarpment Fortress": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Stocking the Pantry",
+   "delta_W": -0.4,
+   "ci99": [
+    -0.59,
+    -0.2
+   ],
+   "pods": {
+    "wide": -0.75,
+    "mid": -0.59,
+    "control": -0.33,
+    "friends": -0.16
+   },
+   "games": 40000,
+   "note": "Best of the seats that keep every rule of the deck (floors, answers, proven cards, cards that the expert calls in): Stocking the Pantry."
+  },
+  "Etched Oracle": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Cycle of Renewal",
+   "delta_W": -0.32,
+   "ci99": [
+    -0.54,
+    -0.1
+   ],
+   "pods": {
+    "wide": -0.07,
+    "mid": -0.35,
+    "control": -0.35,
+    "friends": -0.41
+   },
+   "games": 20000,
+   "note": "The most favorable seat found, Cycle of Renewal; leaving it would even break the ramp count of 20, and the deck still gains nothing worth the mark.",
+   "contested": "the Spanish deck"
+  },
+  "Everflowing Chalice": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.64,
+   "ci99": [
+    0.43,
+    0.86
+   ],
+   "pods": {
+    "wide": 0.89,
+    "mid": 0.5,
+    "control": 0.27,
+    "friends": 0.78
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Exorcise": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.15,
+   "ci99": [
+    -0.03,
+    0.34
+   ],
+   "pods": {
+    "wide": 0.26,
+    "mid": 0.23,
+    "control": -0.02,
+    "friends": 0.15
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Explore": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.78,
+   "ci99": [
+    0.56,
+    1.0
+   ],
+   "pods": {
+    "wide": 0.96,
+    "mid": 1.03,
+    "control": 0.0,
+    "friends": 0.95
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Ezio, Brash Novice": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Cycle of Renewal",
+   "delta_W": -0.53,
+   "ci99": [
+    -0.75,
+    -0.3
+   ],
+   "pods": {
+    "wide": -0.83,
+    "mid": -0.42,
+    "control": -0.47,
+    "friends": -0.45
+   },
+   "games": 20000,
+   "note": "The most favorable seat found, Cycle of Renewal; leaving it would even break the ramp count of 20, and the deck still gains nothing worth the mark."
+  },
+  "Faithless Looting": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brightglass Gearhulk",
+   "delta_W": -0.84,
+   "ci99": [
+    -1.02,
+    -0.65
+   ],
+   "pods": {
+    "wide": -0.9,
+    "mid": -0.86,
+    "control": -0.42,
+    "friends": -1.0
+   },
+   "games": 40000,
+   "note": "Best of the seats that keep every rule of the deck (floors, answers, proven cards, cards that the expert calls in): Brightglass Gearhulk."
+  },
+  "Fall of the First Civilization": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Haywire Mite",
+   "delta_W": 0.34,
+   "ci99": [
+    0.12,
+    0.56
+   ],
+   "pods": {
+    "wide": 0.25,
+    "mid": -0.06,
+    "control": 0.13,
+    "friends": 0.7
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Fellwar Stone": {
+   "side": "out",
+   "evidence": "gate",
+   "slot": "Hardened Scales",
+   "delta_W": 0.73,
+   "ci99": [
+    0.51,
+    0.95
+   ],
+   "pods": {
+    "wide": 0.87,
+    "mid": 0.68,
+    "control": 0.41,
+    "friends": 0.85
+   },
+   "games": 30000,
+   "note": "Copies: the owner's only copy plays in Ezio, where the joint sharing step placed it; here it would add +0.73 W. Second copies are weighed in next-purchase.md."
+  },
+  "Fertilid's Favor": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Cycle of Renewal",
+   "delta_W": -0.24,
+   "ci99": [
+    -0.45,
+    -0.03
+   ],
+   "pods": {
+    "wide": -0.41,
+    "mid": -0.21,
+    "control": -0.15,
+    "friends": -0.21
+   },
+   "games": 20000,
+   "note": "The most favorable seat found, Cycle of Renewal; leaving it would even break the ramp count of 20, and the deck still gains nothing worth the mark."
+  },
+  "Fire Nation Archers": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": -0.16,
+   "ci99": [
+    -0.37,
+    0.05
+   ],
+   "pods": {
+    "wide": 0.18,
+    "mid": -0.04,
+    "control": -0.3,
+    "friends": -0.32
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Fire Nation Cadets": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Cycle of Renewal",
+   "delta_W": -0.43,
+   "ci99": [
+    -0.66,
+    -0.2
+   ],
+   "pods": {
+    "wide": -0.56,
+    "mid": -0.32,
+    "control": -0.5,
+    "friends": -0.38
+   },
+   "games": 20000,
+   "note": "The most favorable seat found, Cycle of Renewal; leaving it would even break the ramp count of 20, and the deck still gains nothing worth the mark."
+  },
+  "Fire Nation Palace": {
+   "side": "out",
+   "evidence": "declared_blind",
+   "slot": "Furycalm Snarl",
+   "delta_W": -0.02,
+   "ci99": [
+    -0.2,
+    0.15
+   ],
+   "pods": {
+    "wide": -0.04,
+    "mid": 0.13,
+    "control": 0.02,
+    "friends": -0.11
+   },
+   "games": 20000,
+   "note": "Declared blind before measuring: firebending 4 is not modelled. The number shown proves nothing; its place is judged in reasons.json by its job."
+  },
+  "Firebender Ascension": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Cycle of Renewal",
+   "delta_W": -0.63,
+   "ci99": [
+    -0.86,
+    -0.41
+   ],
+   "pods": {
+    "wide": -0.76,
+    "mid": -0.4,
+    "control": -0.55,
+    "friends": -0.73
+   },
+   "games": 20000,
+   "note": "The most favorable seat found, Cycle of Renewal; leaving it would even break the ramp count of 20, and the deck still gains nothing worth the mark."
+  },
+  "Foundry Inspector": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.12,
+   "ci99": [
+    -0.07,
+    0.31
+   ],
+   "pods": {
+    "wide": 0.58,
+    "mid": -0.02,
+    "control": -0.22,
+    "friends": 0.14
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Frog-Squirrels": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Cycle of Renewal",
+   "delta_W": -0.55,
+   "ci99": [
+    -0.78,
+    -0.32
+   ],
+   "pods": {
+    "wide": -0.85,
+    "mid": -0.4,
+    "control": -0.53,
+    "friends": -0.49
+   },
+   "games": 20000,
+   "note": "The most favorable seat found, Cycle of Renewal; leaving it would even break the ramp count of 20, and the deck still gains nothing worth the mark."
+  },
+  "Fumigate": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Cycle of Renewal",
+   "delta_W": -0.46,
+   "ci99": [
+    -0.69,
+    -0.24
+   ],
+   "pods": {
+    "wide": -0.66,
+    "mid": -0.4,
+    "control": -0.44,
+    "friends": -0.41
+   },
+   "games": 20000,
+   "note": "The most favorable seat found, Cycle of Renewal; leaving it would even break the ramp count of 20, and the deck still gains nothing worth the mark."
+  },
+  "Garruk's Uprising": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Solemn Simulacrum",
+   "delta_W": 0.34,
+   "ci99": [
+    -0.01,
+    0.68
+   ],
+   "pods": {
+    "wide": 0.35,
+    "mid": 0.29,
+    "control": 0.29,
+    "friends": 0.37
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Ghalta and Mavren": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Stocking the Pantry",
+   "delta_W": -0.4,
+   "ci99": [
+    -0.61,
+    -0.2
+   ],
+   "pods": {
+    "wide": -0.99,
+    "mid": -0.3,
+    "control": -0.28,
+    "friends": -0.23
+   },
+   "games": 40000,
+   "note": "Best of the seats that keep every rule of the deck (floors, answers, proven cards, cards that the expert calls in): Stocking the Pantry."
+  },
+  "Ghostly Prison": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Haywire Mite",
+   "delta_W": 0.36,
+   "ci99": [
+    0.15,
+    0.56
+   ],
+   "pods": {
+    "wide": 0.26,
+    "mid": 0.28,
+    "control": -0.39,
+    "friends": 0.81
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Glittering Massif": {
+   "side": "out",
+   "evidence": "declared_blind",
+   "slot": "Rugged Prairie",
+   "delta_W": -0.15,
+   "ci99": [
+    -0.29,
+    -0.02
+   ],
+   "pods": {
+    "wide": -0.17,
+    "mid": -0.01,
+    "control": -0.32,
+    "friends": -0.13
+   },
+   "games": 40000,
+   "note": "Declared blind before measuring: cycling is not modelled. The number shown proves nothing; its place is judged in reasons.json by its job."
+  },
+  "Godo, Bandit Warlord": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": -0.19,
+   "ci99": [
+    -0.38,
+    -0.01
+   ],
+   "pods": {
+    "wide": 0.07,
+    "mid": -0.02,
+    "control": -0.18,
+    "friends": -0.42
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Grasping Longneck": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Cycle of Renewal",
+   "delta_W": -0.59,
+   "ci99": [
+    -0.81,
+    -0.37
+   ],
+   "pods": {
+    "wide": -0.74,
+    "mid": -0.57,
+    "control": -0.54,
+    "friends": -0.55
+   },
+   "games": 20000,
+   "note": "The most favorable seat found, Cycle of Renewal; leaving it would even break the ramp count of 20, and the deck still gains nothing worth the mark."
+  },
+  "Great Furnace": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Urza's Cave",
+   "delta_W": 0.09,
+   "ci99": [
+    -0.09,
+    0.27
+   ],
+   "pods": {
+    "wide": 0.21,
+    "mid": 0.11,
+    "control": -0.23,
+    "friends": 0.18
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Hangarback Walker": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Haywire Mite",
+   "delta_W": 0.01,
+   "ci99": [
+    -0.2,
+    0.21
+   ],
+   "pods": {
+    "wide": -0.21,
+    "mid": -0.01,
+    "control": -0.15,
+    "friends": 0.2
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Hardlight Containment": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.26,
+   "ci99": [
+    0.07,
+    0.45
+   ],
+   "pods": {
+    "wide": 0.25,
+    "mid": 0.38,
+    "control": -0.05,
+    "friends": 0.36
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Haru, Hidden Talent": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": -0.03,
+   "ci99": [
+    -0.21,
+    0.16
+   ],
+   "pods": {
+    "wide": 0.28,
+    "mid": 0.02,
+    "control": -0.17,
+    "friends": -0.13
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Haunted Cloak": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.28,
+   "ci99": [
+    0.09,
+    0.47
+   ],
+   "pods": {
+    "wide": 0.56,
+    "mid": 0.27,
+    "control": -0.08,
+    "friends": 0.32
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Haystack": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.26,
+   "ci99": [
+    0.08,
+    0.45
+   ],
+   "pods": {
+    "wide": 0.47,
+    "mid": 0.39,
+    "control": 0.07,
+    "friends": 0.19
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Healer's Hawk": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Cycle of Renewal",
+   "delta_W": -0.34,
+   "ci99": [
+    -0.58,
+    -0.11
+   ],
+   "pods": {
+    "wide": -0.44,
+    "mid": -0.2,
+    "control": -0.52,
+    "friends": -0.28
+   },
+   "games": 20000,
+   "note": "The most favorable seat found, Cycle of Renewal; leaving it would even break the ramp count of 20, and the deck still gains nothing worth the mark."
+  },
+  "Heartbeat of Spring": {
+   "side": "out",
+   "evidence": "declared_blind",
+   "slot": "Rampant Growth",
+   "delta_W": 0.24,
+   "ci99": [
+    0.05,
+    0.43
+   ],
+   "pods": {
+    "wide": 0.13,
+    "mid": 0.31,
+    "control": 0.1,
+    "friends": 0.34
+   },
+   "games": 40000,
+   "note": "Declared blind before measuring: the opponents use the double mana too and their gain is a guessed rate. The number shown proves nothing; its place is judged in reasons.json by its job."
+  },
+  "Helm of the Host": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": -0.03,
+   "ci99": [
+    -0.23,
+    0.17
+   ],
+   "pods": {
+    "wide": 0.17,
+    "mid": -0.14,
+    "control": 0.06,
+    "friends": -0.12
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Hidden Footblade": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Cycle of Renewal",
+   "delta_W": -0.42,
+   "ci99": [
+    -0.65,
+    -0.19
+   ],
+   "pods": {
+    "wide": -0.76,
+    "mid": -0.39,
+    "control": -0.53,
+    "friends": -0.21
+   },
+   "games": 20000,
+   "note": "The most favorable seat found, Cycle of Renewal; leaving it would even break the ramp count of 20, and the deck still gains nothing worth the mark."
+  },
+  "Hippo-Cows": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Cycle of Renewal",
+   "delta_W": -0.56,
+   "ci99": [
+    -0.79,
+    -0.33
+   ],
+   "pods": {
+    "wide": -0.8,
+    "mid": -0.57,
+    "control": -0.42,
+    "friends": -0.51
+   },
+   "games": 20000,
+   "note": "The most favorable seat found, Cycle of Renewal; leaving it would even break the ramp count of 20, and the deck still gains nothing worth the mark."
+  },
+  "Horrid Vigor": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.09,
+   "ci99": [
+    -0.09,
+    0.27
+   ],
+   "pods": {
+    "wide": 0.27,
+    "mid": 0.22,
+    "control": 0.01,
+    "friends": -0.02
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Hour of Revelation": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.05,
+   "ci99": [
+    -0.14,
+    0.23
+   ],
+   "pods": {
+    "wide": 0.25,
+    "mid": 0.09,
+    "control": -0.05,
+    "friends": -0.03
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Hunted Witness": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Cycle of Renewal",
+   "delta_W": -0.44,
+   "ci99": [
+    -0.66,
+    -0.21
+   ],
+   "pods": {
+    "wide": -0.64,
+    "mid": -0.28,
+    "control": -0.44,
+    "friends": -0.41
+   },
+   "games": 20000,
+   "note": "The most favorable seat found, Cycle of Renewal; leaving it would even break the ramp count of 20, and the deck still gains nothing worth the mark."
+  },
+  "Hunter's Bow": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.31,
+   "ci99": [
+    0.11,
+    0.51
+   ],
+   "pods": {
+    "wide": 0.34,
+    "mid": 0.34,
+    "control": -0.01,
+    "friends": 0.44
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Inscription of Abundance": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.3,
+   "ci99": [
+    0.12,
+    0.48
+   ],
+   "pods": {
+    "wide": 0.4,
+    "mid": 0.38,
+    "control": 0.01,
+    "friends": 0.36
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Insidious Fungus": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.27,
+   "ci99": [
+    0.08,
+    0.47
+   ],
+   "pods": {
+    "wide": 0.5,
+    "mid": 0.25,
+    "control": -0.22,
+    "friends": 0.41
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Inspiring Overseer": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Cycle of Renewal",
+   "delta_W": -0.02,
+   "ci99": [
+    -0.24,
+    0.21
+   ],
+   "pods": {
+    "wide": -0.02,
+    "mid": 0.04,
+    "control": -0.28,
+    "friends": 0.09
+   },
+   "games": 20000,
+   "note": "The most favorable seat found, Cycle of Renewal; leaving it would even break the ramp count of 20, and the deck still gains nothing worth the mark."
+  },
+  "It of the Horrid Swarm": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Cycle of Renewal",
+   "delta_W": -0.59,
+   "ci99": [
+    -0.82,
+    -0.36
+   ],
+   "pods": {
+    "wide": -0.61,
+    "mid": -0.46,
+    "control": -0.53,
+    "friends": -0.67
+   },
+   "games": 20000,
+   "note": "The most favorable seat found, Cycle of Renewal; leaving it would even break the ramp count of 20, and the deck still gains nothing worth the mark."
+  },
+  "Jasmine Dragon Tea Shop": {
+   "side": "out",
+   "evidence": "declared_blind",
+   "slot": "Rugged Prairie",
+   "delta_W": -0.07,
+   "ci99": [
+    -0.2,
+    0.05
+   ],
+   "pods": {
+    "wide": -0.07,
+    "mid": -0.11,
+    "control": -0.17,
+    "friends": -0.01
+   },
+   "games": 40000,
+   "note": "Declared blind before measuring: the Ally token and the Ally mana are not modelled. The number shown proves nothing; its place is judged in reasons.json by its job."
+  },
+  "Jungle Shrine": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Urza's Cave",
+   "delta_W": 0.27,
+   "ci99": [
+    0.07,
+    0.48
+   ],
+   "pods": {
+    "wide": 0.27,
+    "mid": 0.15,
+    "control": -0.12,
+    "friends": 0.53
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Karn's Sylex": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": -0.02,
+   "ci99": [
+    -0.2,
+    0.17
+   ],
+   "pods": {
+    "wide": 0.18,
+    "mid": -0.07,
+    "control": -0.05,
+    "friends": -0.07
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Kavaron Harrier": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Cycle of Renewal",
+   "delta_W": -0.41,
+   "ci99": [
+    -0.64,
+    -0.17
+   ],
+   "pods": {
+    "wide": -0.75,
+    "mid": -0.28,
+    "control": -0.55,
+    "friends": -0.23
+   },
+   "games": 20000,
+   "note": "The most favorable seat found, Cycle of Renewal; leaving it would even break the ramp count of 20, and the deck still gains nothing worth the mark."
+  },
+  "Kindly Customer": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mishra's Bauble",
+   "delta_W": -0.71,
+   "ci99": [
+    -0.9,
+    -0.52
+   ],
+   "pods": {
+    "wide": -0.71,
+    "mid": -0.6,
+    "control": -0.74,
+    "friends": -0.74
+   },
+   "games": 40000,
+   "note": "Best of the seats that keep every rule of the deck (floors, answers, proven cards, cards that the expert calls in): Mishra's Bauble."
+  },
+  "Kyoshi Island Plaza": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Haywire Mite",
+   "delta_W": -0.11,
+   "ci99": [
+    -0.3,
+    0.09
+   ],
+   "pods": {
+    "wide": -0.31,
+    "mid": -0.51,
+    "control": -0.17,
+    "friends": 0.22
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Kyoshi Village": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Urza's Cave",
+   "delta_W": 0.03,
+   "ci99": [
+    -0.17,
+    0.22
+   ],
+   "pods": {
+    "wide": 0.09,
+    "mid": -0.21,
+    "control": -0.16,
+    "friends": 0.21
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Lava Coil": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Cycle of Renewal",
+   "delta_W": -0.46,
+   "ci99": [
+    -0.69,
+    -0.24
+   ],
+   "pods": {
+    "wide": -0.47,
+    "mid": -0.44,
+    "control": -0.31,
+    "friends": -0.55
+   },
+   "games": 20000,
+   "note": "The most favorable seat found, Cycle of Renewal; leaving it would even break the ramp count of 20, and the deck still gains nothing worth the mark."
+  },
+  "Layla Hassan": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brightglass Gearhulk",
+   "delta_W": -0.82,
+   "ci99": [
+    -0.98,
+    -0.66
+   ],
+   "pods": {
+    "wide": -1.0,
+    "mid": -0.85,
+    "control": -0.38,
+    "friends": -0.93
+   },
+   "games": 40000,
+   "note": "Best of the seats that keep every rule of the deck (floors, answers, proven cards, cards that the expert calls in): Brightglass Gearhulk.",
+   "contested": "Ezio"
+  },
+  "Legion Guildmage": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": -0.18,
+   "ci99": [
+    -0.38,
+    0.01
+   ],
+   "pods": {
+    "wide": 0.14,
+    "mid": -0.07,
+    "control": -0.29,
+    "friends": -0.34
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Lithoform Engine": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": -0.1,
+   "ci99": [
+    -0.29,
+    0.09
+   ],
+   "pods": {
+    "wide": 0.07,
+    "mid": -0.13,
+    "control": -0.08,
+    "friends": -0.19
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Lux Cannon": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Cycle of Renewal",
+   "delta_W": -0.62,
+   "ci99": [
+    -0.84,
+    -0.4
+   ],
+   "pods": {
+    "wide": -0.68,
+    "mid": -0.53,
+    "control": -0.51,
+    "friends": -0.69
+   },
+   "games": 20000,
+   "note": "The most favorable seat found, Cycle of Renewal; leaving it would even break the ramp count of 20, and the deck still gains nothing worth the mark.",
+   "contested": "the Spanish deck"
+  },
+  "Mechanical Glider": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Cycle of Renewal",
+   "delta_W": 0.0,
+   "ci99": [
+    -0.23,
+    0.24
+   ],
+   "pods": {
+    "wide": -0.08,
+    "mid": -0.17,
+    "control": -0.39,
+    "friends": 0.33
+   },
+   "games": 20000,
+   "note": "The most favorable seat found, Cycle of Renewal; leaving it would even break the ramp count of 20, and the deck still gains nothing worth the mark."
+  },
+  "Meteor Sword": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Haywire Mite",
+   "delta_W": -0.05,
+   "ci99": [
+    -0.25,
+    0.15
+   ],
+   "pods": {
+    "wide": -0.21,
+    "mid": -0.34,
+    "control": -0.12,
+    "friends": 0.21
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Meticulous Excavation": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.05,
+   "ci99": [
+    -0.13,
+    0.24
+   ],
+   "pods": {
+    "wide": 0.31,
+    "mid": 0.08,
+    "control": -0.07,
+    "friends": -0.03
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Mind Stone": {
+   "side": "out",
+   "evidence": "gate",
+   "slot": "Hardened Scales",
+   "delta_W": 0.59,
+   "ci99": [
+    0.37,
+    0.81
+   ],
+   "pods": {
+    "wide": 0.72,
+    "mid": 0.85,
+    "control": 0.14,
+    "friends": 0.62
+   },
+   "games": 30000,
+   "note": "Copies: the owner's only copy plays in Azula, where the joint sharing step placed it; here it would add +0.59 W. Second copies are weighed in next-purchase.md."
+  },
+  "Mindless Automaton": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Brightglass Gearhulk",
+   "delta_W": -0.7,
+   "ci99": [
+    -0.85,
+    -0.54
+   ],
+   "pods": {
+    "wide": -0.54,
+    "mid": -0.8,
+    "control": -0.51,
+    "friends": -0.82
+   },
+   "games": 40000,
+   "note": "Best of the seats that keep every rule of the deck (floors, answers, proven cards, cards that the expert calls in): Brightglass Gearhulk."
+  },
+  "Mindslaver": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.53,
+   "ci99": [
+    0.33,
+    0.72
+   ],
+   "pods": {
+    "wide": 0.88,
+    "mid": 0.61,
+    "control": 0.02,
+    "friends": 0.56
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Mycosynth Wellspring": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Haywire Mite",
+   "delta_W": 0.49,
+   "ci99": [
+    0.28,
+    0.7
+   ],
+   "pods": {
+    "wide": 0.39,
+    "mid": 0.32,
+    "control": 0.05,
+    "friends": 0.85
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Nutrient Block": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.65,
+   "ci99": [
+    0.46,
+    0.85
+   ],
+   "pods": {
+    "wide": 0.84,
+    "mid": 0.85,
+    "control": 0.3,
+    "friends": 0.64
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Omashu City": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Battlefield Forge",
+   "delta_W": -0.19,
+   "ci99": [
+    -0.38,
+    0.01
+   ],
+   "pods": {
+    "wide": -0.04,
+    "mid": -0.31,
+    "control": -0.09,
+    "friends": -0.25
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Organic Extinction": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.01,
+   "ci99": [
+    -0.17,
+    0.19
+   ],
+   "pods": {
+    "wide": 0.15,
+    "mid": 0.14,
+    "control": -0.07,
+    "friends": -0.09
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Overpowering Attack": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.27,
+   "ci99": [
+    0.09,
+    0.46
+   ],
+   "pods": {
+    "wide": 0.47,
+    "mid": 0.31,
+    "control": 0.24,
+    "friends": 0.18
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Path of Ancestry": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mountain",
+   "delta_W": -0.09,
+   "ci99": [
+    -0.24,
+    0.07
+   ],
+   "pods": {
+    "wide": -0.02,
+    "mid": -0.07,
+    "control": -0.12,
+    "friends": -0.11
+   },
+   "games": 40000,
+   "note": "Best of the seats that keep every rule of the deck (floors, answers, proven cards, cards that the expert calls in): Mountain.",
+   "contested": "the Spanish deck and Azula and Ezio"
+  },
+  "Path to Exile": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.31,
+   "ci99": [
+    0.12,
+    0.5
+   ],
+   "pods": {
+    "wide": 0.39,
+    "mid": 0.42,
+    "control": 0.02,
+    "friends": 0.36
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Pentad Prism": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Rampant Growth",
+   "delta_W": -0.13,
+   "ci99": [
+    -0.3,
+    0.04
+   ],
+   "pods": {
+    "wide": -0.09,
+    "mid": 0.03,
+    "control": -0.16,
+    "friends": -0.22
+   },
+   "games": 40000,
+   "note": "Best of the seats that keep every rule of the deck (floors, answers, proven cards, cards that the expert calls in): Rampant Growth.",
+   "contested": "the Spanish deck"
+  },
+  "Planar Cleansing": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Haywire Mite",
+   "delta_W": -0.05,
+   "ci99": [
+    -0.24,
+    0.14
+   ],
+   "pods": {
+    "wide": -0.23,
+    "mid": -0.4,
+    "control": -0.23,
+    "friends": 0.3
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Radiant Summit": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Urza's Cave",
+   "delta_W": 0.17,
+   "ci99": [
+    -0.02,
+    0.36
+   ],
+   "pods": {
+    "wide": 0.24,
+    "mid": 0.08,
+    "control": -0.12,
+    "friends": 0.32
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Raucous Audience": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Cycle of Renewal",
+   "delta_W": -0.37,
+   "ci99": [
+    -0.62,
+    -0.11
+   ],
+   "pods": {
+    "wide": -0.54,
+    "mid": -0.25,
+    "control": -0.17,
+    "friends": -0.43
+   },
+   "games": 20000,
+   "note": "The most favorable seat found, Cycle of Renewal; leaving it would even break the ramp count of 20, and the deck still gains nothing worth the mark."
+  },
+  "Reckless Handling": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.19,
+   "ci99": [
+    -0.01,
+    0.39
+   ],
+   "pods": {
+    "wide": 0.61,
+    "mid": 0.21,
+    "control": -0.04,
+    "friends": 0.08
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Relic of Legends": {
+   "side": "out",
+   "evidence": "gate",
+   "slot": "Haywire Mite",
+   "delta_W": 0.57,
+   "ci99": [
+    0.36,
+    0.79
+   ],
+   "pods": {
+    "wide": 0.33,
+    "mid": 0.34,
+    "control": 0.23,
+    "friends": 0.98
+   },
+   "games": 30000,
+   "note": "Copies: the owner's only copy plays in Ezio, where the joint sharing step placed it; here it would add +0.57 W. Second copies are weighed in next-purchase.md."
+  },
+  "Resourceful Defense": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.09,
+   "ci99": [
+    -0.09,
+    0.27
+   ],
+   "pods": {
+    "wide": 0.25,
+    "mid": 0.29,
+    "control": -0.0,
+    "friends": -0.05
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Return the Favor": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.22,
+   "ci99": [
+    0.04,
+    0.4
+   ],
+   "pods": {
+    "wide": 0.38,
+    "mid": 0.1,
+    "control": 0.15,
+    "friends": 0.23
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Return to Nature": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.07,
+   "ci99": [
+    -0.1,
+    0.25
+   ],
+   "pods": {
+    "wide": 0.31,
+    "mid": 0.31,
+    "control": 0.04,
+    "friends": -0.14
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Rockalanche": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.07,
+   "ci99": [
+    -0.12,
+    0.26
+   ],
+   "pods": {
+    "wide": 0.19,
+    "mid": 0.16,
+    "control": 0.1,
+    "friends": -0.05
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Rocky Rebuke": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.17,
+   "ci99": [
+    -0.02,
+    0.35
+   ],
+   "pods": {
+    "wide": 0.36,
+    "mid": 0.32,
+    "control": -0.07,
+    "friends": 0.11
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Rogue's Passage": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Urza's Cave",
+   "delta_W": 0.09,
+   "ci99": [
+    -0.09,
+    0.27
+   ],
+   "pods": {
+    "wide": 0.12,
+    "mid": 0.12,
+    "control": -0.18,
+    "friends": 0.2
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Roiling Regrowth": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.53,
+   "ci99": [
+    0.33,
+    0.74
+   ],
+   "pods": {
+    "wide": 0.73,
+    "mid": 0.46,
+    "control": 0.19,
+    "friends": 0.65
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Rumble Arena": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Urza's Cave",
+   "delta_W": 0.29,
+   "ci99": [
+    0.11,
+    0.47
+   ],
+   "pods": {
+    "wide": 0.3,
+    "mid": 0.27,
+    "control": 0.03,
+    "friends": 0.43
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Rustvale Bridge": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Urza's Cave",
+   "delta_W": -0.08,
+   "ci99": [
+    -0.27,
+    0.11
+   ],
+   "pods": {
+    "wide": -0.09,
+    "mid": -0.08,
+    "control": -0.21,
+    "friends": -0.0
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Sandbenders' Storm": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.04,
+   "ci99": [
+    -0.14,
+    0.22
+   ],
+   "pods": {
+    "wide": 0.29,
+    "mid": 0.03,
+    "control": -0.13,
+    "friends": -0.0
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Say Its Name": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mishra's Bauble",
+   "delta_W": -0.53,
+   "ci99": [
+    -0.73,
+    -0.34
+   ],
+   "pods": {
+    "wide": -0.62,
+    "mid": -0.67,
+    "control": -0.34,
+    "friends": -0.52
+   },
+   "games": 40000,
+   "note": "Best of the seats that keep every rule of the deck (floors, answers, proven cards, cards that the expert calls in): Mishra's Bauble."
+  },
+  "Selesnya Signet": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.77,
+   "ci99": [
+    0.55,
+    0.99
+   ],
+   "pods": {
+    "wide": 0.89,
+    "mid": 0.74,
+    "control": 0.34,
+    "friends": 0.93
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Sigiled Sentinel": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Cycle of Renewal",
+   "delta_W": -0.5,
+   "ci99": [
+    -0.72,
+    -0.29
+   ],
+   "pods": {
+    "wide": -0.57,
+    "mid": -0.49,
+    "control": -0.53,
+    "friends": -0.47
+   },
+   "games": 20000,
+   "note": "The most favorable seat found, Cycle of Renewal; leaving it would even break the ramp count of 20, and the deck still gains nothing worth the mark."
+  },
+  "Slag Strider": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Cycle of Renewal",
+   "delta_W": -0.65,
+   "ci99": [
+    -0.88,
+    -0.42
+   ],
+   "pods": {
+    "wide": -0.67,
+    "mid": -0.62,
+    "control": -0.59,
+    "friends": -0.68
+   },
+   "games": 20000,
+   "note": "The most favorable seat found, Cycle of Renewal; leaving it would even break the ramp count of 20, and the deck still gains nothing worth the mark."
+  },
+  "Slagwoods Bridge": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Battlefield Forge",
+   "delta_W": -0.12,
+   "ci99": [
+    -0.31,
+    0.06
+   ],
+   "pods": {
+    "wide": 0.13,
+    "mid": -0.09,
+    "control": -0.23,
+    "friends": -0.22
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Sledding Otter-Penguin": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Cycle of Renewal",
+   "delta_W": -0.58,
+   "ci99": [
+    -0.8,
+    -0.36
+   ],
+   "pods": {
+    "wide": -0.66,
+    "mid": -0.48,
+    "control": -0.54,
+    "friends": -0.61
+   },
+   "games": 20000,
+   "note": "The most favorable seat found, Cycle of Renewal; leaving it would even break the ramp count of 20, and the deck still gains nothing worth the mark."
+  },
+  "Sokka, Wolf Cove's Protector": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Cycle of Renewal",
+   "delta_W": -0.5,
+   "ci99": [
+    -0.71,
+    -0.28
+   ],
+   "pods": {
+    "wide": -0.46,
+    "mid": -0.51,
+    "control": -0.42,
+    "friends": -0.56
+   },
+   "games": 20000,
+   "note": "The most favorable seat found, Cycle of Renewal; leaving it would even break the ramp count of 20, and the deck still gains nothing worth the mark."
+  },
+  "Solemn Simulacrum": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Tireless Tracker",
+   "delta_W": 0.0,
+   "ci99": [
+    -0.08,
+    0.09
+   ],
+   "pods": {
+    "wide": -0.38,
+    "mid": 0.06,
+    "control": 0.06,
+    "friends": 0.15
+   },
+   "games": 200000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Sparring Dummy": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Cycle of Renewal",
+   "delta_W": -0.15,
+   "ci99": [
+    -0.39,
+    0.1
+   ],
+   "pods": {
+    "wide": -0.35,
+    "mid": -0.18,
+    "control": -0.23,
+    "friends": 0.02
+   },
+   "games": 20000,
+   "note": "The most favorable seat found, Cycle of Renewal; leaving it would even break the ramp count of 20, and the deck still gains nothing worth the mark."
+  },
+  "Spire of Industry": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Urza's Cave",
+   "delta_W": 0.33,
+   "ci99": [
+    0.15,
+    0.51
+   ],
+   "pods": {
+    "wide": 0.36,
+    "mid": 0.33,
+    "control": -0.1,
+    "friends": 0.53
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Starfall Invocation": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.01,
+   "ci99": [
+    -0.17,
+    0.19
+   ],
+   "pods": {
+    "wide": 0.15,
+    "mid": 0.06,
+    "control": -0.05,
+    "friends": -0.05
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Stone Quarry": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Rugged Prairie",
+   "delta_W": -0.18,
+   "ci99": [
+    -0.32,
+    -0.05
+   ],
+   "pods": {
+    "wide": -0.23,
+    "mid": -0.03,
+    "control": -0.3,
+    "friends": -0.18
+   },
+   "games": 40000,
+   "note": "Best of the seats that keep every rule of the deck (floors, answers, proven cards, cards that the expert calls in): Rugged Prairie."
+  },
+  "Strionic Resonator": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.17,
+   "ci99": [
+    -0.02,
+    0.36
+   ],
+   "pods": {
+    "wide": 0.45,
+    "mid": 0.23,
+    "control": -0.07,
+    "friends": 0.13
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Swiftfoot Boots": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.35,
+   "ci99": [
+    0.16,
+    0.55
+   ],
+   "pods": {
+    "wide": 0.5,
+    "mid": 0.4,
+    "control": 0.04,
+    "friends": 0.41
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Tax Collector": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Cycle of Renewal",
+   "delta_W": -0.55,
+   "ci99": [
+    -0.78,
+    -0.33
+   ],
+   "pods": {
+    "wide": -0.74,
+    "mid": -0.44,
+    "control": -0.47,
+    "friends": -0.56
+   },
+   "games": 20000,
+   "note": "The most favorable seat found, Cycle of Renewal; leaving it would even break the ramp count of 20, and the deck still gains nothing worth the mark."
+  },
+  "The Boulder, Ready to Rumble": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.1,
+   "ci99": [
+    -0.09,
+    0.3
+   ],
+   "pods": {
+    "wide": 0.32,
+    "mid": -0.03,
+    "control": -0.05,
+    "friends": 0.14
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "The Cave of Two Lovers": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Haywire Mite",
+   "delta_W": 0.04,
+   "ci99": [
+    -0.16,
+    0.24
+   ],
+   "pods": {
+    "wide": -0.06,
+    "mid": -0.32,
+    "control": -0.18,
+    "friends": 0.37
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "The Mycosynth Gardens": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Urza's Cave",
+   "delta_W": 0.26,
+   "ci99": [
+    0.08,
+    0.44
+   ],
+   "pods": {
+    "wide": 0.36,
+    "mid": 0.19,
+    "control": -0.09,
+    "friends": 0.41
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Thermo-Alchemist": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": -0.1,
+   "ci99": [
+    -0.3,
+    0.1
+   ],
+   "pods": {
+    "wide": 0.2,
+    "mid": -0.03,
+    "control": -0.36,
+    "friends": -0.16
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Thornglint Bridge": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Urza's Cave",
+   "delta_W": 0.08,
+   "ci99": [
+    -0.13,
+    0.28
+   ],
+   "pods": {
+    "wide": 0.02,
+    "mid": 0.1,
+    "control": -0.26,
+    "friends": 0.26
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Thriving Grove": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Furycalm Snarl",
+   "delta_W": 0.05,
+   "ci99": [
+    -0.07,
+    0.18
+   ],
+   "pods": {
+    "wide": 0.13,
+    "mid": -0.05,
+    "control": 0.03,
+    "friends": 0.08
+   },
+   "games": 40000,
+   "note": "Best of the seats that keep every rule of the deck (floors, answers, proven cards, cards that the expert calls in): Furycalm Snarl."
+  },
+  "Thriving Heath": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Furycalm Snarl",
+   "delta_W": -0.01,
+   "ci99": [
+    -0.14,
+    0.12
+   ],
+   "pods": {
+    "wide": 0.0,
+    "mid": -0.04,
+    "control": 0.05,
+    "friends": -0.03
+   },
+   "games": 40000,
+   "note": "Best of the seats that keep every rule of the deck (floors, answers, proven cards, cards that the expert calls in): Furycalm Snarl."
+  },
+  "Titania, Nature's Force": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.26,
+   "ci99": [
+    0.05,
+    0.47
+   ],
+   "pods": {
+    "wide": 0.66,
+    "mid": 0.34,
+    "control": -0.16,
+    "friends": 0.23
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Titania, Protector of Argoth": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.88,
+   "ci99": [
+    0.66,
+    1.1
+   ],
+   "pods": {
+    "wide": 1.51,
+    "mid": 0.61,
+    "control": 0.49,
+    "friends": 0.89
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Tome of Legends": {
+   "side": "out",
+   "evidence": "gate",
+   "slot": "Hardened Scales",
+   "delta_W": 1.13,
+   "ci99": [
+    0.92,
+    1.34
+   ],
+   "pods": {
+    "wide": 1.49,
+    "mid": 0.94,
+    "control": 0.55,
+    "friends": 1.33
+   },
+   "games": 30000,
+   "note": "Copies: the owner's only copy plays in Azula, where the joint sharing step placed it; here it would add +1.13 W. Second copies are weighed in next-purchase.md."
+  },
+  "Toph, the Blind Bandit": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.52,
+   "ci99": [
+    0.32,
+    0.72
+   ],
+   "pods": {
+    "wide": 0.83,
+    "mid": 0.53,
+    "control": 0.28,
+    "friends": 0.48
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Towering Viewpoint": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Cycle of Renewal",
+   "delta_W": -0.08,
+   "ci99": [
+    -0.3,
+    0.15
+   ],
+   "pods": {
+    "wide": -0.3,
+    "mid": -0.15,
+    "control": -0.42,
+    "friends": 0.24
+   },
+   "games": 20000,
+   "note": "The most favorable seat found, Cycle of Renewal; leaving it would even break the ramp count of 20, and the deck still gains nothing worth the mark."
+  },
+  "Trapped in the Screen": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.07,
+   "ci99": [
+    -0.12,
+    0.25
+   ],
+   "pods": {
+    "wide": 0.31,
+    "mid": 0.12,
+    "control": -0.04,
+    "friends": -0.03
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Travel Preparations": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Cycle of Renewal",
+   "delta_W": -0.39,
+   "ci99": [
+    -0.62,
+    -0.16
+   ],
+   "pods": {
+    "wide": -0.65,
+    "mid": -0.34,
+    "control": -0.44,
+    "friends": -0.26
+   },
+   "games": 20000,
+   "note": "The most favorable seat found, Cycle of Renewal; leaving it would even break the ramp count of 20, and the deck still gains nothing worth the mark."
+  },
+  "True Ancestry": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.75,
+   "ci99": [
+    0.55,
+    0.95
+   ],
+   "pods": {
+    "wide": 0.98,
+    "mid": 0.57,
+    "control": 0.37,
+    "friends": 0.91
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Tundra Wall": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Cycle of Renewal",
+   "delta_W": -0.52,
+   "ci99": [
+    -0.74,
+    -0.3
+   ],
+   "pods": {
+    "wide": -0.64,
+    "mid": -0.39,
+    "control": -0.57,
+    "friends": -0.49
+   },
+   "games": 20000,
+   "note": "The most favorable seat found, Cycle of Renewal; leaving it would even break the ramp count of 20, and the deck still gains nothing worth the mark."
+  },
+  "Turtle-Duck": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Cycle of Renewal",
+   "delta_W": -0.51,
+   "ci99": [
+    -0.74,
+    -0.28
+   ],
+   "pods": {
+    "wide": -0.6,
+    "mid": -0.43,
+    "control": -0.61,
+    "friends": -0.45
+   },
+   "games": 20000,
+   "note": "The most favorable seat found, Cycle of Renewal; leaving it would even break the ramp count of 20, and the deck still gains nothing worth the mark."
+  },
+  "Ulvenwald Mysteries": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.68,
+   "ci99": [
+    0.49,
+    0.88
+   ],
+   "pods": {
+    "wide": 1.01,
+    "mid": 0.58,
+    "control": 0.19,
+    "friends": 0.82
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Viewpoint Synchronization": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Rampant Growth",
+   "delta_W": -0.07,
+   "ci99": [
+    -0.24,
+    0.11
+   ],
+   "pods": {
+    "wide": -0.08,
+    "mid": -0.1,
+    "control": 0.14,
+    "friends": -0.14
+   },
+   "games": 40000,
+   "note": "Best of the seats that keep every rule of the deck (floors, answers, proven cards, cards that the expert calls in): Rampant Growth."
+  },
+  "Wake the Past": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.21,
+   "ci99": [
+    0.02,
+    0.39
+   ],
+   "pods": {
+    "wide": 0.53,
+    "mid": 0.3,
+    "control": 0.09,
+    "friends": 0.06
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Water Tribe Rallier": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Cycle of Renewal",
+   "delta_W": -0.11,
+   "ci99": [
+    -0.36,
+    0.14
+   ],
+   "pods": {
+    "wide": 0.08,
+    "mid": -0.37,
+    "control": -0.11,
+    "friends": -0.07
+   },
+   "games": 20000,
+   "note": "The most favorable seat found, Cycle of Renewal; leaving it would even break the ramp count of 20, and the deck still gains nothing worth the mark."
+  },
+  "White Lotus Hideout": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Rugged Prairie",
+   "delta_W": -0.0,
+   "ci99": [
+    -0.13,
+    0.13
+   ],
+   "pods": {
+    "wide": 0.06,
+    "mid": -0.07,
+    "control": -0.17,
+    "friends": 0.08
+   },
+   "games": 40000,
+   "note": "Best of the seats that keep every rule of the deck (floors, answers, proven cards, cards that the expert calls in): Rugged Prairie."
+  },
+  "Wrenn's Resolve": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Stocking the Pantry",
+   "delta_W": -0.33,
+   "ci99": [
+    -0.54,
+    -0.13
+   ],
+   "pods": {
+    "wide": -0.98,
+    "mid": -0.18,
+    "control": -0.17,
+    "friends": -0.17
+   },
+   "games": 40000,
+   "note": "Best of the seats that keep every rule of the deck (floors, answers, proven cards, cards that the expert calls in): Stocking the Pantry."
+  },
+  "Zuko's Exile": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Cycle of Renewal",
+   "delta_W": -0.41,
+   "ci99": [
+    -0.64,
+    -0.18
+   ],
+   "pods": {
+    "wide": -0.42,
+    "mid": -0.27,
+    "control": -0.49,
+    "friends": -0.43
+   },
+   "games": 20000,
+   "note": "The most favorable seat found, Cycle of Renewal; leaving it would even break the ramp count of 20, and the deck still gains nothing worth the mark."
+  },
+  "Zuko, Exiled Prince": {
+   "side": "out",
+   "evidence": "declared_blind",
+   "slot": "Cycle of Renewal",
+   "delta_W": -0.37,
+   "ci99": [
+    -0.61,
+    -0.12
+   ],
+   "pods": {
+    "wide": -0.05,
+    "mid": -0.24,
+    "control": -0.46,
+    "friends": -0.55
+   },
+   "games": 20000,
+   "note": "Declared blind before measuring: his firebending mana is spent only on his own ability. The number shown proves nothing; its place is judged in reasons.json by its job."
+  },
+  "Wood Elves": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Haywire Mite",
+   "delta_W": 0.31,
+   "ci99": [
+    0.09,
+    0.52
+   ],
+   "pods": {
+    "wide": 0.13,
+    "mid": 0.04,
+    "control": 0.02,
+    "friends": 0.67
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Arbaaz Mir": {
+   "side": "out",
+   "evidence": "gate",
+   "slot": "Hardened Scales",
+   "delta_W": 0.6,
+   "ci99": [
+    0.39,
+    0.81
+   ],
+   "pods": {
+    "wide": 1.04,
+    "mid": 0.77,
+    "control": 0.03,
+    "friends": 0.58
+   },
+   "games": 30000,
+   "note": "Copies: the owner's copies play in Ezio, Kilo, where the joint sharing step placed it; here it would add +0.60 W. Second copies are weighed in next-purchase.md."
+  },
+  "Ragost, Deft Gastronaut": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": -0.14,
+   "ci99": [
+    -0.34,
+    0.06
+   ],
+   "pods": {
+    "wide": 0.19,
+    "mid": -0.08,
+    "control": -0.29,
+    "friends": -0.26
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Sol Ring": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Solemn Simulacrum",
+   "delta_W": 1.31,
+   "ci99": [
+    1.0,
+    1.62
+   ],
+   "pods": {
+    "wide": 0.91,
+    "mid": 1.6,
+    "control": 1.01,
+    "friends": 1.51
+   },
+   "games": 20000,
+   "note": "Best rival that keeps every rule of the deck."
+  },
+  "Arcane Signet": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Solemn Simulacrum",
+   "delta_W": -0.16,
+   "ci99": [
+    -0.42,
+    0.1
+   ],
+   "pods": {
+    "wide": -0.31,
+    "mid": -0.55,
+    "control": -0.12,
+    "friends": 0.08
+   },
+   "games": 20000,
+   "note": "Best rival that keeps every rule of the deck."
+  },
+  "Talisman of Impulse": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Solemn Simulacrum",
+   "delta_W": -0.17,
+   "ci99": [
+    -0.44,
+    0.1
+   ],
+   "pods": {
+    "wide": 0.07,
+    "mid": -0.11,
+    "control": 0.05,
+    "friends": -0.43
+   },
+   "games": 20000,
+   "note": "Best rival that keeps every rule of the deck."
+  },
+  "Talisman of Conviction": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Solemn Simulacrum",
+   "delta_W": -0.23,
+   "ci99": [
+    -0.47,
+    0.02
+   ],
+   "pods": {
+    "wide": -0.18,
+    "mid": -0.2,
+    "control": -0.14,
+    "friends": -0.3
+   },
+   "games": 20000,
+   "note": "Best rival that keeps every rule of the deck."
+  },
+  "Lotus Cobra": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Solemn Simulacrum",
+   "delta_W": 0.01,
+   "ci99": [
+    -0.25,
+    0.28
+   ],
+   "pods": {
+    "wide": 0.39,
+    "mid": 0.06,
+    "control": -0.02,
+    "friends": -0.18
+   },
+   "games": 20000,
+   "note": "Best rival that keeps every rule of the deck."
+  },
+  "Great Divide Guide": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Explore",
+   "delta_W": -0.0,
+   "ci99": [
+    -0.26,
+    0.26
+   ],
+   "pods": {
+    "wide": 0.17,
+    "mid": 0.11,
+    "control": 0.06,
+    "friends": -0.17
+   },
+   "games": 20000,
+   "note": "Best rival that keeps every rule of the deck."
+  },
+  "Sakura-Tribe Elder": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Explore",
+   "delta_W": -0.11,
+   "ci99": [
+    -0.35,
+    0.14
+   ],
+   "pods": {
+    "wide": 0.05,
+    "mid": -0.43,
+    "control": -0.12,
+    "friends": -0.01
+   },
+   "games": 20000,
+   "note": "Best rival that keeps every rule of the deck."
+  },
+  "Rampant Growth": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Explore",
+   "delta_W": -0.13,
+   "ci99": [
+    -0.37,
+    0.11
+   ],
+   "pods": {
+    "wide": -0.11,
+    "mid": -0.28,
+    "control": -0.24,
+    "friends": -0.0
+   },
+   "games": 20000,
+   "note": "Best rival that keeps every rule of the deck."
+  },
+  "Shared Roots": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Explore",
+   "delta_W": -0.18,
+   "ci99": [
+    -0.43,
+    0.07
+   ],
+   "pods": {
+    "wide": -0.39,
+    "mid": 0.06,
+    "control": 0.04,
+    "friends": -0.3
+   },
+   "games": 20000,
+   "note": "Best rival that keeps every rule of the deck."
+  },
+  "Wayfarer's Bauble": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Solemn Simulacrum",
+   "delta_W": -0.38,
+   "ci99": [
+    -0.66,
+    -0.1
+   ],
+   "pods": {
+    "wide": -0.61,
+    "mid": -0.07,
+    "control": -0.17,
+    "friends": -0.53
+   },
+   "games": 20000,
+   "note": "Best rival that keeps every rule of the deck."
+  },
+  "Harrow": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Solemn Simulacrum",
+   "delta_W": -0.01,
+   "ci99": [
+    -0.25,
+    0.22
+   ],
+   "pods": {
+    "wide": 0.01,
+    "mid": 0.03,
+    "control": 0.14,
+    "friends": -0.12
+   },
+   "games": 20000,
+   "note": "Best rival that keeps every rule of the deck."
+  },
+  "Cycle of Renewal": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Solemn Simulacrum",
+   "delta_W": -0.38,
+   "ci99": [
+    -0.71,
+    -0.05
+   ],
+   "pods": {
+    "wide": -0.47,
+    "mid": 0.14,
+    "control": -0.61,
+    "friends": -0.47
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Heaped Harvest": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Solemn Simulacrum",
+   "delta_W": 0.78,
+   "ci99": [
+    0.52,
+    1.03
+   ],
+   "pods": {
+    "wide": 0.72,
+    "mid": 1.14,
+    "control": 0.42,
+    "friends": 0.8
+   },
+   "games": 20000,
+   "note": "Best rival that keeps every rule of the deck."
+  },
+  "Tireless Provisioner": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Explore",
+   "delta_W": 0.47,
+   "ci99": [
+    0.2,
+    0.75
+   ],
+   "pods": {
+    "wide": 0.53,
+    "mid": 0.53,
+    "control": 0.38,
+    "friends": 0.46
+   },
+   "games": 20000,
+   "note": "Best rival that keeps every rule of the deck."
+  },
+  "Glorious Sunrise": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Solemn Simulacrum",
+   "delta_W": 0.08,
+   "ci99": [
+    -0.14,
+    0.3
+   ],
+   "pods": {
+    "wide": -0.08,
+    "mid": -0.22,
+    "control": -0.06,
+    "friends": 0.37
+   },
+   "games": 20000,
+   "note": "Best rival that keeps every rule of the deck."
+  },
+  "Wrenn and Realmbreaker": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Solemn Simulacrum",
+   "delta_W": 0.36,
+   "ci99": [
+    0.14,
+    0.59
+   ],
+   "pods": {
+    "wide": 0.26,
+    "mid": 0.41,
+    "control": 0.08,
+    "friends": 0.53
+   },
+   "games": 20000,
+   "note": "Best rival that keeps every rule of the deck."
+  },
+  "Earthbender Ascension": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Solemn Simulacrum",
+   "delta_W": 1.08,
+   "ci99": [
+    0.81,
+    1.34
+   ],
+   "pods": {
+    "wide": 1.1,
+    "mid": 1.19,
+    "control": 0.72,
+    "friends": 1.19
+   },
+   "games": 20000,
+   "note": "Best rival that keeps every rule of the deck."
+  },
+  "The Earth King": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Solemn Simulacrum",
+   "delta_W": 0.2,
+   "ci99": [
+    -0.07,
+    0.46
+   ],
+   "pods": {
+    "wide": 0.42,
+    "mid": 0.08,
+    "control": 0.29,
+    "friends": 0.1
+   },
+   "games": 20000,
+   "note": "Best rival that keeps every rule of the deck. Proven card of the owner. With Garruk's Uprising in its seat the deck changes by -0.06, -0.07, -0.13, -0.12 (as measured, threats x1.5, one turn faster, both)."
+  },
+  "Crop Rotation": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Explore",
+   "delta_W": -0.2,
+   "ci99": [
+    -0.47,
+    0.08
+   ],
+   "pods": {
+    "wide": -0.08,
+    "mid": -0.43,
+    "control": 0.08,
+    "friends": -0.27
+   },
+   "games": 20000,
+   "note": "Best rival that keeps every rule of the deck."
+  },
+  "Blossoming Tortoise": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Solemn Simulacrum",
+   "delta_W": -0.12,
+   "ci99": [
+    -0.38,
+    0.14
+   ],
+   "pods": {
+    "wide": -0.16,
+    "mid": -0.41,
+    "control": 0.02,
+    "friends": -0.02
+   },
+   "games": 20000,
+   "note": "Best rival that keeps every rule of the deck."
+  },
+  "Terrasymbiosis": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Solemn Simulacrum",
+   "delta_W": 0.9,
+   "ci99": [
+    0.48,
+    1.32
+   ],
+   "pods": {
+    "wide": 1.43,
+    "mid": 0.46,
+    "control": 0.81,
+    "friends": 0.91
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Tireless Tracker": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Solemn Simulacrum",
+   "delta_W": -0.0,
+   "ci99": [
+    -0.09,
+    0.08
+   ],
+   "pods": {
+    "wide": 0.38,
+    "mid": -0.06,
+    "control": -0.06,
+    "friends": -0.15
+   },
+   "games": 200000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Valakut Exploration": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Solemn Simulacrum",
+   "delta_W": 1.96,
+   "ci99": [
+    1.56,
+    2.37
+   ],
+   "pods": {
+    "wide": 2.22,
+    "mid": 2.07,
+    "control": 1.49,
+    "friends": 2.02
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Tannuk, Memorial Ensign": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Solemn Simulacrum",
+   "delta_W": 1.31,
+   "ci99": [
+    0.89,
+    1.73
+   ],
+   "pods": {
+    "wide": 1.75,
+    "mid": 0.82,
+    "control": 1.12,
+    "friends": 1.44
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Ichor Wellspring": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Solemn Simulacrum",
+   "delta_W": 1.25,
+   "ci99": [
+    0.88,
+    1.61
+   ],
+   "pods": {
+    "wide": 1.31,
+    "mid": 1.31,
+    "control": 1.27,
+    "friends": 1.18
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Mishra's Bauble": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Solemn Simulacrum",
+   "delta_W": 0.32,
+   "ci99": [
+    -0.07,
+    0.71
+   ],
+   "pods": {
+    "wide": 0.42,
+    "mid": 0.27,
+    "control": 0.36,
+    "friends": 0.28
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Stocking the Pantry": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Solemn Simulacrum",
+   "delta_W": 0.1,
+   "ci99": [
+    0.01,
+    0.19
+   ],
+   "pods": {
+    "wide": 0.35,
+    "mid": 0.0,
+    "control": -0.06,
+    "friends": 0.09
+   },
+   "games": 200000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Soul-Guide Lantern": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Solemn Simulacrum",
+   "delta_W": -0.41,
+   "ci99": [
+    -0.8,
+    -0.02
+   ],
+   "pods": {
+    "wide": -0.33,
+    "mid": -0.11,
+    "control": -0.04,
+    "friends": -0.79
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Sabotender": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Solemn Simulacrum",
+   "delta_W": -0.45,
+   "ci99": [
+    -0.81,
+    -0.08
+   ],
+   "pods": {
+    "wide": -0.39,
+    "mid": -0.05,
+    "control": 0.24,
+    "friends": -1.02
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Reckless Fireweaver": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Solemn Simulacrum",
+   "delta_W": -0.51,
+   "ci99": [
+    -0.87,
+    -0.14
+   ],
+   "pods": {
+    "wide": -0.57,
+    "mid": -0.52,
+    "control": -0.44,
+    "friends": -0.49
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Omnath, Locus of Rage": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Solemn Simulacrum",
+   "delta_W": 0.73,
+   "ci99": [
+    0.34,
+    1.12
+   ],
+   "pods": {
+    "wide": 0.34,
+    "mid": 0.47,
+    "control": 0.69,
+    "friends": 1.08
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Moraug, Fury of Akoum": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Solemn Simulacrum",
+   "delta_W": 1.93,
+   "ci99": [
+    1.49,
+    2.36
+   ],
+   "pods": {
+    "wide": 2.09,
+    "mid": 0.97,
+    "control": 2.2,
+    "friends": 2.18
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Goblin Bombardment": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Solemn Simulacrum",
+   "delta_W": 0.26,
+   "ci99": [
+    -0.1,
+    0.62
+   ],
+   "pods": {
+    "wide": 0.06,
+    "mid": 0.59,
+    "control": 0.51,
+    "friends": 0.06
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Springheart Nantuko": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Solemn Simulacrum",
+   "delta_W": 0.25,
+   "ci99": [
+    -0.14,
+    0.65
+   ],
+   "pods": {
+    "wide": 0.64,
+    "mid": 1.0,
+    "control": -0.12,
+    "friends": -0.13
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Elsewhere Flask": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Solemn Simulacrum",
+   "delta_W": 0.96,
+   "ci99": [
+    0.59,
+    1.33
+   ],
+   "pods": {
+    "wide": 1.04,
+    "mid": 1.38,
+    "control": 0.39,
+    "friends": 1.0
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Justice Strike": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.12,
+   "ci99": [
+    -0.06,
+    0.31
+   ],
+   "pods": {
+    "wide": 0.36,
+    "mid": 0.33,
+    "control": 0.02,
+    "friends": -0.05
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Rampaging Baloths": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Solemn Simulacrum",
+   "delta_W": 0.38,
+   "ci99": [
+    -0.01,
+    0.77
+   ],
+   "pods": {
+    "wide": 0.44,
+    "mid": 0.68,
+    "control": 0.11,
+    "friends": 0.33
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Bumi, Unleashed": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Solemn Simulacrum",
+   "delta_W": 2.06,
+   "ci99": [
+    1.64,
+    2.47
+   ],
+   "pods": {
+    "wide": 2.58,
+    "mid": 1.14,
+    "control": 1.65,
+    "friends": 2.45
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Liquimetal Coating": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Solemn Simulacrum",
+   "delta_W": -0.49,
+   "ci99": [
+    -0.81,
+    -0.17
+   ],
+   "pods": {
+    "wide": -0.79,
+    "mid": -0.73,
+    "control": -0.05,
+    "friends": -0.44
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Ashaya, Soul of the Wild": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Solemn Simulacrum",
+   "delta_W": 1.01,
+   "ci99": [
+    0.64,
+    1.39
+   ],
+   "pods": {
+    "wide": 0.71,
+    "mid": 1.16,
+    "control": 1.28,
+    "friends": 0.95
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Toph, Hardheaded Teacher": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Solemn Simulacrum",
+   "delta_W": 0.21,
+   "ci99": [
+    -0.13,
+    0.55
+   ],
+   "pods": {
+    "wide": 0.31,
+    "mid": 0.09,
+    "control": 0.43,
+    "friends": 0.1
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Annie Joins Up": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Barrels of Blasting Jelly",
+   "delta_W": 0.42,
+   "ci99": [
+    0.16,
+    0.67
+   ],
+   "pods": {
+    "wide": 0.44,
+    "mid": 0.48,
+    "control": 0.49,
+    "friends": 0.33
+   },
+   "games": 20000,
+   "note": "Best rival that keeps every rule of the deck. Proven card of the owner. With Garruk's Uprising in its seat the deck changes by +0.27, +0.27, +0.20, +0.22 (as measured, threats x1.5, one turn faster, both)."
+  },
+  "Seismic Tutelage": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Solemn Simulacrum",
+   "delta_W": 0.05,
+   "ci99": [
+    -0.29,
+    0.39
+   ],
+   "pods": {
+    "wide": -0.42,
+    "mid": 0.29,
+    "control": 0.24,
+    "friends": 0.07
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Hardened Scales": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Titania, Protector of Argoth",
+   "delta_W": -0.88,
+   "ci99": [
+    -1.1,
+    -0.66
+   ],
+   "pods": {
+    "wide": -1.51,
+    "mid": -0.61,
+    "control": -0.49,
+    "friends": -0.89
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Zuran Orb": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Solemn Simulacrum",
+   "delta_W": 1.15,
+   "ci99": [
+    0.75,
+    1.55
+   ],
+   "pods": {
+    "wide": 1.27,
+    "mid": 1.46,
+    "control": 0.47,
+    "friends": 1.28
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Brightglass Gearhulk": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Solemn Simulacrum",
+   "delta_W": 0.27,
+   "ci99": [
+    -0.06,
+    0.6
+   ],
+   "pods": {
+    "wide": 0.36,
+    "mid": 0.15,
+    "control": 0.17,
+    "friends": 0.34
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Chord of Calling": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Solemn Simulacrum",
+   "delta_W": 0.05,
+   "ci99": [
+    -0.34,
+    0.44
+   ],
+   "pods": {
+    "wide": 0.11,
+    "mid": -0.44,
+    "control": -0.28,
+    "friends": 0.43
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Seismic Sense": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Solemn Simulacrum",
+   "delta_W": 0.1,
+   "ci99": [
+    0.01,
+    0.2
+   ],
+   "pods": {
+    "wide": 0.15,
+    "mid": -0.09,
+    "control": 0.14,
+    "friends": 0.16
+   },
+   "games": 200000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Swords to Plowshares": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Barrels of Blasting Jelly",
+   "delta_W": -0.13,
+   "ci99": [
+    -0.35,
+    0.09
+   ],
+   "pods": {
+    "wide": -0.47,
+    "mid": -0.19,
+    "control": 0.05,
+    "friends": -0.02
+   },
+   "games": 20000,
+   "note": "Best rival that keeps every rule of the deck."
+  },
+  "Stroke of Midnight": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Aang's Iceberg",
+   "delta_W": -0.07,
+   "ci99": [
+    -0.16,
+    0.01
+   ],
+   "pods": {
+    "wide": 0.07,
+    "mid": -0.06,
+    "control": -0.14,
+    "friends": -0.12
+   },
+   "games": 20000,
+   "note": "Best rival that keeps every rule of the deck."
+  },
+  "Fateful Absence": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Viewpoint Synchronization",
+   "delta_W": -0.27,
+   "ci99": [
+    -0.45,
+    -0.09
+   ],
+   "pods": {
+    "wide": -0.51,
+    "mid": -0.33,
+    "control": -0.21,
+    "friends": -0.15
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Beast Within": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Aang's Iceberg",
+   "delta_W": -0.11,
+   "ci99": [
+    -0.22,
+    0.01
+   ],
+   "pods": {
+    "wide": -0.11,
+    "mid": -0.07,
+    "control": -0.14,
+    "friends": -0.11
+   },
+   "games": 20000,
+   "note": "Best rival that keeps every rule of the deck."
+  },
+  "Haywire Mite": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Solemn Simulacrum",
+   "delta_W": -0.61,
+   "ci99": [
+    -0.82,
+    -0.39
+   ],
+   "pods": {
+    "wide": -0.67,
+    "mid": -0.16,
+    "control": -0.38,
+    "friends": -0.91
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Origin of Metalbending": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Healer's Hawk",
+   "delta_W": 0.21,
+   "ci99": [
+    0.04,
+    0.37
+   ],
+   "pods": {
+    "wide": 0.06,
+    "mid": 0.25,
+    "control": 0.27,
+    "friends": 0.23
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Collective Resistance": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Aang's Iceberg",
+   "delta_W": 0.1,
+   "ci99": [
+    -0.03,
+    0.23
+   ],
+   "pods": {
+    "wide": 0.15,
+    "mid": 0.28,
+    "control": 0.17,
+    "friends": -0.04
+   },
+   "games": 40000,
+   "note": "No free card is both an answer and a protection, as this one is; the rival is the best free answer with the same targets, and the deck would lose one protection piece with it."
+  },
+  "Chaos Warp": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Aang's Iceberg",
+   "delta_W": -0.01,
+   "ci99": [
+    -0.1,
+    0.09
+   ],
+   "pods": {
+    "wide": 0.04,
+    "mid": -0.06,
+    "control": -0.11,
+    "friends": 0.05
+   },
+   "games": 20000,
+   "note": "Best rival that keeps every rule of the deck."
+  },
+  "Planar Outburst": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Fall of the First Civilization",
+   "delta_W": -0.37,
+   "ci99": [
+    -0.6,
+    -0.14
+   ],
+   "pods": {
+    "wide": -0.5,
+    "mid": -0.4,
+    "control": -0.4,
+    "friends": -0.28
+   },
+   "games": 20000,
+   "note": "Best rival that keeps every rule of the deck."
+  },
+  "Drannith Magistrate": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Earth Kingdom Protectors",
+   "delta_W": 0.53,
+   "ci99": [
+    0.26,
+    0.8
+   ],
+   "pods": {
+    "wide": 0.19,
+    "mid": -0.11,
+    "control": 0.05,
+    "friends": 1.26
+   },
+   "games": 20000,
+   "note": "Best rival that keeps every rule of the deck."
+  },
+  "Make a Stand": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.16,
+   "ci99": [
+    -0.01,
+    0.34
+   ],
+   "pods": {
+    "wide": 0.42,
+    "mid": 0.27,
+    "control": 0.03,
+    "friends": 0.05
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Redirect Lightning": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Earth Kingdom Protectors",
+   "delta_W": 0.17,
+   "ci99": [
+    -0.05,
+    0.38
+   ],
+   "pods": {
+    "wide": -0.1,
+    "mid": -0.21,
+    "control": 0.15,
+    "friends": 0.49
+   },
+   "games": 20000,
+   "note": "Best rival that keeps every rule of the deck."
+  },
+  "The Stasis Coffin": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Earth Kingdom Protectors",
+   "delta_W": 0.38,
+   "ci99": [
+    0.15,
+    0.61
+   ],
+   "pods": {
+    "wide": 0.07,
+    "mid": 0.75,
+    "control": -0.0,
+    "friends": 0.54
+   },
+   "games": 20000,
+   "note": "Best rival that keeps every rule of the deck. Proven card of the owner. With Garruk's Uprising in its seat the deck changes by +0.65, +0.43, +0.22, +0.02 (as measured, threats x1.5, one turn faster, both)."
+  },
+  "Command Tower": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Cabaretti Courtyard",
+   "delta_W": 0.04,
+   "ci99": [
+    -0.31,
+    0.38
+   ],
+   "pods": {
+    "wide": 0.13,
+    "mid": -0.07,
+    "control": 0.01,
+    "friends": 0.05
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Exotic Orchard": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Cabaretti Courtyard",
+   "delta_W": -0.07,
+   "ci99": [
+    -0.4,
+    0.26
+   ],
+   "pods": {
+    "wide": 0.05,
+    "mid": -0.07,
+    "control": 0.15,
+    "friends": -0.24
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Rootbound Crag": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Cabaretti Courtyard",
+   "delta_W": 0.11,
+   "ci99": [
+    -0.23,
+    0.44
+   ],
+   "pods": {
+    "wide": 0.02,
+    "mid": 0.49,
+    "control": -0.15,
+    "friends": 0.08
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Sunpetal Grove": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Cabaretti Courtyard",
+   "delta_W": 0.07,
+   "ci99": [
+    -0.26,
+    0.4
+   ],
+   "pods": {
+    "wide": 0.04,
+    "mid": 0.27,
+    "control": -0.01,
+    "friends": 0.03
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Clifftop Retreat": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Cabaretti Courtyard",
+   "delta_W": -0.02,
+   "ci99": [
+    -0.35,
+    0.32
+   ],
+   "pods": {
+    "wide": -0.52,
+    "mid": 0.24,
+    "control": -0.0,
+    "friends": 0.09
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Game Trail": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Cabaretti Courtyard",
+   "delta_W": 0.13,
+   "ci99": [
+    -0.17,
+    0.43
+   ],
+   "pods": {
+    "wide": 0.35,
+    "mid": 0.41,
+    "control": 0.18,
+    "friends": -0.15
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Fortified Village": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Cabaretti Courtyard",
+   "delta_W": -0.15,
+   "ci99": [
+    -0.49,
+    0.19
+   ],
+   "pods": {
+    "wide": -0.36,
+    "mid": -0.26,
+    "control": -0.01,
+    "friends": -0.07
+   },
+   "games": 7500,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Furycalm Snarl": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Cabaretti Courtyard",
+   "delta_W": -0.17,
+   "ci99": [
+    -0.48,
+    0.14
+   ],
+   "pods": {
+    "wide": -0.4,
+    "mid": -0.36,
+    "control": 0.03,
+    "friends": -0.06
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Rugged Prairie": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Cabaretti Courtyard",
+   "delta_W": -0.33,
+   "ci99": [
+    -0.65,
+    -0.01
+   ],
+   "pods": {
+    "wide": -0.21,
+    "mid": -0.39,
+    "control": -0.09,
+    "friends": -0.48
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Battlefield Forge": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Slagwoods Bridge",
+   "delta_W": 0.12,
+   "ci99": [
+    -0.06,
+    0.31
+   ],
+   "pods": {
+    "wide": -0.13,
+    "mid": 0.09,
+    "control": 0.23,
+    "friends": 0.22
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Evolving Wilds": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Cabaretti Courtyard",
+   "delta_W": 0.12,
+   "ci99": [
+    -0.16,
+    0.4
+   ],
+   "pods": {
+    "wide": -0.08,
+    "mid": 0.41,
+    "control": -0.16,
+    "friends": 0.21
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Terramorphic Expanse": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Cabaretti Courtyard",
+   "delta_W": 0.17,
+   "ci99": [
+    -0.09,
+    0.43
+   ],
+   "pods": {
+    "wide": 0.12,
+    "mid": -0.21,
+    "control": 0.09,
+    "friends": 0.42
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Vibrant Cityscape": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Cabaretti Courtyard",
+   "delta_W": 0.05,
+   "ci99": [
+    -0.22,
+    0.33
+   ],
+   "pods": {
+    "wide": 0.09,
+    "mid": -0.01,
+    "control": 0.16,
+    "friends": 0.02
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Ba Sing Se": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Cabaretti Courtyard",
+   "delta_W": 0.29,
+   "ci99": [
+    -0.06,
+    0.64
+   ],
+   "pods": {
+    "wide": 0.49,
+    "mid": 0.44,
+    "control": 0.44,
+    "friends": 0.04
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Secret Tunnel": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Cabaretti Courtyard",
+   "delta_W": -0.09,
+   "ci99": [
+    -0.45,
+    0.27
+   ],
+   "pods": {
+    "wide": 0.17,
+    "mid": 0.16,
+    "control": -0.53,
+    "friends": -0.12
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Urza's Cave": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Cabaretti Courtyard",
+   "delta_W": -0.48,
+   "ci99": [
+    -0.68,
+    -0.27
+   ],
+   "pods": {
+    "wide": -0.53,
+    "mid": -0.57,
+    "control": -0.07,
+    "friends": -0.61
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Gruul Turf": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Cabaretti Courtyard",
+   "delta_W": 0.14,
+   "ci99": [
+    -0.24,
+    0.52
+   ],
+   "pods": {
+    "wide": 0.03,
+    "mid": 0.33,
+    "control": 0.23,
+    "friends": 0.05
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  }
+ }
+}

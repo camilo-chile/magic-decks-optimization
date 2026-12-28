@@ -1,6 +1,6 @@
 # magic-decks-optimization
 
-Build 1 new Commander deck and upgrade 2 existing ones as high inside Bracket 3 as the
+Build 1 new Commander deck and upgrade 2 existing ones as high inside the target bracket (Bracket 4 since 2026-12-25) as the
 budget allows (measured with Commander Salt's power 1-10 and bracket), using verified real stock in
 Chilean stores. The output is a budget curve; the user picks the budget. The project is also
 a vehicle for learning modern AI tooling.
@@ -14,7 +14,7 @@ a vehicle for learning modern AI tooling.
 
 ## Phase 2 (iteration 2, owner decision 2026-10-26)
 The owner closed iteration 1 (the 200,000 CLP plan: Toph 7.4, Azula 8.4, Ezio 7.7 on Commander Salt). Iteration 2 optimizes
-FOUR Commander decks, Bracket 3, from the owned collection only: Toph, Ezio and Azula (each bilingual) and a fourth deck
+FOUR Commander decks, Bracket 4 (Bracket 3 until 2026-12-25), from the owned collection only: Toph, Ezio and Azula (each bilingual) and a fourth deck
 that uses Spanish cards only. Plan and tools: `docs/proposals/phase2-collection-optimization.md`.
 - Stores and budget of each iteration are configuration, never constants (owner, 2026-10-31): `decks/phase2.json`
   `iteration` lists the stores and the purchase budget of the current run. Iteration 2: only Game of Magic Singles, up to
@@ -34,16 +34,32 @@ that uses Spanish cards only. Plan and tools: `docs/proposals/phase2-collection-
   removed when the card arrives and is scanned.
 - Collection frozen (owner, 2026-11-14): the purchase of 2026-11-09 arrived (export
   `data/collection/ManaBox_Collection_2026-11-13_purchase.csv`, stage `purchase`) and is the last change: no more purchases,
-  no exchanges, no loans (`loan_candidates.closed`), the Ezio commander stays a proxy. The four decks are built exactly as
-  `decks/phase2/<slug>.txt` (Kilo 99 cards: Talisman of Conviction came in English); the physical copies are pinned in
+  no exchanges, no loans (`loan_candidates.closed`), the Ezio commander stays a proxy. The four decks were built exactly as
+  `decks/phase2/<slug>.txt` said then (iteration 3.5 below replaced the lists); the physical copies are pinned in
   `decks/phase2.json` `pinned` and listed in the newest `decks/reports/pull-list-*.md`. Iteration 3 (the collection-only
   optimization of the four decks, with the Azula fix round of 2026-11-21) is CLOSED: the four decks are built physically and
-  frozen, Moxfield keeps the 14 decks of `decks/history/history.json`, Commander Salt and the dashboard are up to date. The
+  frozen, Moxfield keeps the decks of `decks/history/history.json` (18 since iteration 3.5), Commander Salt and the dashboard are up to date. The
   next iteration includes purchases and is well in the future (owner, 2026-11-16); it starts from
   `decks/phase2/next-purchase.md`.
+- Iteration 3.5 (owner, 2026-12-25), lists FINAL on 2026-12-27 (decided by Claude on the owner's order, after the optimality round): the same four commanders re-optimized from the whole
+  collection, 14 gift cards included (export stage `gift`), with no purchases and no loans (closed until iteration 4). The lists are
+  `decks/phase2/<slug>.txt` (promoted from `decks/phase2/optimal/`, which keeps the reasons, measurements and expert verdicts of every card; `decks/phase2/iter35/` keeps
+  the first round, replaced), the physical moves are in `decks/reports/change-sheet-2026-12-27.md` (the owner rebuilds the decks with it) and the copies in
+  the newest pull list. Each list was compared with every earlier version of its deck. Brief:
+  `docs/proposals/iteration-3.5-brief-20261225.md`. Next: iteration 4, with purchases, from `decks/phase2/next-purchase.md`.
+- Verdict rule (owner, 2026-12-25, corrected by him on 2026-12-26 and 27; standing rule for every optimization): EVERY owned card
+  the deck can play, in or out, has a written reason about the DECK, never card against card ("X does it better" is not a reason:
+  why not both?). Order: the plan and its weak points; for each function how many pieces help, shown by a density sweep of the
+  whole deck; only then which cards fill that number. A change counts only as the whole deck with it against the whole deck without it.
+  "No room", "enough already" without the number, "lower synergy" and "another deck's card" are not reasons. Scarce copies are
+  shared in one joint step at the end. He must never be the alarm: a card leaves only when the use of both cards in the
+  simulator's logs, the real decks (`scripts/edhrec_alarm.py`) and a blind expert agree; otherwise today's card stays and he sees
+  the disagreement. `scripts/card_ledger.py` (every card covered), `scripts/expert_compare.py` and `scripts/check_verdicts.py`
+  enforce it, and `decks/phase2/optimal/<slug>.disagreements.md` lists the seats where the simulator alone wants another card. No list is called final or closed before. A decision that the evidence supports is held when he doubts it: check,
+  then answer with the evidence, do not just give in. A card he asks about goes into `decks/phase2/mandatory-verdicts.json`.
 - No other purchases, shipping or budget in this iteration. Everything in "Hard constraints" about budget, stores,
   stock, purchases, same printing in one store, full-art basics to buy, optional tokens to buy and the reserved binder is
-  superseded; what stays: Bracket 3 / Layer A, Commander Salt as the measure, no reversible cards, the language rule when
+  superseded; what stays: the target bracket / Layer A, Commander Salt as the measure, no reversible cards, the language rule when
   building (English copy if owned in both, a 100 % Spanish deck uses Spanish), exact tokens as a check against the tokens he
   owns, the model policy, the commit rules and the prior-art rule.
 - Collection layout: he wipes the collection and the decks and rescans EVERYTHING (basic lands and tokens included) into two
@@ -66,16 +82,15 @@ that uses Spanish cards only. Plan and tools: `docs/proposals/phase2-collection-
   After the stages: the Spanish deck, then the optimization of the four decks from the whole collection.
 - No score target (owner, 2026-10-26): improve each deck as much as the collection allows, and find the best deck the Spanish
   collection can make for the fourth. Commander Salt is a measure to compare lists, never a target; the 7.0 yardstick of
-  Phase 1 is void; the only gate is Bracket 3 as a RULES check (owner, 2026-11-01): at most three Game Changers, no mass
-  land denial, no chained extra turns, no early two-card infinite combo (`scripts/check_phase2_bracket.py`). It is never a
-  power cap: the bracket or power label that Commander Salt, a bot or a site gives a deck (Azula was read as Bracket 4) is
-  irrelevant, a higher one (Bracket 5, competitive) is welcome, and no card is cut or combo held back because of it. Only a
-  broken rule counts. Power target (owner, 2026-11-07): Bracket 3 power OR HIGHER inside the Bracket 3 rules, with Bracket 4 and 5 (cEDH) cards
-  actively considered for every slot, built as an
-  expert of competitive Commander (cEDH) would (fill the three Game Changer slots, tutors toward the win lines, cheap interaction, low curve);
-  Bracket 3 averages are floors, never targets (skill principle 7).
+  Phase 1 is void; the only gate is the target bracket as a RULES check: BRACKET 4 (owner, 2026-12-25, after Wizards' update of
+  2026-12-14, which bars every two-card combo in Bracket 3): up to six Game Changers, at most three of them permanent fast mana,
+  two-card combos and extra turns allowed, no mass land denial (`scripts/check_phase2_bracket.py`). It is never a power cap: the
+  label that Commander Salt, a bot or a site gives a deck is irrelevant and no card is cut or combo held back because of it.
+  Only a broken rule counts. Power target: Bracket 4 or higher, with Bracket 5 (cEDH) cards actively considered for every slot,
+  built as an expert of competitive Commander (cEDH) would (the best Game Changers he owns, tutors toward the win lines, cheap
+  interaction, low curve); Bracket 3 averages are floors, never targets (skill principle 7).
 - The fourth deck: Claude chooses its commander from the Spanish collection. His Spanish "Counter Intelligence" precon is the
-  base, but another commander may be better; the choice is judgment work (Opus 5.5 high) over a deterministic table of the
+  base, but another commander may be better; the choice is judgment work (Opus 5.6 high) over a deterministic table of the
   owned legendary creatures and the cards they would take.
 - Quality criterion (owner, 2026-10-26, after playing the Ezio deck): broad synergy and stand-alone value in 3 to 4 player pods
   count next to the Commander Salt power. No pile of exact mini-combos whose pieces are dead alone; every card must do
@@ -109,9 +124,8 @@ that uses Spanish cards only. Plan and tools: `docs/proposals/phase2-collection-
   CLP in steps of 50,000, every deck at 7.0 or more whenever the budget allows (owner decision 2026-10-19: the
   yardstick is 7.0, no longer the friend's 6.1). The output is a
   budget curve and a dashboard; the user then picks the budget and the cards. Spec:
-  `docs/power-scale.md` (v1.0). All 3 decks target Bracket 3 (user decision 2026-10-12, after Toph's current
-  list measured floor 3 under Wizards' own conditions) and must not meet Bracket 4 conditions;
-  the gate supports a different target per deck (`TARGET_BRACKET`).
+  `docs/power-scale.md` (v1.0). Phase 1 targeted Bracket 3; since 2026-12-25 every deck targets
+  Bracket 4 (`DEFAULT_TARGET` in `scripts/layer_a.py`; `TARGET_BRACKET` gives one deck another target).
 - Budget: the user's pick from that curve, never above 300,000 CLP; the cards only (payment
   fees count if a store charges them), owned cards free. Shipping is outside the budget (owner,
   2026-10-16): it is assumed to cost 5,000 CLP per store, reported separately, never counted.
@@ -128,7 +142,8 @@ that uses Spanish cards only. Plan and tools: `docs/proposals/phase2-collection-
   variant), and the buy plan uses the fewest stores (one if it covers everything, else two, and so on); a token no
   store has in stock stays in the table as "Sin stock". The tokens he owns are kept in the Tokens binder of the export.
   Standing rule (owner, 2026-10-20): whenever a purchase adds a card that makes tokens or emblems, the tokens he lacks
-  for it go into that same purchase (same store when possible), not as a later optional step; check the card's tokens
+  for it (helper cards included: The Monarch, the dungeon with The Initiative, the cover of face-down creatures, the city's
+  blessing, day and night...; owner, 2026-12-26, `scripts/token_needs.py` finds them) go into that same purchase (same store when possible), not as a later optional step; check the card's tokens
   against his Tokens binder at planning time and show them as lines of the purchase order.
 - Same printing in one store (owner, 2026-10-20; applies from the next purchase, the 2026-10-19 one is closed): he prefers
   every copy of a card to be the same edition and art from one store, when feasible. When a card is needed in several copies
@@ -202,29 +217,31 @@ that uses Spanish cards only. Plan and tools: `docs/proposals/phase2-collection-
 - Plan first and resolve open questions. When the plan looks closed, ask "execute now?"
   unless the user already said to go ahead. Do not rush. Read-only research is always fine.
 - Accuracy is the top priority. Usage cost is not a constraint (user decision, 2026-10-10):
-  prefer independent verification, the strongest model the model policy allows (Opus 5.5 high) and more
+  prefer independent verification, the strongest model the model policy allows (Opus 5.6 high) and more
   researchers over speed or token savings. Multi-agent workflows are welcome; state the plan and ask before
   launching unless the user already said to proceed.
 - Model policy (owner decisions 2026-10-25 and 2026-11-07, which replaced Sonnet xhigh with Opus medium and Haiku max
-  with Haiku xhigh; supersedes every earlier model or effort choice): always the 5.5 models, only these three pairs,
+  with Haiku xhigh; supersedes every earlier model or effort choice): Opus and Sonnet 5.6, Haiku 5.5 until its 5.6 exists (owner,
+  2026-12-25; no other 5.5), only these pairs,
   enforced on every Agent call by `.claude/hooks/check-agent-model.sh` (test table `evals/agent_model_cases.tsv`). The
   policy covers the agents Claude launches; the chat's own model and effort are the owner's choice per message (owner,
   2026-11-27): Claude never changes them (settings included) and never mentions them:
 
   | Work | Model @ effort |
   |---|---|
-  | The hardest, most delicate or "we cannot fail" work: deck-building judgment, adversarial review, final review of a purchase order, anything that costs money or cannot be undone | **Opus 5.5 @ high** (`model: opus`, `effort: high`) |
-  | Medium work: planning, orchestrating, general chat, code, dashboard | **Opus 5.5 @ medium** (`model: opus`, `effort: medium`) |
+  | The hardest, most delicate or "we cannot fail" work: deck-building judgment, adversarial review, final review of a purchase order, anything that costs money or cannot be undone | **Opus 5.6 @ high** (`model: opus`, `effort: high`) |
+  | Medium work: planning, orchestrating, general chat, code, dashboard | **Opus 5.6 @ medium** (`model: opus`, `effort: medium`) |
   | Simple, repetitive or light work: stock and price reading, browser reading, Salt measurements, cleanup audits, commit messages | **Haiku 5.5 @ xhigh** (`model: haiku`, `effort: xhigh`) |
   | Special: driving the browser (store reading, Moxfield, Commander Salt), owner 2026-11-07, on trial | **Haiku 5.5 @ medium**, only through the browser agents `stock-verifier` (store stock, read-only) and `browser-runner` (any browser task: Moxfield, Commander Salt, store pages that need clicks; added 2026-11-08); the hook allows this pair for them only; if it fails twice on a task, Haiku 5.5 @ xhigh |
+  | Special: first pass over a deck's card pool (serious candidate or not), owner 2026-12-25 | **Sonnet 5.6 @ high**, only through the agent `pool-classifier` |
   | Deterministic work | No model: a script in `scripts/` |
 
-  Never Sonnet, Opus xhigh, max or low, Haiku at any level other than xhigh, Fable, ultracode, agent teams or `/fast`.
+  Never Sonnet for anything else, Opus xhigh, max or low, Haiku at any level other than xhigh, Fable, ultracode, agent teams or `/fast`.
   Exception (owner, 2026-11-14): Fable 5.2 ONLY with his explicit OK in chat, the phrase "autorizo fable" (optionally
   with the effort: medium, high, xhigh, max; high by default), which the UserPromptSubmit hook records with no expiry
   and `check-agent-model.sh` checks. Every Fable launch still needs his EXPLICIT OK for that run (ask when it is
   missing; never launch Fable on a guess); first use: the collection-only optimization of Azula at Fable 5.2 high.
-  Exception (owner, 2026-11-21, after Fable stopped being available): Opus 5.5 at effort max ONLY with his phrase
+  Exception (owner, 2026-11-21, after Fable stopped being available): Opus 5.6 at effort max ONLY with his phrase
   "autorizo opus max" in chat, which the UserPromptSubmit hook records as a one-shot `.claude/opus-max-authorization`
   (30 minutes, used up by ONE Agent call on opus+max); every launch needs the phrase again.
   Always pass both `model` and `effort` when launching an agent. After two failures of one model on a task, go up one
@@ -235,7 +252,7 @@ that uses Spanish cards only. Plan and tools: `docs/proposals/phase2-collection-
   judgment work of Phase 8 and of every backtrack
   (choosing the strategy and the cards like an expert builder: mana curve, synergy, slot functions,
   competitive experience, re-opening earlier choices when a card is too expensive or out of stock) is
-  done by Opus 5.5 at high effort (`model: opus`, `effort: high` on the Agent tool). Ask before
+  done by Opus 5.6 at high effort (`model: opus`, `effort: high` on the Agent tool). Ask before
   launching it, with the cost estimate, as for any agent. The optimizer (`scripts/optimize_budget.py`) only maximizes the total power within the budget over measured lists, pricing each combination of three lists jointly: an owned card that two decks play is bought again for the second deck (one physical copy per deck; Entomb alone was 22,400 CLP, found 2026-10-19), so never add the costs of lists priced alone.
 - Serial steps (owner, 2026-11-02, standing rule): multi-deck work is planned as global steps (1.x, 2.x, 3.x...) with one
   row per deck, and run strictly in series: one agent at a time, deck by deck inside a step, never two agents in parallel,
@@ -317,16 +334,17 @@ that uses Spanish cards only. Plan and tools: `docs/proposals/phase2-collection-
 | `data/hazards.json` | Curated combos and packages Spellbook does not list (per commander), read by Layer A; extended from the Phase 3 reports |
 | `data/stores.md` | Allowlist of stores with domain, shipping rule, payment fees and date checked (created 2026-10-11 with the 7 stores; shipping and fees filled in Phase 7) |
 | `data/prices/` | Phase 7 price readings: `scripts/read_store_prices.py` (`<YYYYMMDDTHHMMZ>.json`, `.summary.txt`, `.progress.log`), browser readings of the Shopify stores (`browser-<store>-<date>.psv`, taken by Claude with `scripts/browser_shopify_reader.js`, or per card name for the wishlists with `scripts/browser_shopify_lookup.js` into `browser-<store>-<date>-wishlist.psv`; `merge_prices.py` keeps, per store and card, the newest reading) and `scripts/merge_prices.py` output (`merged-*.json`); a price hint, never stock evidence. Handoff: `docs/research/phase7-handoff-2026-10-17.md` |
-| `data/model/` | `phase2/`: the Phase 2 pools (`pool-<slug>.json`, owned cards with `held_by` and `free_by_language`), the copy assignment, legends and tokens. `dashboard/`: the datasets of the dashboard Artifact (https://claude.ai/artifact/NtWknvTDbhdEr82DUm1vLF): `scripts/deck_stats.py` writes `decks`, `liststats` and the chart rows from `decks/history/`; `scripts/dashboard_cards.py` writes `cards-<deck>.json` (the printed name, language and printing of each owned copy) and the image files in `data/cache/dashboard-images/`; `scripts/dashboard_playbook.py` builds `playbook.json` from them and the hand-written `guide-<deck>.json` (plan of play, combos with steps and how to USE each card, Spanish, mana costs as `{3}{U}{U}`; it refuses a guide that does not cover exactly the list). The Phase 1 pools `pool-<slug>.json` at the top level remain for the Phase 1 scripts |
-| `decks/history/` | The exact lists of the 14 decks kept on Moxfield (`<deck>-<stage>.txt`: base, iter1, iter2, iter3) and `history.json` with their Moxfield and Commander Salt links, power, bracket, SALT and pillars; read by `scripts/deck_stats.py` |
+| `data/model/` | `phase2/`: the Phase 2 pools (`pool-<slug>.json`, owned cards with `held_by` and `free_by_language`), the copy assignment, legends and tokens. `dashboard/`: the datasets of the dashboard Artifact (https://claude.ai/artifact/NtWknvTDbhdEr82DUm1vLF): `scripts/deck_stats.py` writes `decks`, `liststats` and the chart rows from `decks/history/`; `scripts/dashboard_cards.py` writes `cards-<deck>.json` (the printed name, language and printing of each owned copy) and the image files in `data/cache/dashboard-images/`; `scripts/dashboard_simstats.py` writes the simulation section (`simstats`, `simscores`, `simcards`, `simoutside`: useful games only) from the last runs in `data/cache/optimality/close/`; `scripts/dashboard_playbook.py` builds `playbook.json` from them and the hand-written `guide-<deck>.json` (plan of play, combos with steps and how to USE each card, Spanish, mana costs as `{3}{U}{U}`; it refuses a guide that does not cover exactly the list). The Phase 1 pools `pool-<slug>.json` at the top level remain for the Phase 1 scripts |
+| `data/model/simulators/` | The four deck simulators of iteration 3.5 (C++ sources, Python wrappers, `build.py`, how to run them in its `README.md`), kept for the next iterations; programs and results are ignored by version control |
+| `decks/history/` | The exact lists of the 18 decks kept on Moxfield (`<deck>-<stage>.txt`: base, iter1, iter2, iter3, iter35) and `history.json` with their Moxfield and Commander Salt links, power, bracket, SALT and pillars; read by `scripts/deck_stats.py` |
 | `data/stock/` | Stock evidence, one file per run (`<YYYYMMDDTHHMMZ>.json`) written by `scripts/verify_stock.py` (live product data of the cheapest 3 offers of every card of the buy list `data/model/buylist-<budget>.json` from `scripts/plan_buylist.py`; also the quantities that the Shopify product pages print; reports `decks/reports/buylist-*.md`, `stock-*.md`, `stores-*.md` from `scripts/plan_stores.py` and `purchase-order-<budget>.md` from `scripts/plan_purchase.py`, which orders the purchase for a buyer who pays store by store with no check in between: store 1 is the one with most win-line cards at risk, copies split across stores when one shows too few, a fallback for each line; `scripts/plan_optional.py` adds, outside the budget, the real commander card and the missing tokens in the plan's stores, `data/model/optional-<budget>.json`); only the newest run matters, delete the older ones |
 | `scripts/` | Python the user runs himself |
 | `tests/` | Offline tests and API fixtures (run with `python tests/<file>.py`) |
 | `evals/` | The hook test tables (`hook_cases.tsv` with `run_hook_cases.sh` for git; `agent_model_cases.tsv` with `run_agent_model_cases.sh` for the model policy) and the test plan (`README.md`) |
 | `decks/candidates/<slug>/` | Real public lists copied from Commander Salt deck pages (candidate end states), `README.md` with their site scores and Layer A results, `meta-staples-bracket3.md` (Upgrades picks), `extra-targets.txt` (names to price for a deck with no candidate list yet, such as `ezio-auditore-da-firenze`), `gate-report.json` from `scripts/check_candidates.py` |
 | `.claude/skills/` | `rate-deck`, `check-stock`, `build-deck` (all user-invoked) |
-| `.claude/agents/` | `stock-verifier` and `browser-runner` (Haiku 5.5, `effort: medium`, the browser pair), `deck-builder`, `deck-reviewer`, `blind-deck-reviewer` (Opus 5.5, `effort: high`) |
-| `.claude/hooks/` | `block-git-writes.sh` (PreToolUse: git read-only, `add`/`commit` only with the owner's authorization), `authorize-commit.sh` (UserPromptSubmit: writes the one-shot authorization when his message says "autorizo commit") and `check-agent-model.sh` (PreToolUse on `Agent`: only opus+high, opus+medium, haiku+xhigh) |
+| `.claude/agents/` | `stock-verifier` and `browser-runner` (Haiku 5.5, `effort: medium`, the browser pair), `deck-builder`, `deck-reviewer`, `blind-deck-reviewer` (Opus 5.6, `effort: high`), `pool-classifier` (Sonnet 5.6, `effort: high`) |
+| `.claude/hooks/` | `block-git-writes.sh` (PreToolUse: git read-only, `add`/`commit` only with the owner's authorization), `authorize-commit.sh` (UserPromptSubmit: writes the one-shot authorization when his message says "autorizo commit") and `check-agent-model.sh` (PreToolUse on `Agent`: opus+high, opus+medium, haiku+xhigh, and the pairs reserved to the browser and classifier agents) |
 | `.githooks/pre-commit` | Blocks commits made with a non-personal git email |
 
 ## Known facts and pitfalls

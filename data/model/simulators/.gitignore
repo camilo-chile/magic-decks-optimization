@@ -1,0 +1,8 @@
+# built programs, temporary files and results of a run
+*.exe
+*.obj
+work/
+tmp/
+kilo/decks/
+close/*.json
+close/*.log

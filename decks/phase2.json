@@ -1,5 +1,7 @@
 {
- "as_of": "2026-11-14",
+  "answer_minimums": {"note": "Cards of the final list that carry each kind of answer (tags of the verdicts). A swap may not take one below: the reports of the optimality round fix these minimums, and the sweeps ask for as many or more", "fire-lord-azula": {"wipe": 2, "removal": 9, "protection": 10}, "ezio-auditore-da-firenze": {"wipe": 1, "removal": 12, "protection": 3}, "toph-the-first-metalbender": {"wipe": 1, "removal": 11, "protection": 5}, "spanish-deck": {"wipe": 2, "removal": 9}},
+  "proven_cards": {"note": "Cards the owner proved at the table (2026-10-31): strong priors, scripts/check_verdicts.py defends their seats", "fire-lord-azula": ["Horizon Stone", "Propaganda"], "toph-the-first-metalbender": ["The Earth King", "Seismic Tutelage"], "ezio-auditore-da-firenze": ["Eagle Vision", "Propaganda"]},
+ "as_of": "2026-12-27",
  "note": "Phase 2 (owner, 2026-10-26): four Commander decks built only from the owned collection after a full rescan into a Spanish and an English binder. The lists in decks/phase2/ start as the three final Phase 1 lists and are replaced as the optimization proceeds; the fourth deck takes Spanish copies only and its commander is chosen from the Spanish collection (the Counter Intelligence precon in Spanish is the base).",
  "decks": [
   {
@@ -32,20 +34,6 @@
      "foil": "normal",
      "qty": 1
     }
-   ],
-   "borrowed": [
-    {
-     "name": "Arbaaz Mir",
-     "language": "en",
-     "quantity": 1,
-     "set": "ACR",
-     "number": "",
-     "from": "Standard decks (binder Assassin's Creed)",
-     "restock": true,
-     "loan_class": "owner",
-     "since": "2026-11-15",
-     "note": "Owner, 2026-11-15: his second, English Arbaaz Mir comes from a Standard deck; Toph borrows it (Ezio holds the scanned Spanish copy). Buy a copy at the next purchase."
-    }
    ]
   },
   {
@@ -71,11 +59,35 @@
      "qty": 1
     },
     {
-     "name": "Hidden Footblade",
-     "set": "acr",
-     "number": "34",
+     "name": "Entomb",
+     "set": "tle",
+     "number": "310",
      "language": "en",
-     "foil": "foil",
+     "foil": "normal",
+     "qty": 1
+    },
+    {
+     "name": "Island",
+     "set": "acr",
+     "number": "103",
+     "language": "en",
+     "foil": "normal",
+     "qty": 4
+    },
+    {
+     "name": "Island",
+     "set": "acr",
+     "number": "104",
+     "language": "en",
+     "foil": "normal",
+     "qty": 2
+    },
+    {
+     "name": "Island",
+     "set": "tla",
+     "number": "283",
+     "language": "en",
+     "foil": "normal",
      "qty": 1
     },
     {
@@ -94,22 +106,23 @@
    "languages": "both",
    "proxy_commander": true,
    "list": "decks/phase2/ezio-auditore-da-firenze.txt",
-   "borrowed": [
-    {
-     "name": "Ezio Auditore da Firenze",
-     "set": "ACR",
-     "number": "25",
-     "finish": "normal",
-     "language": "en",
-     "quantity": 1,
-     "from": "proxy commander (the deck plays a proxy)",
-     "proxy": true,
-     "restock": false,
-     "since": "2026-10-31",
-     "note": "Owner, 2026-11-14: no more purchases; the deck keeps playing the proxy commander (his friends allow proxy commanders)."
-    }
-   ],
    "pinned": [
+    {
+     "name": "Arbaaz Mir",
+     "set": "acr",
+     "number": "46",
+     "language": "es",
+     "foil": "normal",
+     "qty": 1
+    },
+    {
+     "name": "Arcane Signet",
+     "set": "tle",
+     "number": "315",
+     "language": "en",
+     "foil": "normal",
+     "qty": 1
+    },
     {
      "name": "Battlefield Forge",
      "set": "frc",
@@ -127,25 +140,9 @@
      "qty": 1
     },
     {
-     "name": "Swords to Plowshares",
-     "set": "blc",
-     "number": "109",
-     "language": "es",
-     "foil": "normal",
-     "qty": 1
-    },
-    {
-     "name": "Hidden Footblade",
-     "set": "acr",
-     "number": "216",
-     "language": "en",
-     "foil": "etched",
-     "qty": 1
-    },
-    {
-     "name": "Arcane Signet",
-     "set": "tle",
-     "number": "315",
+     "name": "Entomb",
+     "set": "dmr",
+     "number": "82",
      "language": "en",
      "foil": "normal",
      "qty": 1
@@ -159,29 +156,20 @@
      "qty": 3
     },
     {
-     "name": "Swamp",
-     "set": "acr",
-     "number": "106",
-     "language": "en",
-     "foil": "normal",
-     "qty": 2
-    },
-    {
-     "name": "Swamp",
+     "name": "Mountain",
      "set": "tla",
-     "number": "284",
+     "number": "285",
      "language": "en",
      "foil": "normal",
-     "qty": 7
+     "qty": 1
     },
     {
-     "name": "Arbaaz Mir",
-     "set": "acr",
-     "number": "46",
+     "name": "Swords to Plowshares",
+     "set": "blc",
+     "number": "109",
      "language": "es",
      "foil": "normal",
-     "qty": 1,
-     "note": "claimed from Toph in step 11 (2026-11-15); Toph's optimization replaces it"
+     "qty": 1
     }
    ]
   },
@@ -193,12 +181,28 @@
    "commander": "Kilo, Apogee Mind",
    "pinned": [
     {
+     "name": "Arbaaz Mir",
+     "set": "acr",
+     "number": "138",
+     "language": "es",
+     "foil": "foil",
+     "qty": 1
+    },
+    {
+     "name": "Island",
+     "set": "acr",
+     "number": "303",
+     "language": "es",
+     "foil": "normal",
+     "qty": 8
+    },
+    {
      "name": "Mountain",
      "set": "acr",
      "number": "305",
      "language": "es",
      "foil": "normal",
-     "qty": 5
+     "qty": 4
     },
     {
      "name": "Negate",
@@ -407,20 +411,20 @@
   },
   "deck_caps_note": "Owner 2026-11-02: the Spanish deck may use up to 5,000 CLP of the 10,000; the bilingual decks share the rest, ranked by impact.",
   "salt_floors": {
-   "fire-lord-azula": "6.5 or more",
+   "fire-lord-azula": "7.0 or more",
    "toph-the-first-metalbender": "6.5 or more",
-   "ezio-auditore-da-firenze": "6.5 or more",
-   "spanish-deck": "4.5 or more"
+   "ezio-auditore-da-firenze": "6.0 or more",
+   "spanish-deck": "4.0 or more"
   },
   "second_store_note": "Owner 2026-11-07: stores chosen after the live reading of ten stores (data/prices/*20261107*): Game of Magic Singles (main), PayToWin (the only store with Overpowering Attack and Hidden Footblade) and Tienda La Comarca (Relic of Legends in Spanish for Kilo). The 10,000 CLP are only for deck upgrades; loans, full-art basics, stock cards and extras are separate, line by line. The real Ezio waits for the normal printing to be restocked. Changed 2026-11-08: Rivendel El Concilio replaces Tienda La Comarca (it has Meticulous Excavation in Spanish, which completes Kilo's main combo, and cheaper Spanish Volt Charge and Prophetic Prism; reading data/prices/rivendel-20261108.psv).",
-  "salt_floors_note": "Owner 2026-11-07, after the step-5 scores (Toph 6.9, Azula 7.0, Ezio 5.4, Kilo 3.9): Salt is secondary; scores may drop as long as the fixes remove what keeps the decks from winning. Goal: consistent, robust and as powerful as possible, as the greatest Commander champion of all time would build them with the same budgets and goals. Floors raised 2026-11-08: Azula 7.0, Toph 7.0, Ezio 6.5 (the owner would like 7.0, but power and consistency come first), Kilo 4.5; lowered 2026-11-15 (owner): Azula 6.5, Toph 6.5. A floor must be met, yet it stays secondary: a deck under its floor may stay as built when Claude can argue it is as powerful as possible and its real power is above what Salt shows; the owner then decides the exception."
+  "salt_floors_note": "Owner 2026-11-07, after the step-5 scores (Toph 6.9, Azula 7.0, Ezio 5.4, Kilo 3.9): Salt is secondary; scores may drop as long as the fixes remove what keeps the decks from winning. Goal: consistent, robust and as powerful as possible, as the greatest Commander champion of all time would build them with the same budgets and goals. Floors raised 2026-11-08: Azula 7.0, Toph 7.0, Ezio 6.5 (the owner would like 7.0, but power and consistency come first), Kilo 4.5; lowered 2026-11-15 (owner): Azula 6.5, Toph 6.5; set again 2026-12-27 (owner): Azula 7.0, Toph 6.5, Ezio 6.0, Kilo 4.0. A floor must be met, yet it stays secondary: a deck under its floor may stay as built when Claude can argue it is as powerful as possible and its real power is above what Salt shows; the owner then decides the exception."
  },
  "loan_rules": "decks/phase2/loans.md: a loan goes to one deck only; it is allowed only if a store of the current iteration (iteration.stores) has it in stock so it can be replaced; the replacement must cost under 5,000 CLP, and a dearer card only if it is indispensable, with a written justification and its price for the owner to decide.",
  "pending_owned": [],
  "collection_frozen": {
   "since": "2026-11-14",
-  "export": "data/collection/ManaBox_Collection_2026-11-13.csv",
-  "note": "Owner, 2026-11-14: the collection is final as scanned on 2026-11-13. No more purchases, and the two cards that arrived in the wrong language are kept, not exchanged (Talisman of Conviction came in English, so Kilo, Spanish only, plays 99 cards; Spell Pierce, ordered in Spanish, came in English, which the bilingual Azula plays). The next phase optimizes the four decks from this collection only, without purchases."
+  "export": "data/collection/ManaBox_Collection_2026-12-26_gift.csv",
+  "note": "Owner, 2026-12-26: a gift Avatar booster in English came in (13 cards, a basic land and a Food token) and he gave 5 basic lands away, so the export has 4 foil TLA lands less. Owner, 2026-12-25: 14 gift cards added and the four decks re-optimized in iteration 3.5 (final on 2026-12-26); still no purchases. Owner, 2026-11-14: the collection is final as scanned on 2026-11-13. No more purchases, and the two cards that arrived in the wrong language are kept, not exchanged (Talisman of Conviction came in English, so Kilo, Spanish only, plays 99 cards; Spell Pierce, ordered in Spanish, came in English, which the bilingual Azula plays). The next phase optimizes the four decks from this collection only, without purchases."
  },
- "note_pinned": "Owner, 2026-11-14: the decks were built exactly as the pull list of 2026-11-09 and the purchase order said (decks/reports/purchase-order-final-20261109.md and the pull list of that day, in version control). `pinned` holds the physical copies where the automatic language and condition order of scripts/assign_copies.py would pick another copy of the same card, so the assignment matches the built decks."
+ "note_pinned": "Iteration 3.5 (2026-12-26): `pinned` holds the physical copies where the automatic language and condition order of scripts/assign_copies.py would pick another copy of the same card, so that a card that stays in a deck keeps the copy already sleeved there and the assignment equals decks/reports/change-sheet-2026-12-27.md and the Moxfield lists."
 }

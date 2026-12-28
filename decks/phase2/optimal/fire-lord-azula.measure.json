@@ -1,0 +1,7908 @@
+{
+ "W": {
+  "definition": "0.6 x mean(wide, mid, control) + 0.4 x friends; each pod: mean of P(won by turn t), t = 8 to 15, per hundred games; compares lists, it is not a real win rate",
+  "conditions": {
+   "as measured": {
+    "W": 51.4,
+    "pods W": {
+     "wide": 55.08,
+     "mid": 42.35,
+     "control": 26.53,
+     "friends": 66.53
+    },
+    "won by 10, 12, 15, dies": [
+     49.58,
+     55.09,
+     58.24,
+     37.29
+    ],
+    "against": {
+     "iter35": {
+      "d": 1.38,
+      "ci99": [
+       1.28,
+       1.49
+      ],
+      "pods": {
+       "wide": 1.57,
+       "mid": 1.36,
+       "control": 0.87,
+       "friends": 1.56
+      },
+      "W": 50.02,
+      "pods W": {
+       "wide": 53.52,
+       "mid": 40.99,
+       "control": 25.66,
+       "friends": 64.97
+      },
+      "won by 10, 12, 15, dies": [
+       48.13,
+       53.69,
+       56.87,
+       38.55
+      ]
+     },
+     "iter3": {
+      "d": 9.03,
+      "ci99": [
+       8.79,
+       9.28
+      ],
+      "pods": {
+       "wide": 8.7,
+       "mid": 8.26,
+       "control": 4.99,
+       "friends": 11.61
+      },
+      "W": 42.37,
+      "pods W": {
+       "wide": 46.39,
+       "mid": 34.09,
+       "control": 21.54,
+       "friends": 54.92
+      },
+      "won by 10, 12, 15, dies": [
+       39.79,
+       45.95,
+       50.08,
+       43.83
+      ]
+     },
+     "iter2": {
+      "d": 8.67,
+      "ci99": [
+       8.4,
+       8.93
+      ],
+      "pods": {
+       "wide": 8.19,
+       "mid": 7.41,
+       "control": 3.82,
+       "friends": 11.96
+      },
+      "W": 42.74,
+      "pods W": {
+       "wide": 46.89,
+       "mid": 34.94,
+       "control": 22.71,
+       "friends": 54.57
+      },
+      "won by 10, 12, 15, dies": [
+       40.64,
+       46.18,
+       49.61,
+       44.72
+      ]
+     },
+     "iter1": {
+      "d": 16.89,
+      "ci99": [
+       16.61,
+       17.18
+      ],
+      "pods": {
+       "wide": 16.23,
+       "mid": 14.84,
+       "control": 10.39,
+       "friends": 21.5
+      },
+      "W": 34.51,
+      "pods W": {
+       "wide": 38.85,
+       "mid": 27.51,
+       "control": 16.14,
+       "friends": 45.03
+      },
+      "won by 10, 12, 15, dies": [
+       32.42,
+       37.24,
+       40.6,
+       51.16
+      ]
+     },
+     "base": {
+      "d": 46.34,
+      "ci99": [
+       46.09,
+       46.59
+      ],
+      "pods": {
+       "wide": 48.45,
+       "mid": 40.41,
+       "control": 25.34,
+       "friends": 58.75
+      },
+      "W": 5.07,
+      "pods W": {
+       "wide": 6.63,
+       "mid": 1.94,
+       "control": 1.19,
+       "friends": 7.78
+      },
+      "won by 10, 12, 15, dies": [
+       1.83,
+       5.37,
+       11.52,
+       71.92
+      ]
+     }
+    }
+   },
+   "threats 1.5": {
+    "W": 43.54,
+    "pods W": {
+     "wide": 44.7,
+     "mid": 33.98,
+     "control": 24.35,
+     "friends": 57.33
+    },
+    "won by 10, 12, 15, dies": [
+     42.67,
+     46.09,
+     47.79,
+     49.97
+    ],
+    "against": {
+     "iter35": {
+      "d": 1.31,
+      "ci99": [
+       1.2,
+       1.42
+      ],
+      "pods": {
+       "wide": 1.41,
+       "mid": 1.2,
+       "control": 0.78,
+       "friends": 1.57
+      },
+      "W": 42.23,
+      "pods W": {
+       "wide": 43.29,
+       "mid": 32.78,
+       "control": 23.58,
+       "friends": 55.76
+      },
+      "won by 10, 12, 15, dies": [
+       41.34,
+       44.75,
+       46.45,
+       51.28
+      ]
+     },
+     "iter3": {
+      "d": 8.32,
+      "ci99": [
+       8.07,
+       8.58
+      ],
+      "pods": {
+       "wide": 7.26,
+       "mid": 7.03,
+       "control": 4.89,
+       "friends": 11.22
+      },
+      "W": 35.22,
+      "pods W": {
+       "wide": 37.44,
+       "mid": 26.95,
+       "control": 19.47,
+       "friends": 46.11
+      },
+      "won by 10, 12, 15, dies": [
+       33.99,
+       37.7,
+       39.8,
+       57.23
+      ]
+     },
+     "iter2": {
+      "d": 7.7,
+      "ci99": [
+       7.43,
+       7.97
+      ],
+      "pods": {
+       "wide": 6.85,
+       "mid": 6.13,
+       "control": 3.88,
+       "friends": 10.81
+      },
+      "W": 35.84,
+      "pods W": {
+       "wide": 37.85,
+       "mid": 27.85,
+       "control": 20.47,
+       "friends": 46.52
+      },
+      "won by 10, 12, 15, dies": [
+       34.88,
+       38.22,
+       39.93,
+       57.26
+      ]
+     },
+     "iter1": {
+      "d": 14.46,
+      "ci99": [
+       14.17,
+       14.75
+      ],
+      "pods": {
+       "wide": 13.77,
+       "mid": 12.03,
+       "control": 9.6,
+       "friends": 18.45
+      },
+      "W": 29.08,
+      "pods W": {
+       "wide": 30.94,
+       "mid": 21.95,
+       "control": 14.75,
+       "friends": 38.88
+      },
+      "won by 10, 12, 15, dies": [
+       28.14,
+       30.93,
+       32.5,
+       63.78
+      ]
+     },
+     "base": {
+      "d": 40.71,
+      "ci99": [
+       40.45,
+       40.97
+      ],
+      "pods": {
+       "wide": 40.98,
+       "mid": 33.03,
+       "control": 23.57,
+       "friends": 52.98
+      },
+      "W": 2.83,
+      "pods W": {
+       "wide": 3.72,
+       "mid": 0.95,
+       "control": 0.79,
+       "friends": 4.35
+      },
+      "won by 10, 12, 15, dies": [
+       1.19,
+       3.14,
+       5.94,
+       87.22
+      ]
+     }
+    }
+   },
+   "one turn faster": {
+    "W": 41.92,
+    "pods W": {
+     "wide": 44.69,
+     "mid": 33.47,
+     "control": 25.62,
+     "friends": 52.91
+    },
+    "won by 10, 12, 15, dies": [
+     40.61,
+     44.59,
+     46.88,
+     49.92
+    ],
+    "against": {
+     "iter35": {
+      "d": 1.22,
+      "ci99": [
+       1.11,
+       1.33
+      ],
+      "pods": {
+       "wide": 1.31,
+       "mid": 1.18,
+       "control": 0.69,
+       "friends": 1.46
+      },
+      "W": 40.7,
+      "pods W": {
+       "wide": 43.37,
+       "mid": 32.28,
+       "control": 24.92,
+       "friends": 51.45
+      },
+      "won by 10, 12, 15, dies": [
+       39.34,
+       43.34,
+       45.63,
+       51.12
+      ]
+     },
+     "iter3": {
+      "d": 7.74,
+      "ci99": [
+       7.49,
+       7.98
+      ],
+      "pods": {
+       "wide": 7.12,
+       "mid": 6.21,
+       "control": 4.97,
+       "friends": 10.19
+      },
+      "W": 34.18,
+      "pods W": {
+       "wide": 37.57,
+       "mid": 27.26,
+       "control": 20.65,
+       "friends": 42.72
+      },
+      "won by 10, 12, 15, dies": [
+       32.4,
+       36.81,
+       39.62,
+       56.08
+      ]
+     },
+     "iter2": {
+      "d": 7.29,
+      "ci99": [
+       7.03,
+       7.56
+      ],
+      "pods": {
+       "wide": 6.61,
+       "mid": 5.73,
+       "control": 3.87,
+       "friends": 10.13
+      },
+      "W": 34.63,
+      "pods W": {
+       "wide": 38.08,
+       "mid": 27.74,
+       "control": 21.75,
+       "friends": 42.78
+      },
+      "won by 10, 12, 15, dies": [
+       33.24,
+       37.07,
+       39.41,
+       56.49
+      ]
+     },
+     "iter1": {
+      "d": 13.91,
+      "ci99": [
+       13.62,
+       14.19
+      ],
+      "pods": {
+       "wide": 13.09,
+       "mid": 11.43,
+       "control": 9.93,
+       "friends": 17.54
+      },
+      "W": 28.01,
+      "pods W": {
+       "wide": 31.59,
+       "mid": 22.04,
+       "control": 15.69,
+       "friends": 35.38
+      },
+      "won by 10, 12, 15, dies": [
+       26.69,
+       29.88,
+       32.13,
+       62.2
+      ]
+     },
+     "base": {
+      "d": 38.73,
+      "ci99": [
+       38.47,
+       38.99
+      ],
+      "pods": {
+       "wide": 40.02,
+       "mid": 32.27,
+       "control": 24.52,
+       "friends": 48.41
+      },
+      "W": 3.19,
+      "pods W": {
+       "wide": 4.66,
+       "mid": 1.2,
+       "control": 1.09,
+       "friends": 4.5
+      },
+      "won by 10, 12, 15, dies": [
+       1.26,
+       3.43,
+       7.08,
+       82.48
+      ]
+     }
+    }
+   },
+   "combo off": {
+    "W": 40.11,
+    "pods W": {
+     "wide": 44.24,
+     "mid": 30.97,
+     "control": 19.52,
+     "friends": 52.92
+    },
+    "won by 10, 12, 15, dies": [
+     37.23,
+     44.16,
+     48.33,
+     46.05
+    ],
+    "against": {
+     "iter35": {
+      "d": 1.49,
+      "ci99": [
+       1.36,
+       1.62
+      ],
+      "pods": {
+       "wide": 1.49,
+       "mid": 1.63,
+       "control": 0.94,
+       "friends": 1.69
+      },
+      "W": 38.63,
+      "pods W": {
+       "wide": 42.75,
+       "mid": 29.35,
+       "control": 18.58,
+       "friends": 51.23
+      },
+      "won by 10, 12, 15, dies": [
+       35.68,
+       42.58,
+       46.83,
+       47.48
+      ]
+     },
+     "iter3": {
+      "d": 7.37,
+      "ci99": [
+       7.11,
+       7.63
+      ],
+      "pods": {
+       "wide": 6.82,
+       "mid": 6.48,
+       "control": 4.34,
+       "friends": 9.6
+      },
+      "W": 32.74,
+      "pods W": {
+       "wide": 37.42,
+       "mid": 24.5,
+       "control": 15.17,
+       "friends": 43.32
+      },
+      "won by 10, 12, 15, dies": [
+       29.31,
+       36.5,
+       41.47,
+       51.08
+      ]
+     },
+     "iter2": {
+      "d": 8.09,
+      "ci99": [
+       7.82,
+       8.36
+      ],
+      "pods": {
+       "wide": 7.25,
+       "mid": 6.85,
+       "control": 3.69,
+       "friends": 11.33
+      },
+      "W": 32.02,
+      "pods W": {
+       "wide": 36.99,
+       "mid": 24.13,
+       "control": 15.82,
+       "friends": 41.59
+      },
+      "won by 10, 12, 15, dies": [
+       29.12,
+       35.6,
+       39.88,
+       53.07
+      ]
+     },
+     "iter1": {
+      "d": 13.78,
+      "ci99": [
+       13.5,
+       14.06
+      ],
+      "pods": {
+       "wide": 13.92,
+       "mid": 12.55,
+       "control": 8.39,
+       "friends": 17.01
+      },
+      "W": 26.34,
+      "pods W": {
+       "wide": 30.32,
+       "mid": 18.43,
+       "control": 11.12,
+       "friends": 35.91
+      },
+      "won by 10, 12, 15, dies": [
+       23.97,
+       28.88,
+       32.67,
+       57.34
+      ]
+     },
+     "base": {
+      "d": 35.15,
+      "ci99": [
+       34.9,
+       35.4
+      ],
+      "pods": {
+       "wide": 37.65,
+       "mid": 29.17,
+       "control": 18.37,
+       "friends": 45.29
+      },
+      "W": 4.96,
+      "pods W": {
+       "wide": 6.59,
+       "mid": 1.81,
+       "control": 1.15,
+       "friends": 7.63
+      },
+      "won by 10, 12, 15, dies": [
+       1.8,
+       5.21,
+       11.34,
+       72.08
+      ]
+     }
+    }
+   },
+   "every combination off (information)": {
+    "W": 26.47,
+    "pods W": {
+     "wide": 30.47,
+     "mid": 19.27,
+     "control": 13.57,
+     "friends": 34.53
+    },
+    "won by 10, 12, 15, dies": [
+     22.69,
+     30.61,
+     35.77,
+     57.45
+    ],
+    "against": {
+     "iter35": {
+      "d": 0.88,
+      "ci99": [
+       0.73,
+       1.02
+      ],
+      "pods": {
+       "wide": 1.15,
+       "mid": 0.88,
+       "control": 0.5,
+       "friends": 0.92
+      },
+      "W": 25.6,
+      "pods W": {
+       "wide": 29.32,
+       "mid": 18.38,
+       "control": 13.07,
+       "friends": 33.61
+      },
+      "won by 10, 12, 15, dies": [
+       21.79,
+       29.69,
+       34.81,
+       58.48
+      ]
+     },
+     "iter3": {
+      "d": 2.36,
+      "ci99": [
+       2.11,
+       2.61
+      ],
+      "pods": {
+       "wide": 1.9,
+       "mid": 2.06,
+       "control": 1.98,
+       "friends": 2.94
+      },
+      "W": 24.11,
+      "pods W": {
+       "wide": 28.57,
+       "mid": 17.2,
+       "control": 11.59,
+       "friends": 31.59
+      },
+      "won by 10, 12, 15, dies": [
+       20.01,
+       28.04,
+       33.9,
+       57.88
+      ]
+     },
+     "iter2": {
+      "d": 2.93,
+      "ci99": [
+       2.67,
+       3.19
+      ],
+      "pods": {
+       "wide": 2.51,
+       "mid": 2.27,
+       "control": 1.26,
+       "friends": 4.31
+      },
+      "W": 23.54,
+      "pods W": {
+       "wide": 27.96,
+       "mid": 17.0,
+       "control": 12.3,
+       "friends": 30.23
+      },
+      "won by 10, 12, 15, dies": [
+       20.2,
+       27.24,
+       31.93,
+       60.57
+      ]
+     },
+     "iter1": {
+      "d": 10.52,
+      "ci99": [
+       10.27,
+       10.78
+      ],
+      "pods": {
+       "wide": 10.6,
+       "mid": 9.16,
+       "control": 7.02,
+       "friends": 12.92
+      },
+      "W": 15.95,
+      "pods W": {
+       "wide": 19.87,
+       "mid": 10.1,
+       "control": 6.55,
+       "friends": 21.62
+      },
+      "won by 10, 12, 15, dies": [
+       13.0,
+       18.28,
+       22.84,
+       65.48
+      ]
+     },
+     "base": {
+      "d": 21.56,
+      "ci99": [
+       21.33,
+       21.78
+      ],
+      "pods": {
+       "wide": 24.0,
+       "mid": 17.43,
+       "control": 12.4,
+       "friends": 26.98
+      },
+      "W": 4.92,
+      "pods W": {
+       "wide": 6.47,
+       "mid": 1.84,
+       "control": 1.17,
+       "friends": 7.55
+      },
+      "won by 10, 12, 15, dies": [
+       1.73,
+       5.16,
+       11.3,
+       72.02
+      ]
+     }
+    }
+   },
+   "combo off, threats 1.5": {
+    "W": 32.91,
+    "pods W": {
+     "wide": 35.09,
+     "mid": 23.29,
+     "control": 17.49,
+     "friends": 44.33
+    },
+    "won by 10, 12, 15, dies": [
+     31.48,
+     35.72,
+     37.91,
+     59.34
+    ],
+    "against": {
+     "iter35": {
+      "d": 1.35,
+      "ci99": [
+       1.23,
+       1.48
+      ],
+      "pods": {
+       "wide": 1.49,
+       "mid": 1.23,
+       "control": 0.99,
+       "friends": 1.53
+      },
+      "W": 31.55,
+      "pods W": {
+       "wide": 33.6,
+       "mid": 22.06,
+       "control": 16.5,
+       "friends": 42.8
+      },
+      "won by 10, 12, 15, dies": [
+       30.11,
+       34.3,
+       36.5,
+       60.72
+      ]
+     },
+     "iter3": {
+      "d": 6.56,
+      "ci99": [
+       6.31,
+       6.82
+      ],
+      "pods": {
+       "wide": 5.79,
+       "mid": 5.29,
+       "control": 4.09,
+       "friends": 8.83
+      },
+      "W": 26.34,
+      "pods W": {
+       "wide": 29.3,
+       "mid": 18.0,
+       "control": 13.4,
+       "friends": 35.5
+      },
+      "won by 10, 12, 15, dies": [
+       24.57,
+       28.95,
+       31.5,
+       64.92
+      ]
+     },
+     "iter2": {
+      "d": 7.15,
+      "ci99": [
+       6.88,
+       7.41
+      ],
+      "pods": {
+       "wide": 6.79,
+       "mid": 5.59,
+       "control": 3.35,
+       "friends": 10.0
+      },
+      "W": 25.76,
+      "pods W": {
+       "wide": 28.3,
+       "mid": 17.7,
+       "control": 14.14,
+       "friends": 34.33
+      },
+      "won by 10, 12, 15, dies": [
+       24.39,
+       28.24,
+       30.33,
+       66.33
+      ]
+     },
+     "iter1": {
+      "d": 11.5,
+      "ci99": [
+       11.22,
+       11.77
+      ],
+      "pods": {
+       "wide": 11.53,
+       "mid": 9.4,
+       "control": 7.82,
+       "friends": 14.36
+      },
+      "W": 21.41,
+      "pods W": {
+       "wide": 23.56,
+       "mid": 13.89,
+       "control": 9.66,
+       "friends": 29.96
+      },
+      "won by 10, 12, 15, dies": [
+       20.31,
+       23.21,
+       24.92,
+       70.64
+      ]
+     },
+     "base": {
+      "d": 30.02,
+      "ci99": [
+       29.78,
+       30.27
+      ],
+      "pods": {
+       "wide": 31.26,
+       "mid": 22.34,
+       "control": 16.75,
+       "friends": 39.89
+      },
+      "W": 2.88,
+      "pods W": {
+       "wide": 3.83,
+       "mid": 0.95,
+       "control": 0.74,
+       "friends": 4.43
+      },
+      "won by 10, 12, 15, dies": [
+       1.2,
+       3.21,
+       6.09,
+       87.04
+      ]
+     }
+    }
+   },
+   "combo off, one turn faster": {
+    "W": 31.82,
+    "pods W": {
+     "wide": 35.95,
+     "mid": 23.82,
+     "control": 19.03,
+     "friends": 40.14
+    },
+    "won by 10, 12, 15, dies": [
+     29.86,
+     34.73,
+     37.62,
+     58.44
+    ],
+    "against": {
+     "iter35": {
+      "d": 1.23,
+      "ci99": [
+       1.11,
+       1.36
+      ],
+      "pods": {
+       "wide": 1.48,
+       "mid": 1.17,
+       "control": 0.87,
+       "friends": 1.32
+      },
+      "W": 30.58,
+      "pods W": {
+       "wide": 34.47,
+       "mid": 22.64,
+       "control": 18.16,
+       "friends": 38.81
+      },
+      "won by 10, 12, 15, dies": [
+       28.65,
+       33.41,
+       36.31,
+       59.69
+      ]
+     },
+     "iter3": {
+      "d": 6.16,
+      "ci99": [
+       5.91,
+       6.41
+      ],
+      "pods": {
+       "wide": 6.02,
+       "mid": 5.12,
+       "control": 4.24,
+       "friends": 7.71
+      },
+      "W": 25.66,
+      "pods W": {
+       "wide": 29.93,
+       "mid": 18.7,
+       "control": 14.79,
+       "friends": 32.43
+      },
+      "won by 10, 12, 15, dies": [
+       23.37,
+       28.3,
+       31.68,
+       63.16
+      ]
+     },
+     "iter2": {
+      "d": 6.87,
+      "ci99": [
+       6.6,
+       7.13
+      ],
+      "pods": {
+       "wide": 6.82,
+       "mid": 5.39,
+       "control": 3.75,
+       "friends": 9.18
+      },
+      "W": 24.95,
+      "pods W": {
+       "wide": 29.13,
+       "mid": 18.43,
+       "control": 15.28,
+       "friends": 30.96
+      },
+      "won by 10, 12, 15, dies": [
+       23.09,
+       27.46,
+       30.24,
+       64.97
+      ]
+     },
+     "iter1": {
+      "d": 10.98,
+      "ci99": [
+       10.71,
+       11.24
+      ],
+      "pods": {
+       "wide": 11.08,
+       "mid": 9.32,
+       "control": 8.36,
+       "friends": 13.06
+      },
+      "W": 20.84,
+      "pods W": {
+       "wide": 24.87,
+       "mid": 14.5,
+       "control": 10.67,
+       "friends": 27.08
+      },
+      "won by 10, 12, 15, dies": [
+       19.28,
+       22.62,
+       25.15,
+       68.23
+      ]
+     },
+     "base": {
+      "d": 28.56,
+      "ci99": [
+       28.32,
+       28.81
+      ],
+      "pods": {
+       "wide": 31.18,
+       "mid": 22.54,
+       "control": 17.91,
+       "friends": 35.59
+      },
+      "W": 3.25,
+      "pods W": {
+       "wide": 4.77,
+       "mid": 1.28,
+       "control": 1.12,
+       "friends": 4.55
+      },
+      "won by 10, 12, 15, dies": [
+       1.29,
+       3.49,
+       7.19,
+       82.43
+      ]
+     }
+    }
+   }
+  },
+  "accepted": [
+   {
+    "out": "Theater of Horrors",
+    "in": "Solstice Revelations",
+    "as measured": {
+     "d": 1.36,
+     "ci99": [
+      1.26,
+      1.47
+     ],
+     "pods": {
+      "wide": 1.46,
+      "mid": 1.47,
+      "control": 0.71,
+      "friends": 1.59
+     }
+    },
+    "threats 1.5": {
+     "d": 1.33,
+     "ci99": [
+      1.22,
+      1.44
+     ],
+     "pods": {
+      "wide": 1.39,
+      "mid": 1.11,
+      "control": 0.79,
+      "friends": 1.67
+     }
+    },
+    "one turn faster": {
+     "d": 1.26,
+     "ci99": [
+      1.15,
+      1.37
+     ],
+     "pods": {
+      "wide": 1.48,
+      "mid": 1.27,
+      "control": 0.84,
+      "friends": 1.36
+     }
+    },
+    "pilots": [
+     12,
+     [
+      1.55,
+      1.29,
+      1.3,
+      1.26,
+      1.43,
+      1.37,
+      1.47,
+      1.24,
+      1.42,
+      1.29,
+      1.29,
+      1.36
+     ],
+     {
+      "rem=.5": 1.43,
+      "rem=1.5": 1.35,
+      "blk=.5": 1.39,
+      "blk=1.5": 1.36
+     }
+    ],
+    "combo off": {
+     "d": 1.48,
+     "ci99": [
+      1.34,
+      1.61
+     ],
+     "pods": {
+      "wide": 1.54,
+      "mid": 1.57,
+      "control": 0.86,
+      "friends": 1.7
+     }
+    },
+    "holds": true,
+    "permanent for a draw spell": true,
+    "returned alone": {
+     "as measured": {
+      "d": 1.35,
+      "ci99": [
+       1.25,
+       1.46
+      ],
+      "pods": {
+       "wide": 1.49,
+       "mid": 1.3,
+       "control": 0.78,
+       "friends": 1.6
+      }
+     },
+     "threats 1.5": {
+      "d": 1.28,
+      "ci99": [
+       1.18,
+       1.39
+      ],
+      "pods": {
+       "wide": 1.41,
+       "mid": 1.19,
+       "control": 0.8,
+       "friends": 1.51
+      }
+     },
+     "one turn faster": {
+      "d": 1.27,
+      "ci99": [
+       1.16,
+       1.38
+      ],
+      "pods": {
+       "wide": 1.37,
+       "mid": 1.19,
+       "control": 0.86,
+       "friends": 1.47
+      }
+     }
+    },
+    "returned alone, combo off": {
+     "d": 1.37,
+     "ci99": [
+      1.24,
+      1.5
+     ],
+     "pods": {
+      "wide": 1.52,
+      "mid": 1.44,
+      "control": 0.79,
+      "friends": 1.55
+     }
+    }
+   }
+  ]
+ },
+ "gates": {
+  "N per pod": 30000,
+  "seed": 8801,
+  "base W": 50.029,
+  "without removal": {
+   "d": -1.0063,
+   "ci99": [
+    -1.2762,
+    -0.7363
+   ],
+   "pods": {
+    "wide": -0.5783,
+    "mid": -0.5596,
+    "control": -0.8458,
+    "friends": -1.5237
+   }
+  },
+  "without protection and counterspells": {
+   "d": -3.3143,
+   "ci99": [
+    -3.5932,
+    -3.0355
+   ],
+   "pods": {
+    "wide": -2.4033,
+    "mid": -4.0458,
+    "control": -6.3367,
+    "friends": -1.8929
+   }
+  },
+  "without card draw": {
+   "d": -25.5822,
+   "ci99": [
+    -25.9555,
+    -25.2088
+   ],
+   "pods": {
+    "wide": -25.7158,
+    "mid": -21.6242,
+    "control": -14.8,
+    "friends": -32.8854
+   }
+  },
+  "+6 lands #0": {
+   "d": -5.7284,
+   "ci99": [
+    -6.0734,
+    -5.3834
+   ],
+   "pods": {
+    "wide": -5.2058,
+    "mid": -5.9917,
+    "control": -2.4962,
+    "friends": -7.4742
+   }
+  },
+  "+6 lands #1": {
+   "d": 0.3745,
+   "ci99": [
+    0.0562,
+    0.6928
+   ],
+   "pods": {
+    "wide": 0.5029,
+    "mid": 0.4779,
+    "control": 1.425,
+    "friends": -0.2667
+   }
+  },
+  "+6 lands #2": {
+   "d": -0.1527,
+   "ci99": [
+    -0.474,
+    0.1687
+   ],
+   "pods": {
+    "wide": -0.1892,
+    "mid": 0.0592,
+    "control": 1.2125,
+    "friends": -0.9229
+   }
+  },
+  "+6 lands #3": {
+   "d": -1.0131,
+   "ci99": [
+    -1.3313,
+    -0.6949
+   ],
+   "pods": {
+    "wide": -0.3296,
+    "mid": 0.1938,
+    "control": -0.3846,
+    "friends": -2.2725
+   }
+  },
+  "+6 lands #4": {
+   "d": -17.098,
+   "ci99": [
+    -17.4716,
+    -16.7244
+   ],
+   "pods": {
+    "wide": -17.5196,
+    "mid": -15.595,
+    "control": -9.0246,
+    "friends": -21.6754
+   }
+  },
+  "+6 lands #5": {
+   "d": -8.4299,
+   "ci99": [
+    -8.7825,
+    -8.0774
+   ],
+   "pods": {
+    "wide": -8.7883,
+    "mid": -6.7925,
+    "control": -4.6738,
+    "friends": -10.9475
+   }
+  },
+  "-6 lands #0": {
+   "d": -5.9708,
+   "ci99": [
+    -6.2881,
+    -5.6535
+   ],
+   "pods": {
+    "wide": -6.2708,
+    "mid": -5.8958,
+    "control": -4.7067,
+    "friends": -6.4904
+   }
+  },
+  "-6 lands #1": {
+   "d": -5.8573,
+   "ci99": [
+    -6.1786,
+    -5.536
+   ],
+   "pods": {
+    "wide": -6.5446,
+    "mid": -5.8712,
+    "control": -4.5,
+    "friends": -6.1854
+   }
+  },
+  "-6 lands #2": {
+   "d": -6.1491,
+   "ci99": [
+    -6.4722,
+    -5.826
+   ],
+   "pods": {
+    "wide": -6.5362,
+    "mid": -6.3312,
+    "control": -4.8137,
+    "friends": -6.5321
+   }
+  },
+  "-6 lands #3": {
+   "d": -5.1366,
+   "ci99": [
+    -5.4532,
+    -4.82
+   ],
+   "pods": {
+    "wide": -5.4408,
+    "mid": -5.3338,
+    "control": -4.2883,
+    "friends": -5.31
+   }
+  },
+  "-6 lands #4": {
+   "d": -4.9008,
+   "ci99": [
+    -5.2231,
+    -4.5786
+   ],
+   "pods": {
+    "wide": -5.6121,
+    "mid": -4.8829,
+    "control": -4.4258,
+    "friends": -4.7917
+   }
+  },
+  "-6 lands #5": {
+   "d": -5.3454,
+   "ci99": [
+    -5.6668,
+    -5.024
+   ],
+   "pods": {
+    "wide": -5.6113,
+    "mid": -5.62,
+    "control": -4.5633,
+    "friends": -5.4662
+   }
+  },
+  "random ten #0": {
+   "d": -13.4963,
+   "ci99": [
+    -13.8465,
+    -13.146
+   ],
+   "pods": {
+    "wide": -14.0604,
+    "mid": -12.5758,
+    "control": -8.55,
+    "friends": -16.1475
+   }
+  },
+  "random ten #1": {
+   "d": -33.0913,
+   "ci99": [
+    -33.461,
+    -32.7216
+   ],
+   "pods": {
+    "wide": -33.2437,
+    "mid": -30.2129,
+    "control": -18.305,
+    "friends": -41.8475
+   }
+  },
+  "random ten #2": {
+   "d": -5.8432,
+   "ci99": [
+    -6.1798,
+    -5.5067
+   ],
+   "pods": {
+    "wide": -5.4225,
+    "mid": -5.3642,
+    "control": -4.2962,
+    "friends": -7.0667
+   }
+  },
+  "random ten #3": {
+   "d": -25.4539,
+   "ci99": [
+    -25.8256,
+    -25.0823
+   ],
+   "pods": {
+    "wide": -25.5512,
+    "mid": -22.4621,
+    "control": -14.5129,
+    "friends": -32.3717
+   }
+  },
+  "random ten #4": {
+   "d": -20.4431,
+   "ci99": [
+    -20.8146,
+    -20.0715
+   ],
+   "pods": {
+    "wide": -20.6175,
+    "mid": -19.1496,
+    "control": -11.9583,
+    "friends": -25.245
+   }
+  },
+  "random ten #5": {
+   "d": -14.126,
+   "ci99": [
+    -14.4702,
+    -13.7818
+   ],
+   "pods": {
+    "wide": -12.9567,
+    "mid": -12.0325,
+    "control": -8.9083,
+    "friends": -18.3663
+   }
+  },
+  "random ten #6": {
+   "d": -10.7665,
+   "ci99": [
+    -11.1217,
+    -10.4113
+   ],
+   "pods": {
+    "wide": -10.3092,
+    "mid": -9.8229,
+    "control": -7.2429,
+    "friends": -13.2287
+   }
+  },
+  "random ten #7": {
+   "d": -36.2097,
+   "ci99": [
+    -36.5779,
+    -35.8416
+   ],
+   "pods": {
+    "wide": -36.985,
+    "mid": -31.7471,
+    "control": -20.2658,
+    "friends": -46.0254
+   }
+  },
+  "random ten #8": {
+   "d": -31.9253,
+   "ci99": [
+    -32.2985,
+    -31.552
+   ],
+   "pods": {
+    "wide": -32.5796,
+    "mid": -29.5958,
+    "control": -18.8983,
+    "friends": -39.2762
+   }
+  },
+  "random ten #9": {
+   "d": -10.1622,
+   "ci99": [
+    -10.5264,
+    -9.7979
+   ],
+   "pods": {
+    "wide": -9.4608,
+    "mid": -8.855,
+    "control": -6.9608,
+    "friends": -12.7671
+   }
+  },
+  "random ten #10": {
+   "d": -9.9198,
+   "ci99": [
+    -10.2661,
+    -9.5735
+   ],
+   "pods": {
+    "wide": -10.1717,
+    "mid": -9.8375,
+    "control": -7.3667,
+    "friends": -11.1117
+   }
+  },
+  "random ten #11": {
+   "d": -19.0127,
+   "ci99": [
+    -19.3814,
+    -18.6439
+   ],
+   "pods": {
+    "wide": -18.0637,
+    "mid": -18.4542,
+    "control": -12.6429,
+    "friends": -22.9513
+   }
+  },
+  "iteration 3": {
+   "d": -7.7424,
+   "ci99": [
+    -8.0854,
+    -7.3994
+   ],
+   "pods": {
+    "wide": -6.8338,
+    "mid": -6.7683,
+    "control": -4.5717,
+    "friends": -10.2692
+   }
+  }
+ },
+ "blind_cards": [
+  "Deadeye Navigator",
+  "Cryogen Relic"
+ ],
+ "cards": {
+  "Abrade": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Aether Gale",
+   "delta_W": 0.43,
+   "ci99": [
+    0.18,
+    0.69
+   ],
+   "pods": {
+    "wide": 0.72,
+    "mid": -0.01,
+    "control": 0.64,
+    "friends": 0.4
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Abstergo Entertainment": {
+   "side": "out",
+   "evidence": "illegal",
+   "slot": "Fire Nation Palace",
+   "delta_W": 0.27,
+   "ci99": [
+    0.19,
+    0.35
+   ],
+   "pods": {
+    "wide": 0.34,
+    "mid": 0.2,
+    "control": 0.12,
+    "friends": 0.34
+   },
+   "games": 240000,
+   "combo off": {
+    "delta_W": 0.31,
+    "ci99": [
+     -0.08,
+     0.7
+    ]
+   },
+   "expert": "out",
+   "note": "A colourless land in a mana base that must show double blue and three colours by turn four; its graveyard text matters only against one kind of opponent. In the seat of Fire Nation Palace the whole deck changes by +0.27 as measured and +0.31 with the Reversal combination off. Contested: every copy is in Ezio, so this deck cannot have it today (contested.json)."
+  },
+  "Adéwalé, Breaker of Chains": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Aether Gale",
+   "delta_W": 0.1,
+   "ci99": [
+    -0.16,
+    0.36
+   ],
+   "pods": {
+    "wide": 0.48,
+    "mid": -0.11,
+    "control": 0.19,
+    "friends": -0.02
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Airship Engine Room": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Smoldering Marsh",
+   "delta_W": -0.03,
+   "ci99": [
+    -0.26,
+    0.2
+   ],
+   "pods": {
+    "wide": 0.11,
+    "mid": -0.08,
+    "control": -0.07,
+    "friends": -0.05
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.25,
+    "ci99": [
+     -0.6,
+     0.11
+    ]
+   },
+   "expert": "out",
+   "note": "Enters tapped every time for a late card draw, behind the blue-red duals that can enter untapped. In the seat of Smoldering Marsh the whole deck changes by -0.03 as measured and -0.25 with the Reversal combination off."
+  },
+  "Artful Takedown": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mana Leak",
+   "delta_W": 0.12,
+   "ci99": [
+    -0.16,
+    0.4
+   ],
+   "pods": {
+    "wide": 0.15,
+    "mid": -0.02,
+    "control": -0.1,
+    "friends": 0.28
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Assassin Gauntlet": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Electrodominance",
+   "delta_W": -0.59,
+   "ci99": [
+    -0.9,
+    -0.28
+   ],
+   "pods": {
+    "wide": -0.85,
+    "mid": -0.53,
+    "control": -0.46,
+    "friends": -0.55
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.16,
+    "ci99": [
+     -0.73,
+     0.41
+    ]
+   },
+   "expert": "out",
+   "note": "It opens one attack against one player for three mana and is then a +1/+1 with a loot for two more; Turnabout and Rogue's Passage open the attack that matters and the Cloak helps in all of them. In the seat of Electrodominance the whole deck changes by -0.59 as measured and -0.16 with the Reversal combination off."
+  },
+  "Azula Always Lies": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Electrodominance",
+   "delta_W": -0.67,
+   "ci99": [
+    -0.97,
+    -0.37
+   ],
+   "pods": {
+    "wide": -0.38,
+    "mid": -0.54,
+    "control": -0.4,
+    "friends": -1.02
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.37,
+    "ci99": [
+     -0.93,
+     0.18
+    ]
+   },
+   "expert": "out",
+   "note": "A -1/-1 and a single counter for two mana kills only X/1s, too small even when copied. In the seat of Electrodominance the whole deck changes by -0.67 as measured and -0.37 with the Reversal combination off."
+  },
+  "Azula, On the Hunt": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mana Leak",
+   "delta_W": 0.28,
+   "ci99": [
+    0.01,
+    0.55
+   ],
+   "pods": {
+    "wide": 0.09,
+    "mid": 0.11,
+    "control": 0.11,
+    "friends": 0.54
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Banefire": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mana Leak",
+   "delta_W": 0.01,
+   "ci99": [
+    -0.25,
+    0.27
+   ],
+   "pods": {
+    "wide": -0.02,
+    "mid": -0.03,
+    "control": -0.39,
+    "friends": 0.23
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Barrier of Bones": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Shred Memory",
+   "delta_W": -0.8,
+   "ci99": [
+    -1.15,
+    -0.44
+   ],
+   "pods": {
+    "wide": -0.73,
+    "mid": -0.69,
+    "control": -0.66,
+    "friends": -0.96
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": 0.19,
+    "ci99": [
+     -0.4,
+     0.78
+    ]
+   },
+   "expert": "out",
+   "note": "A small defender with one surveil; it neither ramps, draws nor interacts. In the seat of Shred Memory the whole deck changes by -0.80 as measured and +0.19 with the Reversal combination off."
+  },
+  "Bender's Waterskin": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Notion Rain",
+   "delta_W": 0.09,
+   "ci99": [
+    -0.05,
+    0.22
+   ],
+   "pods": {
+    "wide": 0.2,
+    "mid": 0.43,
+    "control": 0.18,
+    "friends": -0.19
+   },
+   "games": 200000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Black Market Connections": {
+   "side": "out",
+   "evidence": "illegal",
+   "slot": "Electrodominance",
+   "delta_W": 0.72,
+   "ci99": [
+    0.6,
+    0.84
+   ],
+   "pods": {
+    "wide": 0.73,
+    "mid": 0.43,
+    "control": 1.11,
+    "friends": 0.67
+   },
+   "games": 240000,
+   "combo off": {
+    "delta_W": 0.9,
+    "ci99": [
+     0.28,
+     1.52
+    ]
+   },
+   "expert": "in",
+   "note": "Cards and mana every turn for life every turn, at three mana in the turn before Azula. In the seat of Electrodominance the whole deck changes by +0.72 as measured and +0.90 with the Reversal combination off. Contested: every copy is in Ezio, so this deck cannot have it today (contested.json)."
+  },
+  "Blasphemous Act": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mana Leak",
+   "delta_W": -0.02,
+   "ci99": [
+    -0.34,
+    0.3
+   ],
+   "pods": {
+    "wide": -0.48,
+    "mid": -0.21,
+    "control": -0.27,
+    "friends": 0.43
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Blazing Crescendo": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Notion Rain",
+   "delta_W": -0.09,
+   "ci99": [
+    -0.22,
+    0.03
+   ],
+   "pods": {
+    "wide": -0.14,
+    "mid": -0.01,
+    "control": -0.34,
+    "friends": 0.02
+   },
+   "games": 200000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Brainstone": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Electrodominance",
+   "delta_W": -0.09,
+   "ci99": [
+    -0.43,
+    0.25
+   ],
+   "pods": {
+    "wide": -0.07,
+    "mid": -0.23,
+    "control": 0.39,
+    "friends": -0.28
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": 0.24,
+    "ci99": [
+     -0.35,
+     0.83
+    ]
+   },
+   "expert": "out",
+   "note": "A three-mana one-shot Brainstorm from an activated ability, which Azula cannot copy. In the seat of Electrodominance the whole deck changes by -0.09 as measured and +0.24 with the Reversal combination off."
+  },
+  "Cathartic Reunion": {
+   "side": "out",
+   "evidence": "gate",
+   "slot": "Electrodominance",
+   "delta_W": 0.65,
+   "ci99": [
+    0.53,
+    0.76
+   ],
+   "pods": {
+    "wide": 0.73,
+    "mid": 0.74,
+    "control": 0.77,
+    "friends": 0.5
+   },
+   "games": 240000,
+   "combo off": {
+    "delta_W": 0.48,
+    "ci99": [
+     -0.13,
+     1.09
+    ]
+   },
+   "expert": "out",
+   "note": "It is cast before the attack, never copied, and asks for two cards from a hand that may hold the two halves of a line; it is strongest with lands to throw away. In the seat of Electrodominance the whole deck changes by +0.65 as measured and +0.48 with the Reversal combination off. It gains on the number, but section 11 of the brief asks for three checks that agree and the blind expert says out: Sorcery that needs two discards for three cards; it is never copied, while Thrill of Possibility draws four from one discard during the attack. (disagreements.json)"
+  },
+  "Chain Reaction": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Electrodominance",
+   "delta_W": -0.65,
+   "ci99": [
+    -0.98,
+    -0.33
+   ],
+   "pods": {
+    "wide": -0.52,
+    "mid": -0.54,
+    "control": -0.49,
+    "friends": -0.86
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.28,
+    "ci99": [
+     -0.86,
+     0.31
+    ]
+   },
+   "expert": "close",
+   "note": "X equals the creature count, so any board of four or more creatures takes Azula with it. In the seat of Electrodominance the whole deck changes by -0.65 as measured and -0.28 with the Reversal combination off."
+  },
+  "Chromatic Star": {
+   "side": "out",
+   "evidence": "illegal",
+   "slot": "Electrodominance",
+   "delta_W": -0.12,
+   "ci99": [
+    -0.45,
+    0.22
+   ],
+   "pods": {
+    "wide": -0.31,
+    "mid": -0.23,
+    "control": 0.24,
+    "friends": -0.14
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": 0.17,
+    "ci99": [
+     -0.4,
+     0.75
+    ]
+   },
+   "expert": "out",
+   "note": "A one-mana filter that replaces itself; it adds no mana and no real card advantage. In the seat of Electrodominance the whole deck changes by -0.12 as measured and +0.17 with the Reversal combination off. Contested: every copy is in Kilo, so this deck cannot have it today (contested.json)."
+  },
+  "Chrome Host Seedshark": {
+   "side": "out",
+   "evidence": "illegal",
+   "slot": "Electrodominance",
+   "delta_W": -0.94,
+   "ci99": [
+    -1.25,
+    -0.62
+   ],
+   "pods": {
+    "wide": -0.68,
+    "mid": -0.88,
+    "control": -0.7,
+    "friends": -1.21
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.54,
+    "ci99": [
+     -1.11,
+     0.02
+    ]
+   },
+   "expert": "close",
+   "note": "A flyer that leaves a body for each spell cast, but each one costs two more mana to wake, mana that another spell uses better, and copies do not count; Electro gives a red for each spell instead of asking for two. In the seat of Electrodominance the whole deck changes by -0.94 as measured and -0.54 with the Reversal combination off. Contested: every copy is in Kilo, so this deck cannot have it today (contested.json)."
+  },
+  "Cloud Key": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Electrodominance",
+   "delta_W": -0.71,
+   "ci99": [
+    -1.03,
+    -0.39
+   ],
+   "pods": {
+    "wide": -0.78,
+    "mid": -0.62,
+    "control": -0.28,
+    "friends": -0.93
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.25,
+    "ci99": [
+     -0.83,
+     0.33
+    ]
+   },
+   "expert": "close",
+   "note": "Three mana to take one off either instants or sorceries, never both; Nightscape Familiar costs two, covers every blue and red spell and blocks, and Glamdring takes off four once it is on Azula. In the seat of Electrodominance the whole deck changes by -0.71 as measured and -0.25 with the Reversal combination off."
+  },
+  "Coastal Piracy": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mana Leak",
+   "delta_W": 0.15,
+   "ci99": [
+    -0.12,
+    0.42
+   ],
+   "pods": {
+    "wide": -0.09,
+    "mid": -0.16,
+    "control": -0.19,
+    "friends": 0.59
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Combustion Man": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Electrodominance",
+   "delta_W": -0.77,
+   "ci99": [
+    -1.08,
+    -0.47
+   ],
+   "pods": {
+    "wide": -0.58,
+    "mid": -0.48,
+    "control": -0.58,
+    "friends": -1.11
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.38,
+    "ci99": [
+     -0.94,
+     0.17
+    ]
+   },
+   "expert": "out",
+   "note": "The permanent's controller can take the damage instead, so a five-drop gives only a soft answer. In the seat of Electrodominance the whole deck changes by -0.77 as measured and -0.38 with the Reversal combination off."
+  },
+  "Coming In Hot": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Electrodominance",
+   "delta_W": -0.39,
+   "ci99": [
+    -0.69,
+    -0.08
+   ],
+   "pods": {
+    "wide": -0.23,
+    "mid": -0.1,
+    "control": -0.33,
+    "friends": -0.63
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.34,
+    "ci99": [
+     -0.9,
+     0.21
+    ]
+   },
+   "expert": "out",
+   "note": "First strike and one power for a turn; it neither draws nor answers anything when copied. In the seat of Electrodominance the whole deck changes by -0.39 as measured and -0.34 with the Reversal combination off."
+  },
+  "Command Bridge": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Smoldering Marsh",
+   "delta_W": -0.01,
+   "ci99": [
+    -0.25,
+    0.23
+   ],
+   "pods": {
+    "wide": -0.11,
+    "mid": -0.2,
+    "control": -0.16,
+    "friends": 0.21
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.53,
+    "ci99": [
+     -0.94,
+     -0.12
+    ]
+   },
+   "expert": "out",
+   "note": "Enters tapped and dies unless you tap another permanent, a shaky way to fix colors. In the seat of Smoldering Marsh the whole deck changes by -0.01 as measured and -0.53 with the Reversal combination off."
+  },
+  "Commander's Sphere": {
+   "side": "out",
+   "evidence": "illegal",
+   "slot": "Chromatic Lantern",
+   "delta_W": 0.16,
+   "ci99": [
+    0.03,
+    0.29
+   ],
+   "pods": {
+    "wide": 0.08,
+    "mid": 0.21,
+    "control": 0.14,
+    "friends": 0.17
+   },
+   "games": 80000,
+   "combo off": {
+    "delta_W": 0.03,
+    "ci99": [
+     -0.37,
+     0.42
+    ]
+   },
+   "expert": "out",
+   "note": "Three mana on the turn she should be cast; the late card it gives back arrives when the deck already draws. In the seat of Chromatic Lantern the whole deck changes by +0.16 as measured and +0.03 with the Reversal combination off. Contested: every copy is in Ezio and Kilo, so this deck cannot have it today (contested.json)."
+  },
+  "Coretapper": {
+   "side": "out",
+   "evidence": "illegal",
+   "slot": "Electrodominance",
+   "delta_W": -0.5,
+   "ci99": [
+    -0.81,
+    -0.18
+   ],
+   "pods": {
+    "wide": -0.25,
+    "mid": -0.43,
+    "control": -0.08,
+    "friends": -0.86
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": 0.12,
+    "ci99": [
+     -0.45,
+     0.7
+    ]
+   },
+   "expert": "out",
+   "note": "It charges only Everflowing Chalice, one card of the list, and is a small body with no other text; Electro works with 34 instants and sorceries. In the seat of Electrodominance the whole deck changes by -0.50 as measured and +0.12 with the Reversal combination off. Contested: every copy is in Kilo, so this deck cannot have it today (contested.json)."
+  },
+  "Cover of Darkness": {
+   "side": "out",
+   "evidence": "illegal",
+   "slot": "Electrodominance",
+   "delta_W": -0.87,
+   "ci99": [
+    -1.19,
+    -0.55
+   ],
+   "pods": {
+    "wide": -0.7,
+    "mid": -0.87,
+    "control": -0.44,
+    "friends": -1.17
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.33,
+    "ci99": [
+     -0.9,
+     0.25
+    ]
+   },
+   "expert": "out",
+   "note": "Fear for one creature, with black and artifact creatures still able to block; making her unblockable in every game is worth about three points of W, so a part of it is a small part of that. In the seat of Electrodominance the whole deck changes by -0.87 as measured and -0.33 with the Reversal combination off. Contested: every copy is in Ezio, so this deck cannot have it today (contested.json)."
+  },
+  "Cramped Vents // Access Maze": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Electrodominance",
+   "delta_W": -0.74,
+   "ci99": [
+    -1.06,
+    -0.43
+   ],
+   "pods": {
+    "wide": -0.68,
+    "mid": -0.7,
+    "control": -0.44,
+    "friends": -0.96
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.4,
+    "ci99": [
+     -0.96,
+     0.17
+    ]
+   },
+   "expert": "out",
+   "note": "Four mana at sorcery speed for six damage to a creature, and seven more to pay one spell a turn with life; Terminate kills any creature for two at instant speed. In the seat of Electrodominance the whole deck changes by -0.74 as measured and -0.40 with the Reversal combination off."
+  },
+  "Cruel Administrator": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mana Leak",
+   "delta_W": 0.03,
+   "ci99": [
+    -0.22,
+    0.29
+   ],
+   "pods": {
+    "wide": 0.01,
+    "mid": -0.12,
+    "control": -0.35,
+    "friends": 0.31
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Cryogen Relic": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Electrodominance",
+   "delta_W": 0.35,
+   "ci99": [
+    0.25,
+    0.46
+   ],
+   "pods": {
+    "wide": 0.4,
+    "mid": 0.27,
+    "control": 0.62,
+    "friends": 0.23
+   },
+   "games": 240000,
+   "combo off": {
+    "delta_W": 0.16,
+    "ci99": [
+     -0.43,
+     0.75
+    ]
+   },
+   "expert": "out",
+   "note": "It does net one card, but over four mana and two steps, all at sorcery speed for the first card; Consider replaces itself for one mana and is copied. In the seat of Electrodominance the whole deck changes by +0.35 as measured and +0.16 with the Reversal combination off. A close call: under the mark of .50."
+  },
+  "Crystal Skull, Isu Spyglass": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Electrodominance",
+   "delta_W": -0.18,
+   "ci99": [
+    -0.53,
+    0.18
+   ],
+   "pods": {
+    "wide": -0.1,
+    "mid": -0.06,
+    "control": 0.62,
+    "friends": -0.68
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": 0.05,
+    "ci99": [
+     -0.56,
+     0.66
+    ]
+   },
+   "expert": "out",
+   "note": "It taps for blue and plays historic cards from the top, two cards in ten here; the four mana compete with Archmage Emeritus, which draws from every instant. In the seat of Electrodominance the whole deck changes by -0.18 as measured and +0.05 with the Reversal combination off."
+  },
+  "Crystalline Crawler": {
+   "side": "out",
+   "evidence": "illegal",
+   "slot": "Electrodominance",
+   "delta_W": -0.29,
+   "ci99": [
+    -0.62,
+    0.03
+   ],
+   "pods": {
+    "wide": 0.33,
+    "mid": -0.24,
+    "control": 0.03,
+    "friends": -0.8
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": 0.12,
+    "ci99": [
+     -0.45,
+     0.7
+    ]
+   },
+   "expert": "out",
+   "note": "Four mana on her own turn, a creature that dies to every sweeper, and nothing for the combat window. In the seat of Electrodominance the whole deck changes by -0.29 as measured and +0.12 with the Reversal combination off. Contested: every copy is in Kilo, so this deck cannot have it today (contested.json)."
+  },
+  "Cunning Maneuver": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Electrodominance",
+   "delta_W": -0.07,
+   "ci99": [
+    -0.38,
+    0.24
+   ],
+   "pods": {
+    "wide": 0.12,
+    "mid": -0.02,
+    "control": -0.07,
+    "friends": -0.19
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.01,
+    "ci99": [
+     -0.57,
+     0.55
+    ]
+   },
+   "expert": "out",
+   "note": "Same cost and also paid by firebending, but each card costs two more mana through a Clue and there is no trample; Fists of Flame draws at once and grows with every card drawn. In the seat of Electrodominance the whole deck changes by -0.07 as measured and -0.01 with the Reversal combination off."
+  },
+  "Cursed Recording": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mana Leak",
+   "delta_W": -0.55,
+   "ci99": [
+    -0.85,
+    -0.26
+   ],
+   "pods": {
+    "wide": -0.77,
+    "mid": -0.44,
+    "control": -0.23,
+    "friends": -0.66
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Day of Black Sun": {
+   "side": "out",
+   "evidence": "illegal",
+   "slot": "Electrodominance",
+   "delta_W": -0.75,
+   "ci99": [
+    -1.07,
+    -0.42
+   ],
+   "pods": {
+    "wide": -0.28,
+    "mid": -0.79,
+    "control": -0.68,
+    "friends": -0.99
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.29,
+    "ci99": [
+     -0.86,
+     0.28
+    ]
+   },
+   "expert": "in",
+   "note": "With X high enough for the big creatures it also destroys Azula and our own board. In the seat of Electrodominance the whole deck changes by -0.75 as measured and -0.29 with the Reversal combination off. Contested: every copy is in Ezio, so this deck cannot have it today (contested.json)."
+  },
+  "Deadeye Navigator": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mana Leak",
+   "delta_W": -0.01,
+   "ci99": [
+    -0.26,
+    0.24
+   ],
+   "pods": {
+    "wide": 0.02,
+    "mid": -0.12,
+    "control": -0.32,
+    "friends": 0.18
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Deadly Derision": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mana Leak",
+   "delta_W": 0.36,
+   "ci99": [
+    0.08,
+    0.64
+   ],
+   "pods": {
+    "wide": 0.29,
+    "mid": 0.23,
+    "control": -0.04,
+    "friends": 0.66
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Decree of Pain": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mana Leak",
+   "delta_W": 0.59,
+   "ci99": [
+    0.28,
+    0.89
+   ],
+   "pods": {
+    "wide": 0.54,
+    "mid": 0.32,
+    "control": 0.06,
+    "friends": 1.01
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Deepglow Skate": {
+   "side": "out",
+   "evidence": "illegal",
+   "slot": "Electrodominance",
+   "delta_W": -0.82,
+   "ci99": [
+    -1.12,
+    -0.51
+   ],
+   "pods": {
+    "wide": -0.64,
+    "mid": -0.69,
+    "control": -0.52,
+    "friends": -1.12
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.46,
+    "ci99": [
+     -1.02,
+     0.11
+    ]
+   },
+   "expert": "out",
+   "note": "Five mana at sorcery speed to double the counters of the Tome or Narset, when one of the two is in play; otherwise a plain body. In the seat of Electrodominance the whole deck changes by -0.82 as measured and -0.46 with the Reversal combination off. Contested: every copy is in Kilo, so this deck cannot have it today (contested.json)."
+  },
+  "Deflecting Swat": {
+   "side": "out",
+   "evidence": "illegal",
+   "slot": "Shred Memory",
+   "delta_W": 0.03,
+   "ci99": [
+    -0.18,
+    0.23
+   ],
+   "pods": {
+    "wide": 0.12,
+    "mid": 0.13,
+    "control": 0.65,
+    "friends": -0.39
+   },
+   "games": 80000,
+   "combo off": {
+    "delta_W": 1.08,
+    "ci99": [
+     0.45,
+     1.72
+    ]
+   },
+   "expert": "in",
+   "note": "Free while Azula is in play, so it keeps the mana of the window; it would be welcome here, and only the shared copies decide it. In the seat of Shred Memory the whole deck changes by +0.03 as measured and +1.08 with the Reversal combination off. Contested: every copy is in Ezio, so this deck cannot have it today (contested.json)."
+  },
+  "Deny Entry": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Electrodominance",
+   "delta_W": -0.45,
+   "ci99": [
+    -0.77,
+    -0.14
+   ],
+   "pods": {
+    "wide": -0.31,
+    "mid": -0.46,
+    "control": -0.32,
+    "friends": -0.58
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.62,
+    "ci99": [
+     -1.18,
+     -0.05
+    ]
+   },
+   "expert": "close",
+   "note": "Three mana to counter only creature spells, narrower and costlier than the two-mana counters. In the seat of Electrodominance the whole deck changes by -0.45 as measured and -0.62 with the Reversal combination off."
+  },
+  "Diabolic Tutor": {
+   "side": "out",
+   "evidence": "illegal",
+   "slot": "Electrodominance",
+   "delta_W": 0.72,
+   "ci99": [
+    0.59,
+    0.84
+   ],
+   "pods": {
+    "wide": 0.66,
+    "mid": 0.66,
+    "control": 0.62,
+    "friends": 0.83
+   },
+   "games": 240000,
+   "combo off": {
+    "delta_W": 0.12,
+    "ci99": [
+     -0.53,
+     0.78
+    ]
+   },
+   "expert": "in",
+   "note": "Four mana at sorcery speed for one card: the turn it is cast has no window. In the seat of Electrodominance the whole deck changes by +0.72 as measured and +0.12 with the Reversal combination off. Contested: every copy is in Ezio, so this deck cannot have it today (contested.json)."
+  },
+  "Dimir Locket": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Chromatic Lantern",
+   "delta_W": 0.21,
+   "ci99": [
+    0.14,
+    0.28
+   ],
+   "pods": {
+    "wide": 0.23,
+    "mid": 0.36,
+    "control": 0.18,
+    "friends": 0.14
+   },
+   "games": 240000,
+   "combo off": {
+    "delta_W": 0.23,
+    "ci99": [
+     -0.13,
+     0.6
+    ]
+   },
+   "expert": "out",
+   "note": "Three-mana two-color rock, a step behind Signets, Talismans and any-color rocks. In the seat of Chromatic Lantern the whole deck changes by +0.21 as measured and +0.23 with the Reversal combination off. A close call: under the mark of .50."
+  },
+  "Dimir Spybug": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Electrodominance",
+   "delta_W": -0.76,
+   "ci99": [
+    -1.07,
+    -0.46
+   ],
+   "pods": {
+    "wide": -0.56,
+    "mid": -0.56,
+    "control": -0.44,
+    "friends": -1.13
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.36,
+    "ci99": [
+     -0.92,
+     0.2
+    ]
+   },
+   "expert": "out",
+   "note": "A small evasive body that only grows on surveil, with no tie to spells or mana. In the seat of Electrodominance the whole deck changes by -0.76 as measured and -0.36 with the Reversal combination off."
+  },
+  "Dismal Backwater": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Smoldering Marsh",
+   "delta_W": 0.02,
+   "ci99": [
+    -0.21,
+    0.25
+   ],
+   "pods": {
+    "wide": 0.2,
+    "mid": 0.08,
+    "control": -0.06,
+    "friends": -0.06
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.39,
+    "ci99": [
+     -0.76,
+     -0.01
+    ]
+   },
+   "expert": "out",
+   "note": "Plain tapped gain-land; duals that can enter untapped do the same work faster. In the seat of Smoldering Marsh the whole deck changes by +0.02 as measured and -0.39 with the Reversal combination off."
+  },
+  "Dragonfly Swarm": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mana Leak",
+   "delta_W": -0.01,
+   "ci99": [
+    -0.28,
+    0.26
+   ],
+   "pods": {
+    "wide": 0.09,
+    "mid": -0.31,
+    "control": -0.26,
+    "friends": 0.22
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Drill Too Deep": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Electrodominance",
+   "delta_W": -0.62,
+   "ci99": [
+    -0.92,
+    -0.32
+   ],
+   "pods": {
+    "wide": -0.41,
+    "mid": -0.52,
+    "control": -0.33,
+    "friends": -0.92
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.32,
+    "ci99": [
+     -0.88,
+     0.24
+    ]
+   },
+   "expert": "out",
+   "note": "Only destroys artifacts in this list, which flexible answers already cover. In the seat of Electrodominance the whole deck changes by -0.62 as measured and -0.32 with the Reversal combination off."
+  },
+  "Eagle Vision": {
+   "side": "out",
+   "evidence": "illegal",
+   "slot": "Electrodominance",
+   "delta_W": 0.29,
+   "ci99": [
+    0.19,
+    0.39
+   ],
+   "pods": {
+    "wide": 0.34,
+    "mid": -0.01,
+    "control": 0.46,
+    "friends": 0.33
+   },
+   "games": 240000,
+   "combo off": {
+    "delta_W": -0.01,
+    "ci99": [
+     -0.59,
+     0.58
+    ]
+   },
+   "expert": "close",
+   "note": "It asks for combat damage first and is then cast after combat, so it never sees her copy; it is strong only when she connects. In the seat of Electrodominance the whole deck changes by +0.29 as measured and -0.01 with the Reversal combination off. Contested: every copy is in Ezio, so this deck cannot have it today (contested.json)."
+  },
+  "Elsewhere Flask": {
+   "side": "out",
+   "evidence": "illegal",
+   "slot": "Electrodominance",
+   "delta_W": -0.04,
+   "ci99": [
+    -0.36,
+    0.29
+   ],
+   "pods": {
+    "wide": -0.21,
+    "mid": 0.06,
+    "control": 0.32,
+    "friends": -0.17
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": 0.14,
+    "ci99": [
+     -0.43,
+     0.72
+    ]
+   },
+   "expert": "out",
+   "note": "Cantrip artifact whose sacrifice only changes land types, which three colors rarely need. In the seat of Electrodominance the whole deck changes by -0.04 as measured and +0.14 with the Reversal combination off. Contested: every copy is in Toph, so this deck cannot have it today (contested.json)."
+  },
+  "Ember Island Production": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mana Leak",
+   "delta_W": 0.35,
+   "ci99": [
+    0.07,
+    0.63
+   ],
+   "pods": {
+    "wide": 0.2,
+    "mid": 0.45,
+    "control": 0.21,
+    "friends": 0.45
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Embodiment of Fury": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mana Leak",
+   "delta_W": 0.04,
+   "ci99": [
+    -0.22,
+    0.3
+   ],
+   "pods": {
+    "wide": -0.13,
+    "mid": -0.1,
+    "control": -0.17,
+    "friends": 0.3
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Energybending": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Electrodominance",
+   "delta_W": 0.43,
+   "ci99": [
+    0.33,
+    0.53
+   ],
+   "pods": {
+    "wide": 0.68,
+    "mid": 0.29,
+    "control": 0.49,
+    "friends": 0.35
+   },
+   "games": 240000,
+   "combo off": {
+    "delta_W": 0.22,
+    "ci99": [
+     -0.36,
+     0.81
+    ]
+   },
+   "expert": "out",
+   "note": "Two mana to replace itself; the fixing rarely matters and other instants net more cards. In the seat of Electrodominance the whole deck changes by +0.43 as measured and +0.22 with the Reversal combination off. A close call: under the mark of .50."
+  },
+  "Enter the Enigma": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Electrodominance",
+   "delta_W": -0.03,
+   "ci99": [
+    -0.37,
+    0.31
+   ],
+   "pods": {
+    "wide": 0.23,
+    "mid": -0.27,
+    "control": 0.35,
+    "friends": -0.23
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.19,
+    "ci99": [
+     -0.79,
+     0.4
+    ]
+   },
+   "expert": "close",
+   "note": "A sorcery cast before combat: one attack gets through and it replaces itself. Haunted Cloak helps in every attack, and Rogue's Passage repeats the same line from a land. In the seat of Electrodominance the whole deck changes by -0.03 as measured and -0.19 with the Reversal combination off."
+  },
+  "Escape Detection": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Aether Gale",
+   "delta_W": 1.26,
+   "ci99": [
+    0.96,
+    1.56
+   ],
+   "pods": {
+    "wide": 1.68,
+    "mid": 0.91,
+    "control": 0.79,
+    "friends": 1.46
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Evie Frye": {
+   "side": "out",
+   "evidence": "illegal",
+   "slot": "Electrodominance",
+   "delta_W": -0.48,
+   "ci99": [
+    -0.81,
+    -0.15
+   ],
+   "pods": {
+    "wide": -0.19,
+    "mid": -0.25,
+    "control": -0.32,
+    "friends": -0.82
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.36,
+    "ci99": [
+     -0.94,
+     0.22
+    ]
+   },
+   "expert": "out",
+   "note": "She swaps one card for one mana each turn, and only a discarded creature turns her evasion on, in a deck with eight of them. In the seat of Electrodominance the whole deck changes by -0.48 as measured and -0.36 with the Reversal combination off. Contested: every copy is in Ezio, so this deck cannot have it today (contested.json)."
+  },
+  "Evolving Wilds": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Rogue's Passage",
+   "delta_W": 0.39,
+   "ci99": [
+    0.04,
+    0.73
+   ],
+   "pods": {
+    "wide": -0.03,
+    "mid": 0.59,
+    "control": -0.01,
+    "friends": 0.7
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Experimental Augury": {
+   "side": "out",
+   "evidence": "illegal",
+   "slot": "Electrodominance",
+   "delta_W": 0.99,
+   "ci99": [
+    0.88,
+    1.1
+   ],
+   "pods": {
+    "wide": 1.21,
+    "mid": 0.85,
+    "control": 0.83,
+    "friends": 1.02
+   },
+   "games": 240000,
+   "combo off": {
+    "delta_W": 0.64,
+    "ci99": [
+     0.03,
+     1.24
+    ]
+   },
+   "expert": "in",
+   "note": "Two blue-side mana for the best of three cards, with a counter for Tome or Narset when one is out; Consider and Brainstorm cost half, and Thirst for Knowledge keeps two or three cards for one mana more. In the seat of Electrodominance the whole deck changes by +0.99 as measured and +0.64 with the Reversal combination off. Contested: every copy is in Kilo, so this deck cannot have it today (contested.json)."
+  },
+  "Failed Fording": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Aether Gale",
+   "delta_W": 0.33,
+   "ci99": [
+    0.09,
+    0.56
+   ],
+   "pods": {
+    "wide": 0.58,
+    "mid": 0.19,
+    "control": 0.41,
+    "friends": 0.23
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Faithless Looting": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Notion Rain",
+   "delta_W": -0.19,
+   "ci99": [
+    -0.33,
+    -0.04
+   ],
+   "pods": {
+    "wide": 0.02,
+    "mid": -0.09,
+    "control": -0.28,
+    "friends": -0.29
+   },
+   "games": 200000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Fatal Push": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Aether Gale",
+   "delta_W": 0.27,
+   "ci99": [
+    0.03,
+    0.51
+   ],
+   "pods": {
+    "wide": 0.54,
+    "mid": 0.15,
+    "control": 0.53,
+    "friends": 0.07
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Feed the Swarm": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mana Leak",
+   "delta_W": -0.08,
+   "ci99": [
+    -0.36,
+    0.19
+   ],
+   "pods": {
+    "wide": -0.32,
+    "mid": -0.19,
+    "control": -0.04,
+    "friends": 0.07
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Fellwar Stone": {
+   "side": "out",
+   "evidence": "illegal",
+   "slot": "Izzet Signet",
+   "delta_W": 0.26,
+   "ci99": [
+    0.14,
+    0.38
+   ],
+   "pods": {
+    "wide": 0.33,
+    "mid": 0.27,
+    "control": 0.16,
+    "friends": 0.27
+   },
+   "games": 80000,
+   "combo off": {
+    "delta_W": 0.06,
+    "ci99": [
+     -0.3,
+     0.42
+    ]
+   },
+   "expert": "in",
+   "note": "A rock at two mana whose colour depends on the lands of the opponents. In the seat of Izzet Signet the whole deck changes by +0.26 as measured and +0.06 with the Reversal combination off. Contested: every copy is in Ezio, so this deck cannot have it today (contested.json)."
+  },
+  "Fire Nation Attacks": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mana Leak",
+   "delta_W": -0.04,
+   "ci99": [
+    -0.31,
+    0.22
+   ],
+   "pods": {
+    "wide": 0.17,
+    "mid": -0.14,
+    "control": -0.28,
+    "friends": 0.02
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Fire Nation Sentinels": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Electrodominance",
+   "delta_W": -0.71,
+   "ci99": [
+    -1.02,
+    -0.41
+   ],
+   "pods": {
+    "wide": -0.53,
+    "mid": -0.48,
+    "control": -0.54,
+    "friends": -1.01
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.39,
+    "ci99": [
+     -0.95,
+     0.18
+    ]
+   },
+   "expert": "out",
+   "note": "A pump payoff that needs opposing creatures to die, for a deck with few bodies. In the seat of Electrodominance the whole deck changes by -0.71 as measured and -0.39 with the Reversal combination off."
+  },
+  "Fire Sages": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Electrodominance",
+   "delta_W": -0.66,
+   "ci99": [
+    -0.98,
+    -0.34
+   ],
+   "pods": {
+    "wide": -0.33,
+    "mid": -0.5,
+    "control": -0.41,
+    "friends": -1.02
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.17,
+    "ci99": [
+     -0.74,
+     0.41
+    ]
+   },
+   "expert": "out",
+   "note": "One red per attack from a small body that rarely survives combat. In the seat of Electrodominance the whole deck changes by -0.66 as measured and -0.17 with the Reversal combination off."
+  },
+  "Firebender Ascension": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mana Leak",
+   "delta_W": 0.08,
+   "ci99": [
+    -0.2,
+    0.35
+   ],
+   "pods": {
+    "wide": 0.21,
+    "mid": -0.13,
+    "control": -0.47,
+    "friends": 0.38
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Firebending Lesson": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mana Leak",
+   "delta_W": 0.11,
+   "ci99": [
+    -0.18,
+    0.39
+   ],
+   "pods": {
+    "wide": 0.24,
+    "mid": -0.14,
+    "control": -0.14,
+    "friends": 0.28
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Frostcliff Siege": {
+   "side": "out",
+   "evidence": "illegal",
+   "slot": "Hidden Footblade",
+   "delta_W": -0.33,
+   "ci99": [
+    -0.56,
+    -0.1
+   ],
+   "pods": {
+    "wide": -0.37,
+    "mid": -0.63,
+    "control": -0.19,
+    "friends": -0.23
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": 0.03,
+    "ci99": [
+     -0.36,
+     0.43
+    ]
+   },
+   "expert": "in",
+   "note": "It must choose between haste and cards as it enters; free haste for her in every game is worth less than one point of W to this deck. In the seat of Hidden Footblade the whole deck changes by -0.33 as measured and +0.03 with the Reversal combination off. Contested: every copy is in Ezio, so this deck cannot have it today (contested.json)."
+  },
+  "Get Out": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mana Leak",
+   "delta_W": 0.07,
+   "ci99": [
+    -0.18,
+    0.31
+   ],
+   "pods": {
+    "wide": -0.01,
+    "mid": -0.02,
+    "control": 0.01,
+    "friends": 0.18
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Glimpse the Cosmos": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Electrodominance",
+   "delta_W": 0.32,
+   "ci99": [
+    0.21,
+    0.43
+   ],
+   "pods": {
+    "wide": 0.48,
+    "mid": 0.3,
+    "control": 0.49,
+    "friends": 0.17
+   },
+   "games": 240000,
+   "combo off": {
+    "delta_W": 0.03,
+    "ci99": [
+     -0.57,
+     0.63
+    ]
+   },
+   "expert": "out",
+   "note": "Sorcery that nets no extra card without a Giant. In the seat of Electrodominance the whole deck changes by +0.32 as measured and +0.03 with the Reversal combination off. A close call: under the mark of .50."
+  },
+  "Go for the Throat": {
+   "side": "out",
+   "evidence": "illegal",
+   "slot": "Electrodominance",
+   "delta_W": -0.61,
+   "ci99": [
+    -0.92,
+    -0.3
+   ],
+   "pods": {
+    "wide": -0.4,
+    "mid": -0.75,
+    "control": -0.43,
+    "friends": -0.74
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.3,
+    "ci99": [
+     -0.86,
+     0.25
+    ]
+   },
+   "expert": "close",
+   "note": "Two mana, any creature that is not an artifact; it is all black, so firebending pays only the generic half, and the number of answers in the deck already covers the plan's minimum. In the seat of Electrodominance the whole deck changes by -0.61 as measured and -0.30 with the Reversal combination off. Contested: every copy is in Ezio, so this deck cannot have it today (contested.json)."
+  },
+  "Goblin Bombardment": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mana Leak",
+   "delta_W": -0.12,
+   "ci99": [
+    -0.38,
+    0.13
+   ],
+   "pods": {
+    "wide": -0.37,
+    "mid": -0.06,
+    "control": -0.1,
+    "friends": -0.04
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Goblin Electromancer": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Aether Gale",
+   "delta_W": 0.3,
+   "ci99": [
+    0.02,
+    0.58
+   ],
+   "pods": {
+    "wide": 0.58,
+    "mid": 0.15,
+    "control": 0.51,
+    "friends": 0.12
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Great Furnace": {
+   "side": "out",
+   "evidence": "illegal",
+   "slot": "Fire Nation Palace",
+   "delta_W": 0.19,
+   "ci99": [
+    0.09,
+    0.28
+   ],
+   "pods": {
+    "wide": 0.14,
+    "mid": 0.14,
+    "control": 0.08,
+    "friends": 0.28
+   },
+   "games": 80000,
+   "combo off": {
+    "delta_W": 0.18,
+    "ci99": [
+     -0.12,
+     0.48
+    ]
+   },
+   "expert": "out",
+   "note": "An artifact land that makes only red, no better than a Mountain here. In the seat of Fire Nation Palace the whole deck changes by +0.19 as measured and +0.18 with the Reversal combination off. Contested: every copy is in Kilo, so this deck cannot have it today (contested.json)."
+  },
+  "Halo-Charged Skaab": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Electrodominance",
+   "delta_W": -0.66,
+   "ci99": [
+    -0.98,
+    -0.35
+   ],
+   "pods": {
+    "wide": -0.46,
+    "mid": -0.53,
+    "control": -0.57,
+    "friends": -0.88
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.41,
+    "ci99": [
+     -0.98,
+     0.15
+    ]
+   },
+   "expert": "out",
+   "note": "Five-mana body that returns a spell to the top of the library, slow card flow. In the seat of Electrodominance the whole deck changes by -0.66 as measured and -0.41 with the Reversal combination off."
+  },
+  "Heartless Act": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mana Leak",
+   "delta_W": 0.16,
+   "ci99": [
+    -0.13,
+    0.44
+   ],
+   "pods": {
+    "wide": -0.01,
+    "mid": -0.05,
+    "control": -0.15,
+    "friends": 0.49
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Hero's Downfall": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mana Leak",
+   "delta_W": 0.16,
+   "ci99": [
+    -0.12,
+    0.44
+   ],
+   "pods": {
+    "wide": 0.21,
+    "mid": -0.06,
+    "control": -0.24,
+    "friends": 0.44
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Hired Blade": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Electrodominance",
+   "delta_W": -0.79,
+   "ci99": [
+    -1.09,
+    -0.49
+   ],
+   "pods": {
+    "wide": -0.62,
+    "mid": -0.49,
+    "control": -0.44,
+    "friends": -1.2
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.22,
+    "ci99": [
+     -0.78,
+     0.35
+    ]
+   },
+   "expert": "out",
+   "note": "A vanilla flash body; copying it only adds a second blank creature. In the seat of Electrodominance the whole deck changes by -0.79 as measured and -0.22 with the Reversal combination off."
+  },
+  "Honest Work": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mana Leak",
+   "delta_W": 0.07,
+   "ci99": [
+    -0.21,
+    0.36
+   ],
+   "pods": {
+    "wide": -0.18,
+    "mid": -0.07,
+    "control": -0.17,
+    "friends": 0.4
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Ice Tunnel": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Fire Nation Palace",
+   "delta_W": 0.22,
+   "ci99": [
+    0.14,
+    0.31
+   ],
+   "pods": {
+    "wide": 0.22,
+    "mid": 0.04,
+    "control": 0.15,
+    "friends": 0.35
+   },
+   "games": 240000,
+   "combo off": {
+    "delta_W": -0.09,
+    "ci99": [
+     -0.48,
+     0.3
+    ]
+   },
+   "expert": "out",
+   "note": "A tapped snow dual with no extra use, behind every other blue-black land. In the seat of Fire Nation Palace the whole deck changes by +0.22 as measured and -0.09 with the Reversal combination off. A close call: under the mark of .50."
+  },
+  "Imp's Mischief": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Aether Gale",
+   "delta_W": 0.47,
+   "ci99": [
+    0.2,
+    0.75
+   ],
+   "pods": {
+    "wide": 0.53,
+    "mid": 0.27,
+    "control": 1.19,
+    "friends": 0.19
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Infernal Grasp": {
+   "side": "out",
+   "evidence": "illegal",
+   "slot": "Electrodominance",
+   "delta_W": -0.76,
+   "ci99": [
+    -1.08,
+    -0.45
+   ],
+   "pods": {
+    "wide": -0.62,
+    "mid": -0.81,
+    "control": -0.41,
+    "friends": -0.98
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.53,
+    "ci99": [
+     -1.09,
+     0.03
+    ]
+   },
+   "expert": "in",
+   "note": "Any creature for two mana, at two life for each resolution, copies included; it is all black, so firebending pays only the generic half. In the seat of Electrodominance the whole deck changes by -0.76 as measured and -0.53 with the Reversal combination off. Contested: every copy is in Ezio, so this deck cannot have it today (contested.json)."
+  },
+  "Insight Engine": {
+   "side": "out",
+   "evidence": "illegal",
+   "slot": "Electrodominance",
+   "delta_W": 0.33,
+   "ci99": [
+    0.22,
+    0.44
+   ],
+   "pods": {
+    "wide": 0.33,
+    "mid": -0.02,
+    "control": 0.59,
+    "friends": 0.38
+   },
+   "games": 240000,
+   "combo off": {
+    "delta_W": 0.2,
+    "ci99": [
+     -0.39,
+     0.78
+    ]
+   },
+   "expert": "out",
+   "note": "Two mana in every turn, taken from the copied instants, and its first card comes a turn after it lands. In the seat of Electrodominance the whole deck changes by +0.33 as measured and +0.20 with the Reversal combination off. Contested: every copy is in Kilo, so this deck cannot have it today (contested.json)."
+  },
+  "Intruder Alarm": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Electrodominance",
+   "delta_W": -0.8,
+   "ci99": [
+    -1.1,
+    -0.5
+   ],
+   "pods": {
+    "wide": -0.63,
+    "mid": -0.58,
+    "control": -0.44,
+    "friends": -1.16
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.24,
+    "ci99": [
+     -0.8,
+     0.33
+    ]
+   },
+   "expert": "out",
+   "note": "Creatures no longer untap in the untap step, and every creature that enters untaps the opponents' creatures too. Its only loop here asks for Xerex Strobe-Knight, a card that does little without it. In the seat of Electrodominance the whole deck changes by -0.80 as measured and -0.24 with the Reversal combination off."
+  },
+  "Inundate": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mana Leak",
+   "delta_W": -0.04,
+   "ci99": [
+    -0.32,
+    0.24
+   ],
+   "pods": {
+    "wide": -0.03,
+    "mid": -0.32,
+    "control": -0.35,
+    "friends": 0.25
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "It'll Quench Ya!": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Aether Gale",
+   "delta_W": 0.08,
+   "ci99": [
+    -0.03,
+    0.18
+   ],
+   "pods": {
+    "wide": 0.16,
+    "mid": -0.01,
+    "control": 0.37,
+    "friends": -0.08
+   },
+   "games": 200000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Jacob Frye": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Aether Gale",
+   "delta_W": 0.17,
+   "ci99": [
+    -0.07,
+    0.41
+   ],
+   "pods": {
+    "wide": 0.39,
+    "mid": 0.1,
+    "control": 0.15,
+    "friends": 0.11
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Jhoira, Weatherlight Captain": {
+   "side": "out",
+   "evidence": "illegal",
+   "slot": "Electrodominance",
+   "delta_W": -0.66,
+   "ci99": [
+    -0.97,
+    -0.34
+   ],
+   "pods": {
+    "wide": -0.55,
+    "mid": -0.4,
+    "control": -0.3,
+    "friends": -1.01
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.2,
+    "ci99": [
+     -0.76,
+     0.37
+    ]
+   },
+   "expert": "out",
+   "note": "Most historic cards of the deck are rocks and Equipment cast before she would land, and no instant draws with her. In the seat of Electrodominance the whole deck changes by -0.66 as measured and -0.20 with the Reversal combination off. Contested: every copy is in Kilo, so this deck cannot have it today (contested.json)."
+  },
+  "Karn's Sylex": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mana Leak",
+   "delta_W": -0.0,
+   "ci99": [
+    -0.26,
+    0.26
+   ],
+   "pods": {
+    "wide": -0.09,
+    "mid": -0.12,
+    "control": -0.05,
+    "friends": 0.13
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Karsus Depthguard": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Electrodominance",
+   "delta_W": -0.7,
+   "ci99": [
+    -1.01,
+    -0.39
+   ],
+   "pods": {
+    "wide": -0.39,
+    "mid": -0.5,
+    "control": -0.45,
+    "friends": -1.08
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.23,
+    "ci99": [
+     -0.8,
+     0.33
+    ]
+   },
+   "expert": "out",
+   "note": "A defender that needs its power pumped to five before it can attack. In the seat of Electrodominance the whole deck changes by -0.70 as measured and -0.23 with the Reversal combination off."
+  },
+  "Koh, the Face Stealer": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Electrodominance",
+   "delta_W": -0.77,
+   "ci99": [
+    -1.07,
+    -0.47
+   ],
+   "pods": {
+    "wide": -0.56,
+    "mid": -0.69,
+    "control": -0.56,
+    "friends": -1.02
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.54,
+    "ci99": [
+     -1.1,
+     0.02
+    ]
+   },
+   "expert": "out",
+   "note": "Six mana at sorcery speed to exile one creature and borrow abilities. In the seat of Electrodominance the whole deck changes by -0.77 as measured and -0.54 with the Reversal combination off."
+  },
+  "Labyrinth Adversary": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Electrodominance",
+   "delta_W": -0.89,
+   "ci99": [
+    -1.19,
+    -0.58
+   ],
+   "pods": {
+    "wide": -0.83,
+    "mid": -0.78,
+    "control": -0.59,
+    "friends": -1.11
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.43,
+    "ci99": [
+     -0.99,
+     0.12
+    ]
+   },
+   "expert": "out",
+   "note": "Stops only one blocker per attack, useless against a wide board, on a four-mana body. In the seat of Electrodominance the whole deck changes by -0.89 as measured and -0.43 with the Reversal combination off."
+  },
+  "Lightning Axe": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Aether Gale",
+   "delta_W": 0.06,
+   "ci99": [
+    -0.2,
+    0.32
+   ],
+   "pods": {
+    "wide": 0.31,
+    "mid": -0.03,
+    "control": 0.24,
+    "friends": -0.11
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Lightning Strike": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mana Leak",
+   "delta_W": 0.23,
+   "ci99": [
+    0.12,
+    0.35
+   ],
+   "pods": {
+    "wide": 0.32,
+    "mid": 0.16,
+    "control": -0.18,
+    "friends": 0.43
+   },
+   "games": 200000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Lion Vulture": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mana Leak",
+   "delta_W": 0.39,
+   "ci99": [
+    0.11,
+    0.66
+   ],
+   "pods": {
+    "wide": 0.24,
+    "mid": 0.23,
+    "control": 0.05,
+    "friends": 0.71
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Liquimetal Coating": {
+   "side": "out",
+   "evidence": "illegal",
+   "slot": "Electrodominance",
+   "delta_W": -0.76,
+   "ci99": [
+    -1.06,
+    -0.46
+   ],
+   "pods": {
+    "wide": -0.57,
+    "mid": -0.54,
+    "control": -0.44,
+    "friends": -1.12
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.03,
+    "ci99": [
+     -0.59,
+     0.54
+    ]
+   },
+   "expert": "out",
+   "note": "It only destroys a permanent together with an artifact removal spell such as Kolaghan's Command, and alone the Coating does nothing; Chaos Warp answers any permanent by itself. In the seat of Electrodominance the whole deck changes by -0.76 as measured and -0.03 with the Reversal combination off. Contested: every copy is in Toph, so this deck cannot have it today (contested.json)."
+  },
+  "Lithoform Engine": {
+   "side": "out",
+   "evidence": "illegal",
+   "slot": "Electrodominance",
+   "delta_W": -0.92,
+   "ci99": [
+    -1.24,
+    -0.61
+   ],
+   "pods": {
+    "wide": -1.06,
+    "mid": -0.82,
+    "control": -0.5,
+    "friends": -1.12
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.48,
+    "ci99": [
+     -1.04,
+     0.09
+    ]
+   },
+   "expert": "close",
+   "note": "Four mana to land and three more for each copy, taken from the turns that should cast spells. In the seat of Electrodominance the whole deck changes by -0.92 as measured and -0.48 with the Reversal combination off. Contested: every copy is in Kilo, so this deck cannot have it today (contested.json)."
+  },
+  "Lo and Li, Twin Tutors": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mana Leak",
+   "delta_W": 0.34,
+   "ci99": [
+    0.07,
+    0.61
+   ],
+   "pods": {
+    "wide": 0.31,
+    "mid": 0.2,
+    "control": 0.09,
+    "friends": 0.55
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Lonely Sandbar": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Smoldering Marsh",
+   "delta_W": 0.03,
+   "ci99": [
+    -0.24,
+    0.31
+   ],
+   "pods": {
+    "wide": 0.16,
+    "mid": 0.06,
+    "control": -0.23,
+    "friends": 0.08
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.39,
+    "ci99": [
+     -0.83,
+     0.04
+    ]
+   },
+   "expert": "out",
+   "note": "A tapped blue-only land in a three-color deck with better duals. In the seat of Smoldering Marsh the whole deck changes by +0.03 as measured and -0.39 with the Reversal combination off."
+  },
+  "Lost Days": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mana Leak",
+   "delta_W": 0.44,
+   "ci99": [
+    0.15,
+    0.73
+   ],
+   "pods": {
+    "wide": 0.23,
+    "mid": 0.06,
+    "control": -0.0,
+    "friends": 0.95
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Loyal Inventor": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Aether Gale",
+   "delta_W": 0.29,
+   "ci99": [
+    0.01,
+    0.56
+   ],
+   "pods": {
+    "wide": 0.78,
+    "mid": 0.22,
+    "control": 0.36,
+    "friends": 0.04
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Lydia Frye": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Aether Gale",
+   "delta_W": 0.19,
+   "ci99": [
+    -0.05,
+    0.43
+   ],
+   "pods": {
+    "wide": 0.35,
+    "mid": 0.19,
+    "control": 0.28,
+    "friends": 0.07
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Malcolm, the Eyes": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Aether Gale",
+   "delta_W": 0.14,
+   "ci99": [
+    -0.13,
+    0.41
+   ],
+   "pods": {
+    "wide": 0.14,
+    "mid": -0.11,
+    "control": 0.44,
+    "friends": 0.11
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Mask of Griselbrand": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mana Leak",
+   "delta_W": 0.04,
+   "ci99": [
+    -0.23,
+    0.3
+   ],
+   "pods": {
+    "wide": 0.03,
+    "mid": 0.01,
+    "control": -0.26,
+    "friends": 0.2
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Mechanical Glider": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Aether Gale",
+   "delta_W": -0.05,
+   "ci99": [
+    -0.31,
+    0.2
+   ],
+   "pods": {
+    "wide": 0.14,
+    "mid": -0.35,
+    "control": 0.26,
+    "friends": -0.15
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Mephitic Vapors": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Aether Gale",
+   "delta_W": 0.31,
+   "ci99": [
+    0.09,
+    0.54
+   ],
+   "pods": {
+    "wide": 0.5,
+    "mid": 0.18,
+    "control": 0.53,
+    "friends": 0.18
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Merciless Harlequin": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mana Leak",
+   "delta_W": 0.34,
+   "ci99": [
+    0.05,
+    0.63
+   ],
+   "pods": {
+    "wide": 0.34,
+    "mid": 0.38,
+    "control": 0.04,
+    "friends": 0.46
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Meteor Sword": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Electrodominance",
+   "delta_W": -0.71,
+   "ci99": [
+    -1.02,
+    -0.41
+   ],
+   "pods": {
+    "wide": -0.65,
+    "mid": -0.74,
+    "control": -0.46,
+    "friends": -0.86
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.27,
+    "ci99": [
+     -0.83,
+     0.29
+    ]
+   },
+   "expert": "out",
+   "note": "Seven mana to destroy one permanent and buff a creature. In the seat of Electrodominance the whole deck changes by -0.71 as measured and -0.27 with the Reversal combination off."
+  },
+  "Mindslaver": {
+   "side": "out",
+   "evidence": "illegal",
+   "slot": "Electrodominance",
+   "delta_W": -0.74,
+   "ci99": [
+    -1.05,
+    -0.43
+   ],
+   "pods": {
+    "wide": -0.6,
+    "mid": -0.63,
+    "control": -0.47,
+    "friends": -1.0
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.27,
+    "ci99": [
+     -0.83,
+     0.29
+    ]
+   },
+   "expert": "out",
+   "note": "Ten mana for one turn of one player leaves two who answer. The owner played it and disliked it: the table turns against him, a cost the simulator does not see. His choice. In the seat of Electrodominance the whole deck changes by -0.74 as measured and -0.27 with the Reversal combination off. Never on a number: the owner played it and disliked it (the table turns against him): it never enters on a number."
+  },
+  "Mirrodin Avenged": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Electrodominance",
+   "delta_W": -0.35,
+   "ci99": [
+    -0.67,
+    -0.03
+   ],
+   "pods": {
+    "wide": -0.22,
+    "mid": -0.28,
+    "control": -0.38,
+    "friends": -0.44
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.8,
+    "ci99": [
+     -1.37,
+     -0.22
+    ]
+   },
+   "expert": "out",
+   "note": "Needs the target damaged first, so it often sits dead in hand. In the seat of Electrodominance the whole deck changes by -0.35 as measured and -0.80 with the Reversal combination off."
+  },
+  "Mishra's Bauble": {
+   "side": "out",
+   "evidence": "illegal",
+   "slot": "Electrodominance",
+   "delta_W": 0.16,
+   "ci99": [
+    0.05,
+    0.27
+   ],
+   "pods": {
+    "wide": 0.4,
+    "mid": -0.01,
+    "control": 0.35,
+    "friends": 0.02
+   },
+   "games": 240000,
+   "combo off": {
+    "delta_W": 0.12,
+    "ci99": [
+     -0.47,
+     0.71
+    ]
+   },
+   "expert": "out",
+   "note": "Free, but the card comes at the next upkeep, and as an artifact without flash it cannot be cast in her combat to be copied; Consider is two cards there. In the seat of Electrodominance the whole deck changes by +0.16 as measured and +0.12 with the Reversal combination off. Contested: every copy is in Toph, so this deck cannot have it today (contested.json)."
+  },
+  "Misthios's Fury": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Shred Memory",
+   "delta_W": -1.02,
+   "ci99": [
+    -1.38,
+    -0.66
+   ],
+   "pods": {
+    "wide": -0.82,
+    "mid": -1.35,
+    "control": -0.6,
+    "friends": -1.16
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": 0.07,
+    "ci99": [
+     -0.52,
+     0.67
+    ]
+   },
+   "expert": "out",
+   "note": "Three damage to a creature, and the extra two damage needs an Equipment; Kolaghan's Command gives two damage and a second effect, and it can destroy a Sol Ring or an Equipment of theirs instead. In the seat of Shred Memory the whole deck changes by -1.02 as measured and +0.07 with the Reversal combination off."
+  },
+  "Moraug, Fury of Akoum": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mana Leak",
+   "delta_W": -0.09,
+   "ci99": [
+    -0.34,
+    0.17
+   ],
+   "pods": {
+    "wide": -0.0,
+    "mid": -0.3,
+    "control": -0.42,
+    "friends": 0.15
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Most Valuable Slayer": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Electrodominance",
+   "delta_W": -0.7,
+   "ci99": [
+    -1.0,
+    -0.4
+   ],
+   "pods": {
+    "wide": -0.57,
+    "mid": -0.43,
+    "control": -0.6,
+    "friends": -0.96
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.36,
+    "ci99": [
+     -0.92,
+     0.2
+    ]
+   },
+   "expert": "out",
+   "note": "A four-drop that grants one first strike per attack. In the seat of Electrodominance the whole deck changes by -0.70 as measured and -0.36 with the Reversal combination off."
+  },
+  "Murder": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Electrodominance",
+   "delta_W": -0.7,
+   "ci99": [
+    -1.0,
+    -0.39
+   ],
+   "pods": {
+    "wide": -0.45,
+    "mid": -0.77,
+    "control": -0.39,
+    "friends": -0.94
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.32,
+    "ci99": [
+     -0.87,
+     0.24
+    ]
+   },
+   "expert": "close",
+   "note": "Plain kill for three mana, strictly behind the two-mana instants that do the same here. In the seat of Electrodominance the whole deck changes by -0.70 as measured and -0.32 with the Reversal combination off."
+  },
+  "Murderous Cut": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mana Leak",
+   "delta_W": 0.18,
+   "ci99": [
+    -0.11,
+    0.46
+   ],
+   "pods": {
+    "wide": 0.01,
+    "mid": 0.06,
+    "control": -0.07,
+    "friends": 0.44
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Nebelgast Herald": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mana Leak",
+   "delta_W": -0.03,
+   "ci99": [
+    -0.29,
+    0.24
+   ],
+   "pods": {
+    "wide": 0.04,
+    "mid": -0.03,
+    "control": -0.28,
+    "friends": 0.07
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Neonate's Rush": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Electrodominance",
+   "delta_W": 0.29,
+   "ci99": [
+    0.19,
+    0.39
+   ],
+   "pods": {
+    "wide": 0.58,
+    "mid": -0.01,
+    "control": 0.29,
+    "friends": 0.3
+   },
+   "games": 240000,
+   "combo off": {
+    "delta_W": 0.1,
+    "ci99": [
+     -0.48,
+     0.69
+    ]
+   },
+   "expert": "out",
+   "note": "Three mana for one damage and a card, too weak for what it costs. In the seat of Electrodominance the whole deck changes by +0.29 as measured and +0.10 with the Reversal combination off. A close call: under the mark of .50."
+  },
+  "North Pole Patrol": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Electrodominance",
+   "delta_W": -0.5,
+   "ci99": [
+    -0.82,
+    -0.19
+   ],
+   "pods": {
+    "wide": -0.27,
+    "mid": -0.31,
+    "control": -0.29,
+    "friends": -0.83
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.02,
+    "ci99": [
+     -0.59,
+     0.55
+    ]
+   },
+   "expert": "out",
+   "note": "Untaps or taps one permanent per tap, slow and fragile support. In the seat of Electrodominance the whole deck changes by -0.50 as measured and -0.02 with the Reversal combination off."
+  },
+  "Notion Rain": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Electrodominance",
+   "delta_W": 0.45,
+   "ci99": [
+    0.34,
+    0.56
+   ],
+   "pods": {
+    "wide": 0.45,
+    "mid": 0.39,
+    "control": 0.79,
+    "friends": 0.3
+   },
+   "games": 240000,
+   "combo off": {
+    "delta_W": 0.17,
+    "ci99": [
+     -0.44,
+     0.78
+    ]
+   },
+   "expert": "out",
+   "note": "Sorcery draw two with self-damage, rarely copied. In the seat of Electrodominance the whole deck changes by +0.45 as measured and +0.17 with the Reversal combination off. A close call: under the mark of .50."
+  },
+  "Orvar, the All-Form": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Electrodominance",
+   "delta_W": -0.83,
+   "ci99": [
+    -1.14,
+    -0.52
+   ],
+   "pods": {
+    "wide": -0.76,
+    "mid": -0.59,
+    "control": -0.59,
+    "friends": -1.1
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.58,
+    "ci99": [
+     -1.15,
+     -0.02
+    ]
+   },
+   "expert": "out",
+   "note": "Copies your permanents only when spells target them; legend rule blocks copying Azula. In the seat of Electrodominance the whole deck changes by -0.83 as measured and -0.58 with the Reversal combination off."
+  },
+  "Overpowering Attack": {
+   "side": "out",
+   "evidence": "illegal",
+   "slot": "Electrodominance",
+   "delta_W": -0.72,
+   "ci99": [
+    -1.03,
+    -0.42
+   ],
+   "pods": {
+    "wide": -0.5,
+    "mid": -0.6,
+    "control": -0.41,
+    "friends": -1.06
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.29,
+    "ci99": [
+     -0.84,
+     0.26
+    ]
+   },
+   "expert": "close",
+   "note": "One extra combat: five mana, or three after she has dealt damage and survived, and most games never offer that moment. In the seat of Electrodominance the whole deck changes by -0.72 as measured and -0.29 with the Reversal combination off. Contested: every copy is in Ezio, so this deck cannot have it today (contested.json)."
+  },
+  "Pentad Prism": {
+   "side": "out",
+   "evidence": "illegal",
+   "slot": "Electrodominance",
+   "delta_W": -0.78,
+   "ci99": [
+    -1.14,
+    -0.42
+   ],
+   "pods": {
+    "wide": -0.76,
+    "mid": -0.66,
+    "control": -0.47,
+    "friends": -1.01
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.33,
+    "ci99": [
+     -0.93,
+     0.27
+    ]
+   },
+   "expert": "close",
+   "note": "A one-shot store of two mana on an artifact, weaker than a permanent rock. In the seat of Electrodominance the whole deck changes by -0.78 as measured and -0.33 with the Reversal combination off. Contested: every copy is in Kilo, so this deck cannot have it today (contested.json)."
+  },
+  "Phyrexian Metamorph": {
+   "side": "out",
+   "evidence": "illegal",
+   "slot": "Electrodominance",
+   "delta_W": -0.78,
+   "ci99": [
+    -1.09,
+    -0.47
+   ],
+   "pods": {
+    "wide": -0.62,
+    "mid": -0.6,
+    "control": -0.61,
+    "friends": -1.04
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.28,
+    "ci99": [
+     -0.84,
+     0.29
+    ]
+   },
+   "expert": "close",
+   "note": "It copies the best rock or creature on the table for four, yet a copy of Azula dies to the legend rule and it is cast at sorcery speed; the three-mana Electro helps every combat. In the seat of Electrodominance the whole deck changes by -0.78 as measured and -0.28 with the Reversal combination off. Contested: every copy is in Kilo, so this deck cannot have it today (contested.json)."
+  },
+  "Ponder": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Notion Rain",
+   "delta_W": 0.14,
+   "ci99": [
+    -0.44,
+    0.73
+   ],
+   "pods": {
+    "wide": 0.79,
+    "mid": -0.05,
+    "control": -0.34,
+    "friends": 0.16
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Pristine Talisman": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Electrodominance",
+   "delta_W": -0.14,
+   "ci99": [
+    -0.5,
+    0.21
+   ],
+   "pods": {
+    "wide": 0.16,
+    "mid": -0.09,
+    "control": 0.18,
+    "friends": -0.49
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": 0.2,
+    "ci99": [
+     -0.4,
+     0.8
+    ]
+   },
+   "expert": "out",
+   "note": "Three mana for one colorless and a point of life. In the seat of Electrodominance the whole deck changes by -0.14 as measured and +0.20 with the Reversal combination off."
+  },
+  "Professor Zei, Anthropologist": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mana Leak",
+   "delta_W": 0.67,
+   "ci99": [
+    0.38,
+    0.97
+   ],
+   "pods": {
+    "wide": 0.75,
+    "mid": 0.72,
+    "control": 0.38,
+    "friends": 0.76
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Rags // Riches": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mana Leak",
+   "delta_W": 0.06,
+   "ci99": [
+    -0.22,
+    0.33
+   ],
+   "pods": {
+    "wide": -0.21,
+    "mid": -0.35,
+    "control": -0.02,
+    "friends": 0.42
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Ran and Shaw": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mana Leak",
+   "delta_W": -0.04,
+   "ci99": [
+    -0.29,
+    0.22
+   ],
+   "pods": {
+    "wide": -0.09,
+    "mid": -0.05,
+    "control": -0.36,
+    "friends": 0.16
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Raven Eagle": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Electrodominance",
+   "delta_W": -0.39,
+   "ci99": [
+    -0.72,
+    -0.07
+   ],
+   "pods": {
+    "wide": -0.12,
+    "mid": -0.37,
+    "control": -0.32,
+    "friends": -0.58
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.21,
+    "ci99": [
+     -0.79,
+     0.38
+    ]
+   },
+   "expert": "out",
+   "note": "In the seat of Electrodominance the whole deck changes by -0.39 as measured and -0.21 with the Reversal combination off."
+  },
+  "Reckless Fireweaver": {
+   "side": "out",
+   "evidence": "illegal",
+   "slot": "Electrodominance",
+   "delta_W": -0.59,
+   "ci99": [
+    -0.91,
+    -0.27
+   ],
+   "pods": {
+    "wide": -0.29,
+    "mid": -0.41,
+    "control": -0.33,
+    "friends": -0.97
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.28,
+    "ci99": [
+     -0.85,
+     0.29
+    ]
+   },
+   "expert": "close",
+   "note": "Treasures trigger it, so it does end the Storm-Kiln Artist loop, but outside that line about a dozen artifacts deal one damage each; Comet Storm ends the same loop and is removal before. In the seat of Electrodominance the whole deck changes by -0.59 as measured and -0.28 with the Reversal combination off. Contested: every copy is in Toph, so this deck cannot have it today (contested.json)."
+  },
+  "Reckless Handling": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Aether Gale",
+   "delta_W": -0.03,
+   "ci99": [
+    -0.15,
+    0.09
+   ],
+   "pods": {
+    "wide": 0.08,
+    "mid": -0.13,
+    "control": 0.0,
+    "friends": -0.05
+   },
+   "games": 200000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Relic of Legends": {
+   "side": "out",
+   "evidence": "illegal",
+   "slot": "Chromatic Lantern",
+   "delta_W": 0.31,
+   "ci99": [
+    0.23,
+    0.38
+   ],
+   "pods": {
+    "wide": 0.4,
+    "mid": 0.51,
+    "control": 0.43,
+    "friends": 0.09
+   },
+   "games": 240000,
+   "combo off": {
+    "delta_W": 0.38,
+    "ci99": [
+     -0.01,
+     0.76
+    ]
+   },
+   "expert": "close",
+   "note": "Three mana; its second ability does use Azula the turn she lands, but from then on she attacks, and a two-mana Signet is out before her on turn 4. In the seat of Chromatic Lantern the whole deck changes by +0.31 as measured and +0.38 with the Reversal combination off. Contested: every copy is in Ezio, so this deck cannot have it today (contested.json)."
+  },
+  "Restart Sequence": {
+   "side": "out",
+   "evidence": "illegal",
+   "slot": "Electrodominance",
+   "delta_W": -0.55,
+   "ci99": [
+    -0.85,
+    -0.24
+   ],
+   "pods": {
+    "wide": -0.25,
+    "mid": -0.39,
+    "control": -0.26,
+    "friends": -0.91
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.05,
+    "ci99": [
+     -0.61,
+     0.52
+    ]
+   },
+   "expert": "out",
+   "note": "Sorcery reanimation of one creature, a plan this deck lacks. In the seat of Electrodominance the whole deck changes by -0.55 as measured and -0.05 with the Reversal combination off. Contested: every copy is in Ezio, so this deck cannot have it today (contested.json)."
+  },
+  "Roku's Mastery": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mana Leak",
+   "delta_W": 0.01,
+   "ci99": [
+    -0.27,
+    0.28
+   ],
+   "pods": {
+    "wide": 0.1,
+    "mid": -0.02,
+    "control": -0.15,
+    "friends": 0.06
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Royal Assassin": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mana Leak",
+   "delta_W": 0.13,
+   "ci99": [
+    -0.13,
+    0.39
+   ],
+   "pods": {
+    "wide": 0.18,
+    "mid": 0.05,
+    "control": -0.1,
+    "friends": 0.27
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Rumble Arena": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Fire Nation Palace",
+   "delta_W": 0.39,
+   "ci99": [
+    0.3,
+    0.48
+   ],
+   "pods": {
+    "wide": 0.51,
+    "mid": 0.38,
+    "control": 0.24,
+    "friends": 0.41
+   },
+   "games": 240000,
+   "combo off": {
+    "delta_W": 0.34,
+    "ci99": [
+     -0.07,
+     0.76
+    ]
+   },
+   "expert": "out",
+   "note": "Colorless land that filters one mana into color at a cost. In the seat of Fire Nation Palace the whole deck changes by +0.39 as measured and +0.34 with the Reversal combination off. A close call: under the mark of .50."
+  },
+  "Run Amok": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mana Leak",
+   "delta_W": 0.02,
+   "ci99": [
+    -0.22,
+    0.27
+   ],
+   "pods": {
+    "wide": -0.03,
+    "mid": 0.11,
+    "control": -0.07,
+    "friends": 0.05
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Sabotender": {
+   "side": "out",
+   "evidence": "illegal",
+   "slot": "Electrodominance",
+   "delta_W": -0.7,
+   "ci99": [
+    -1.02,
+    -0.39
+   ],
+   "pods": {
+    "wide": -0.31,
+    "mid": -0.57,
+    "control": -0.54,
+    "friends": -1.05
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.23,
+    "ci99": [
+     -0.8,
+     0.34
+    ]
+   },
+   "expert": "out",
+   "note": "Landfall ping of one per land drop, too slow without extra land drops. In the seat of Electrodominance the whole deck changes by -0.70 as measured and -0.23 with the Reversal combination off. Contested: every copy is in Toph, so this deck cannot have it today (contested.json)."
+  },
+  "Seat of the Synod": {
+   "side": "out",
+   "evidence": "illegal",
+   "slot": "Fire Nation Palace",
+   "delta_W": 0.34,
+   "ci99": [
+    0.26,
+    0.42
+   ],
+   "pods": {
+    "wide": 0.36,
+    "mid": 0.3,
+    "control": 0.21,
+    "friends": 0.41
+   },
+   "games": 240000,
+   "combo off": {
+    "delta_W": 0.08,
+    "ci99": [
+     -0.3,
+     0.46
+    ]
+   },
+   "expert": "out",
+   "note": "Artifact land that makes only blue. In the seat of Fire Nation Palace the whole deck changes by +0.34 as measured and +0.08 with the Reversal combination off. Contested: every copy is in Kilo, so this deck cannot have it today (contested.json)."
+  },
+  "Serpent's Pass": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Fire Nation Palace",
+   "delta_W": 0.18,
+   "ci99": [
+    0.04,
+    0.33
+   ],
+   "pods": {
+    "wide": 0.03,
+    "mid": 0.21,
+    "control": 0.17,
+    "friends": 0.26
+   },
+   "games": 80000,
+   "combo off": {
+    "delta_W": -0.1,
+    "ci99": [
+     -0.5,
+     0.29
+    ]
+   },
+   "expert": "out",
+   "note": "Enters tapped every time for a late sacrifice draw, behind the untapped duals. In the seat of Fire Nation Palace the whole deck changes by +0.18 as measured and -0.10 with the Reversal combination off."
+  },
+  "Solar Array": {
+   "side": "out",
+   "evidence": "illegal",
+   "slot": "Chromatic Lantern",
+   "delta_W": -0.01,
+   "ci99": [
+    -0.21,
+    0.19
+   ],
+   "pods": {
+    "wide": -0.04,
+    "mid": 0.14,
+    "control": 0.18,
+    "friends": -0.17
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.03,
+    "ci99": [
+     -0.36,
+     0.3
+    ]
+   },
+   "expert": "out",
+   "note": "Three-mana rock whose sunburst bonus needs artifact spells. In the seat of Chromatic Lantern the whole deck changes by -0.01 as measured and -0.03 with the Reversal combination off. Contested: every copy is in Kilo, so this deck cannot have it today (contested.json)."
+  },
+  "Sold Out": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Electrodominance",
+   "delta_W": -0.73,
+   "ci99": [
+    -1.04,
+    -0.42
+   ],
+   "pods": {
+    "wide": -0.6,
+    "mid": -0.69,
+    "control": -0.51,
+    "friends": -0.92
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.32,
+    "ci99": [
+     -0.89,
+     0.24
+    ]
+   },
+   "expert": "out",
+   "note": "Four mana to exile one creature, with a Clue only if it was damaged first. In the seat of Electrodominance the whole deck changes by -0.73 as measured and -0.32 with the Reversal combination off."
+  },
+  "Solemn Simulacrum": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Electrodominance",
+   "delta_W": -0.12,
+   "ci99": [
+    -0.46,
+    0.23
+   ],
+   "pods": {
+    "wide": -0.03,
+    "mid": -0.13,
+    "control": 0.15,
+    "friends": -0.29
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": 0.12,
+    "ci99": [
+     -0.46,
+     0.71
+    ]
+   },
+   "expert": "close",
+   "note": "A land, a blocker and a card on death, but for four mana on the turn she lands or attacks; a Signet brings her a turn earlier for half the price. In the seat of Electrodominance the whole deck changes by -0.12 as measured and +0.12 with the Reversal combination off."
+  },
+  "Soul-Guide Lantern": {
+   "side": "out",
+   "evidence": "illegal",
+   "slot": "Electrodominance",
+   "delta_W": -0.12,
+   "ci99": [
+    -0.45,
+    0.22
+   ],
+   "pods": {
+    "wide": -0.29,
+    "mid": -0.18,
+    "control": 0.29,
+    "friends": -0.2
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": 0.23,
+    "ci99": [
+     -0.36,
+     0.81
+    ]
+   },
+   "expert": "out",
+   "note": "One card for two mana in the games with no graveyard deck; it answers nothing else. In the seat of Electrodominance the whole deck changes by -0.12 as measured and +0.23 with the Reversal combination off. Contested: every copy is in Toph and Kilo, so this deck cannot have it today (contested.json)."
+  },
+  "Spell Pierce": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mana Leak",
+   "delta_W": -0.0,
+   "ci99": [
+    -0.21,
+    0.21
+   ],
+   "pods": {
+    "wide": -0.04,
+    "mid": 0.13,
+    "control": 0.12,
+    "friends": -0.11
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Spire of Industry": {
+   "side": "out",
+   "evidence": "illegal",
+   "slot": "Fire Nation Palace",
+   "delta_W": 0.44,
+   "ci99": [
+    0.36,
+    0.52
+   ],
+   "pods": {
+    "wide": 0.45,
+    "mid": 0.39,
+    "control": 0.29,
+    "friends": 0.53
+   },
+   "games": 240000,
+   "combo off": {
+    "delta_W": 0.19,
+    "ci99": [
+     -0.2,
+     0.57
+    ]
+   },
+   "expert": "close",
+   "note": "With 15 artifacts it usually has one by turn 3, but on the first two turns it is colorless, when the rocks and cantrips need color, and every colored mana costs a life. In the seat of Fire Nation Palace the whole deck changes by +0.44 as measured and +0.19 with the Reversal combination off. Contested: every copy is in Kilo, so this deck cannot have it today (contested.json)."
+  },
+  "Spy Network": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Electrodominance",
+   "delta_W": -0.6,
+   "ci99": [
+    -0.91,
+    -0.29
+   ],
+   "pods": {
+    "wide": -0.44,
+    "mid": -0.5,
+    "control": -0.33,
+    "friends": -0.88
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.49,
+    "ci99": [
+     -1.04,
+     0.07
+    ]
+   },
+   "expert": "out",
+   "note": "Looks at hands and reorders, without gaining cards. In the seat of Electrodominance the whole deck changes by -0.60 as measured and -0.49 with the Reversal combination off."
+  },
+  "Steel Overseer": {
+   "side": "out",
+   "evidence": "illegal",
+   "slot": "Electrodominance",
+   "delta_W": -0.5,
+   "ci99": [
+    -0.82,
+    -0.18
+   ],
+   "pods": {
+    "wide": -0.15,
+    "mid": -0.41,
+    "control": -0.24,
+    "friends": -0.85
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.07,
+    "ci99": [
+     -0.64,
+     0.5
+    ]
+   },
+   "expert": "out",
+   "note": "Counters on artifact creatures the deck does not field. In the seat of Electrodominance the whole deck changes by -0.50 as measured and -0.07 with the Reversal combination off. Contested: every copy is in Kilo, so this deck cannot have it today (contested.json)."
+  },
+  "Stormcatch Mentor": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Aether Gale",
+   "delta_W": 0.06,
+   "ci99": [
+    -0.06,
+    0.19
+   ],
+   "pods": {
+    "wide": 0.3,
+    "mid": 0.12,
+    "control": 0.0,
+    "friends": -0.05
+   },
+   "games": 200000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Strionic Resonator": {
+   "side": "out",
+   "evidence": "illegal",
+   "slot": "Electrodominance",
+   "delta_W": -0.89,
+   "ci99": [
+    -1.22,
+    -0.56
+   ],
+   "pods": {
+    "wide": -0.93,
+    "mid": -1.04,
+    "control": -0.39,
+    "friends": -1.05
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.82,
+    "ci99": [
+     -1.41,
+     -0.23
+    ]
+   },
+   "expert": "close",
+   "note": "Two mana for each extra copy, the same two that firebending makes and that would pay another spell. In the seat of Electrodominance the whole deck changes by -0.89 as measured and -0.82 with the Reversal combination off. Contested: every copy is in Kilo, so this deck cannot have it today (contested.json)."
+  },
+  "Sulfurous Springs": {
+   "side": "out",
+   "evidence": "illegal",
+   "slot": "Fire Nation Palace",
+   "delta_W": 0.05,
+   "ci99": [
+    -0.08,
+    0.17
+   ],
+   "pods": {
+    "wide": -0.07,
+    "mid": -0.07,
+    "control": 0.05,
+    "friends": 0.16
+   },
+   "games": 80000,
+   "combo off": {
+    "delta_W": 0.15,
+    "ci99": [
+     -0.19,
+     0.49
+    ]
+   },
+   "expert": "in",
+   "note": "An untapped black and red land for one damage each time; blue, the colour that the lines need twice, is not in it. In the seat of Fire Nation Palace the whole deck changes by +0.05 as measured and +0.15 with the Reversal combination off. Contested: every copy is in Ezio, so this deck cannot have it today (contested.json)."
+  },
+  "Survivors' Encampment": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Fire Nation Palace",
+   "delta_W": 0.16,
+   "ci99": [
+    0.04,
+    0.29
+   ],
+   "pods": {
+    "wide": 0.19,
+    "mid": 0.16,
+    "control": 0.07,
+    "friends": 0.2
+   },
+   "games": 80000,
+   "combo off": {
+    "delta_W": 0.04,
+    "ci99": [
+     -0.32,
+     0.39
+    ]
+   },
+   "expert": "out",
+   "note": "Colored mana needs a creature to tap, which the deck often lacks. In the seat of Fire Nation Palace the whole deck changes by +0.16 as measured and +0.04 with the Reversal combination off."
+  },
+  "Swampsnare Trap": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Electrodominance",
+   "delta_W": -0.79,
+   "ci99": [
+    -1.1,
+    -0.48
+   ],
+   "pods": {
+    "wide": -0.68,
+    "mid": -0.6,
+    "control": -0.39,
+    "friends": -1.14
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.3,
+    "ci99": [
+     -0.86,
+     0.27
+    ]
+   },
+   "expert": "out",
+   "note": "Three-mana aura that shrinks but leaves many big creatures alive. In the seat of Electrodominance the whole deck changes by -0.79 as measured and -0.30 with the Reversal combination off."
+  },
+  "Temple of Deceit": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Smoldering Marsh",
+   "delta_W": 0.08,
+   "ci99": [
+    -0.16,
+    0.32
+   ],
+   "pods": {
+    "wide": 0.26,
+    "mid": 0.09,
+    "control": -0.03,
+    "friends": 0.04
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.33,
+    "ci99": [
+     -0.73,
+     0.07
+    ]
+   },
+   "expert": "close",
+   "note": "A tapped dual whose scry is small value next to untapped duals. In the seat of Smoldering Marsh the whole deck changes by +0.08 as measured and -0.33 with the Reversal combination off."
+  },
+  "Temple of Epiphany": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Smoldering Marsh",
+   "delta_W": 0.2,
+   "ci99": [
+    0.07,
+    0.34
+   ],
+   "pods": {
+    "wide": 0.17,
+    "mid": 0.14,
+    "control": 0.33,
+    "friends": 0.18
+   },
+   "games": 80000,
+   "combo off": {
+    "delta_W": -0.02,
+    "ci99": [
+     -0.41,
+     0.36
+    ]
+   },
+   "expert": "close",
+   "note": "A tapped blue-red dual with a single scry, behind the other blue-red lands. In the seat of Smoldering Marsh the whole deck changes by +0.20 as measured and -0.02 with the Reversal combination off. A close call: under the mark of .50."
+  },
+  "Temple of Malice": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Fire Nation Palace",
+   "delta_W": 0.07,
+   "ci99": [
+    -0.07,
+    0.21
+   ],
+   "pods": {
+    "wide": -0.06,
+    "mid": 0.06,
+    "control": 0.09,
+    "friends": 0.13
+   },
+   "games": 80000,
+   "combo off": {
+    "delta_W": 0.02,
+    "ci99": [
+     -0.37,
+     0.4
+    ]
+   },
+   "expert": "out",
+   "note": "A tapped black-red dual with a single scry, behind the other black-red lands. In the seat of Fire Nation Palace the whole deck changes by +0.07 as measured and +0.02 with the Reversal combination off."
+  },
+  "Terramorphic Expanse": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Rogue's Passage",
+   "delta_W": 0.39,
+   "ci99": [
+    0.04,
+    0.73
+   ],
+   "pods": {
+    "wide": -0.03,
+    "mid": 0.59,
+    "control": -0.01,
+    "friends": 0.7
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "The Last Agni Kai": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mana Leak",
+   "delta_W": 0.21,
+   "ci99": [
+    -0.07,
+    0.5
+   ],
+   "pods": {
+    "wide": 0.14,
+    "mid": 0.04,
+    "control": 0.03,
+    "friends": 0.43
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "The Mycosynth Gardens": {
+   "side": "out",
+   "evidence": "illegal",
+   "slot": "Fire Nation Palace",
+   "delta_W": 0.24,
+   "ci99": [
+    0.16,
+    0.32
+   ],
+   "pods": {
+    "wide": 0.32,
+    "mid": 0.19,
+    "control": 0.15,
+    "friends": 0.27
+   },
+   "games": 240000,
+   "combo off": {
+    "delta_W": 0.15,
+    "ci99": [
+     -0.25,
+     0.55
+    ]
+   },
+   "expert": "close",
+   "note": "Colorless land that copies an artifact, rarely worth a color source. In the seat of Fire Nation Palace the whole deck changes by +0.24 as measured and +0.15 with the Reversal combination off. Contested: every copy is in Kilo, so this deck cannot have it today (contested.json)."
+  },
+  "The Revelations of Ezio": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mana Leak",
+   "delta_W": -0.03,
+   "ci99": [
+    -0.28,
+    0.23
+   ],
+   "pods": {
+    "wide": -0.14,
+    "mid": -0.34,
+    "control": -0.13,
+    "friends": 0.24
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "The Stasis Coffin": {
+   "side": "out",
+   "evidence": "illegal",
+   "slot": "Electrodominance",
+   "delta_W": -0.83,
+   "ci99": [
+    -1.14,
+    -0.51
+   ],
+   "pods": {
+    "wide": -0.79,
+    "mid": -0.81,
+    "control": -0.41,
+    "friends": -1.06
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.24,
+    "ci99": [
+     -0.8,
+     0.32
+    ]
+   },
+   "expert": "out",
+   "note": "Five mana in all to protect us once, and never Azula, whose deaths are the largest loss of this deck. In the seat of Electrodominance the whole deck changes by -0.83 as measured and -0.24 with the Reversal combination off. Contested: every copy is in Toph, so this deck cannot have it today (contested.json)."
+  },
+  "The Terror of Serpent's Pass": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Electrodominance",
+   "delta_W": -0.88,
+   "ci99": [
+    -1.19,
+    -0.58
+   ],
+   "pods": {
+    "wide": -0.66,
+    "mid": -0.65,
+    "control": -0.6,
+    "friends": -1.25
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.57,
+    "ci99": [
+     -1.14,
+     -0.0
+    ]
+   },
+   "expert": "out",
+   "note": "A seven-mana vanilla hexproof body. In the seat of Electrodominance the whole deck changes by -0.88 as measured and -0.57 with the Reversal combination off."
+  },
+  "Theater of Horrors": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mana Leak",
+   "delta_W": 0.2,
+   "ci99": [
+    0.09,
+    0.32
+   ],
+   "pods": {
+    "wide": 0.25,
+    "mid": -0.11,
+    "control": -0.19,
+    "friends": 0.54
+   },
+   "games": 200000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Thermo-Alchemist": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Aether Gale",
+   "delta_W": 0.31,
+   "ci99": [
+    0.04,
+    0.58
+   ],
+   "pods": {
+    "wide": 0.61,
+    "mid": -0.16,
+    "control": 0.61,
+    "friends": 0.25
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Thorn of the Black Rose": {
+   "side": "out",
+   "evidence": "illegal",
+   "slot": "Electrodominance",
+   "delta_W": -0.14,
+   "ci99": [
+    -0.46,
+    0.18
+   ],
+   "pods": {
+    "wide": 0.04,
+    "mid": -0.11,
+    "control": 0.13,
+    "friends": -0.39
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.23,
+    "ci99": [
+     -0.8,
+     0.34
+    ]
+   },
+   "expert": "out",
+   "note": "The monarchy goes to the first opponent whose creature connects while Azula is tapped after her attack. In the seat of Electrodominance the whole deck changes by -0.14 as measured and -0.23 with the Reversal combination off. Contested: every copy is in Ezio, so this deck cannot have it today (contested.json)."
+  },
+  "Thought Monitor": {
+   "side": "out",
+   "evidence": "illegal",
+   "slot": "Electrodominance",
+   "delta_W": -0.46,
+   "ci99": [
+    -0.77,
+    -0.15
+   ],
+   "pods": {
+    "wide": -0.11,
+    "mid": -0.76,
+    "control": -0.41,
+    "friends": -0.51
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.37,
+    "ci99": [
+     -0.95,
+     0.22
+    ]
+   },
+   "expert": "out",
+   "note": "The list has 15 artifacts, so it usually costs four or five for two cards and a 2/2 flyer, always at sorcery speed; Fact or Fiction gives more for four and is doubled in combat. In the seat of Electrodominance the whole deck changes by -0.46 as measured and -0.37 with the Reversal combination off. Contested: every copy is in Kilo, so this deck cannot have it today (contested.json)."
+  },
+  "Thriving Bluff": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Smoldering Marsh",
+   "delta_W": 0.06,
+   "ci99": [
+    -0.16,
+    0.28
+   ],
+   "pods": {
+    "wide": 0.1,
+    "mid": 0.07,
+    "control": -0.01,
+    "friends": 0.07
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.15,
+    "ci99": [
+     -0.52,
+     0.21
+    ]
+   },
+   "expert": "out",
+   "note": "A tapped two-color land, behind the other red duals. In the seat of Smoldering Marsh the whole deck changes by +0.06 as measured and -0.15 with the Reversal combination off."
+  },
+  "Thriving Isle": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Smoldering Marsh",
+   "delta_W": 0.04,
+   "ci99": [
+    -0.19,
+    0.27
+   ],
+   "pods": {
+    "wide": 0.18,
+    "mid": 0.19,
+    "control": -0.07,
+    "friends": -0.05
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.23,
+    "ci99": [
+     -0.59,
+     0.14
+    ]
+   },
+   "expert": "close",
+   "note": "A tapped two-color land, behind the other blue duals. In the seat of Smoldering Marsh the whole deck changes by +0.04 as measured and -0.23 with the Reversal combination off."
+  },
+  "Thriving Moor": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Fire Nation Palace",
+   "delta_W": 0.24,
+   "ci99": [
+    0.16,
+    0.33
+   ],
+   "pods": {
+    "wide": 0.27,
+    "mid": 0.14,
+    "control": 0.12,
+    "friends": 0.34
+   },
+   "games": 240000,
+   "combo off": {
+    "delta_W": -0.02,
+    "ci99": [
+     -0.42,
+     0.37
+    ]
+   },
+   "expert": "out",
+   "note": "A tapped two-color land, behind the other black duals. In the seat of Fire Nation Palace the whole deck changes by +0.24 as measured and -0.02 with the Reversal combination off. A close call: under the mark of .50."
+  },
+  "Tranquilize": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Electrodominance",
+   "delta_W": -0.81,
+   "ci99": [
+    -1.12,
+    -0.49
+   ],
+   "pods": {
+    "wide": -0.61,
+    "mid": -0.7,
+    "control": -0.49,
+    "friends": -1.12
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.38,
+    "ci99": [
+     -0.94,
+     0.19
+    ]
+   },
+   "expert": "out",
+   "note": "Sorcery tap with stun counters, never copied without flash. In the seat of Electrodominance the whole deck changes by -0.81 as measured and -0.38 with the Reversal combination off."
+  },
+  "Trophy Mage": {
+   "side": "out",
+   "evidence": "illegal",
+   "slot": "Electrodominance",
+   "delta_W": -0.48,
+   "ci99": [
+    -0.83,
+    -0.14
+   ],
+   "pods": {
+    "wide": -0.46,
+    "mid": -0.36,
+    "control": -0.15,
+    "friends": -0.72
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.11,
+    "ci99": [
+     -0.7,
+     0.48
+    ]
+   },
+   "expert": "close",
+   "note": "Its only targets here are Champion's Helm, Haunted Cloak and the Lantern, none part of a win line; Shred Memory finds Narset's Reversal or Snap for the same three mana. In the seat of Electrodominance the whole deck changes by -0.48 as measured and -0.11 with the Reversal combination off. Contested: every copy is in Kilo, so this deck cannot have it today (contested.json)."
+  },
+  "Turn Inside Out": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Electrodominance",
+   "delta_W": -0.75,
+   "ci99": [
+    -1.05,
+    -0.44
+   ],
+   "pods": {
+    "wide": -0.47,
+    "mid": -0.7,
+    "control": -0.41,
+    "friends": -1.08
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.45,
+    "ci99": [
+     -1.01,
+     0.11
+    ]
+   },
+   "expert": "out",
+   "note": "A small power pump whose death rider leaves a random face-down body, not Azula. In the seat of Electrodominance the whole deck changes by -0.75 as measured and -0.45 with the Reversal combination off."
+  },
+  "Turtle-Seals": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Electrodominance",
+   "delta_W": -0.79,
+   "ci99": [
+    -1.1,
+    -0.49
+   ],
+   "pods": {
+    "wide": -0.63,
+    "mid": -0.53,
+    "control": -0.54,
+    "friends": -1.13
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.4,
+    "ci99": [
+     -0.97,
+     0.16
+    ]
+   },
+   "expert": "out",
+   "note": "A vanilla vigilant four-drop. In the seat of Electrodominance the whole deck changes by -0.79 as measured and -0.40 with the Reversal combination off."
+  },
+  "Ty Lee, Chi Blocker": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Aether Gale",
+   "delta_W": 0.26,
+   "ci99": [
+    0.02,
+    0.49
+   ],
+   "pods": {
+    "wide": 0.63,
+    "mid": -0.03,
+    "control": 0.46,
+    "friends": 0.11
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Ultimate Price": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Aether Gale",
+   "delta_W": 0.34,
+   "ci99": [
+    0.09,
+    0.58
+   ],
+   "pods": {
+    "wide": 0.41,
+    "mid": 0.14,
+    "control": 0.64,
+    "friends": 0.25
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Unable to Scream": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mana Leak",
+   "delta_W": 0.07,
+   "ci99": [
+    -0.22,
+    0.35
+   ],
+   "pods": {
+    "wide": -0.2,
+    "mid": -0.06,
+    "control": -0.1,
+    "friends": 0.35
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Underground River": {
+   "side": "out",
+   "evidence": "illegal",
+   "slot": "Fire Nation Palace",
+   "delta_W": 0.38,
+   "ci99": [
+    0.29,
+    0.46
+   ],
+   "pods": {
+    "wide": 0.34,
+    "mid": 0.31,
+    "control": 0.3,
+    "friends": 0.46
+   },
+   "games": 240000,
+   "combo off": {
+    "delta_W": 0.07,
+    "ci99": [
+     -0.33,
+     0.46
+    ]
+   },
+   "expert": "in",
+   "note": "An untapped blue and black land for one damage each time; it would be welcome in the mana base, and the shared copies decide it. In the seat of Fire Nation Palace the whole deck changes by +0.38 as measured and +0.07 with the Reversal combination off. Contested: every copy is in Ezio, so this deck cannot have it today (contested.json)."
+  },
+  "Undying Malice": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mana Leak",
+   "delta_W": 0.5,
+   "ci99": [
+    0.25,
+    0.74
+   ],
+   "pods": {
+    "wide": 0.25,
+    "mid": 0.81,
+    "control": 0.31,
+    "friends": 0.55
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Unexplained Disappearance": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Shred Memory",
+   "delta_W": -0.88,
+   "ci99": [
+    -1.24,
+    -0.52
+   ],
+   "pods": {
+    "wide": -0.71,
+    "mid": -1.01,
+    "control": -0.67,
+    "friends": -1.0
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": 0.19,
+    "ci99": [
+     -0.4,
+     0.78
+    ]
+   },
+   "expert": "close",
+   "note": "Two-mana creature bounce, behind the bounce that also untaps lands or hits any permanent. In the seat of Shred Memory the whole deck changes by -0.88 as measured and +0.19 with the Reversal combination off."
+  },
+  "Universal Surveillance": {
+   "side": "out",
+   "evidence": "illegal",
+   "slot": "Electrodominance",
+   "delta_W": -0.03,
+   "ci99": [
+    -0.37,
+    0.3
+   ],
+   "pods": {
+    "wide": -0.02,
+    "mid": -0.34,
+    "control": 0.33,
+    "friends": -0.07
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.04,
+    "ci99": [
+     -0.62,
+     0.55
+    ]
+   },
+   "expert": "out",
+   "note": "Sorcery X draw with triple blue, weaker than the instant X draw. In the seat of Electrodominance the whole deck changes by -0.03 as measured and -0.04 with the Reversal combination off. Contested: every copy is in Kilo, so this deck cannot have it today (contested.json)."
+  },
+  "Unleash Fury": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mana Leak",
+   "delta_W": -0.15,
+   "ci99": [
+    -0.41,
+    0.12
+   ],
+   "pods": {
+    "wide": -0.28,
+    "mid": 0.07,
+    "control": 0.02,
+    "friends": -0.27
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Venser, Shaper Savant": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Aether Gale",
+   "delta_W": 0.19,
+   "ci99": [
+    -0.04,
+    0.42
+   ],
+   "pods": {
+    "wide": 0.53,
+    "mid": 0.02,
+    "control": 0.33,
+    "friends": 0.03
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Vibrant Cityscape": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Rogue's Passage",
+   "delta_W": 0.39,
+   "ci99": [
+    0.04,
+    0.73
+   ],
+   "pods": {
+    "wide": -0.03,
+    "mid": 0.59,
+    "control": -0.01,
+    "friends": 0.7
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Volt Charge": {
+   "side": "out",
+   "evidence": "illegal",
+   "slot": "Electrodominance",
+   "delta_W": -0.51,
+   "ci99": [
+    -0.81,
+    -0.21
+   ],
+   "pods": {
+    "wide": -0.36,
+    "mid": -0.53,
+    "control": -0.38,
+    "friends": -0.64
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.46,
+    "ci99": [
+     -1.02,
+     0.1
+    ]
+   },
+   "expert": "close",
+   "note": "The same three mana for three damage and one more counter on Tome of Legends; Kolaghan's Command gives two of four effects, an artifact destroyed among them. In the seat of Electrodominance the whole deck changes by -0.51 as measured and -0.46 with the Reversal combination off. Contested: every copy is in Kilo, so this deck cannot have it today (contested.json)."
+  },
+  "Waterbender Ascension": {
+   "side": "out",
+   "evidence": "illegal",
+   "slot": "Shred Memory",
+   "delta_W": -1.35,
+   "ci99": [
+    -1.7,
+    -0.99
+   ],
+   "pods": {
+    "wide": -1.47,
+    "mid": -1.69,
+    "control": -0.72,
+    "friends": -1.43
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.18,
+    "ci99": [
+     -0.76,
+     0.39
+    ]
+   },
+   "expert": "out",
+   "note": "It draws from the fourth hit and pays four mana to make her unblockable; she attacks about two and a half times a game. In the seat of Shred Memory the whole deck changes by -1.35 as measured and -0.18 with the Reversal combination off. Contested: every copy is in Ezio, so this deck cannot have it today (contested.json)."
+  },
+  "Waterbending Lesson": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Aether Gale",
+   "delta_W": 1.07,
+   "ci99": [
+    0.7,
+    1.44
+   ],
+   "pods": {
+    "wide": 1.18,
+    "mid": 1.33,
+    "control": 1.2,
+    "friends": 0.81
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Wayfarer's Bauble": {
+   "side": "out",
+   "evidence": "illegal",
+   "slot": "Rakdos Signet",
+   "delta_W": 0.32,
+   "ci99": [
+    0.21,
+    0.44
+   ],
+   "pods": {
+    "wide": 0.42,
+    "mid": 0.24,
+    "control": 0.2,
+    "friends": 0.38
+   },
+   "games": 240000,
+   "combo off": {
+    "delta_W": 0.18,
+    "ci99": [
+     -0.41,
+     0.76
+    ]
+   },
+   "expert": "close",
+   "note": "Three mana across two turns for one tapped basic, behind the two-mana rocks. In the seat of Rakdos Signet the whole deck changes by +0.32 as measured and +0.18 with the Reversal combination off. Contested: every copy is in Toph, so this deck cannot have it today (contested.json)."
+  },
+  "White Lotus Hideout": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Fire Nation Palace",
+   "delta_W": 0.24,
+   "ci99": [
+    0.16,
+    0.32
+   ],
+   "pods": {
+    "wide": 0.31,
+    "mid": 0.18,
+    "control": 0.09,
+    "friends": 0.31
+   },
+   "games": 240000,
+   "combo off": {
+    "delta_W": 0.23,
+    "ci99": [
+     -0.16,
+     0.62
+    ]
+   },
+   "expert": "out",
+   "note": "Colorless unless a Lesson or Shrine, with a paid filter otherwise. In the seat of Fire Nation Palace the whole deck changes by +0.24 as measured and +0.23 with the Reversal combination off. A close call: under the mark of .50."
+  },
+  "Wrenn's Resolve": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Electrodominance",
+   "delta_W": -0.13,
+   "ci99": [
+    -0.47,
+    0.22
+   ],
+   "pods": {
+    "wide": 0.18,
+    "mid": -0.47,
+    "control": 0.1,
+    "friends": -0.22
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": 0.1,
+    "ci99": [
+     -0.51,
+     0.7
+    ]
+   },
+   "expert": "out",
+   "note": "Sorcery impulse draw that runs out next turn and is never copied without flash. In the seat of Electrodominance the whole deck changes by -0.13 as measured and +0.10 with the Reversal combination off."
+  },
+  "Xerex Strobe-Knight": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Electrodominance",
+   "delta_W": -0.76,
+   "ci99": [
+    -1.08,
+    -0.45
+   ],
+   "pods": {
+    "wide": -0.69,
+    "mid": -0.63,
+    "control": -0.34,
+    "friends": -1.07
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.44,
+    "ci99": [
+     -1.0,
+     0.13
+    ]
+   },
+   "expert": "out",
+   "note": "Makes a 2/2 only after two casts in a turn. With Intruder Alarm it makes unbounded tokens without mana, but that is six mana in two cards that do little alone. In the seat of Electrodominance the whole deck changes by -0.76 as measured and -0.44 with the Reversal combination off."
+  },
+  "Yue, the Moon Spirit": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mana Leak",
+   "delta_W": -0.02,
+   "ci99": [
+    -0.28,
+    0.25
+   ],
+   "pods": {
+    "wide": -0.14,
+    "mid": -0.05,
+    "control": -0.18,
+    "friends": 0.15
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Yuyan Archers": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Electrodominance",
+   "delta_W": -0.44,
+   "ci99": [
+    -0.76,
+    -0.11
+   ],
+   "pods": {
+    "wide": -0.15,
+    "mid": -0.37,
+    "control": -0.35,
+    "friends": -0.65
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.06,
+    "ci99": [
+     -0.63,
+     0.52
+    ]
+   },
+   "expert": "out",
+   "note": "A reach body with one rummage. In the seat of Electrodominance the whole deck changes by -0.44 as measured and -0.06 with the Reversal combination off."
+  },
+  "Zhao, Ruthless Admiral": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Electrodominance",
+   "delta_W": -0.75,
+   "ci99": [
+    -1.06,
+    -0.44
+   ],
+   "pods": {
+    "wide": -0.66,
+    "mid": -0.41,
+    "control": -0.58,
+    "friends": -1.06
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.27,
+    "ci99": [
+     -0.83,
+     0.29
+    ]
+   },
+   "expert": "close",
+   "note": "Four mana for a second firebender whose other text is only a small power pump on sacrifices. In the seat of Electrodominance the whole deck changes by -0.75 as measured and -0.27 with the Reversal combination off."
+  },
+  "Zuko's Exile": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mana Leak",
+   "delta_W": 0.08,
+   "ci99": [
+    -0.2,
+    0.36
+   ],
+   "pods": {
+    "wide": 0.09,
+    "mid": -0.14,
+    "control": -0.03,
+    "friends": 0.24
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Zuko, Avatar Hunter": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Electrodominance",
+   "delta_W": -0.75,
+   "ci99": [
+    -1.05,
+    -0.44
+   ],
+   "pods": {
+    "wide": -0.6,
+    "mid": -0.4,
+    "control": -0.67,
+    "friends": -1.04
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.45,
+    "ci99": [
+     -1.01,
+     0.1
+    ]
+   },
+   "expert": "close",
+   "note": "Tokens only off red spells cast, on a five-mana body. In the seat of Electrodominance the whole deck changes by -0.75 as measured and -0.45 with the Reversal combination off."
+  },
+  "Zuko, Exiled Prince": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mana Leak",
+   "delta_W": 0.14,
+   "ci99": [
+    0.04,
+    0.25
+   ],
+   "pods": {
+    "wide": 0.25,
+    "mid": -0.07,
+    "control": -0.27,
+    "friends": 0.41
+   },
+   "games": 200000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Zuran Orb": {
+   "side": "out",
+   "evidence": "illegal",
+   "slot": "Electrodominance",
+   "delta_W": -0.78,
+   "ci99": [
+    -1.08,
+    -0.47
+   ],
+   "pods": {
+    "wide": -0.58,
+    "mid": -0.63,
+    "control": -0.45,
+    "friends": -1.11
+   },
+   "games": 24000,
+   "combo off": {
+    "delta_W": -0.09,
+    "ci99": [
+     -0.65,
+     0.48
+    ]
+   },
+   "expert": "out",
+   "note": "Lifegain for sacrificed lands, meaningful only in a landfall plan. In the seat of Electrodominance the whole deck changes by -0.78 as measured and -0.09 with the Reversal combination off. Contested: every copy is in Toph, so this deck cannot have it today (contested.json)."
+  },
+  "Abandon Attachments": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Notion Rain",
+   "delta_W": 0.49,
+   "ci99": [
+    0.24,
+    0.74
+   ],
+   "pods": {
+    "wide": 0.34,
+    "mid": 0.69,
+    "control": 0.02,
+    "friends": 0.71
+   },
+   "games": 40000,
+   "combo off": {
+    "delta_W": 0.79,
+    "ci99": [
+     0.36,
+     1.22
+    ]
+   },
+   "expert": "close",
+   "note": "Job: draw, 12 pieces in the list for 14 minimum of the plan. With Notion Rain in its seat the whole deck changes by -0.49 as measured and -0.79 with the Reversal combination off."
+  },
+  "Aether Gale": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "It'll Quench Ya!",
+   "delta_W": -0.08,
+   "ci99": [
+    -0.18,
+    0.03
+   ],
+   "pods": {
+    "wide": -0.16,
+    "mid": 0.01,
+    "control": -0.37,
+    "friends": 0.08
+   },
+   "games": 200000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Amphibian Downpour": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Notion Rain",
+   "delta_W": -0.77,
+   "ci99": [
+    -0.89,
+    -0.65
+   ],
+   "pods": {
+    "wide": -0.71,
+    "mid": -0.85,
+    "control": -1.11,
+    "friends": -0.59
+   },
+   "games": 200000,
+   "combo off": {
+    "delta_W": -0.27,
+    "ci99": [
+     -0.71,
+     0.17
+    ]
+   },
+   "expert": "in",
+   "note": "Job: answers, 11 pieces in the list for 8 minimum of the plan. With Notion Rain in its seat the whole deck changes by +0.77 as measured and +0.27 with the Reversal combination off. It stays because without it the list breaks a minimum: answers: spot removal, instant 5 of 6 and answers: spot removal, all 6 of 7; the blind expert says in; it is an answer or protection, a job the simulator pays too little, so no number takes it out; the blind expert says out to Notion Rain."
+  },
+  "Arcane Signet": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Cathartic Reunion",
+   "delta_W": -0.01,
+   "ci99": [
+    -0.13,
+    0.12
+   ],
+   "pods": {
+    "wide": 0.03,
+    "mid": 0.08,
+    "control": -0.02,
+    "friends": -0.06
+   },
+   "games": 200000,
+   "combo off": {
+    "delta_W": 0.3,
+    "ci99": [
+     -0.17,
+     0.76
+    ]
+   },
+   "expert": "in",
+   "note": "Job: ramp, 10 pieces in the list for 10 minimum of the plan. With Cathartic Reunion in its seat the whole deck changes by +0.01 as measured and -0.30 with the Reversal combination off."
+  },
+  "Archmage Emeritus": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Cathartic Reunion",
+   "delta_W": -0.39,
+   "ci99": [
+    -0.51,
+    -0.26
+   ],
+   "pods": {
+    "wide": -0.06,
+    "mid": -0.52,
+    "control": -0.72,
+    "friends": -0.32
+   },
+   "games": 200000,
+   "combo off": {
+    "delta_W": -0.68,
+    "ci99": [
+     -1.16,
+     -0.2
+    ]
+   },
+   "expert": "in",
+   "note": "Job: spell payoffs, 7 pieces in the list for 6 minimum of the plan. With Cathartic Reunion in its seat the whole deck changes by +0.39 as measured and +0.68 with the Reversal combination off. It stays because owner-proven; the blind expert says in; 60 % of the real decks play it; the blind expert says out to Cathartic Reunion. Owner-proven: it does not leave on a number; its five numbers are in disagreements.json."
+  },
+  "Big Score": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Cathartic Reunion",
+   "delta_W": 1.88,
+   "ci99": [
+    1.59,
+    2.17
+   ],
+   "pods": {
+    "wide": 1.77,
+    "mid": 2.01,
+    "control": 1.18,
+    "friends": 2.22
+   },
+   "games": 40000,
+   "combo off": {
+    "delta_W": 2.74,
+    "ci99": [
+     2.21,
+     3.28
+    ]
+   },
+   "expert": "in",
+   "note": "Job: draw, 12 pieces in the list for 14 minimum of the plan. With Cathartic Reunion in its seat the whole deck changes by -1.88 as measured and -2.74 with the Reversal combination off."
+  },
+  "Bitter Triumph": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Energybending",
+   "delta_W": -1.08,
+   "ci99": [
+    -1.39,
+    -0.78
+   ],
+   "pods": {
+    "wide": -0.94,
+    "mid": -0.72,
+    "control": -0.62,
+    "friends": -1.57
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Brainstorm": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Notion Rain",
+   "delta_W": 0.4,
+   "ci99": [
+    -0.19,
+    0.99
+   ],
+   "pods": {
+    "wide": 0.49,
+    "mid": -0.64,
+    "control": 0.17,
+    "friends": 1.0
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Canyon Slough": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Temple of Epiphany",
+   "delta_W": -0.2,
+   "ci99": [
+    -0.29,
+    -0.11
+   ],
+   "pods": {
+    "wide": -0.23,
+    "mid": -0.27,
+    "control": -0.2,
+    "friends": -0.14
+   },
+   "games": 200000,
+   "combo off": {
+    "delta_W": 0.17,
+    "ci99": [
+     -0.12,
+     0.47
+    ]
+   },
+   "expert": "out",
+   "note": "Mana base: 36 lands. With Temple of Epiphany in its seat the whole deck changes by +0.20 as measured and -0.17 with the Reversal combination off. Close call: the gain is under the mark of .50."
+  },
+  "Cascade Bluffs": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Rumble Arena",
+   "delta_W": 0.13,
+   "ci99": [
+    -0.32,
+    0.58
+   ],
+   "pods": {
+    "wide": 0.15,
+    "mid": 0.38,
+    "control": 0.23,
+    "friends": -0.05
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Champion's Helm": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Cathartic Reunion",
+   "delta_W": -1.02,
+   "ci99": [
+    -1.13,
+    -0.9
+   ],
+   "pods": {
+    "wide": -1.18,
+    "mid": -1.27,
+    "control": -0.63,
+    "friends": -1.0
+   },
+   "games": 200000,
+   "combo off": {
+    "delta_W": -0.68,
+    "ci99": [
+     -1.1,
+     -0.27
+    ]
+   },
+   "expert": "close",
+   "note": "Job: protection, 12 pieces in the list for 6 minimum of the plan. With Cathartic Reunion in its seat the whole deck changes by +1.02 as measured and +0.68 with the Reversal combination off. It stays because without it the list breaks a minimum: answers: protection, all 6 of 7; it is an answer or protection, a job the simulator pays too little, so no number takes it out; the blind expert says out to Cathartic Reunion."
+  },
+  "Chaos Warp": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Notion Rain",
+   "delta_W": -0.94,
+   "ci99": [
+    -1.05,
+    -0.82
+   ],
+   "pods": {
+    "wide": -0.69,
+    "mid": -0.75,
+    "control": -0.72,
+    "friends": -1.26
+   },
+   "games": 200000,
+   "combo off": {
+    "delta_W": -0.23,
+    "ci99": [
+     -0.69,
+     0.23
+    ]
+   },
+   "expert": "in",
+   "note": "Job: answers, 11 pieces in the list for 8 minimum of the plan. With Notion Rain in its seat the whole deck changes by +0.94 as measured and +0.23 with the Reversal combination off. It stays because without it the list breaks a minimum: answers: spot removal, instant 5 of 6 and answers: spot removal, all 6 of 7; the blind expert says in; it is an answer or protection, a job the simulator pays too little, so no number takes it out; 29 % of the real decks play it; the blind expert says out to Notion Rain."
+  },
+  "Choked Estuary": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Rumble Arena",
+   "delta_W": 0.04,
+   "ci99": [
+    -0.06,
+    0.13
+   ],
+   "pods": {
+    "wide": -0.09,
+    "mid": 0.09,
+    "control": 0.01,
+    "friends": 0.09
+   },
+   "games": 200000,
+   "combo off": {
+    "delta_W": 0.16,
+    "ci99": [
+     -0.17,
+     0.49
+    ]
+   },
+   "expert": "in",
+   "note": "Mana base: 36 lands. With Rumble Arena in its seat the whole deck changes by -0.04 as measured and -0.16 with the Reversal combination off."
+  },
+  "Chromatic Lantern": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Temple of Epiphany",
+   "delta_W": -0.14,
+   "ci99": [
+    -0.44,
+    0.17
+   ],
+   "pods": {
+    "wide": 0.07,
+    "mid": -0.28,
+    "control": -0.45,
+    "friends": -0.01
+   },
+   "games": 40000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Comet Storm": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Notion Rain",
+   "delta_W": 1.89,
+   "ci99": [
+    1.59,
+    2.19
+   ],
+   "pods": {
+    "wide": 1.74,
+    "mid": 1.81,
+    "control": 0.94,
+    "friends": 2.48
+   },
+   "games": 40000,
+   "combo off": {
+    "delta_W": 10.17,
+    "ci99": [
+     9.55,
+     10.79
+    ]
+   },
+   "expert": "in",
+   "note": "Job: opening the way for the attack, 15 pieces in the list for 10 minimum of the plan. With Notion Rain in its seat the whole deck changes by -1.89 as measured and -10.17 with the Reversal combination off."
+  },
+  "Command Tower": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Temple of Epiphany",
+   "delta_W": 0.33,
+   "ci99": [
+    0.14,
+    0.53
+   ],
+   "pods": {
+    "wide": 0.22,
+    "mid": 0.13,
+    "control": 0.23,
+    "friends": 0.55
+   },
+   "games": 40000,
+   "combo off": {
+    "delta_W": 0.18,
+    "ci99": [
+     -0.13,
+     0.5
+    ]
+   },
+   "expert": "in",
+   "note": "Mana base: 36 lands. With Temple of Epiphany in its seat the whole deck changes by -0.33 as measured and -0.18 with the Reversal combination off."
+  },
+  "Consider": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Notion Rain",
+   "delta_W": 0.12,
+   "ci99": [
+    -0.46,
+    0.69
+   ],
+   "pods": {
+    "wide": -0.36,
+    "mid": 0.04,
+    "control": 0.26,
+    "friends": 0.32
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Darkwater Catacombs": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Rumble Arena",
+   "delta_W": -0.02,
+   "ci99": [
+    -0.13,
+    0.08
+   ],
+   "pods": {
+    "wide": -0.21,
+    "mid": 0.02,
+    "control": -0.17,
+    "friends": 0.13
+   },
+   "games": 200000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Dimir Signet": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Notion Rain",
+   "delta_W": -0.27,
+   "ci99": [
+    -0.42,
+    -0.12
+   ],
+   "pods": {
+    "wide": -0.1,
+    "mid": -0.08,
+    "control": -0.35,
+    "friends": -0.41
+   },
+   "games": 200000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Dragonskull Summit": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Rumble Arena",
+   "delta_W": -0.22,
+   "ci99": [
+    -0.33,
+    -0.12
+   ],
+   "pods": {
+    "wide": -0.15,
+    "mid": -0.41,
+    "control": -0.24,
+    "friends": -0.16
+   },
+   "games": 200000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Drowned Catacomb": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Rumble Arena",
+   "delta_W": 0.16,
+   "ci99": [
+    0.07,
+    0.26
+   ],
+   "pods": {
+    "wide": 0.13,
+    "mid": 0.14,
+    "control": -0.01,
+    "friends": 0.28
+   },
+   "games": 200000,
+   "combo off": {
+    "delta_W": 0.05,
+    "ci99": [
+     -0.27,
+     0.37
+    ]
+   },
+   "expert": "in",
+   "note": "Mana base: 36 lands. With Rumble Arena in its seat the whole deck changes by -0.16 as measured and -0.05 with the Reversal combination off."
+  },
+  "Dualcaster Mage": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Waterbending Lesson",
+   "delta_W": 0.62,
+   "ci99": [
+    0.27,
+    0.97
+   ],
+   "pods": {
+    "wide": 1.17,
+    "mid": 0.54,
+    "control": -0.41,
+    "friends": 0.89
+   },
+   "games": 40000,
+   "combo off": {
+    "delta_W": 11.18,
+    "ci99": [
+     10.38,
+     11.99
+    ]
+   },
+   "expert": "in",
+   "note": "Job: spell payoffs, 7 pieces in the list for 6 minimum of the plan. With Waterbending Lesson in its seat the whole deck changes by -0.62 as measured and -11.18 with the Reversal combination off."
+  },
+  "Electro, Assaulting Battery": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Notion Rain",
+   "delta_W": -0.66,
+   "ci99": [
+    -0.79,
+    -0.54
+   ],
+   "pods": {
+    "wide": -0.43,
+    "mid": -0.46,
+    "control": -0.69,
+    "friends": -0.87
+   },
+   "games": 200000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Electrodominance": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Energybending",
+   "delta_W": -0.51,
+   "ci99": [
+    -0.62,
+    -0.39
+   ],
+   "pods": {
+    "wide": -0.58,
+    "mid": -0.35,
+    "control": -0.34,
+    "friends": -0.63
+   },
+   "games": 200000,
+   "combo off": {
+    "delta_W": 0.13,
+    "ci99": [
+     -0.33,
+     0.58
+    ]
+   },
+   "expert": "in",
+   "note": "Job: opening the way for the attack, 15 pieces in the list for 10 minimum of the plan. With Energybending in its seat the whole deck changes by +0.51 as measured and -0.13 with the Reversal combination off. It stays because the blind expert says in; 55 % of the real decks play it; the blind expert says out to Energybending."
+  },
+  "Entomb": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Cathartic Reunion",
+   "delta_W": 1.57,
+   "ci99": [
+    1.26,
+    1.88
+   ],
+   "pods": {
+    "wide": 1.28,
+    "mid": 1.1,
+    "control": 0.76,
+    "friends": 2.36
+   },
+   "games": 40000,
+   "combo off": {
+    "delta_W": 1.61,
+    "ci99": [
+     1.12,
+     2.11
+    ]
+   },
+   "expert": "out",
+   "note": "Job: tutors, 5 pieces in the list for no minimum of the plan. With Cathartic Reunion in its seat the whole deck changes by -1.57 as measured and -1.61 with the Reversal combination off."
+  },
+  "Everflowing Chalice": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Notion Rain",
+   "delta_W": -0.71,
+   "ci99": [
+    -1.38,
+    -0.04
+   ],
+   "pods": {
+    "wide": -0.38,
+    "mid": -0.84,
+    "control": -0.29,
+    "friends": -1.02
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Exotic Orchard": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Ice Tunnel",
+   "delta_W": 0.32,
+   "ci99": [
+    0.14,
+    0.51
+   ],
+   "pods": {
+    "wide": 0.26,
+    "mid": 0.18,
+    "control": 0.01,
+    "friends": 0.59
+   },
+   "games": 40000,
+   "combo off": {
+    "delta_W": 0.61,
+    "ci99": [
+     0.33,
+     0.9
+    ]
+   },
+   "expert": "in",
+   "note": "Mana base: 36 lands. With Ice Tunnel in its seat the whole deck changes by -0.32 as measured and -0.61 with the Reversal combination off."
+  },
+  "Expedite": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Notion Rain",
+   "delta_W": -0.03,
+   "ci99": [
+    -0.17,
+    0.1
+   ],
+   "pods": {
+    "wide": 0.09,
+    "mid": 0.01,
+    "control": -0.2,
+    "friends": -0.03
+   },
+   "games": 200000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Fact or Fiction": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Notion Rain",
+   "delta_W": 1.46,
+   "ci99": [
+    0.84,
+    2.08
+   ],
+   "pods": {
+    "wide": 0.77,
+    "mid": 1.51,
+    "control": 1.04,
+    "friends": 1.98
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Fire Nation Palace": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Temple of Epiphany",
+   "delta_W": -0.28,
+   "ci99": [
+    -0.37,
+    -0.19
+   ],
+   "pods": {
+    "wide": -0.37,
+    "mid": -0.22,
+    "control": -0.09,
+    "friends": -0.37
+   },
+   "games": 200000,
+   "combo off": {
+    "delta_W": -0.19,
+    "ci99": [
+     -0.51,
+     0.13
+    ]
+   },
+   "expert": "in",
+   "note": "Mana base: 36 lands. With Temple of Epiphany in its seat the whole deck changes by +0.28 as measured and +0.19 with the Reversal combination off. It stays because the blind expert says in; 50 % of the real decks play it."
+  },
+  "Fists of Flame": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Notion Rain",
+   "delta_W": 0.04,
+   "ci99": [
+    -0.08,
+    0.15
+   ],
+   "pods": {
+    "wide": 0.01,
+    "mid": 0.1,
+    "control": -0.15,
+    "friends": 0.11
+   },
+   "games": 200000,
+   "combo off": {
+    "delta_W": 0.45,
+    "ci99": [
+     -0.01,
+     0.9
+    ]
+   },
+   "expert": "close",
+   "note": "Job: draw, 12 pieces in the list for 14 minimum of the plan. With Notion Rain in its seat the whole deck changes by -0.04 as measured and -0.45 with the Reversal combination off."
+  },
+  "Foreboding Ruins": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Temple of Epiphany",
+   "delta_W": -0.29,
+   "ci99": [
+    -0.37,
+    -0.21
+   ],
+   "pods": {
+    "wide": -0.31,
+    "mid": -0.37,
+    "control": -0.16,
+    "friends": -0.3
+   },
+   "games": 200000,
+   "combo off": {
+    "delta_W": -0.16,
+    "ci99": [
+     -0.44,
+     0.12
+    ]
+   },
+   "expert": "in",
+   "note": "Mana base: 36 lands. With Temple of Epiphany in its seat the whole deck changes by +0.29 as measured and +0.16 with the Reversal combination off. It stays because the blind expert says in."
+  },
+  "Frantic Search": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Notion Rain",
+   "delta_W": 4.29,
+   "ci99": [
+    3.52,
+    5.06
+   ],
+   "pods": {
+    "wide": 4.02,
+    "mid": 4.55,
+    "control": 2.66,
+    "friends": 5.11
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Frostboil Snarl": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Rumble Arena",
+   "delta_W": 0.1,
+   "ci99": [
+    -0.0,
+    0.19
+   ],
+   "pods": {
+    "wide": 0.14,
+    "mid": 0.14,
+    "control": -0.02,
+    "friends": 0.11
+   },
+   "games": 200000,
+   "combo off": {
+    "delta_W": 0.36,
+    "ci99": [
+     0.04,
+     0.68
+    ]
+   },
+   "expert": "in",
+   "note": "Mana base: 36 lands. With Rumble Arena in its seat the whole deck changes by -0.10 as measured and -0.36 with the Reversal combination off."
+  },
+  "Glamdring, Foe-hammer // Gleam of Death": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Notion Rain",
+   "delta_W": 0.81,
+   "ci99": [
+    0.23,
+    1.38
+   ],
+   "pods": {
+    "wide": 0.97,
+    "mid": 0.61,
+    "control": 0.18,
+    "friends": 1.13
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Godo, Bandit Warlord": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mana Leak",
+   "delta_W": -0.18,
+   "ci99": [
+    -0.46,
+    0.1
+   ],
+   "pods": {
+    "wide": -0.36,
+    "mid": -0.42,
+    "control": -0.53,
+    "friends": 0.2
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Haunted Cloak": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Cathartic Reunion",
+   "delta_W": -1.25,
+   "ci99": [
+    -1.36,
+    -1.13
+   ],
+   "pods": {
+    "wide": -1.35,
+    "mid": -1.21,
+    "control": -0.96,
+    "friends": -1.35
+   },
+   "games": 200000,
+   "combo off": {
+    "delta_W": -0.76,
+    "ci99": [
+     -1.16,
+     -0.35
+    ]
+   },
+   "expert": "in",
+   "note": "Job: haste, 4 pieces in the list for 4 minimum of the plan. With Cathartic Reunion in its seat the whole deck changes by +1.25 as measured and +0.76 with the Reversal combination off. It stays because without it the list breaks a minimum: haste 3 (minimum 4) and team_evasion 3 (minimum 4); the blind expert says in; the blind expert says out to Cathartic Reunion."
+  },
+  "Helm of the Host": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mana Leak",
+   "delta_W": 0.1,
+   "ci99": [
+    -0.18,
+    0.37
+   ],
+   "pods": {
+    "wide": -0.1,
+    "mid": -0.1,
+    "control": -0.04,
+    "friends": 0.37
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Hidden Footblade": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mana Leak",
+   "delta_W": 0.06,
+   "ci99": [
+    -0.2,
+    0.32
+   ],
+   "pods": {
+    "wide": -0.27,
+    "mid": 0.04,
+    "control": 0.09,
+    "friends": 0.22
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Horizon Stone": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Notion Rain",
+   "delta_W": -1.0,
+   "ci99": [
+    -1.66,
+    -0.35
+   ],
+   "pods": {
+    "wide": -1.42,
+    "mid": -0.65,
+    "control": -1.18,
+    "friends": -0.89
+   },
+   "games": 7500,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Imprisoned in the Moon": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Mana Leak",
+   "delta_W": 0.02,
+   "ci99": [
+    -0.26,
+    0.3
+   ],
+   "pods": {
+    "wide": -0.14,
+    "mid": -0.28,
+    "control": -0.2,
+    "friends": 0.36
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Izzet Signet": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Cathartic Reunion",
+   "delta_W": -0.34,
+   "ci99": [
+    -0.47,
+    -0.21
+   ],
+   "pods": {
+    "wide": -0.45,
+    "mid": -0.15,
+    "control": -0.24,
+    "friends": -0.43
+   },
+   "games": 200000,
+   "combo off": {
+    "delta_W": 0.24,
+    "ci99": [
+     -0.24,
+     0.71
+    ]
+   },
+   "expert": "in",
+   "note": "Job: ramp, 10 pieces in the list for 10 minimum of the plan. With Cathartic Reunion in its seat the whole deck changes by +0.34 as measured and -0.24 with the Reversal combination off. It stays because without it the list breaks a minimum: ramp 8 (minimum 9); the blind expert says in; 32 % of the real decks play it; the blind expert says out to Cathartic Reunion."
+  },
+  "Kolaghan's Command": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Cathartic Reunion",
+   "delta_W": -0.79,
+   "ci99": [
+    -0.91,
+    -0.67
+   ],
+   "pods": {
+    "wide": -0.7,
+    "mid": -0.9,
+    "control": -0.54,
+    "friends": -0.91
+   },
+   "games": 200000,
+   "combo off": {
+    "delta_W": -0.47,
+    "ci99": [
+     -0.94,
+     0.01
+    ]
+   },
+   "expert": "in",
+   "note": "Job: answers, 11 pieces in the list for 8 minimum of the plan. With Cathartic Reunion in its seat the whole deck changes by +0.79 as measured and +0.47 with the Reversal combination off. It stays because without it the list breaks a minimum: answers: spot removal, instant 5 of 6 and answers: spot removal, all 6 of 7; the blind expert says in; it is an answer or protection, a job the simulator pays too little, so no number takes it out; the blind expert says out to Cathartic Reunion."
+  },
+  "Mana Leak": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Lightning Strike",
+   "delta_W": -0.23,
+   "ci99": [
+    -0.35,
+    -0.12
+   ],
+   "pods": {
+    "wide": -0.32,
+    "mid": -0.16,
+    "control": 0.18,
+    "friends": -0.43
+   },
+   "games": 200000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Mind Stone": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Notion Rain",
+   "delta_W": -0.26,
+   "ci99": [
+    -0.39,
+    -0.13
+   ],
+   "pods": {
+    "wide": -0.16,
+    "mid": -0.06,
+    "control": -0.19,
+    "friends": -0.44
+   },
+   "games": 200000,
+   "combo off": {
+    "delta_W": 0.28,
+    "ci99": [
+     -0.19,
+     0.75
+    ]
+   },
+   "expert": "in",
+   "note": "Job: ramp, 10 pieces in the list for 10 minimum of the plan. With Notion Rain in its seat the whole deck changes by +0.26 as measured and -0.28 with the Reversal combination off. It stays because without it the list breaks a minimum: ramp 8 (minimum 9); the blind expert says in; the blind expert says out to Notion Rain."
+  },
+  "Mystical Teachings": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Escape Detection",
+   "delta_W": 9.18,
+   "ci99": [
+    8.74,
+    9.61
+   ],
+   "pods": {
+    "wide": 8.49,
+    "mid": 8.81,
+    "control": 5.37,
+    "friends": 11.61
+   },
+   "games": 40000,
+   "combo off": {
+    "delta_W": 8.65,
+    "ci99": [
+     7.98,
+     9.33
+    ]
+   },
+   "expert": "in",
+   "note": "Job: tutors, 5 pieces in the list for no minimum of the plan. With Escape Detection in its seat the whole deck changes by -9.18 as measured and -8.65 with the Reversal combination off."
+  },
+  "Narset's Reversal": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Escape Detection",
+   "delta_W": 10.26,
+   "ci99": [
+    9.73,
+    10.78
+   ],
+   "pods": {
+    "wide": 8.84,
+    "mid": 10.83,
+    "control": 7.07,
+    "friends": 12.28
+   },
+   "games": 40000,
+   "combo off": {
+    "delta_W": -0.77,
+    "ci99": [
+     -1.21,
+     -0.32
+    ]
+   },
+   "expert": "in",
+   "note": "Job: answers, 11 pieces in the list for 8 minimum of the plan. With Escape Detection in its seat the whole deck changes by -10.26 as measured and +0.77 with the Reversal combination off."
+  },
+  "Narset, Parter of Veils": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Waterbending Lesson",
+   "delta_W": -0.02,
+   "ci99": [
+    -0.15,
+    0.1
+   ],
+   "pods": {
+    "wide": -0.06,
+    "mid": -0.16,
+    "control": -0.3,
+    "friends": 0.21
+   },
+   "games": 200000,
+   "combo off": {
+    "delta_W": 0.47,
+    "ci99": [
+     0.02,
+     0.91
+    ]
+   },
+   "expert": "in",
+   "note": "Job: draw, 12 pieces in the list for 14 minimum of the plan. With Waterbending Lesson in its seat the whole deck changes by +0.02 as measured and -0.47 with the Reversal combination off."
+  },
+  "Negate": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Notion Rain",
+   "delta_W": -0.65,
+   "ci99": [
+    -1.24,
+    -0.06
+   ],
+   "pods": {
+    "wide": -1.12,
+    "mid": -0.51,
+    "control": 0.87,
+    "friends": -1.25
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Nightscape Familiar": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Cathartic Reunion",
+   "delta_W": -0.61,
+   "ci99": [
+    -0.73,
+    -0.49
+   ],
+   "pods": {
+    "wide": -0.25,
+    "mid": -0.5,
+    "control": -0.81,
+    "friends": -0.74
+   },
+   "games": 200000,
+   "combo off": {
+    "delta_W": 0.07,
+    "ci99": [
+     -0.37,
+     0.51
+    ]
+   },
+   "expert": "in",
+   "note": "Job: ramp, 10 pieces in the list for 10 minimum of the plan. With Cathartic Reunion in its seat the whole deck changes by +0.61 as measured and -0.07 with the Reversal combination off. It stays because without it the list breaks a minimum: ramp 8 (minimum 9), defense_while_tapped 3 (minimum 4) and cost_reducers 1 (minimum 2); the blind expert says in; 42 % of the real decks play it; the blind expert says out to Cathartic Reunion."
+  },
+  "Octopus Form": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Waterbending Lesson",
+   "delta_W": -0.37,
+   "ci99": [
+    -0.5,
+    -0.24
+   ],
+   "pods": {
+    "wide": -0.49,
+    "mid": -0.3,
+    "control": -0.39,
+    "friends": -0.34
+   },
+   "games": 200000,
+   "combo off": {
+    "delta_W": -0.08,
+    "ci99": [
+     -0.55,
+     0.4
+    ]
+   },
+   "expert": "in",
+   "note": "Job: protection, 12 pieces in the list for 6 minimum of the plan. With Waterbending Lesson in its seat the whole deck changes by +0.37 as measured and +0.08 with the Reversal combination off. It stays because without it the list breaks a minimum: defense_while_tapped 3 (minimum 4), answers: protection, instant 3 of 4 and answers: protection, all 6 of 7; the blind expert says in; it is an answer or protection, a job the simulator pays too little, so no number takes it out; 15 % of the real decks play it; the blind expert says out to Waterbending Lesson."
+  },
+  "Opt": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Notion Rain",
+   "delta_W": 0.22,
+   "ci99": [
+    -0.36,
+    0.81
+   ],
+   "pods": {
+    "wide": -0.22,
+    "mid": 0.41,
+    "control": 0.43,
+    "friends": 0.24
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Ozai, the Phoenix King": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Waterbending Lesson",
+   "delta_W": -0.66,
+   "ci99": [
+    -0.78,
+    -0.53
+   ],
+   "pods": {
+    "wide": -0.79,
+    "mid": -0.69,
+    "control": -0.83,
+    "friends": -0.49
+   },
+   "games": 200000,
+   "combo off": {
+    "delta_W": 0.25,
+    "ci99": [
+     -0.22,
+     0.72
+    ]
+   },
+   "expert": "close",
+   "note": "Job: mana inside the combat, 10 pieces in the list for 6 minimum of the plan. With Waterbending Lesson in its seat the whole deck changes by +0.66 as measured and -0.25 with the Reversal combination off. It stays because owner-proven; 42 % of the real decks play it; the blind expert says out to Waterbending Lesson. Owner-proven: it does not leave on a number; its five numbers are in disagreements.json."
+  },
+  "Path of Ancestry": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Temple of Epiphany",
+   "delta_W": 0.05,
+   "ci99": [
+    -0.02,
+    0.12
+   ],
+   "pods": {
+    "wide": 0.06,
+    "mid": 0.0,
+    "control": -0.02,
+    "friends": 0.11
+   },
+   "games": 200000,
+   "combo off": {
+    "delta_W": 0.22,
+    "ci99": [
+     -0.02,
+     0.46
+    ]
+   },
+   "expert": "in",
+   "note": "Mana base: 36 lands. With Temple of Epiphany in its seat the whole deck changes by -0.05 as measured and -0.22 with the Reversal combination off."
+  },
+  "Propaganda": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Cathartic Reunion",
+   "delta_W": -0.85,
+   "ci99": [
+    -0.96,
+    -0.74
+   ],
+   "pods": {
+    "wide": -0.66,
+    "mid": -0.95,
+    "control": -1.01,
+    "friends": -0.82
+   },
+   "games": 200000,
+   "combo off": {
+    "delta_W": -0.26,
+    "ci99": [
+     -0.67,
+     0.16
+    ]
+   },
+   "expert": "close",
+   "note": "Job: protection, 12 pieces in the list for 6 minimum of the plan. With Cathartic Reunion in its seat the whole deck changes by +0.85 as measured and +0.26 with the Reversal combination off. It stays because without it the list breaks a minimum: defense_while_tapped 3 (minimum 4) and answers: protection, all 6 of 7; owner-proven; it is an answer or protection, a job the simulator pays too little, so no number takes it out; the blind expert says out to Cathartic Reunion. Owner-proven: it does not leave on a number; its five numbers are in disagreements.json."
+  },
+  "Pull from Tomorrow": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Escape Detection",
+   "delta_W": 0.94,
+   "ci99": [
+    0.69,
+    1.19
+   ],
+   "pods": {
+    "wide": 0.73,
+    "mid": 0.83,
+    "control": 1.1,
+    "friends": 1.03
+   },
+   "games": 40000,
+   "combo off": {
+    "delta_W": 0.79,
+    "ci99": [
+     0.33,
+     1.25
+    ]
+   },
+   "expert": "in",
+   "note": "Job: draw, 12 pieces in the list for 14 minimum of the plan. With Escape Detection in its seat the whole deck changes by -0.94 as measured and -0.79 with the Reversal combination off."
+  },
+  "Rakdos Signet": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Notion Rain",
+   "delta_W": -0.59,
+   "ci99": [
+    -0.73,
+    -0.44
+   ],
+   "pods": {
+    "wide": -0.37,
+    "mid": -0.37,
+    "control": -0.79,
+    "friends": -0.7
+   },
+   "games": 200000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Redirect": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Notion Rain",
+   "delta_W": -0.78,
+   "ci99": [
+    -1.33,
+    -0.22
+   ],
+   "pods": {
+    "wide": -1.12,
+    "mid": -0.76,
+    "control": -0.13,
+    "friends": -0.93
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Redirect Lightning": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Notion Rain",
+   "delta_W": -0.63,
+   "ci99": [
+    -0.75,
+    -0.5
+   ],
+   "pods": {
+    "wide": -0.5,
+    "mid": -0.39,
+    "control": -0.2,
+    "friends": -1.01
+   },
+   "games": 200000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Return the Favor": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Notion Rain",
+   "delta_W": -0.55,
+   "ci99": [
+    -0.68,
+    -0.43
+   ],
+   "pods": {
+    "wide": -0.46,
+    "mid": -0.59,
+    "control": -0.53,
+    "friends": -0.6
+   },
+   "games": 200000,
+   "combo off": {
+    "delta_W": 0.91,
+    "ci99": [
+     0.36,
+     1.46
+    ]
+   },
+   "expert": "in",
+   "note": "Job: spell payoffs, 7 pieces in the list for 6 minimum of the plan. With Notion Rain in its seat the whole deck changes by +0.55 as measured and -0.91 with the Reversal combination off. It stays because without it the list breaks a minimum: answers: protection, instant 3 of 4 and answers: protection, all 6 of 7; the blind expert says in; it is an answer or protection, a job the simulator pays too little, so no number takes it out; the blind expert says out to Notion Rain."
+  },
+  "Ritual of Soot": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Notion Rain",
+   "delta_W": -0.99,
+   "ci99": [
+    -1.11,
+    -0.88
+   ],
+   "pods": {
+    "wide": -0.89,
+    "mid": -1.09,
+    "control": -0.87,
+    "friends": -1.05
+   },
+   "games": 200000,
+   "combo off": {
+    "delta_W": -0.36,
+    "ci99": [
+     -0.79,
+     0.07
+    ]
+   },
+   "expert": "close",
+   "note": "Job: answers (wipes), 2 pieces in the list for 2 minimum of the plan. With Notion Rain in its seat the whole deck changes by +0.99 as measured and +0.36 with the Reversal combination off. It stays because without it the list breaks a minimum: wipe 1 (minimum 2) and answers: wipes 1 of 2; it is an answer or protection, a job the simulator pays too little, so no number takes it out; the blind expert says out to Notion Rain."
+  },
+  "Rogue's Passage": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Rumble Arena",
+   "delta_W": -0.7,
+   "ci99": [
+    -0.98,
+    -0.42
+   ],
+   "pods": {
+    "wide": -0.59,
+    "mid": -0.88,
+    "control": -0.1,
+    "friends": -0.96
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Shadowblood Ridge": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Lonely Sandbar",
+   "delta_W": -0.58,
+   "ci99": [
+    -1.15,
+    -0.02
+   ],
+   "pods": {
+    "wide": -0.68,
+    "mid": -0.47,
+    "control": -0.22,
+    "friends": -0.78
+   },
+   "games": 7500,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Shivan Reef": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Rumble Arena",
+   "delta_W": -0.01,
+   "ci99": [
+    -0.46,
+    0.43
+   ],
+   "pods": {
+    "wide": 0.03,
+    "mid": 0.06,
+    "control": 0.01,
+    "friends": -0.09
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Shred Memory": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Escape Detection",
+   "delta_W": 0.14,
+   "ci99": [
+    0.02,
+    0.27
+   ],
+   "pods": {
+    "wide": 0.03,
+    "mid": 0.19,
+    "control": 0.49,
+    "friends": 0.0
+   },
+   "games": 200000,
+   "combo off": {
+    "delta_W": -0.54,
+    "ci99": [
+     -1.0,
+     -0.08
+    ]
+   },
+   "expert": "in",
+   "note": "Job: tutors, 5 pieces in the list for no minimum of the plan. With Escape Detection in its seat the whole deck changes by -0.14 as measured and +0.54 with the Reversal combination off."
+  },
+  "Smoldering Marsh": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Temple of Epiphany",
+   "delta_W": -0.15,
+   "ci99": [
+    -0.24,
+    -0.07
+   ],
+   "pods": {
+    "wide": -0.08,
+    "mid": -0.26,
+    "control": -0.29,
+    "friends": -0.07
+   },
+   "games": 200000,
+   "combo off": {
+    "delta_W": 0.02,
+    "ci99": [
+     -0.26,
+     0.3
+    ]
+   },
+   "expert": "in",
+   "note": "Mana base: 36 lands. With Temple of Epiphany in its seat the whole deck changes by +0.15 as measured and -0.02 with the Reversal combination off. It stays because the blind expert says in; 30 % of the real decks play it."
+  },
+  "Snap": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Notion Rain",
+   "delta_W": 1.36,
+   "ci99": [
+    0.55,
+    2.17
+   ],
+   "pods": {
+    "wide": 1.52,
+    "mid": 1.54,
+    "control": -0.61,
+    "friends": 2.17
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Sol Ring": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Cathartic Reunion",
+   "delta_W": 0.35,
+   "ci99": [
+    0.21,
+    0.48
+   ],
+   "pods": {
+    "wide": 0.44,
+    "mid": 0.35,
+    "control": 0.15,
+    "friends": 0.39
+   },
+   "games": 200000,
+   "combo off": {
+    "delta_W": 1.56,
+    "ci99": [
+     1.07,
+     2.05
+    ]
+   },
+   "expert": "in",
+   "note": "Job: ramp, 10 pieces in the list for 10 minimum of the plan. With Cathartic Reunion in its seat the whole deck changes by -0.35 as measured and -1.56 with the Reversal combination off."
+  },
+  "Solstice Revelations": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Energybending",
+   "delta_W": 0.66,
+   "ci99": [
+    0.44,
+    0.89
+   ],
+   "pods": {
+    "wide": 0.42,
+    "mid": 0.65,
+    "control": 0.47,
+    "friends": 0.89
+   },
+   "games": 40000,
+   "combo off": {
+    "delta_W": 0.87,
+    "ci99": [
+     0.48,
+     1.26
+    ]
+   },
+   "expert": "close",
+   "note": "Job: draw, 12 pieces in the list for 14 minimum of the plan. With Energybending in its seat the whole deck changes by -0.66 as measured and -0.87 with the Reversal combination off."
+  },
+  "Solve the Equation": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Cathartic Reunion",
+   "delta_W": 0.46,
+   "ci99": [
+    0.32,
+    0.6
+   ],
+   "pods": {
+    "wide": 0.25,
+    "mid": 0.53,
+    "control": 0.12,
+    "friends": 0.7
+   },
+   "games": 200000,
+   "combo off": {
+    "delta_W": -0.19,
+    "ci99": [
+     -0.68,
+     0.29
+    ]
+   },
+   "expert": "in",
+   "note": "Job: tutors, 5 pieces in the list for no minimum of the plan. With Cathartic Reunion in its seat the whole deck changes by -0.46 as measured and +0.19 with the Reversal combination off."
+  },
+  "Storm-Kiln Artist": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Notion Rain",
+   "delta_W": 0.73,
+   "ci99": [
+    0.08,
+    1.37
+   ],
+   "pods": {
+    "wide": 1.61,
+    "mid": 0.82,
+    "control": -0.41,
+    "friends": 0.81
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Sulfur Falls": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Temple of Epiphany",
+   "delta_W": 0.19,
+   "ci99": [
+    0.11,
+    0.27
+   ],
+   "pods": {
+    "wide": 0.2,
+    "mid": 0.02,
+    "control": 0.12,
+    "friends": 0.3
+   },
+   "games": 200000,
+   "combo off": {
+    "delta_W": 0.24,
+    "ci99": [
+     -0.02,
+     0.5
+    ]
+   },
+   "expert": "in",
+   "note": "Mana base: 36 lands. With Temple of Epiphany in its seat the whole deck changes by -0.19 as measured and -0.24 with the Reversal combination off."
+  },
+  "Sunken Hollow": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Thriving Moor",
+   "delta_W": 0.22,
+   "ci99": [
+    0.16,
+    0.29
+   ],
+   "pods": {
+    "wide": 0.27,
+    "mid": 0.26,
+    "control": 0.14,
+    "friends": 0.22
+   },
+   "games": 200000,
+   "combo off": {
+    "delta_W": 0.12,
+    "ci99": [
+     -0.12,
+     0.35
+    ]
+   },
+   "expert": "in",
+   "note": "Mana base: 36 lands. With Thriving Moor in its seat the whole deck changes by -0.22 as measured and -0.12 with the Reversal combination off."
+  },
+  "Sunken Ruins": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Rumble Arena",
+   "delta_W": 0.23,
+   "ci99": [
+    -0.2,
+    0.65
+   ],
+   "pods": {
+    "wide": 0.33,
+    "mid": -0.06,
+    "control": -0.37,
+    "friends": 0.61
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Swan Song": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Cathartic Reunion",
+   "delta_W": -0.7,
+   "ci99": [
+    -0.82,
+    -0.58
+   ],
+   "pods": {
+    "wide": -0.83,
+    "mid": -0.5,
+    "control": 0.14,
+    "friends": -1.14
+   },
+   "games": 200000,
+   "combo off": {
+    "delta_W": -0.42,
+    "ci99": [
+     -0.88,
+     0.03
+    ]
+   },
+   "expert": "in",
+   "note": "Job: answers, 11 pieces in the list for 8 minimum of the plan. With Cathartic Reunion in its seat the whole deck changes by +0.70 as measured and +0.42 with the Reversal combination off. It stays because without it the list breaks a minimum: answers: counterspells (instant) 3 of 4; the blind expert says in; it is an answer or protection, a job the simulator pays too little, so no number takes it out; 23 % of the real decks play it; the blind expert says out to Cathartic Reunion."
+  },
+  "Swiftfoot Boots": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Notion Rain",
+   "delta_W": -0.62,
+   "ci99": [
+    -1.2,
+    -0.04
+   ],
+   "pods": {
+    "wide": -0.41,
+    "mid": -1.12,
+    "control": 0.49,
+    "friends": -1.03
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Terminate": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Notion Rain",
+   "delta_W": -0.98,
+   "ci99": [
+    -1.1,
+    -0.87
+   ],
+   "pods": {
+    "wide": -0.83,
+    "mid": -0.94,
+    "control": -0.91,
+    "friends": -1.12
+   },
+   "games": 200000,
+   "combo off": {
+    "delta_W": -0.53,
+    "ci99": [
+     -0.98,
+     -0.08
+    ]
+   },
+   "expert": "in",
+   "note": "Job: answers, 11 pieces in the list for 8 minimum of the plan. With Notion Rain in its seat the whole deck changes by +0.98 as measured and +0.53 with the Reversal combination off. It stays because without it the list breaks a minimum: answers: spot removal, instant 5 of 6 and answers: spot removal, all 6 of 7; the blind expert says in; it is an answer or protection, a job the simulator pays too little, so no number takes it out; 23 % of the real decks play it; the blind expert says out to Notion Rain."
+  },
+  "Thirst for Knowledge": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Notion Rain",
+   "delta_W": 1.03,
+   "ci99": [
+    0.45,
+    1.62
+   ],
+   "pods": {
+    "wide": 0.79,
+    "mid": 1.26,
+    "control": 0.36,
+    "friends": 1.38
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Thrill of Possibility": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Notion Rain",
+   "delta_W": 0.77,
+   "ci99": [
+    0.19,
+    1.34
+   ],
+   "pods": {
+    "wide": 0.64,
+    "mid": 0.73,
+    "control": -0.37,
+    "friends": 1.41
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Tome of Legends": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Notion Rain",
+   "delta_W": -0.11,
+   "ci99": [
+    -0.24,
+    0.02
+   ],
+   "pods": {
+    "wide": -0.05,
+    "mid": -0.19,
+    "control": -0.23,
+    "friends": -0.04
+   },
+   "games": 200000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Torrential Gearhulk": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Waterbending Lesson",
+   "delta_W": 0.04,
+   "ci99": [
+    -0.09,
+    0.16
+   ],
+   "pods": {
+    "wide": 0.21,
+    "mid": -0.12,
+    "control": -0.63,
+    "friends": 0.36
+   },
+   "games": 200000,
+   "combo off": {
+    "delta_W": 1.31,
+    "ci99": [
+     0.82,
+     1.8
+    ]
+   },
+   "expert": "in",
+   "note": "Job: spell payoffs, 7 pieces in the list for 6 minimum of the plan. With Waterbending Lesson in its seat the whole deck changes by -0.04 as measured and -1.31 with the Reversal combination off."
+  },
+  "Turnabout": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Notion Rain",
+   "delta_W": 3.54,
+   "ci99": [
+    2.72,
+    4.35
+   ],
+   "pods": {
+    "wide": 2.49,
+    "mid": 3.31,
+    "control": 2.45,
+    "friends": 4.71
+   },
+   "games": 10000,
+   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  }
+ }
+}

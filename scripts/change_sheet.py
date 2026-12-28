@@ -2,7 +2,8 @@
 """Change sheet of an iteration: which physical card leaves each deck, which one enters, and where to find it.
 
 Run it with the "Run Python File" button (no arguments). It compares the decks as built (`data/model/phase2/assignment.json`,
-from scripts/assign_copies.py) with the draft lists of `decks/phase2/iter35/` (or the folder given as argument) and writes
+from scripts/assign_copies.py) with the lists of `decks/phase2/` (or the folder given as argument; a second argument
+gives another assignment file for the decks as built, when the project already holds the new one) and writes
 `decks/reports/change-sheet-<date>.md`, in Spanish because the owner reads it while he moves the cards. It uses the network
 only for the Scryfall record of each moved copy (cached in data/cache/dashboard-cards/).
 
@@ -26,7 +27,7 @@ import dashboard_cards as dc  # noqa: E402
 import layer_a as la  # noqa: E402
 
 ROOT = la.ROOT
-DRAFTS = ROOT / "decks" / "phase2" / "iter35"
+DRAFTS = ROOT / "decks" / "phase2"
 COLOR = {"W": "blanco", "U": "azul", "B": "negro", "R": "rojo", "G": "verde"}
 LANGUAGE = {"es": "español", "en": "inglés"}
 AC_SETS = {"acr", "pacr", "aacr"}
@@ -135,7 +136,7 @@ def main():
     dc.CACHE.mkdir(parents=True, exist_ok=True)
     drafts = Path(sys.argv[1]) if len(sys.argv) > 1 else DRAFTS
     config = json.loads(ac.CONFIG_PATH.read_text(encoding="utf-8"))
-    assignment = json.loads(ac.OUT_JSON.read_text(encoding="utf-8"))["decks"]
+    assignment = json.loads((Path(sys.argv[2]) if len(sys.argv) > 2 else ac.OUT_JSON).read_text(encoding="utf-8"))["decks"]
     inventory = json.loads(ac.INVENTORY_PATH.read_text(encoding="utf-8"))
     index = la.build_index(list(la.iter_cards(la.latest_bulk())))
     title = {d["slug"]: d["name"].split(",")[0] for d in config["decks"]}

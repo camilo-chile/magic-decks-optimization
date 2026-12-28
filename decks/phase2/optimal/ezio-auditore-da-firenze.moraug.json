@@ -1,0 +1,246 @@
+{
+ "note": "The final list is the best one WITHOUT Moraug (Toph's round wants the only copy). Rows: the same list with Moraug in each seat.",
+ "list_without_moraug": "C:\\Users\\Usuario\\Documents\\Projects\\mazos_magic/decks/phase2/optimal/ezio-auditore-da-firenze.txt",
+ "with_moraug": {
+  "PACKAGE Moraug + Crystal Skull <- Golgari Signet + Commander's Sphere": {
+   "delta_W": 0.95,
+   "ci99": [
+    0.83,
+    1.08
+   ],
+   "pods": {
+    "wide": 1.35,
+    "mid": 0.86,
+    "control": 1.04,
+    "friends": 0.76
+   },
+   "games": 125000
+  },
+  "MORAUG for Thorn of the Black Rose": {
+   "delta_W": 0.28,
+   "ci99": [
+    0.19,
+    0.37
+   ],
+   "pods": {
+    "wide": 0.3,
+    "mid": 0.07,
+    "control": 0.32,
+    "friends": 0.35
+   },
+   "games": 125000
+  },
+  "MORAUG for Waterbender Ascension": {
+   "delta_W": 0.38,
+   "ci99": [
+    0.29,
+    0.47
+   ],
+   "pods": {
+    "wide": 0.3,
+    "mid": 0.28,
+    "control": 0.51,
+    "friends": 0.4
+   },
+   "games": 125000
+  },
+  "MORAUG for Gold-Forged Thopteryx": {
+   "delta_W": 0.77,
+   "ci99": [
+    0.68,
+    0.86
+   ],
+   "pods": {
+    "wide": 1.1,
+    "mid": 0.61,
+    "control": 1.15,
+    "friends": 0.49
+   },
+   "games": 125000
+  },
+  "MORAUG for Golgari Signet": {
+   "delta_W": 1.04,
+   "ci99": [
+    0.94,
+    1.14
+   ],
+   "pods": {
+    "wide": 1.46,
+    "mid": 1.03,
+    "control": 0.97,
+    "friends": 0.88
+   },
+   "games": 125000
+  },
+  "MORAUG for Commander's Sphere": {
+   "delta_W": 0.88,
+   "ci99": [
+    0.79,
+    0.97
+   ],
+   "pods": {
+    "wide": 1.13,
+    "mid": 0.83,
+    "control": 1.02,
+    "friends": 0.72
+   },
+   "games": 125000
+  },
+  "MORAUG for Swiftfoot Boots": {
+   "delta_W": 0.98,
+   "ci99": [
+    0.88,
+    1.08
+   ],
+   "pods": {
+    "wide": 1.67,
+    "mid": 1.06,
+    "control": 0.69,
+    "friends": 0.75
+   },
+   "games": 125000
+  }
+ },
+ "without_arbaaz": {
+  "ARBAAZ replaced by Mechanical Glider": {
+   "delta_W": 0.14,
+   "ci99": [
+    0.04,
+    0.24
+   ],
+   "pods": {
+    "wide": 0.72,
+    "mid": -0.05,
+    "control": -0.34,
+    "friends": 0.18
+   },
+   "games": 125000
+  },
+  "ARBAAZ blank": {
+   "delta_W": -0.38,
+   "ci99": [
+    -0.48,
+    -0.29
+   ],
+   "pods": {
+    "wide": -0.6,
+    "mid": -0.39,
+    "control": -0.46,
+    "friends": -0.24
+   },
+   "games": 125000
+  },
+  "ARBAAZ replaced by Adrestia": {
+   "delta_W": 0.37,
+   "ci99": [
+    0.27,
+    0.47
+   ],
+   "pods": {
+    "wide": 0.5,
+    "mid": 0.28,
+    "control": 0.33,
+    "friends": 0.37
+   },
+   "games": 125000
+  },
+  "ARBAAZ replaced by Rakdos, the Muscle": {
+   "delta_W": 0.46,
+   "ci99": [
+    0.35,
+    0.56
+   ],
+   "pods": {
+    "wide": 0.53,
+    "mid": 0.19,
+    "control": 0.4,
+    "friends": 0.58
+   },
+   "games": 125000
+  },
+  "ARBAAZ replaced by Origin of the Hidden Ones": {
+   "delta_W": 0.42,
+   "ci99": [
+    0.32,
+    0.53
+   ],
+   "pods": {
+    "wide": 0.38,
+    "mid": 0.45,
+    "control": 0.14,
+    "friends": 0.58
+   },
+   "games": 125000
+  },
+  "ARBAAZ replaced by Raven Eagle": {
+   "delta_W": 0.39,
+   "ci99": [
+    0.3,
+    0.49
+   ],
+   "pods": {
+    "wide": 0.62,
+    "mid": 0.44,
+    "control": 0.17,
+    "friends": 0.37
+   },
+   "games": 125000
+  },
+  "ARBAAZ replaced by Lion Vulture": {
+   "delta_W": 0.27,
+   "ci99": [
+    0.17,
+    0.37
+   ],
+   "pods": {
+    "wide": 0.41,
+    "mid": 0.29,
+    "control": 0.07,
+    "friends": 0.29
+   },
+   "games": 125000
+  },
+  "ARBAAZ replaced by Combustion Man": {
+   "delta_W": 0.24,
+   "ci99": [
+    0.14,
+    0.34
+   ],
+   "pods": {
+    "wide": 0.13,
+    "mid": 0.34,
+    "control": 0.26,
+    "friends": 0.23
+   },
+   "games": 125000
+  },
+  "ARBAAZ replaced by Aveline de Grandpre": {
+   "delta_W": 0.18,
+   "ci99": [
+    0.08,
+    0.28
+   ],
+   "pods": {
+    "wide": -0.1,
+    "mid": 0.21,
+    "control": 0.15,
+    "friends": 0.32
+   },
+   "games": 125000
+  },
+  "ARBAAZ replaced by Seismic Sense": {
+   "delta_W": 0.36,
+   "ci99": [
+    0.26,
+    0.47
+   ],
+   "pods": {
+    "wide": 0.33,
+    "mid": 0.29,
+    "control": 0.31,
+    "friends": 0.45
+   },
+   "games": 125000
+  }
+ }
+}

@@ -182,6 +182,14 @@ def test_noise_and_late_excuses_are_not_proof():
     has(proof(Storm={"side": "out", "evidence": "gate", "note": "no"}), "must name the gate rule")
 
 
+def test_a_defended_seat_is_a_disagreement_and_an_undefended_one_still_blocks():
+    rows = {"Gale": measured("in", -0.9), "Storm": measured("out", -0.5), "Breeze": measured("out", 0.1)}
+    said = []
+    ok = cv.evidence_problems(DECK, build(), {"cards": rows}, (), lambda seat, rival: f"{seat} defended", said)
+    assert ok == [] and said == [(0.9, "Gale", "x", "Gale defended")]
+    has(cv.evidence_problems(DECK, build(), {"cards": rows}, (), lambda seat, rival: None, said), "needs the test with the 12 pilots")
+
+
 def test_reasons_need_the_four_points():
     fit = "Gale answers at instant speed for two mana, so the deck keeps its mana for the engine on its own turn."
     good = {"job": "Removes a creature of an opponent.", "doers": ["Gale"], "needed": 1, "needed_from": "sweep 0 to 4 pieces: +1.1 for the first, nothing after", "fit": fit}
@@ -198,12 +206,38 @@ def test_reasons_need_the_four_points():
     has(cv.reason_problems(DECK, build(), None, None), "no reasons file")
     has(cv.reason_problems(DECK, build(), {"cards": {}}, None), "no four-point reason")
     has(check(needed=3), "argues for the card")
+    first = sorted(out)[0]  # the only copy plays in another deck: allowed only with what each deck gains and loses
+    rows = {n: dict(good, fit=f"{fit} Row {i}.", needed=3 if n == first else 1) for i, n in enumerate(out)}
+    away = lambda joint: {**slot, first: {**slot[first], "evidence": "illegal", "joint": joint}}
+    assert cv.reason_problems(DECK, build(), {"cards": rows}, {"cards": away("This deck gains 0.62 and the other loses 0.44.")}) == []
+    has(cv.reason_problems(DECK, build(), {"cards": rows}, {"cards": away("The copy is taken.")}), "argues for the card")
     has(check(needed=None), "how many cards")
     has(check(doers=["Twig"], needed=1), "not in the list")
     has(check(needed_from=""), "density sweep")
     has(check(fit="Gale answers the same threat at instant speed for less, and it comes out two turns earlier."), "card against card")
     slot[sorted(out)[0]] = {"side": "out", "evidence": "measured", "slot": "Twig"}
     has(check(), "not in the list")
+
+
+def test_a_short_job_needs_the_block_test():
+    test = "The best block of two such cards in the open seats gives +0.37 to the whole deck, under the mark of the round."
+    assert cv.no_seat_pays({"seat_test": test, "seat_gain": 0.37}, {"delta_W": 0.2})
+    assert not cv.no_seat_pays({"seat_test": test}, {"delta_W": 0.2})
+    assert not cv.no_seat_pays({"seat_test": test, "seat_gain": 0.68}, {"delta_W": 0.2})  # the block wins: it enters
+    assert not cv.no_seat_pays({"seat_test": test, "seat_gain": 0.37}, {"delta_W": 0.66})  # it wins alone: a change or a disagreement, never a reason
+    assert not cv.no_seat_pays({"seat_test": test, "seat_gain": 0.37}, {})
+    assert not cv.no_seat_pays({"seat_test": "No seat was found for one more card of this job in the whole list of the deck today.", "seat_gain": 0.1}, {"delta_W": 0.2})
+    assert not cv.no_seat_pays({}, {"delta_W": 0.2})
+
+
+def test_a_card_that_leaves_the_draft_needs_its_reason_too():
+    verdicts = build()
+    gone = next(n for n in verdicts["in"] if cv.key(n) in DECK[1])
+    final = (DECK[0], {k: v for k, v in DECK[1].items() if k != cv.key(gone)})
+    assert cv.key(gone) not in cv.serious_left_out(DECK, verdicts)
+    assert cv.key(gone) in cv.serious_left_out(final, verdicts)
+    has(cv.reason_problems(final, verdicts, {"cards": {}}, None), f"{gone}: no four-point reason")
+    has(cv.evidence_problems(final, verdicts, {"cards": {}}), f"{gone}: no measurement")
 
 
 if __name__ == "__main__":

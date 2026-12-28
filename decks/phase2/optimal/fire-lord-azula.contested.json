@@ -1,0 +1,2497 @@
+{
+ "measure": "W, points per hundred games, whole deck with the card against whole deck without it",
+ "cards_other_decks_play_today": {
+  "Experimental Augury": {
+   "held_by": [
+    "Kilo"
+   ],
+   "expert": "in",
+   "real_decks_percent": 0,
+   "final list": {
+    "slot": "Electrodominance",
+    "gain_W": 0.99,
+    "ci99": [
+     0.88,
+     1.1
+    ],
+    "combo off": {
+     "d": 0.64,
+     "ci99": [
+      0.03,
+      1.24
+     ],
+     "pods": {
+      "wide": 0.57,
+      "mid": -0.09,
+      "control": 0.44,
+      "friends": 1.13
+     }
+    },
+    "keeps_the_floors": true,
+    "games": 240000
+   },
+   "today's list, best seats (as measured, combo off, seat)": [
+    [
+     1.58,
+     1.36,
+     "Haunted Cloak"
+    ],
+    [
+     1.41,
+     1.18,
+     "Hidden Footblade"
+    ]
+   ]
+  },
+  "Diabolic Tutor": {
+   "held_by": [
+    "Ezio"
+   ],
+   "expert": "in",
+   "real_decks_percent": 0,
+   "final list": {
+    "slot": "Electrodominance",
+    "gain_W": 0.72,
+    "ci99": [
+     0.59,
+     0.84
+    ],
+    "combo off": {
+     "d": 0.12,
+     "ci99": [
+      -0.53,
+      0.78
+     ],
+     "pods": {
+      "wide": -0.04,
+      "mid": 0.4,
+      "control": -0.67,
+      "friends": 0.46
+     }
+    },
+    "keeps_the_floors": true,
+    "games": 240000
+   },
+   "today's list, best seats (as measured, combo off, seat)": [
+    [
+     1.7,
+     1.24,
+     "Haunted Cloak"
+    ],
+    [
+     1.2,
+     0.9,
+     "Hidden Footblade"
+    ]
+   ]
+  },
+  "Black Market Connections": {
+   "held_by": [
+    "Ezio"
+   ],
+   "expert": "in",
+   "real_decks_percent": 0,
+   "final list": {
+    "slot": "Electrodominance",
+    "gain_W": 0.72,
+    "ci99": [
+     0.6,
+     0.84
+    ],
+    "combo off": {
+     "d": 0.9,
+     "ci99": [
+      0.28,
+      1.52
+     ],
+     "pods": {
+      "wide": 0.52,
+      "mid": 0.3,
+      "control": 0.46,
+      "friends": 1.6
+     }
+    },
+    "keeps_the_floors": true,
+    "games": 240000
+   },
+   "today's list, best seats (as measured, combo off, seat)": [
+    [
+     1.35,
+     1.25,
+     "Haunted Cloak"
+    ],
+    [
+     1.21,
+     1.19,
+     "Hidden Footblade"
+    ]
+   ]
+  },
+  "Spire of Industry": {
+   "held_by": [
+    "Kilo"
+   ],
+   "expert": "close",
+   "real_decks_percent": 0,
+   "final list": {
+    "slot": "Fire Nation Palace",
+    "gain_W": 0.44,
+    "ci99": [
+     0.36,
+     0.52
+    ],
+    "combo off": {
+     "d": 0.19,
+     "ci99": [
+      -0.2,
+      0.57
+     ],
+     "pods": {
+      "wide": 0.15,
+      "mid": 0.22,
+      "control": -0.06,
+      "friends": 0.31
+     }
+    },
+    "keeps_the_floors": true,
+    "games": 240000
+   },
+   "today's list, best seats (as measured, combo off, seat)": [
+    [
+     0.54,
+     0.51,
+     "Rogue's Passage"
+    ],
+    [
+     0.08,
+     0.48,
+     "Darkwater Catacombs"
+    ]
+   ]
+  },
+  "Underground River": {
+   "held_by": [
+    "Ezio"
+   ],
+   "expert": "in",
+   "real_decks_percent": 28,
+   "final list": {
+    "slot": "Fire Nation Palace",
+    "gain_W": 0.38,
+    "ci99": [
+     0.29,
+     0.46
+    ],
+    "combo off": {
+     "d": 0.07,
+     "ci99": [
+      -0.33,
+      0.46
+     ],
+     "pods": {
+      "wide": -0.12,
+      "mid": 0.06,
+      "control": -0.4,
+      "friends": 0.4
+     }
+    },
+    "keeps_the_floors": true,
+    "games": 240000
+   },
+   "today's list, best seats (as measured, combo off, seat)": [
+    [
+     0.53,
+     0.32,
+     "Rogue's Passage"
+    ],
+    [
+     0.43,
+     -0.03,
+     "Foreboding Ruins"
+    ]
+   ]
+  },
+  "Seat of the Synod": {
+   "held_by": [
+    "Kilo"
+   ],
+   "expert": "out",
+   "real_decks_percent": 0,
+   "final list": {
+    "slot": "Fire Nation Palace",
+    "gain_W": 0.34,
+    "ci99": [
+     0.26,
+     0.42
+    ],
+    "combo off": {
+     "d": 0.08,
+     "ci99": [
+      -0.3,
+      0.46
+     ],
+     "pods": {
+      "wide": 0.21,
+      "mid": -0.21,
+      "control": -0.37,
+      "friends": 0.38
+     }
+    },
+    "keeps_the_floors": true,
+    "games": 240000
+   },
+   "today's list, best seats (as measured, combo off, seat)": [
+    [
+     0.47,
+     0.34,
+     "Rogue's Passage"
+    ],
+    [
+     0.0,
+     0.25,
+     "Darkwater Catacombs"
+    ]
+   ]
+  },
+  "Insight Engine": {
+   "held_by": [
+    "Kilo"
+   ],
+   "expert": "out",
+   "real_decks_percent": 0,
+   "final list": {
+    "slot": "Electrodominance",
+    "gain_W": 0.33,
+    "ci99": [
+     0.22,
+     0.44
+    ],
+    "combo off": {
+     "d": 0.2,
+     "ci99": [
+      -0.39,
+      0.78
+     ],
+     "pods": {
+      "wide": 0.3,
+      "mid": -0.4,
+      "control": -0.28,
+      "friends": 0.68
+     }
+    },
+    "keeps_the_floors": true,
+    "games": 240000
+   },
+   "today's list, best seats (as measured, combo off, seat)": [
+    [
+     1.1,
+     1.11,
+     "Haunted Cloak"
+    ],
+    [
+     0.79,
+     0.79,
+     "Hidden Footblade"
+    ]
+   ]
+  },
+  "Wayfarer's Bauble": {
+   "held_by": [
+    "Toph"
+   ],
+   "expert": "close",
+   "real_decks_percent": 0,
+   "final list": {
+    "slot": "Rakdos Signet",
+    "gain_W": 0.32,
+    "ci99": [
+     0.21,
+     0.44
+    ],
+    "combo off": {
+     "d": 0.18,
+     "ci99": [
+      -0.41,
+      0.76
+     ],
+     "pods": {
+      "wide": -0.75,
+      "mid": -0.08,
+      "control": 0.43,
+      "friends": 0.65
+     }
+    },
+    "keeps_the_floors": true,
+    "games": 240000
+   },
+   "today's list, best seats (as measured, combo off, seat)": [
+    [
+     1.06,
+     1.07,
+     "Haunted Cloak"
+    ],
+    [
+     0.83,
+     0.76,
+     "Hidden Footblade"
+    ]
+   ]
+  },
+  "Relic of Legends": {
+   "held_by": [
+    "Ezio"
+   ],
+   "expert": "close",
+   "real_decks_percent": 0,
+   "final list": {
+    "slot": "Chromatic Lantern",
+    "gain_W": 0.31,
+    "ci99": [
+     0.23,
+     0.38
+    ],
+    "combo off": {
+     "d": 0.38,
+     "ci99": [
+      -0.01,
+      0.76
+     ],
+     "pods": {
+      "wide": 0.42,
+      "mid": 0.34,
+      "control": 0.77,
+      "friends": 0.18
+     }
+    },
+    "keeps_the_floors": true,
+    "games": 240000
+   },
+   "today's list, best seats (as measured, combo off, seat)": [
+    [
+     1.1,
+     1.28,
+     "Haunted Cloak"
+    ],
+    [
+     0.9,
+     0.96,
+     "Hidden Footblade"
+    ]
+   ]
+  },
+  "Eagle Vision": {
+   "held_by": [
+    "Ezio"
+   ],
+   "expert": "close",
+   "real_decks_percent": 0,
+   "final list": {
+    "slot": "Electrodominance",
+    "gain_W": 0.29,
+    "ci99": [
+     0.19,
+     0.39
+    ],
+    "combo off": {
+     "d": -0.01,
+     "ci99": [
+      -0.59,
+      0.58
+     ],
+     "pods": {
+      "wide": 0.38,
+      "mid": -0.58,
+      "control": -0.06,
+      "friends": 0.12
+     }
+    },
+    "keeps_the_floors": true,
+    "games": 240000
+   },
+   "today's list, best seats (as measured, combo off, seat)": [
+    [
+     1.09,
+     0.66,
+     "Haunted Cloak"
+    ],
+    [
+     0.76,
+     0.57,
+     "Hidden Footblade"
+    ]
+   ]
+  },
+  "Abstergo Entertainment": {
+   "held_by": [
+    "Ezio"
+   ],
+   "expert": "out",
+   "real_decks_percent": 0,
+   "final list": {
+    "slot": "Fire Nation Palace",
+    "gain_W": 0.27,
+    "ci99": [
+     0.19,
+     0.35
+    ],
+    "combo off": {
+     "d": 0.31,
+     "ci99": [
+      -0.08,
+      0.7
+     ],
+     "pods": {
+      "wide": -0.17,
+      "mid": 0.2,
+      "control": -0.02,
+      "friends": 0.77
+     }
+    },
+    "keeps_the_floors": true,
+    "games": 240000
+   },
+   "today's list, best seats (as measured, combo off, seat)": [
+    [
+     0.35,
+     0.34,
+     "Rogue's Passage"
+    ],
+    [
+     0.26,
+     0.11,
+     "Fire Nation Palace"
+    ]
+   ]
+  },
+  "Fellwar Stone": {
+   "held_by": [
+    "Ezio"
+   ],
+   "expert": "in",
+   "real_decks_percent": 36,
+   "final list": {
+    "slot": "Izzet Signet",
+    "gain_W": 0.26,
+    "ci99": [
+     0.14,
+     0.38
+    ],
+    "combo off": {
+     "d": 0.06,
+     "ci99": [
+      -0.3,
+      0.42
+     ],
+     "pods": {
+      "wide": 0.23,
+      "mid": 0.2,
+      "control": 0.37,
+      "friends": -0.25
+     }
+    },
+    "keeps_the_floors": true,
+    "games": 80000
+   },
+   "today's list, best seats (as measured, combo off, seat)": [
+    [
+     1.2,
+     1.3,
+     "Haunted Cloak"
+    ],
+    [
+     1.02,
+     0.93,
+     "Hidden Footblade"
+    ]
+   ]
+  },
+  "The Mycosynth Gardens": {
+   "held_by": [
+    "Kilo"
+   ],
+   "expert": "close",
+   "real_decks_percent": 0,
+   "final list": {
+    "slot": "Fire Nation Palace",
+    "gain_W": 0.24,
+    "ci99": [
+     0.16,
+     0.32
+    ],
+    "combo off": {
+     "d": 0.15,
+     "ci99": [
+      -0.25,
+      0.55
+     ],
+     "pods": {
+      "wide": -0.27,
+      "mid": 0.07,
+      "control": -0.09,
+      "friends": 0.52
+     }
+    },
+    "keeps_the_floors": true,
+    "games": 240000
+   },
+   "today's list, best seats (as measured, combo off, seat)": [
+    [
+     0.31,
+     0.29,
+     "Rogue's Passage"
+    ],
+    [
+     0.22,
+     0.05,
+     "Fire Nation Palace"
+    ]
+   ]
+  },
+  "Great Furnace": {
+   "held_by": [
+    "Kilo"
+   ],
+   "expert": "out",
+   "real_decks_percent": 0,
+   "final list": {
+    "slot": "Fire Nation Palace",
+    "gain_W": 0.19,
+    "ci99": [
+     0.09,
+     0.28
+    ],
+    "combo off": {
+     "d": 0.18,
+     "ci99": [
+      -0.12,
+      0.48
+     ],
+     "pods": {
+      "wide": 0.26,
+      "mid": 0.09,
+      "control": -0.12,
+      "friends": 0.33
+     }
+    },
+    "keeps_the_floors": true,
+    "games": 80000
+   },
+   "today's list, best seats (as measured, combo off, seat)": [
+    [
+     0.32,
+     0.44,
+     "Rogue's Passage"
+    ],
+    [
+     -0.37,
+     0.36,
+     "Darkwater Catacombs"
+    ]
+   ]
+  },
+  "Commander's Sphere": {
+   "held_by": [
+    "Ezio",
+    "Kilo"
+   ],
+   "expert": "out",
+   "real_decks_percent": 6,
+   "final list": {
+    "slot": "Chromatic Lantern",
+    "gain_W": 0.16,
+    "ci99": [
+     0.03,
+     0.29
+    ],
+    "combo off": {
+     "d": 0.03,
+     "ci99": [
+      -0.37,
+      0.42
+     ],
+     "pods": {
+      "wide": -0.34,
+      "mid": 0.36,
+      "control": 0.07,
+      "friends": 0.03
+     }
+    },
+    "keeps_the_floors": true,
+    "games": 80000
+   },
+   "today's list, best seats (as measured, combo off, seat)": [
+    [
+     0.9,
+     0.85,
+     "Haunted Cloak"
+    ],
+    [
+     0.82,
+     0.66,
+     "Hidden Footblade"
+    ]
+   ]
+  },
+  "Mishra's Bauble": {
+   "held_by": [
+    "Toph"
+   ],
+   "expert": "out",
+   "real_decks_percent": 0,
+   "final list": {
+    "slot": "Electrodominance",
+    "gain_W": 0.16,
+    "ci99": [
+     0.05,
+     0.27
+    ],
+    "combo off": {
+     "d": 0.12,
+     "ci99": [
+      -0.47,
+      0.71
+     ],
+     "pods": {
+      "wide": 0.37,
+      "mid": -0.31,
+      "control": -0.54,
+      "friends": 0.54
+     }
+    },
+    "keeps_the_floors": true,
+    "games": 240000
+   },
+   "today's list, best seats (as measured, combo off, seat)": [
+    [
+     0.9,
+     0.8,
+     "Haunted Cloak"
+    ],
+    [
+     0.64,
+     0.62,
+     "Hidden Footblade"
+    ]
+   ]
+  },
+  "Sulfurous Springs": {
+   "held_by": [
+    "Ezio"
+   ],
+   "expert": "in",
+   "real_decks_percent": 31,
+   "final list": {
+    "slot": "Fire Nation Palace",
+    "gain_W": 0.05,
+    "ci99": [
+     -0.08,
+     0.17
+    ],
+    "combo off": {
+     "d": 0.15,
+     "ci99": [
+      -0.19,
+      0.49
+     ],
+     "pods": {
+      "wide": 0.18,
+      "mid": 0.12,
+      "control": -0.36,
+      "friends": 0.4
+     }
+    },
+    "keeps_the_floors": true,
+    "games": 80000
+   },
+   "today's list, best seats (as measured, combo off, seat)": [
+    [
+     0.18,
+     0.55,
+     "Rogue's Passage"
+    ],
+    [
+     -0.25,
+     0.29,
+     "Darkwater Catacombs"
+    ]
+   ]
+  },
+  "Deflecting Swat": {
+   "held_by": [
+    "Ezio"
+   ],
+   "expert": "in",
+   "real_decks_percent": 32,
+   "final list": {
+    "slot": "Shred Memory",
+    "gain_W": 0.03,
+    "ci99": [
+     -0.18,
+     0.23
+    ],
+    "combo off": {
+     "d": 1.08,
+     "ci99": [
+      0.45,
+      1.72
+     ],
+     "pods": {
+      "wide": 0.96,
+      "mid": 0.72,
+      "control": 0.85,
+      "friends": 1.45
+     }
+    },
+    "keeps_the_floors": true,
+    "games": 80000
+   },
+   "today's list, best seats (as measured, combo off, seat)": [
+    [
+     1.34,
+     1.04,
+     "Haunted Cloak"
+    ],
+    [
+     1.04,
+     0.91,
+     "Hidden Footblade"
+    ]
+   ]
+  },
+  "Solar Array": {
+   "held_by": [
+    "Kilo"
+   ],
+   "expert": "out",
+   "real_decks_percent": 0,
+   "final list": {
+    "slot": "Chromatic Lantern",
+    "gain_W": -0.01,
+    "ci99": [
+     -0.21,
+     0.19
+    ],
+    "combo off": {
+     "d": -0.03,
+     "ci99": [
+      -0.36,
+      0.3
+     ],
+     "pods": {
+      "wide": -0.12,
+      "mid": 0.34,
+      "control": 0.18,
+      "friends": -0.27
+     }
+    },
+    "keeps_the_floors": true,
+    "games": 24000
+   },
+   "today's list, best seats (as measured, combo off, seat)": null
+  },
+  "Universal Surveillance": {
+   "held_by": [
+    "Kilo"
+   ],
+   "expert": "out",
+   "real_decks_percent": 0,
+   "final list": {
+    "slot": "Electrodominance",
+    "gain_W": -0.03,
+    "ci99": [
+     -0.37,
+     0.3
+    ],
+    "combo off": {
+     "d": -0.04,
+     "ci99": [
+      -0.62,
+      0.55
+     ],
+     "pods": {
+      "wide": 0.09,
+      "mid": -0.52,
+      "control": 0.19,
+      "friends": 0.03
+     }
+    },
+    "keeps_the_floors": true,
+    "games": 24000
+   },
+   "today's list, best seats (as measured, combo off, seat)": [
+    [
+     0.7,
+     0.59,
+     "Haunted Cloak"
+    ],
+    [
+     0.35,
+     0.35,
+     "Theater of Horrors"
+    ]
+   ]
+  },
+  "Elsewhere Flask": {
+   "held_by": [
+    "Toph"
+   ],
+   "expert": "out",
+   "real_decks_percent": 0,
+   "final list": {
+    "slot": "Electrodominance",
+    "gain_W": -0.04,
+    "ci99": [
+     -0.36,
+     0.29
+    ],
+    "combo off": {
+     "d": 0.14,
+     "ci99": [
+      -0.43,
+      0.72
+     ],
+     "pods": {
+      "wide": 0.34,
+      "mid": -0.23,
+      "control": -0.11,
+      "friends": 0.36
+     }
+    },
+    "keeps_the_floors": true,
+    "games": 24000
+   },
+   "today's list, best seats (as measured, combo off, seat)": null
+  },
+  "Soul-Guide Lantern": {
+   "held_by": [
+    "Toph",
+    "Kilo"
+   ],
+   "expert": "out",
+   "real_decks_percent": 0,
+   "final list": {
+    "slot": "Electrodominance",
+    "gain_W": -0.12,
+    "ci99": [
+     -0.45,
+     0.22
+    ],
+    "combo off": {
+     "d": 0.23,
+     "ci99": [
+      -0.36,
+      0.81
+     ],
+     "pods": {
+      "wide": 0.48,
+      "mid": -0.3,
+      "control": -0.17,
+      "friends": 0.56
+     }
+    },
+    "keeps_the_floors": true,
+    "games": 24000
+   },
+   "today's list, best seats (as measured, combo off, seat)": [
+    [
+     0.66,
+     0.68,
+     "Haunted Cloak"
+    ],
+    [
+     0.48,
+     0.45,
+     "Hidden Footblade"
+    ]
+   ]
+  },
+  "Chromatic Star": {
+   "held_by": [
+    "Kilo"
+   ],
+   "expert": "out",
+   "real_decks_percent": 0,
+   "final list": {
+    "slot": "Electrodominance",
+    "gain_W": -0.12,
+    "ci99": [
+     -0.45,
+     0.22
+    ],
+    "combo off": {
+     "d": 0.17,
+     "ci99": [
+      -0.4,
+      0.75
+     ],
+     "pods": {
+      "wide": 0.32,
+      "mid": 0.04,
+      "control": -0.47,
+      "friends": 0.48
+     }
+    },
+    "keeps_the_floors": true,
+    "games": 24000
+   },
+   "today's list, best seats (as measured, combo off, seat)": [
+    [
+     0.75,
+     0.67,
+     "Haunted Cloak"
+    ],
+    [
+     0.53,
+     0.42,
+     "Hidden Footblade"
+    ]
+   ]
+  },
+  "Thorn of the Black Rose": {
+   "held_by": [
+    "Ezio"
+   ],
+   "expert": "out",
+   "real_decks_percent": 0,
+   "final list": {
+    "slot": "Electrodominance",
+    "gain_W": -0.14,
+    "ci99": [
+     -0.46,
+     0.18
+    ],
+    "combo off": {
+     "d": -0.23,
+     "ci99": [
+      -0.8,
+      0.34
+     ],
+     "pods": {
+      "wide": 0.31,
+      "mid": -0.43,
+      "control": 0.1,
+      "friends": -0.57
+     }
+    },
+    "keeps_the_floors": true,
+    "games": 24000
+   },
+   "today's list, best seats (as measured, combo off, seat)": [
+    [
+     0.62,
+     0.46,
+     "Haunted Cloak"
+    ],
+    [
+     0.36,
+     0.22,
+     "Hidden Footblade"
+    ]
+   ]
+  },
+  "Crystalline Crawler": {
+   "held_by": [
+    "Kilo"
+   ],
+   "expert": "out",
+   "real_decks_percent": 0,
+   "final list": {
+    "slot": "Electrodominance",
+    "gain_W": -0.29,
+    "ci99": [
+     -0.62,
+     0.03
+    ],
+    "combo off": {
+     "d": 0.12,
+     "ci99": [
+      -0.45,
+      0.7
+     ],
+     "pods": {
+      "wide": 0.46,
+      "mid": -0.35,
+      "control": -0.17,
+      "friends": 0.33
+     }
+    },
+    "keeps_the_floors": true,
+    "games": 24000
+   },
+   "today's list, best seats (as measured, combo off, seat)": [
+    [
+     0.61,
+     0.51,
+     "Haunted Cloak"
+    ],
+    [
+     0.41,
+     0.3,
+     "Hidden Footblade"
+    ]
+   ]
+  },
+  "Frostcliff Siege": {
+   "held_by": [
+    "Ezio"
+   ],
+   "expert": "in",
+   "real_decks_percent": 6,
+   "final list": {
+    "slot": "Hidden Footblade",
+    "gain_W": -0.33,
+    "ci99": [
+     -0.56,
+     -0.1
+    ],
+    "combo off": {
+     "d": 0.03,
+     "ci99": [
+      -0.36,
+      0.43
+     ],
+     "pods": {
+      "wide": -0.13,
+      "mid": 0.2,
+      "control": -0.03,
+      "friends": 0.06
+     }
+    },
+    "keeps_the_floors": true,
+    "games": 24000
+   },
+   "today's list, best seats (as measured, combo off, seat)": [
+    [
+     -0.32,
+     0.03,
+     "Hidden Footblade"
+    ]
+   ]
+  },
+  "Thought Monitor": {
+   "held_by": [
+    "Kilo"
+   ],
+   "expert": "out",
+   "real_decks_percent": 0,
+   "final list": {
+    "slot": "Electrodominance",
+    "gain_W": -0.46,
+    "ci99": [
+     -0.77,
+     -0.15
+    ],
+    "combo off": {
+     "d": -0.37,
+     "ci99": [
+      -0.95,
+      0.22
+     ],
+     "pods": {
+      "wide": 0.17,
+      "mid": -1.0,
+      "control": -0.48,
+      "friends": -0.26
+     }
+    },
+    "keeps_the_floors": true,
+    "games": 24000
+   },
+   "today's list, best seats (as measured, combo off, seat)": null
+  },
+  "Trophy Mage": {
+   "held_by": [
+    "Kilo"
+   ],
+   "expert": "close",
+   "real_decks_percent": 0,
+   "final list": {
+    "slot": "Electrodominance",
+    "gain_W": -0.48,
+    "ci99": [
+     -0.83,
+     -0.14
+    ],
+    "combo off": {
+     "d": -0.11,
+     "ci99": [
+      -0.7,
+      0.48
+     ],
+     "pods": {
+      "wide": 0.31,
+      "mid": -0.37,
+      "control": -0.37,
+      "friends": -0.06
+     }
+    },
+    "keeps_the_floors": true,
+    "games": 24000
+   },
+   "today's list, best seats (as measured, combo off, seat)": [
+    [
+     0.37,
+     0.3,
+     "Haunted Cloak"
+    ],
+    [
+     0.28,
+     0.14,
+     "Hidden Footblade"
+    ]
+   ]
+  },
+  "Evie Frye": {
+   "held_by": [
+    "Ezio"
+   ],
+   "expert": "out",
+   "real_decks_percent": 0,
+   "final list": {
+    "slot": "Electrodominance",
+    "gain_W": -0.48,
+    "ci99": [
+     -0.81,
+     -0.15
+    ],
+    "combo off": {
+     "d": -0.36,
+     "ci99": [
+      -0.94,
+      0.22
+     ],
+     "pods": {
+      "wide": -0.16,
+      "mid": -0.6,
+      "control": -0.45,
+      "friends": -0.3
+     }
+    },
+    "keeps_the_floors": true,
+    "games": 24000
+   },
+   "today's list, best seats (as measured, combo off, seat)": [
+    [
+     0.47,
+     0.2,
+     "Haunted Cloak"
+    ],
+    [
+     0.03,
+     -0.17,
+     "Hidden Footblade"
+    ]
+   ]
+  },
+  "Coretapper": {
+   "held_by": [
+    "Kilo"
+   ],
+   "expert": "out",
+   "real_decks_percent": 0,
+   "final list": {
+    "slot": "Electrodominance",
+    "gain_W": -0.5,
+    "ci99": [
+     -0.81,
+     -0.18
+    ],
+    "combo off": {
+     "d": 0.12,
+     "ci99": [
+      -0.45,
+      0.7
+     ],
+     "pods": {
+      "wide": 0.36,
+      "mid": -0.28,
+      "control": -0.2,
+      "friends": 0.37
+     }
+    },
+    "keeps_the_floors": true,
+    "games": 24000
+   },
+   "today's list, best seats (as measured, combo off, seat)": [
+    [
+     0.34,
+     0.25,
+     "Haunted Cloak"
+    ],
+    [
+     0.07,
+     0.07,
+     "Hidden Footblade"
+    ]
+   ]
+  },
+  "Steel Overseer": {
+   "held_by": [
+    "Kilo"
+   ],
+   "expert": "out",
+   "real_decks_percent": 0,
+   "final list": {
+    "slot": "Electrodominance",
+    "gain_W": -0.5,
+    "ci99": [
+     -0.82,
+     -0.18
+    ],
+    "combo off": {
+     "d": -0.07,
+     "ci99": [
+      -0.64,
+      0.5
+     ],
+     "pods": {
+      "wide": 0.2,
+      "mid": -0.4,
+      "control": -0.35,
+      "friends": 0.09
+     }
+    },
+    "keeps_the_floors": true,
+    "games": 24000
+   },
+   "today's list, best seats (as measured, combo off, seat)": [
+    [
+     0.29,
+     0.21,
+     "Haunted Cloak"
+    ],
+    [
+     0.06,
+     0.06,
+     "Hidden Footblade"
+    ]
+   ]
+  },
+  "Volt Charge": {
+   "held_by": [
+    "Kilo"
+   ],
+   "expert": "close",
+   "real_decks_percent": 0,
+   "final list": {
+    "slot": "Electrodominance",
+    "gain_W": -0.51,
+    "ci99": [
+     -0.81,
+     -0.21
+    ],
+    "combo off": {
+     "d": -0.46,
+     "ci99": [
+      -1.02,
+      0.1
+     ],
+     "pods": {
+      "wide": -0.28,
+      "mid": -0.81,
+      "control": -0.45,
+      "friends": -0.38
+     }
+    },
+    "keeps_the_floors": true,
+    "games": 24000
+   },
+   "today's list, best seats (as measured, combo off, seat)": [
+    [
+     0.43,
+     0.2,
+     "Haunted Cloak"
+    ],
+    [
+     0.1,
+     0.04,
+     "Hidden Footblade"
+    ]
+   ]
+  },
+  "Restart Sequence": {
+   "held_by": [
+    "Ezio"
+   ],
+   "expert": "out",
+   "real_decks_percent": 0,
+   "final list": {
+    "slot": "Electrodominance",
+    "gain_W": -0.55,
+    "ci99": [
+     -0.85,
+     -0.24
+    ],
+    "combo off": {
+     "d": -0.05,
+     "ci99": [
+      -0.61,
+      0.52
+     ],
+     "pods": {
+      "wide": 0.1,
+      "mid": -0.19,
+      "control": -0.13,
+      "friends": -0.01
+     }
+    },
+    "keeps_the_floors": true,
+    "games": 24000
+   },
+   "today's list, best seats (as measured, combo off, seat)": [
+    [
+     0.2,
+     0.26,
+     "Haunted Cloak"
+    ],
+    [
+     0.05,
+     0.35,
+     "Hidden Footblade"
+    ]
+   ]
+  },
+  "Reckless Fireweaver": {
+   "held_by": [
+    "Toph"
+   ],
+   "expert": "close",
+   "real_decks_percent": 0,
+   "final list": {
+    "slot": "Electrodominance",
+    "gain_W": -0.59,
+    "ci99": [
+     -0.91,
+     -0.27
+    ],
+    "combo off": {
+     "d": -0.28,
+     "ci99": [
+      -0.85,
+      0.29
+     ],
+     "pods": {
+      "wide": 0.07,
+      "mid": -0.42,
+      "control": -0.5,
+      "friends": -0.27
+     }
+    },
+    "keeps_the_floors": true,
+    "games": 24000
+   },
+   "today's list, best seats (as measured, combo off, seat)": [
+    [
+     0.31,
+     0.22,
+     "Haunted Cloak"
+    ],
+    [
+     -0.02,
+     -0.04,
+     "Hidden Footblade"
+    ]
+   ]
+  },
+  "Go for the Throat": {
+   "held_by": [
+    "Ezio"
+   ],
+   "expert": "close",
+   "real_decks_percent": 0,
+   "final list": {
+    "slot": "Electrodominance",
+    "gain_W": -0.61,
+    "ci99": [
+     -0.92,
+     -0.3
+    ],
+    "combo off": {
+     "d": -0.3,
+     "ci99": [
+      -0.86,
+      0.25
+     ],
+     "pods": {
+      "wide": -0.41,
+      "mid": -0.87,
+      "control": -0.25,
+      "friends": 0.01
+     }
+    },
+    "keeps_the_floors": true,
+    "games": 24000
+   },
+   "today's list, best seats (as measured, combo off, seat)": [
+    [
+     0.42,
+     0.33,
+     "Haunted Cloak"
+    ],
+    [
+     -0.03,
+     0.29,
+     "Hidden Footblade"
+    ]
+   ]
+  },
+  "Jhoira, Weatherlight Captain": {
+   "held_by": [
+    "Kilo"
+   ],
+   "expert": "out",
+   "real_decks_percent": 0,
+   "final list": {
+    "slot": "Electrodominance",
+    "gain_W": -0.66,
+    "ci99": [
+     -0.97,
+     -0.34
+    ],
+    "combo off": {
+     "d": -0.2,
+     "ci99": [
+      -0.76,
+      0.37
+     ],
+     "pods": {
+      "wide": -0.03,
+      "mid": -0.47,
+      "control": -0.27,
+      "friends": -0.1
+     }
+    },
+    "keeps_the_floors": true,
+    "games": 24000
+   },
+   "today's list, best seats (as measured, combo off, seat)": [
+    [
+     0.35,
+     0.23,
+     "Haunted Cloak"
+    ],
+    [
+     0.16,
+     -0.03,
+     "Hidden Footblade"
+    ]
+   ]
+  },
+  "Sabotender": {
+   "held_by": [
+    "Toph"
+   ],
+   "expert": "out",
+   "real_decks_percent": 0,
+   "final list": {
+    "slot": "Electrodominance",
+    "gain_W": -0.7,
+    "ci99": [
+     -1.02,
+     -0.39
+    ],
+    "combo off": {
+     "d": -0.23,
+     "ci99": [
+      -0.8,
+      0.34
+     ],
+     "pods": {
+      "wide": -0.09,
+      "mid": -0.42,
+      "control": -0.38,
+      "friends": -0.13
+     }
+    },
+    "keeps_the_floors": true,
+    "games": 24000
+   },
+   "today's list, best seats (as measured, combo off, seat)": [
+    [
+     0.19,
+     0.36,
+     "Haunted Cloak"
+    ],
+    [
+     0.01,
+     -0.14,
+     "Hidden Footblade"
+    ]
+   ]
+  },
+  "Overpowering Attack": {
+   "held_by": [
+    "Ezio"
+   ],
+   "expert": "close",
+   "real_decks_percent": 0,
+   "final list": {
+    "slot": "Electrodominance",
+    "gain_W": -0.72,
+    "ci99": [
+     -1.03,
+     -0.42
+    ],
+    "combo off": {
+     "d": -0.29,
+     "ci99": [
+      -0.84,
+      0.26
+     ],
+     "pods": {
+      "wide": -0.38,
+      "mid": -0.46,
+      "control": -0.35,
+      "friends": -0.13
+     }
+    },
+    "keeps_the_floors": true,
+    "games": 24000
+   },
+   "today's list, best seats (as measured, combo off, seat)": [
+    [
+     0.15,
+     0.26,
+     "Haunted Cloak"
+    ],
+    [
+     -0.08,
+     0.03,
+     "Hidden Footblade"
+    ]
+   ]
+  },
+  "Day of Black Sun": {
+   "held_by": [
+    "Ezio"
+   ],
+   "expert": "in",
+   "real_decks_percent": 11,
+   "final list": {
+    "slot": "Electrodominance",
+    "gain_W": -0.75,
+    "ci99": [
+     -1.07,
+     -0.42
+    ],
+    "combo off": {
+     "d": -0.29,
+     "ci99": [
+      -0.86,
+      0.28
+     ],
+     "pods": {
+      "wide": -0.3,
+      "mid": -0.46,
+      "control": -0.65,
+      "friends": -0.03
+     }
+    },
+    "keeps_the_floors": true,
+    "games": 24000
+   },
+   "today's list, best seats (as measured, combo off, seat)": [
+    [
+     0.14,
+     0.16,
+     "Haunted Cloak"
+    ],
+    [
+     -0.09,
+     0.17,
+     "Hidden Footblade"
+    ]
+   ]
+  },
+  "Liquimetal Coating": {
+   "held_by": [
+    "Toph"
+   ],
+   "expert": "out",
+   "real_decks_percent": 0,
+   "final list": {
+    "slot": "Electrodominance",
+    "gain_W": -0.76,
+    "ci99": [
+     -1.06,
+     -0.46
+    ],
+    "combo off": {
+     "d": -0.03,
+     "ci99": [
+      -0.59,
+      0.54
+     ],
+     "pods": {
+      "wide": -0.1,
+      "mid": -0.45,
+      "control": -0.47,
+      "friends": 0.45
+     }
+    },
+    "keeps_the_floors": true,
+    "games": 24000
+   },
+   "today's list, best seats (as measured, combo off, seat)": [
+    [
+     0.21,
+     0.19,
+     "Haunted Cloak"
+    ],
+    [
+     0.02,
+     -0.01,
+     "Hidden Footblade"
+    ]
+   ]
+  },
+  "Infernal Grasp": {
+   "held_by": [
+    "Ezio"
+   ],
+   "expert": "in",
+   "real_decks_percent": 0,
+   "final list": {
+    "slot": "Electrodominance",
+    "gain_W": -0.76,
+    "ci99": [
+     -1.08,
+     -0.45
+    ],
+    "combo off": {
+     "d": -0.53,
+     "ci99": [
+      -1.09,
+      0.03
+     ],
+     "pods": {
+      "wide": -0.75,
+      "mid": -0.98,
+      "control": -0.31,
+      "friends": -0.3
+     }
+    },
+    "keeps_the_floors": true,
+    "games": 24000
+   },
+   "today's list, best seats (as measured, combo off, seat)": [
+    [
+     0.25,
+     0.13,
+     "Haunted Cloak"
+    ],
+    [
+     -0.16,
+     0.17,
+     "Hidden Footblade"
+    ]
+   ]
+  },
+  "Phyrexian Metamorph": {
+   "held_by": [
+    "Kilo"
+   ],
+   "expert": "close",
+   "real_decks_percent": 0,
+   "final list": {
+    "slot": "Electrodominance",
+    "gain_W": -0.78,
+    "ci99": [
+     -1.09,
+     -0.47
+    ],
+    "combo off": {
+     "d": -0.28,
+     "ci99": [
+      -0.84,
+      0.29
+     ],
+     "pods": {
+      "wide": -0.34,
+      "mid": -0.52,
+      "control": -0.22,
+      "friends": -0.15
+     }
+    },
+    "keeps_the_floors": true,
+    "games": 24000
+   },
+   "today's list, best seats (as measured, combo off, seat)": [
+    [
+     0.19,
+     0.18,
+     "Haunted Cloak"
+    ],
+    [
+     -0.02,
+     -0.01,
+     "Hidden Footblade"
+    ]
+   ]
+  },
+  "Zuran Orb": {
+   "held_by": [
+    "Toph"
+   ],
+   "expert": "out",
+   "real_decks_percent": 0,
+   "final list": {
+    "slot": "Electrodominance",
+    "gain_W": -0.78,
+    "ci99": [
+     -1.08,
+     -0.47
+    ],
+    "combo off": {
+     "d": -0.09,
+     "ci99": [
+      -0.65,
+      0.48
+     ],
+     "pods": {
+      "wide": -0.13,
+      "mid": -0.47,
+      "control": -0.48,
+      "friends": 0.33
+     }
+    },
+    "keeps_the_floors": true,
+    "games": 24000
+   },
+   "today's list, best seats (as measured, combo off, seat)": [
+    [
+     0.22,
+     0.21,
+     "Haunted Cloak"
+    ],
+    [
+     -0.01,
+     -0.03,
+     "Hidden Footblade"
+    ]
+   ]
+  },
+  "Pentad Prism": {
+   "held_by": [
+    "Kilo"
+   ],
+   "expert": "close",
+   "real_decks_percent": 0,
+   "final list": {
+    "slot": "Electrodominance",
+    "gain_W": -0.78,
+    "ci99": [
+     -1.14,
+     -0.42
+    ],
+    "combo off": {
+     "d": -0.33,
+     "ci99": [
+      -0.93,
+      0.27
+     ],
+     "pods": {
+      "wide": -0.04,
+      "mid": -0.37,
+      "control": -0.85,
+      "friends": -0.2
+     }
+    },
+    "keeps_the_floors": true,
+    "games": 24000
+   },
+   "today's list, best seats (as measured, combo off, seat)": [
+    [
+     0.19,
+     0.34,
+     "Haunted Cloak"
+    ],
+    [
+     -0.09,
+     0.14,
+     "Hidden Footblade"
+    ]
+   ]
+  },
+  "Deepglow Skate": {
+   "held_by": [
+    "Kilo"
+   ],
+   "expert": "out",
+   "real_decks_percent": 0,
+   "final list": {
+    "slot": "Electrodominance",
+    "gain_W": -0.82,
+    "ci99": [
+     -1.12,
+     -0.51
+    ],
+    "combo off": {
+     "d": -0.46,
+     "ci99": [
+      -1.02,
+      0.11
+     ],
+     "pods": {
+      "wide": -0.54,
+      "mid": -0.57,
+      "control": -0.38,
+      "friends": -0.4
+     }
+    },
+    "keeps_the_floors": true,
+    "games": 24000
+   },
+   "today's list, best seats (as measured, combo off, seat)": [
+    [
+     0.08,
+     0.2,
+     "Haunted Cloak"
+    ],
+    [
+     -0.01,
+     0.05,
+     "Hidden Footblade"
+    ]
+   ]
+  },
+  "The Stasis Coffin": {
+   "held_by": [
+    "Toph"
+   ],
+   "expert": "out",
+   "real_decks_percent": 0,
+   "final list": {
+    "slot": "Electrodominance",
+    "gain_W": -0.83,
+    "ci99": [
+     -1.14,
+     -0.51
+    ],
+    "combo off": {
+     "d": -0.24,
+     "ci99": [
+      -0.8,
+      0.32
+     ],
+     "pods": {
+      "wide": -0.24,
+      "mid": -0.52,
+      "control": -0.61,
+      "friends": 0.08
+     }
+    },
+    "keeps_the_floors": true,
+    "games": 24000
+   },
+   "today's list, best seats (as measured, combo off, seat)": [
+    [
+     0.05,
+     0.18,
+     "Haunted Cloak"
+    ],
+    [
+     -0.04,
+     0.01,
+     "Hidden Footblade"
+    ]
+   ]
+  },
+  "Cover of Darkness": {
+   "held_by": [
+    "Ezio"
+   ],
+   "expert": "out",
+   "real_decks_percent": 0,
+   "final list": {
+    "slot": "Electrodominance",
+    "gain_W": -0.87,
+    "ci99": [
+     -1.19,
+     -0.55
+    ],
+    "combo off": {
+     "d": -0.33,
+     "ci99": [
+      -0.9,
+      0.25
+     ],
+     "pods": {
+      "wide": -0.63,
+      "mid": -0.3,
+      "control": -0.53,
+      "friends": -0.08
+     }
+    },
+    "keeps_the_floors": true,
+    "games": 24000
+   },
+   "today's list, best seats (as measured, combo off, seat)": [
+    [
+     0.15,
+     0.41,
+     "Haunted Cloak"
+    ],
+    [
+     -0.09,
+     0.24,
+     "Hidden Footblade"
+    ]
+   ]
+  },
+  "Strionic Resonator": {
+   "held_by": [
+    "Kilo"
+   ],
+   "expert": "close",
+   "real_decks_percent": 0,
+   "final list": {
+    "slot": "Electrodominance",
+    "gain_W": -0.89,
+    "ci99": [
+     -1.22,
+     -0.56
+    ],
+    "combo off": {
+     "d": -0.82,
+     "ci99": [
+      -1.41,
+      -0.23
+     ],
+     "pods": {
+      "wide": -0.95,
+      "mid": -0.8,
+      "control": -0.84,
+      "friends": -0.76
+     }
+    },
+    "keeps_the_floors": true,
+    "games": 24000
+   },
+   "today's list, best seats (as measured, combo off, seat)": [
+    [
+     -0.02,
+     0.22,
+     "Haunted Cloak"
+    ]
+   ]
+  },
+  "Lithoform Engine": {
+   "held_by": [
+    "Kilo"
+   ],
+   "expert": "close",
+   "real_decks_percent": 0,
+   "final list": {
+    "slot": "Electrodominance",
+    "gain_W": -0.92,
+    "ci99": [
+     -1.24,
+     -0.61
+    ],
+    "combo off": {
+     "d": -0.48,
+     "ci99": [
+      -1.04,
+      0.09
+     ],
+     "pods": {
+      "wide": -0.45,
+      "mid": -0.86,
+      "control": -0.2,
+      "friends": -0.43
+     }
+    },
+    "keeps_the_floors": true,
+    "games": 24000
+   },
+   "today's list, best seats (as measured, combo off, seat)": null
+  },
+  "Chrome Host Seedshark": {
+   "held_by": [
+    "Kilo"
+   ],
+   "expert": "close",
+   "real_decks_percent": 0,
+   "final list": {
+    "slot": "Electrodominance",
+    "gain_W": -0.94,
+    "ci99": [
+     -1.25,
+     -0.62
+    ],
+    "combo off": {
+     "d": -0.54,
+     "ci99": [
+      -1.11,
+      0.02
+     ],
+     "pods": {
+      "wide": -0.33,
+      "mid": -0.61,
+      "control": -1.1,
+      "friends": -0.34
+     }
+    },
+    "keeps_the_floors": true,
+    "games": 24000
+   },
+   "today's list, best seats (as measured, combo off, seat)": [
+    [
+     -0.26,
+     -0.04,
+     "Hidden Footblade"
+    ]
+   ]
+  },
+  "Waterbender Ascension": {
+   "held_by": [
+    "Ezio"
+   ],
+   "expert": "out",
+   "real_decks_percent": 0,
+   "final list": {
+    "slot": "Shred Memory",
+    "gain_W": -1.35,
+    "ci99": [
+     -1.7,
+     -0.99
+    ],
+    "combo off": {
+     "d": -0.18,
+     "ci99": [
+      -0.76,
+      0.39
+     ],
+     "pods": {
+      "wide": -0.42,
+      "mid": -0.69,
+      "control": -0.29,
+      "friends": 0.24
+     }
+    },
+    "keeps_the_floors": true,
+    "games": 24000
+   },
+   "today's list, best seats (as measured, combo off, seat)": [
+    [
+     0.06,
+     0.18,
+     "Haunted Cloak"
+    ]
+   ]
+  }
+ },
+ "cards_of_this_deck": {
+  "Abandon Attachments": {
+   "copies_free_after_this_list": 2,
+   "cost if it left (against its best rival)": 0.49,
+   "rival": "Notion Rain"
+  },
+  "Aether Gale": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": -1.14,
+   "rival": "Cathartic Reunion"
+  },
+  "Amphibian Downpour": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": -0.77,
+   "rival": "Notion Rain"
+  },
+  "Arcane Signet": {
+   "copies_free_after_this_list": 1,
+   "cost if it left (against its best rival)": -0.01,
+   "rival": "Cathartic Reunion"
+  },
+  "Archmage Emeritus": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": -0.39,
+   "rival": "Cathartic Reunion"
+  },
+  "Big Score": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": 1.88,
+   "rival": "Cathartic Reunion"
+  },
+  "Bitter Triumph": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": -0.91,
+   "rival": "Notion Rain"
+  },
+  "Brainstorm": {
+   "copies_free_after_this_list": 1,
+   "cost if it left (against its best rival)": 0.07,
+   "rival": "Bender's Waterskin"
+  },
+  "Canyon Slough": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": -0.2,
+   "rival": "Temple of Epiphany"
+  },
+  "Cascade Bluffs": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": 0.13,
+   "rival": "Island"
+  },
+  "Champion's Helm": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": -1.02,
+   "rival": "Cathartic Reunion"
+  },
+  "Chaos Warp": {
+   "copies_free_after_this_list": 1,
+   "cost if it left (against its best rival)": -0.94,
+   "rival": "Notion Rain"
+  },
+  "Choked Estuary": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": 0.04,
+   "rival": "Rumble Arena"
+  },
+  "Chromatic Lantern": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": -0.47,
+   "rival": "Cathartic Reunion"
+  },
+  "Comet Storm": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": 1.89,
+   "rival": "Notion Rain"
+  },
+  "Command Tower": {
+   "copies_free_after_this_list": 1,
+   "cost if it left (against its best rival)": 0.33,
+   "rival": "Temple of Epiphany"
+  },
+  "Consider": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": 0.17,
+   "rival": "Bender's Waterskin"
+  },
+  "Darkwater Catacombs": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": -0.04,
+   "rival": "Island"
+  },
+  "Dimir Signet": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": -0.33,
+   "rival": "Bender's Waterskin"
+  },
+  "Dragonskull Summit": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": -0.19,
+   "rival": "Island"
+  },
+  "Drowned Catacomb": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": 0.16,
+   "rival": "Rumble Arena"
+  },
+  "Dualcaster Mage": {
+   "copies_free_after_this_list": 1,
+   "cost if it left (against its best rival)": 0.62,
+   "rival": "Waterbending Lesson"
+  },
+  "Electro, Assaulting Battery": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": -0.57,
+   "rival": "Ponder"
+  },
+  "Electrodominance": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": -0.51,
+   "rival": "Energybending"
+  },
+  "Entomb": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": 1.57,
+   "rival": "Cathartic Reunion"
+  },
+  "Everflowing Chalice": {
+   "copies_free_after_this_list": 1,
+   "cost if it left (against its best rival)": -0.03,
+   "rival": "Faithless Looting"
+  },
+  "Exotic Orchard": {
+   "copies_free_after_this_list": 2,
+   "cost if it left (against its best rival)": 0.32,
+   "rival": "Ice Tunnel"
+  },
+  "Expedite": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": -0.1,
+   "rival": "Bender's Waterskin"
+  },
+  "Fact or Fiction": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": 1.32,
+   "rival": "Faithless Looting"
+  },
+  "Fire Nation Palace": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": -0.28,
+   "rival": "Temple of Epiphany"
+  },
+  "Fists of Flame": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": 0.04,
+   "rival": "Notion Rain"
+  },
+  "Foreboding Ruins": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": -0.29,
+   "rival": "Temple of Epiphany"
+  },
+  "Frantic Search": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": 3.38,
+   "rival": "Bender's Waterskin"
+  },
+  "Frostboil Snarl": {
+   "copies_free_after_this_list": 1,
+   "cost if it left (against its best rival)": 0.1,
+   "rival": "Rumble Arena"
+  },
+  "Glamdring, Foe-hammer // Gleam of Death": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": 0.59,
+   "rival": "Bender's Waterskin"
+  },
+  "Godo, Bandit Warlord": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": 0.07,
+   "rival": "Cathartic Reunion"
+  },
+  "Haunted Cloak": {
+   "copies_free_after_this_list": 1,
+   "cost if it left (against its best rival)": -1.25,
+   "rival": "Cathartic Reunion"
+  },
+  "Helm of the Host": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": 0.54,
+   "rival": "Notion Rain"
+  },
+  "Hidden Footblade": {
+   "copies_free_after_this_list": 1,
+   "cost if it left (against its best rival)": -1.15,
+   "rival": "Cathartic Reunion"
+  },
+  "Horizon Stone": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": -0.81,
+   "rival": "Ponder"
+  },
+  "Imprisoned in the Moon": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": -1.18,
+   "rival": "Bender's Waterskin"
+  },
+  "Izzet Signet": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": -0.34,
+   "rival": "Cathartic Reunion"
+  },
+  "Kolaghan's Command": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": -0.79,
+   "rival": "Cathartic Reunion"
+  },
+  "Mana Leak": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": -1.21,
+   "rival": "Cathartic Reunion"
+  },
+  "Mind Stone": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": -0.26,
+   "rival": "Notion Rain"
+  },
+  "Mystical Teachings": {
+   "copies_free_after_this_list": 1,
+   "cost if it left (against its best rival)": 9.18,
+   "rival": "Escape Detection"
+  },
+  "Narset's Reversal": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": 10.26,
+   "rival": "Escape Detection"
+  },
+  "Narset, Parter of Veils": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": -0.02,
+   "rival": "Waterbending Lesson"
+  },
+  "Negate": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": -0.59,
+   "rival": "Ponder"
+  },
+  "Nightscape Familiar": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": -0.61,
+   "rival": "Cathartic Reunion"
+  },
+  "Octopus Form": {
+   "copies_free_after_this_list": 1,
+   "cost if it left (against its best rival)": -0.37,
+   "rival": "Waterbending Lesson"
+  },
+  "Opt": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": 0.34,
+   "rival": "Faithless Looting"
+  },
+  "Ozai, the Phoenix King": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": -0.66,
+   "rival": "Waterbending Lesson"
+  },
+  "Path of Ancestry": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": 0.05,
+   "rival": "Temple of Epiphany"
+  },
+  "Propaganda": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": -0.85,
+   "rival": "Cathartic Reunion"
+  },
+  "Pull from Tomorrow": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": 0.94,
+   "rival": "Escape Detection"
+  },
+  "Rakdos Signet": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": -0.29,
+   "rival": "Faithless Looting"
+  },
+  "Redirect": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": -0.89,
+   "rival": "Bender's Waterskin"
+  },
+  "Redirect Lightning": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": -0.67,
+   "rival": "Bender's Waterskin"
+  },
+  "Return the Favor": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": -0.55,
+   "rival": "Notion Rain"
+  },
+  "Ritual of Soot": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": -0.99,
+   "rival": "Notion Rain"
+  },
+  "Rogue's Passage": {
+   "copies_free_after_this_list": 1,
+   "cost if it left (against its best rival)": -0.65,
+   "rival": "Island"
+  },
+  "Shadowblood Ridge": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": -0.33,
+   "rival": "Island"
+  },
+  "Shivan Reef": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": 0.07,
+   "rival": "Island"
+  },
+  "Shred Memory": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": 0.14,
+   "rival": "Escape Detection"
+  },
+  "Smoldering Marsh": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": -0.15,
+   "rival": "Temple of Epiphany"
+  },
+  "Snap": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": 1.09,
+   "rival": "Bender's Waterskin"
+  },
+  "Sol Ring": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": 0.35,
+   "rival": "Cathartic Reunion"
+  },
+  "Solve the Equation": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": 0.46,
+   "rival": "Cathartic Reunion"
+  },
+  "Storm-Kiln Artist": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": 0.31,
+   "rival": "Bender's Waterskin"
+  },
+  "Sulfur Falls": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": 0.19,
+   "rival": "Temple of Epiphany"
+  },
+  "Sunken Hollow": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": 0.22,
+   "rival": "Thriving Moor"
+  },
+  "Sunken Ruins": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": 0.06,
+   "rival": "Island"
+  },
+  "Swan Song": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": -0.7,
+   "rival": "Cathartic Reunion"
+  },
+  "Swiftfoot Boots": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": -0.86,
+   "rival": "Bender's Waterskin"
+  },
+  "Terminate": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": -0.98,
+   "rival": "Notion Rain"
+  },
+  "Thirst for Knowledge": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": 1.06,
+   "rival": "Bender's Waterskin"
+  },
+  "Thrill of Possibility": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": 0.94,
+   "rival": "Faithless Looting"
+  },
+  "Tome of Legends": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": -0.05,
+   "rival": "Bender's Waterskin"
+  },
+  "Torrential Gearhulk": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": 0.04,
+   "rival": "Waterbending Lesson"
+  },
+  "Turnabout": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": 2.24,
+   "rival": "Bender's Waterskin"
+  },
+  "Solstice Revelations": {
+   "copies_free_after_this_list": 0,
+   "cost if it left (against its best rival)": 0.66,
+   "rival": "Energybending"
+  }
+ }
+}

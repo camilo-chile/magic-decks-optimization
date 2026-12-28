@@ -18,7 +18,7 @@ copies only, the same four commanders, no deck below iteration 3, priority Ezio 
 
 ## 2. The simulator must be able to judge the card
 A result only counts when the model can see what the card does. Each deck gets a whole-game model against three opponents, starting from
-`data/cache/simulators-iter35/<deck>/` (read-only; work in `data/cache/optimality/<deck>/`).
+`data/cache/simulators-iter35/<deck>/` (removed on 2026-12-28, replaced by `data/model/simulators/`; read-only then; work in `data/cache/optimality/<deck>/`).
 
 1. **Real mana**: colors, tapped lands, curve, commander tax, London mulligan with the first one free.
 2. **Real opponents**: life totals, blockers, removal, wipes, counterspells, and THREATS. The old models gave opponents bodies only, so removal, counterspells and protection
@@ -108,10 +108,10 @@ that only shines there is not missed; (4) search, groups, restarts and confirmat
 cards, and refresh the free full-art basics (4 foil TLA lands left the collection).
 
 ## 9. Four-point reasons (owner, 2026-12-27)
-"X is out because Y is better" is not a reason: both could play. Each deck delivers `decks/phase2/optimal/<slug>.reasons.json`, `{"cards": {"<name>": {"job": "...", "doers": ["..."], "needed": 4, "fit": "..."}}}`, for every serious card left out.
-- `job`: what the card does in THIS deck's plan. `doers`: the cards of the final list that already do it. `needed`: how many the plan needs (from the plan file or the pod, never made up to match the count). `fit`: why those work better with the rest of the deck, naming at least one.
+"X is out because Y is better" is not a reason: both could play. Each deck delivers `decks/phase2/optimal/<slug>.reasons.json`, `{"cards": {"<name>": {"job": "...", "doers": ["..."], "needed": 4, "needed_from": "sweep ...", "fit": "..."}}}`, for every serious card left out.
+- `job`: what the card does in THIS deck's plan. `doers`: the cards of the final list that already do it. `needed`: how many the plan needs by the density sweep (`needed_from`, section 14), never made up to match the count. `fit`: what the DECK gains or loses with one more card of this job; never that one other card is better.
 - The card that would leave for it and what the whole deck loses are the measurement row (`slot`, `delta_W`) of `measure.json`. When the number favors the card left out, say so and say why it stays out (under the mark of 0.50, or a declared blind spot).
-- If the plan needs more cards of that job than the list has, the card is a candidate to enter, not a card to excuse: report it.
+- If the plan needs more cards of that job than the list has, the card is a candidate to enter, not a card to excuse: measure a BLOCK of such cards in the open seats. Only when the block stays under the mark may the row say so in `seat_test` (the block, its number, what the seats cost); `needed` keeps the number of the sweep.
 - `python scripts/check_verdicts.py reasons <slug>` checks it. Cards of the same job may share `job`, `doers` and `needed`; the `fit` is written for each card. A script may fill the shared fields; a sentence pasted on many cards is refused.
 
 ## 10. The mark is 0.50 (coordinator, 2026-12-26 23:50, agreed with the owner on 2026-12-27)
@@ -165,3 +165,5 @@ payoffs, counters; Kilo protection, tap outlets, proliferate. An expert "out" th
 - Time (owner, 2026-12-27, lowered from 4 h): at most 2 hours of measuring per deck, about 1 h to choose the list and 1 h to give every card its row. Short runs first, long ones only for what
   can still pass the mark. No open search. At the limit, deliver what is proven; today's card stays wherever the proof is missing.
 - Kilo plays Spanish copies only. No purchases, no loans. Priority: Ezio, Toph, Azula, Kilo.
+- The search starts from today's list AND, when an earlier version (the precon included) is less than 2 W behind the result, from that version
+  too: one start gives only a local best (Kilo, 2026-12-27: the precon with one change beat the list that the search had called final).
