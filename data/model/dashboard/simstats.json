@@ -5,6 +5,7 @@
    "deck": "Azula",
    "games": 45394000,
    "comparisons": 1986,
+   "tested_cards": 230,
    "outside_cards": 145,
    "score": 54.19,
    "gain": 11.81
@@ -12,26 +13,29 @@
   {
    "id": "toph",
    "deck": "Toph",
-   "games": 29145000,
-   "comparisons": 2307,
-   "outside_cards": 192,
-   "score": 38.11,
-   "gain": 9.39
+   "games": 25825000,
+   "comparisons": 2196,
+   "tested_cards": 268,
+   "outside_cards": 187,
+   "score": 39.28,
+   "gain": 10.56
   },
   {
    "id": "ezio",
    "deck": "Ezio",
-   "games": 51565000,
-   "comparisons": 3525,
-   "outside_cards": 296,
-   "score": 35.43,
-   "gain": 12.9
+   "games": 49435000,
+   "comparisons": 3367,
+   "tested_cards": 364,
+   "outside_cards": 280,
+   "score": 33.14,
+   "gain": 10.61
   },
   {
    "id": "kilo",
    "deck": "Kilo",
    "games": 20905000,
    "comparisons": 1296,
+   "tested_cards": 175,
    "outside_cards": 91,
    "score": 29.03,
    "gain": 6.95

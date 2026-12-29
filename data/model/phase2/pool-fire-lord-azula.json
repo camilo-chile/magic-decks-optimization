@@ -181,10 +181,11 @@
     "es": 1
    },
    "held_by": {
-    "free": 4
+    "ezio-auditore-da-firenze": 1,
+    "free": 3
    },
    "free_by_language": {
-    "en": 3,
+    "en": 2,
     "es": 1
    },
    "printings": [
@@ -1283,10 +1284,11 @@
     "en": 3
    },
    "held_by": {
-    "free": 3
+    "fire-lord-azula": 1,
+    "free": 2
    },
    "free_by_language": {
-    "en": 3
+    "en": 2
    },
    "printings": [
     {
@@ -1532,10 +1534,10 @@
     "en": 1
    },
    "held_by": {
-    "free": 1
+    "fire-lord-azula": 1
    },
    "free_by_language": {
-    "en": 1
+    "en": 0
    },
    "printings": [
     {
@@ -3189,7 +3191,7 @@
     "es": 1
    },
    "held_by": {
-    "spanish-deck": 1,
+    "toph-the-first-metalbender": 1,
     "ezio-auditore-da-firenze": 1
    },
    "free_by_language": {
@@ -3314,10 +3316,10 @@
     "es": 1
    },
    "held_by": {
-    "spanish-deck": 1
+    "free": 1
    },
    "free_by_language": {
-    "es": 0
+    "es": 1
    },
    "printings": [
     {
@@ -6426,10 +6428,10 @@
     "en": 1
    },
    "held_by": {
-    "free": 1
+    "fire-lord-azula": 1
    },
    "free_by_language": {
-    "en": 1
+    "en": 0
    },
    "printings": [
     {
@@ -7847,10 +7849,10 @@
     "es": 1
    },
    "held_by": {
-    "free": 1
+    "spanish-deck": 1
    },
    "free_by_language": {
-    "es": 1
+    "es": 0
    },
    "printings": [
     {
@@ -8328,10 +8330,10 @@
     "en": 1
    },
    "held_by": {
-    "fire-lord-azula": 1
+    "free": 1
    },
    "free_by_language": {
-    "en": 0
+    "en": 1
    },
    "printings": [
     {
@@ -8360,10 +8362,10 @@
     "es": 1
    },
    "held_by": {
-    "free": 1
+    "spanish-deck": 1
    },
    "free_by_language": {
-    "es": 1
+    "es": 0
    },
    "printings": [
     {
@@ -8705,10 +8707,10 @@
     "es": 1
    },
    "held_by": {
-    "fire-lord-azula": 1
+    "free": 1
    },
    "free_by_language": {
-    "es": 0
+    "es": 1
    },
    "printings": [
     {
@@ -8839,11 +8841,10 @@
     "en": 2
    },
    "held_by": {
-    "fire-lord-azula": 1,
-    "free": 1
+    "free": 2
    },
    "free_by_language": {
-    "en": 1
+    "en": 2
    },
    "printings": [
     {
@@ -9353,10 +9354,10 @@
     "en": 1
    },
    "held_by": {
-    "fire-lord-azula": 1
+    "free": 1
    },
    "free_by_language": {
-    "en": 0
+    "en": 1
    },
    "printings": [
     {
@@ -10823,10 +10824,10 @@
     "en": 1
    },
    "held_by": {
-    "free": 1
+    "ezio-auditore-da-firenze": 1
    },
    "free_by_language": {
-    "en": 1
+    "en": 0
    },
    "printings": [
     {
@@ -10855,10 +10856,10 @@
     "en": 1
    },
    "held_by": {
-    "toph-the-first-metalbender": 1
+    "free": 1
    },
    "free_by_language": {
-    "en": 0
+    "en": 1
    },
    "printings": [
     {
@@ -10887,10 +10888,10 @@
     "es": 1
    },
    "held_by": {
-    "spanish-deck": 1
+    "free": 1
    },
    "free_by_language": {
-    "es": 0
+    "es": 1
    },
    "printings": [
     {
@@ -11152,12 +11153,11 @@
     "es": 1
    },
    "held_by": {
-    "spanish-deck": 1,
-    "free": 2
+    "free": 3
    },
    "free_by_language": {
     "en": 2,
-    "es": 0
+    "es": 1
    },
    "printings": [
     {
@@ -11247,6 +11247,40 @@
      "number": "141",
      "finish": "normal",
      "language": "es",
+     "condition": "near_mint",
+     "quantity": 1,
+     "deck": "free"
+    }
+   ]
+  },
+  {
+   "name": "Lwaxana Troi, Charming Guest",
+   "oracle_id": "e56472ec-6ae8-48b2-a4ce-0ed154161c06",
+   "type": "Legendary Creature — Betazoid Advisor",
+   "cmc": 2.0,
+   "mana_cost": "{1}{R}",
+   "oracle_text": "You may choose not to untap Lwaxana Troi during your untap step.\n{2}, {T}: Choose another target creature you control. For as long as Lwaxana Troi remains tapped, if a triggered ability of that creature triggers, that ability triggers an additional time.",
+   "color_identity": [
+    "R"
+   ],
+   "game_changer": false,
+   "basic": false,
+   "copies": 1,
+   "by_language": {
+    "en": 1
+   },
+   "held_by": {
+    "free": 1
+   },
+   "free_by_language": {
+    "en": 1
+   },
+   "printings": [
+    {
+     "set": "TRK",
+     "number": "157",
+     "finish": "foil",
+     "language": "en",
      "condition": "near_mint",
      "quantity": 1,
      "deck": "free"
@@ -11390,10 +11424,10 @@
    },
    "held_by": {
     "fire-lord-azula": 1,
-    "ezio-auditore-da-firenze": 1
+    "free": 1
    },
    "free_by_language": {
-    "en": 0
+    "en": 1
    },
    "printings": [
     {
@@ -11533,11 +11567,10 @@
     "en": 2
    },
    "held_by": {
-    "ezio-auditore-da-firenze": 1,
-    "free": 1
+    "free": 2
    },
    "free_by_language": {
-    "en": 1
+    "en": 2
    },
    "printings": [
     {
@@ -11778,10 +11811,10 @@
     "es": 1
    },
    "held_by": {
-    "free": 1
+    "spanish-deck": 1
    },
    "free_by_language": {
-    "es": 1
+    "es": 0
    },
    "printings": [
     {
@@ -11998,10 +12031,10 @@
     "en": 1
    },
    "held_by": {
-    "free": 1
+    "toph-the-first-metalbender": 1
    },
    "free_by_language": {
-    "en": 1
+    "en": 0
    },
    "printings": [
     {
@@ -12111,16 +12144,7 @@
      "finish": "normal",
      "language": "es",
      "condition": "near_mint",
-     "quantity": 1,
-     "deck": "free"
-    },
-    {
-     "set": "ACR",
-     "number": "107",
-     "finish": "normal",
-     "language": "es",
-     "condition": "near_mint",
-     "quantity": 1,
+     "quantity": 2,
      "deck": "free"
     },
     {
@@ -13203,10 +13227,10 @@
     "en": 1
    },
    "held_by": {
-    "free": 1
+    "ezio-auditore-da-firenze": 1
    },
    "free_by_language": {
-    "en": 1
+    "en": 0
    },
    "printings": [
     {
@@ -13706,10 +13730,10 @@
     "es": 1
    },
    "held_by": {
-    "free": 1
+    "spanish-deck": 1
    },
    "free_by_language": {
-    "es": 1
+    "es": 0
    },
    "printings": [
     {
@@ -13774,10 +13798,10 @@
     "en": 1
    },
    "held_by": {
-    "free": 1
+    "fire-lord-azula": 1
    },
    "free_by_language": {
-    "en": 1
+    "en": 0
    },
    "printings": [
     {
@@ -14249,10 +14273,10 @@
     "en": 1
    },
    "held_by": {
-    "free": 1
+    "ezio-auditore-da-firenze": 1
    },
    "free_by_language": {
-    "en": 1
+    "en": 0
    },
    "printings": [
     {
@@ -16011,10 +16035,10 @@
     "en": 1
    },
    "held_by": {
-    "free": 1
+    "fire-lord-azula": 1
    },
    "free_by_language": {
-    "en": 1
+    "en": 0
    },
    "printings": [
     {
@@ -16432,10 +16456,10 @@
     "es": 1
    },
    "held_by": {
-    "spanish-deck": 1
+    "free": 1
    },
    "free_by_language": {
-    "es": 0
+    "es": 1
    },
    "printings": [
     {
@@ -16505,10 +16529,10 @@
    "held_by": {
     "spanish-deck": 1,
     "fire-lord-azula": 1,
-    "ezio-auditore-da-firenze": 1
+    "free": 1
    },
    "free_by_language": {
-    "en": 0,
+    "en": 1,
     "es": 0
    },
    "printings": [
@@ -16757,11 +16781,11 @@
    },
    "held_by": {
     "fire-lord-azula": 5,
-    "ezio-auditore-da-firenze": 9,
-    "free": 30
+    "ezio-auditore-da-firenze": 12,
+    "free": 27
    },
    "free_by_language": {
-    "en": 20,
+    "en": 17,
     "es": 10
    },
    "printings": [
@@ -17665,10 +17689,10 @@
     "es": 1
    },
    "held_by": {
-    "fire-lord-azula": 1
+    "free": 1
    },
    "free_by_language": {
-    "es": 0
+    "es": 1
    },
    "printings": [
     {
@@ -17843,10 +17867,10 @@
     "es": 1
    },
    "held_by": {
-    "free": 1
+    "spanish-deck": 1
    },
    "free_by_language": {
-    "es": 1
+    "es": 0
    },
    "printings": [
     {
@@ -18137,10 +18161,10 @@
     "es": 1
    },
    "held_by": {
-    "spanish-deck": 1
+    "free": 1
    },
    "free_by_language": {
-    "es": 0
+    "es": 1
    },
    "printings": [
     {
@@ -20115,12 +20139,11 @@
     "es": 1
    },
    "held_by": {
-    "spanish-deck": 1,
-    "free": 1
+    "free": 2
    },
    "free_by_language": {
     "en": 1,
-    "es": 0
+    "es": 1
    },
    "printings": [
     {

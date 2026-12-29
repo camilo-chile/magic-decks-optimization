@@ -342,6 +342,11 @@ Read `references/win-routes.md`.
   (notes/05 section 3 inference; notes/12 section 4).
 - **Organic combos only.** A combo is welcome when its pieces are cards the plan plays anyway (notes/09 S15: organic
   combos). A card whose only use is to complete a two-card combo is a dead card most games.
+- **Every combo piece must help alone** (owner's lesson of iteration 3; broken again on 2026-12-27, when Godo and Helm of the Host
+  entered Ezio because the pair measured +3.3, while each one alone was 0.8 worse than a normal card). Measure each piece with its
+  partners replaced by normal cards, never only the pair; a piece that loses 0.50 or more on average leaves, whatever the pair gives.
+  The commander is no partner (always at hand). A card that combines with three or more different cards of the list is broad synergy:
+  it may stay, with its number shown to the owner. `scripts/check_verdicts.py combos <slug>` enforces it.
 - **Test both reference boards** common in 3 to 4 player pods (gate review): (1) **a wide board** of eight or more 1/1
   chump blockers that can be sacrificed; (2) **two or more creatures bigger than yours.** Name the cards that win
   through each. Against (1): flying or unblockable, "creatures can't block" effects, trample on a big attacker, one-sided

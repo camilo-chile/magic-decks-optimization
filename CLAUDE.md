@@ -41,10 +41,10 @@ that uses Spanish cards only. Plan and tools: `docs/proposals/phase2-collection-
   frozen, Moxfield keeps the decks of `decks/history/history.json` (18 since iteration 3.5), Commander Salt and the dashboard are up to date. The
   next iteration includes purchases and is well in the future (owner, 2026-11-16); it starts from
   `decks/phase2/next-purchase.md`.
-- Iteration 3.5 (owner, 2026-12-25), lists FINAL on 2026-12-27 (decided by Claude on the owner's order, after the optimality round): the same four commanders re-optimized from the whole
+- Iteration 3.5 (owner, 2026-12-25), lists FINAL on 2026-12-27, three cards changed on 2026-12-28 (Ezio: Origin of the Hidden Ones and Lion Vulture for Godo and Helm of the Host; Toph: Dal R'El for Liquimetal Coating) (decided by Claude on the owner's order, after the optimality round): the same four commanders re-optimized from the whole
   collection, 14 gift cards included (export stage `gift`), with no purchases and no loans (closed until iteration 4). The lists are
   `decks/phase2/<slug>.txt` (promoted from `decks/phase2/optimal/`, which keeps the reasons, measurements and expert verdicts of every card; `decks/phase2/iter35/` keeps
-  the first round, replaced), the physical moves are in `decks/reports/change-sheet-2026-12-27.md` (the owner rebuilds the decks with it) and the copies in
+  the first round, replaced), the physical moves are in `decks/reports/change-sheet-2026-12-28.md` (the owner rebuilds the decks with it) and the copies in
   the newest pull list. Each list was compared with every earlier version of its deck. Brief:
   `docs/proposals/iteration-3.5-brief-20261225.md`. Next: iteration 4, with purchases, from `decks/phase2/next-purchase.md`.
 - Verdict rule (owner, 2026-12-25, corrected by him on 2026-12-26 and 27; standing rule for every optimization): EVERY owned card
@@ -55,7 +55,7 @@ that uses Spanish cards only. Plan and tools: `docs/proposals/phase2-collection-
   shared in one joint step at the end. He must never be the alarm: a card leaves only when the use of both cards in the
   simulator's logs, the real decks (`scripts/edhrec_alarm.py`) and a blind expert agree; otherwise today's card stays and he sees
   the disagreement. `scripts/card_ledger.py` (every card covered), `scripts/expert_compare.py` and `scripts/check_verdicts.py`
-  enforce it, and `decks/phase2/optimal/<slug>.disagreements.md` lists the seats where the simulator alone wants another card. No list is called final or closed before. A decision that the evidence supports is held when he doubts it: check,
+  enforce it (each combo piece must also help ALONE, with its partners replaced by normal cards: owner, 2026-12-28, `check_verdicts.py combos`; the reason of a card outside may name a card of the list only as its partner or victim, declared in `mentions`, and no text may contradict the final list (2026-12-28, `check_verdicts.py check`)), and `decks/phase2/optimal/<slug>.disagreements.md` lists the seats where the simulator alone wants another card. No list is called final or closed before. A decision that the evidence supports is held when he doubts it: check,
   then answer with the evidence, do not just give in. A card he asks about goes into `decks/phase2/mandatory-verdicts.json`.
 - No other purchases, shipping or budget in this iteration. Everything in "Hard constraints" about budget, stores,
   stock, purchases, same printing in one store, full-art basics to buy, optional tokens to buy and the reserved binder is

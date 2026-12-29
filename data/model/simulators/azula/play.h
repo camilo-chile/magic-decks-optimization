@@ -124,7 +124,7 @@ static void loseCr(State&s,int i,int code){if(i<0||i>=s.nc){
  if(permIdx(s,BOMB)>=0){int o=-1;for(int j=0;j<3;j++)if(!s.o[j].dead&&(o<0||s.o[j].life<s.o[o].life))o=j;if(o>=0)burnFace(s,o,1);if(s.won)return;}
  if(m)electroX(s);
  if(dies&&mask&&s.life>pw+12){s.life-=pw;draw(s,pw);} if(c.id==SOLEMN&&dies&&!(c.fl&TOK))draw(s,1); if(c.id==EVIE)s.rc=s.rc;
- if(c.fl&TOK||is(c.id,TKN))return; if(c.id==AZULA){s.cz=true;return;} if(c.id==DSWARM&&dies){for(int g=0;g<s.ng;g++)if(is(s.gy[g],LES)){draw(s,1);break;}} if(code==3)toHand(s,c.id);else if(code!=2)toGy(s,c.id);}
+ if(c.fl&TOK||is(c.id,TKN))return; if(c.id==AZULA){s.cz=true;for(int q=0;q<s.nc;q++)if(s.c[q].id==LWAX)s.c[q].ctr=0;return;} if(c.id==DSWARM&&dies){for(int g=0;g<s.ng;g++)if(is(s.gy[g],LES)){draw(s,1);break;}} if(code==3)toHand(s,c.id);else if(code!=2)toGy(s,c.id);}
 static int addCr(State&s,int id,bool tok){if(s.nc>=35)return -1;Cr c{};c.id=(cid)id;c.fl=SICK|(tok?TOK:0);if(id==CRAWLER)c.ctr=3;s.c[s.nc++]=c;if(permIdx(s,ALARM)>=0){for(int i=0;i<s.nc;i++)s.c[i].fl&=~TAP;for(int j=0;j<3;j++)for(int i=0;i<s.o[j].n;i++)s.o[j].c[i].f&=~OTAP;}return s.nc-1;}
 static int eqBit(int id){return id==BOOTS?EB:id==CHELM?EH:id==CLOAK?EC:id==FOOTB?EF:id==GLAM?EG:id==HELMH?EHH:id==MASK?EM:id==GLIDER?EGL:id==GAUNT?EGA:0;}
 static int eqCost(int id){return id==BOOTS||id==CHELM||id==CLOAK?1:id==MASK?3:id==HELMH?5:2;}

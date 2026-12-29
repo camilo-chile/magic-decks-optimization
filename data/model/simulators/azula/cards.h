@@ -290,4 +290,5 @@ X(RESTART,"Restart Sequence","3B",SOR,0,0,0,0) \
 X(TRANQ,"Tranquilize","1U",SOR,0,0,0,0) \
 X(UNISURV,"Universal Surveillance","XUUU",SOR,0,0,0,0) \
 X(GFURN,"Great Furnace","",LAND|ART,0,0,0,0) \
-X(SEATS,"Seat of the Synod","",LAND|ART,0,0,0,0)
+X(SEATS,"Seat of the Synod","",LAND|ART,0,0,0,0) \
+X(LWAX,"Lwaxana Troi, Charming Guest","1R",CR|LEG,2,2,0,5)

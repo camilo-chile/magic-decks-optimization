@@ -234,3 +234,4 @@ Against the list of 2026-12-26 (`decks/phase2/iter35/`):
 - Day of Black Sun stays although another card measures +0.61 in its seat: it is the only board wipe of the deck.
 - Reason of every card, in or out: `decks/phase2/optimal/ezio-auditore-da-firenze.reasons.json` and `.expert.json` (measured before the copies were shared; the swaps decided in the sharing step are in `owner-decisions.md` and `next-purchase.md` section 6).
 - Consistency gate PASS, Bracket 4 check PASS, all copies owned.
+- 2026-12-28: Origin of the Hidden Ones and Lion Vulture enter for Godo and Helm of the Host, which only pay as a pair (each alone about -0.8 against a normal card). Price against the list with the pair: -2.19 W [-2.45, -1.92]; still about 10 W over iteration 3. Commander Salt 6.5.

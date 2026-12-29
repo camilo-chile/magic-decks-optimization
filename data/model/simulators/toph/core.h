@@ -72,6 +72,8 @@ static void CHK(const State&s,const char*w){bool b=s.nh<0||s.nh>47||s.nl<0||s.nl
 #endif
 #define HAS(id) (s.cnt[id]>0)
 static inline int dbl(const State&s){return 1+s.cnt[ANNIE_JOINS_UP];}
+static inline int lwT(const State&s){if(!s.cnt[LWAXANA])return -1;for(int i=0;i<s.np;i++)if(s.p[i].id==LWAXANA&&(s.p[i].fl&TAP)&&s.p[i].host)for(int k=0;k<s.np;k++)if(s.p[k].uid==s.p[i].host)return k;return -1;}
+static inline int lwx(const State&s,int id){int k=lwT(s);return k>=0&&s.p[k].id==id;} // Lwaxana Troi, tapped, doubles the triggers of the creature she chose
 static inline bool indes(int id){return id==NUTRIENT_BLOCK||id==DARKSTEEL_CITADEL||id==RUSTVALE_BRIDGE||id==SLAGWOODS_BRIDGE||id==THORNGLINT_BRIDGE;}
 static inline bool isArt(const P&p){return is(p.id,ART)||(p.fl&COAT);}
 static inline bool isCr(const P&p){return (is(p.id,CR)&&!(p.id==SPRINGHEART_NANTUKO&&p.host))||(p.fl&(EB|WR|T33|NORET));}

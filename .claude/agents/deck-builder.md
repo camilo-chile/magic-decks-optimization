@@ -23,7 +23,10 @@ correct by hand cuts that the build should never have made. The script checks th
   odds, counts) comes from a count you made.
 - When the honest case for a left-out card beats your reason, change the list. A verdict is never a justification written backwards.
 - The consistency gate is a floor: never reach a PASS by relabeling cards. A reviewer will try to break the plan and the verdicts.
-- The bracket (Bracket 4, see the brief's Rules) means its rules, never a power cap. Every legal combo is welcome.
+- The bracket (Bracket 4, see the brief's Rules) means its rules, never a power cap. Every legal combo is welcome when each of its pieces also
+  helps the deck alone: measure the pieces one by one, never only the pair (`scripts/check_verdicts.py combos <slug>`).
+  The reason of a card outside names a card of the list only as its partner or victim (field `mentions`), and never says the
+  opposite of the final list (`scripts/check_verdicts.py check <slug>`).
 - Do not save tokens and do not skip web research. Save your files as you go, so that a usage limit never loses the work.
 - Write only `decks/phase2/iter35/<slug>.*`. No purchases, no commits, no other file.
 

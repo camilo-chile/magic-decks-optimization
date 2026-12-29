@@ -32,14 +32,6 @@
    ],
    "axis": "noncombat",
    "vs_three": "Both hit EACH opponent and no blocker matters: Arbaaz Mir deals 1 to each opponent for every nontoken legend, artifact or Saga that enters, Shao Jun deals 1 to each opponent for every two untapped artifacts I tap. They bring all three opponents toward 10 at the same time."
-  },
-  "Godo and Helm of the Host": {
-   "cards": [
-    "Godo, Bandit Warlord",
-    "Helm of the Host"
-   ],
-   "axis": "combat",
-   "vs_three": "Godo puts Helm of the Host onto the battlefield; once equipped (five mana) every combat makes a new hasty Godo whose first attack untaps the Godos (Samurai) and adds another combat: attacks without end against the three players. It needs neither Ezio nor Ramses."
   }
  },
  "functions": {
@@ -71,7 +63,9 @@
     "Thorn of the Black Rose",
     "Eivor, Wolf-Kissed",
     "Raven Eagle",
-    "Adrestia"
+    "Adrestia",
+    "Lion Vulture",
+    "Origin of the Hidden Ones"
    ]
   },
   "through_wide_board": {
@@ -92,7 +86,9 @@
     "Evie Frye",
     "Arbaaz Mir",
     "Magister Sphinx",
-    "Raven Eagle"
+    "Raven Eagle",
+    "Origin of the Hidden Ones",
+    "Lion Vulture"
    ]
   },
   "through_big_creatures": {
@@ -113,7 +109,8 @@
     "Unstoppable Slasher",
     "Ezio, Blade of Vengeance",
     "Go for the Throat",
-    "Path to Exile"
+    "Path to Exile",
+    "Lion Vulture"
    ]
   },
   "condition_enablers": {
@@ -150,8 +147,7 @@
     "Overpowering Attack",
     "Shao Jun",
     "Arbaaz Mir",
-    "Godo, Bandit Warlord",
-    "Helm of the Host"
+    "Origin of the Hidden Ones"
    ]
   }
  },
@@ -220,8 +216,7 @@
   ],
   "Entomb": [
    "condition_enablers"
-  ],
-  "Godo, Bandit Warlord": []
+  ]
  },
  "tags": {
   "Hookblade Veteran": "engine",
@@ -340,11 +335,11 @@
    "engine",
    "draw"
   ],
-  "Godo, Bandit Warlord": [
-   "payoff",
-   "tutor"
+  "Origin of the Hidden Ones": [
+   "engine",
+   "removal"
   ],
-  "Helm of the Host": "payoff"
+  "Lion Vulture": "draw"
  },
  "bad_when_drawn": {
   "Magister Sphinx": "early",
@@ -356,8 +351,6 @@
   "Hookblade Veteran": "late",
   "Viewpoint Synchronization": "late",
   "Waterbender Ascension": "late",
-  "Eivor, Wolf-Kissed": "early",
-  "Godo, Bandit Warlord": "early",
-  "Helm of the Host": "early"
+  "Eivor, Wolf-Kissed": "early"
  }
 }

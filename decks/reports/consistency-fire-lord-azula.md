@@ -1,7 +1,7 @@
 # Consistency gate: fire-lord-azula (PASS)
 
 Plan: Fire Lord Azula attacks every turn from turn 4 (haste from Swiftfoot Boots, Haunted Cloak, Hidden Footblade or Expedite; hexproof from Boots, Champion's Helm and Octopus Form; redirects and three cheap counters behind her; Haunted Cloak, Rogue's Passage, copied removal and Fists of Flame make blocking her a bad deal); while she attacks every instant and flash spell is copied and her firebending mana pays for the red ones, so draw, removal and tutors are two-for-ones, while Archmage Emeritus and Tome of Legends draw every turn, and Solstice Revelations, an instant, gives two cards or two spells for three mana when she copies it and comes back once from the graveyard; the win comes in one protected combat: a loop of two cards with her (Narset's Reversal with Frantic Search, Turnabout or Storm-Kiln Artist; Return the Favor with Storm-Kiln Artist or Archmage Emeritus; Snap with Dualcaster Mage) makes unbounded mana, Treasures or cards, and a multikicked, copied Comet Storm is lethal to each opponent at once.
-Backup: Without a loop the same cards win fairly: Turnabout, Snap, Frantic Search, Big Score, Storm-Kiln Artist and banked mana (Horizon Stone, Ozai, Electro, Treasures) pay for a copied Comet Storm or Electrodominance; with Azula answered, Godo fetches Helm of the Host for unlimited combats and Ozai attacks with haste.
+Backup: Without a loop the same cards win fairly: Turnabout, Snap, Frantic Search, Big Score, Storm-Kiln Artist and banked mana (Horizon Stone, Ozai, Electro, Treasures) pay for a copied Comet Storm or Electrodominance; with Azula answered, Ozai attacks with haste.
 Archetype: spellslinger + combat_attackers (modifier)
 
 ## Failures

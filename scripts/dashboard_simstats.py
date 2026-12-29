@@ -70,10 +70,11 @@ def main():
         scores += score_rows(deck, levels)
         outside_groups += outside_rows(deck, last)
         outside = {k.split("|", 1)[1] for k in last["one"]}
+        inside = {k.split("|", 1)[0] for k in last.get("seats", {})}  # every card of the list gave its seat too, basic lands once each
         stats.append({"id": deck.lower(), "deck": deck, "games": sum(g for _, g in runs), "comparisons": sum(n for n, _ in runs),
-                      "outside_cards": len(outside), "score": levels["iter35"]["W"],
+                      "tested_cards": len(inside | outside), "outside_cards": len(outside), "score": levels["iter35"]["W"],
                       "gain": round(levels["iter35"]["W"] - levels["iter3"]["W"], 2)})
-        print(f"{deck}: {stats[-1]['games']:,} useful games, {stats[-1]['comparisons']:,} comparisons, {len(outside)} outside cards", flush=True)
+        print(f"{deck}: {stats[-1]['games']:,} useful games, {stats[-1]['comparisons']:,} comparisons, {len(inside | outside)} cards tested ({len(inside)} of the list, {len(outside)} outside)", flush=True)
     for name, rows in (("simstats", stats), ("simscores", scores), ("simcards", cards), ("simoutside", outside_groups)):
         (OUT / f"{name}.json").write_text(json.dumps({"rows": rows}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
         print(f"{name}.json: {len(rows)} rows", flush=True)

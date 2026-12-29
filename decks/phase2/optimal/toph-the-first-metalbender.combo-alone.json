@@ -1,0 +1,245 @@
+{
+ "note": "Each combo piece without its partners (normal free cards in their seats) against a normal free card in its own seat, whole deck. delta_W > 0: the piece is better than the normal card. Owner's rule of 2026-12-28: a piece under -0.50 on average leaves.",
+ "measured": "2026-12-28",
+ "cards": {
+  "Ashaya, Soul of the Wild": {
+   "without": [
+    "Bumi, Unleashed",
+    "Goblin Bombardment",
+    "Zuran Orb"
+   ],
+   "replaced_by": [
+    "Tome of Legends",
+    "Explore",
+    "Abundant Growth"
+   ],
+   "rivals": {
+    "Titania, Protector of Argoth": {
+     "delta_W": 0.97,
+     "ci99": [
+      0.69,
+      1.24
+     ]
+    },
+    "Fellwar Stone": {
+     "delta_W": 0.99,
+     "ci99": [
+      0.68,
+      1.31
+     ]
+    }
+   },
+   "games": 17500
+  },
+  "Bumi, Unleashed": {
+   "without": [
+    "Ashaya, Soul of the Wild"
+   ],
+   "replaced_by": [
+    "Tome of Legends"
+   ],
+   "rivals": {
+    "Titania, Protector of Argoth": {
+     "delta_W": 0.97,
+     "ci99": [
+      0.71,
+      1.24
+     ]
+    },
+    "Fellwar Stone": {
+     "delta_W": 1.11,
+     "ci99": [
+      0.8,
+      1.42
+     ]
+    }
+   },
+   "games": 17500
+  },
+  "Goblin Bombardment": {
+   "without": [
+    "Ashaya, Soul of the Wild",
+    "Toph, Hardheaded Teacher"
+   ],
+   "replaced_by": [
+    "Tome of Legends",
+    "Explore"
+   ],
+   "rivals": {
+    "Titania, Protector of Argoth": {
+     "delta_W": 0.11,
+     "ci99": [
+      -0.17,
+      0.39
+     ]
+    },
+    "Fellwar Stone": {
+     "delta_W": 0.1,
+     "ci99": [
+      -0.17,
+      0.37
+     ]
+    }
+   },
+   "games": 17500
+  },
+  "Zuran Orb": {
+   "without": [
+    "Ashaya, Soul of the Wild",
+    "Toph, Hardheaded Teacher"
+   ],
+   "replaced_by": [
+    "Tome of Legends",
+    "Explore"
+   ],
+   "rivals": {
+    "Titania, Protector of Argoth": {
+     "delta_W": 0.69,
+     "ci99": [
+      0.4,
+      0.98
+     ]
+    },
+    "Fellwar Stone": {
+     "delta_W": 0.65,
+     "ci99": [
+      0.36,
+      0.94
+     ]
+    }
+   },
+   "games": 17500
+  },
+  "Toph, Hardheaded Teacher": {
+   "without": [
+    "Goblin Bombardment",
+    "Zuran Orb"
+   ],
+   "replaced_by": [
+    "Tome of Legends",
+    "Explore"
+   ],
+   "rivals": {
+    "Titania, Protector of Argoth": {
+     "delta_W": -0.15,
+     "ci99": [
+      -0.41,
+      0.12
+     ]
+    },
+    "Fellwar Stone": {
+     "delta_W": -0.18,
+     "ci99": [
+      -0.47,
+      0.12
+     ]
+    }
+   },
+   "games": 17500
+  },
+  "Springheart Nantuko": {
+   "without": [
+    "Lotus Cobra",
+    "Tireless Provisioner",
+    "Dal R'El, Augment Orphan"
+   ],
+   "replaced_by": [
+    "Tome of Legends",
+    "Explore",
+    "Abundant Growth"
+   ],
+   "rivals": {
+    "Titania, Protector of Argoth": {
+     "delta_W": -0.35,
+     "ci99": [
+      -0.63,
+      -0.07
+     ]
+    },
+    "Fellwar Stone": {
+     "delta_W": -0.29,
+     "ci99": [
+      -0.59,
+      0.01
+     ]
+    }
+   },
+   "games": 17500
+  },
+  "Dal R'El, Augment Orphan": {
+   "without": [
+    "Springheart Nantuko"
+   ],
+   "replaced_by": [
+    "Tome of Legends"
+   ],
+   "rivals": {
+    "Titania, Protector of Argoth": {
+     "delta_W": 0.44,
+     "ci99": [
+      0.16,
+      0.71
+     ]
+    },
+    "Fellwar Stone": {
+     "delta_W": 0.55,
+     "ci99": [
+      0.25,
+      0.86
+     ]
+    }
+   },
+   "games": 17500
+  },
+  "Lotus Cobra": {
+   "without": [
+    "Springheart Nantuko"
+   ],
+   "replaced_by": [
+    "Tome of Legends"
+   ],
+   "rivals": {
+    "Titania, Protector of Argoth": {
+     "delta_W": 0.17,
+     "ci99": [
+      -0.14,
+      0.49
+     ]
+    },
+    "Fellwar Stone": {
+     "delta_W": 0.05,
+     "ci99": [
+      -0.22,
+      0.33
+     ]
+    }
+   },
+   "games": 17500
+  },
+  "Tireless Provisioner": {
+   "without": [
+    "Springheart Nantuko"
+   ],
+   "replaced_by": [
+    "Tome of Legends"
+   ],
+   "rivals": {
+    "Titania, Protector of Argoth": {
+     "delta_W": 0.69,
+     "ci99": [
+      0.4,
+      0.97
+     ]
+    },
+    "Fellwar Stone": {
+     "delta_W": 0.53,
+     "ci99": [
+      0.24,
+      0.82
+     ]
+    }
+   },
+   "games": 17500
+  }
+ }
+}

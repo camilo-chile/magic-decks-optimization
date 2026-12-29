@@ -2963,6 +2963,57 @@
    "fit": "Four mana for one fight that needs a creature of ours already on the table, so it does nothing after a wipe; the deck keeps answers that work from an empty board.",
    "seat_test": "Block of the 1 missing piece (Hunter's Bow) in the seat that nobody defends (Rugged Prairie), whole deck against whole deck: -0.44 W, 99 % interval -0.64 to -0.24, 40,000 games. The sweep would use more, but no open seat pays for them.",
    "seat_gain": -0.44
+  },
+  "Liquimetal Coating": {
+   "job": "Earthbends lands or adds counters to them: the land army and the food of the counter payoffs.",
+   "doers": [
+    "Earthbender Ascension",
+    "Terrasymbiosis",
+    "Bumi, Unleashed",
+    "Toph, Hardheaded Teacher",
+    "Annie Joins Up",
+    "Seismic Tutelage",
+    "Hardened Scales",
+    "Toph, the First Metalbender"
+   ],
+   "needed": 7,
+   "needed_from": "Density sweep on the final shape without Moraug (7 pieces there): one, two, three more change W by +0.07, +0.17, -0.10 net of good cards of other jobs in the same seats (interval +/-0.41); one less -0.57.",
+   "fit": "It earthbends nothing by itself: it gives Toph's trigger a creature to touch and makes Bumi a land for the win. The deck draws both in few games, and in the others the seat is an entry and nothing more, which costs the plan half a game of a hundred.",
+   "price": "Dal R'El leaves: the whole deck changes by -1.17 [-1.26, -1.08] W (measured)"
+  },
+  "Lwaxana Troi, Charming Guest": {
+   "job": "Earthbends lands or adds counters to them: the land army and the food of the counter payoffs.",
+   "doers": [
+    "Earthbender Ascension",
+    "Terrasymbiosis",
+    "Bumi, Unleashed",
+    "Toph, Hardheaded Teacher",
+    "Annie Joins Up",
+    "Seismic Tutelage",
+    "Hardened Scales",
+    "Toph, the First Metalbender"
+   ],
+   "needed": 7,
+   "needed_from": "Density sweep on the final shape without Moraug (7 pieces there): one, two, three more change W by +0.07, +0.17, -0.10 net of good cards of other jobs in the same seats (interval +/-0.41); one less -0.57.",
+   "fit": "Her repeated trigger costs {2} and a turn of waiting, and most triggers of this plan are not of creatures. The deck has the seven pieces that the sweep supports; one more changes it by +0.07, and she gives no difference that can be told from zero in her best seat.",
+   "price": "Hardened Scales leaves: the whole deck changes by -0.04 [-0.24, +0.17] W (measured)"
+  },
+  "The Aesir Escape Valhalla": {
+   "job": "Earthbends lands or adds counters to them: the land army and the food of the counter payoffs.",
+   "doers": [
+    "Earthbender Ascension",
+    "Terrasymbiosis",
+    "Bumi, Unleashed",
+    "Toph, Hardheaded Teacher",
+    "Annie Joins Up",
+    "Seismic Tutelage",
+    "Hardened Scales",
+    "Toph, the First Metalbender"
+   ],
+   "needed": 7,
+   "needed_from": "Density sweep on the final shape without Moraug (7 pieces there): one, two, three more change W by +0.07, +0.17, -0.10 net of good cards of other jobs in the same seats (interval +/-0.41); one less -0.57.",
+   "fit": "Three mana for counters that arrive a turn later and depend on what has died. The deck has the seven pieces of this job that the sweep supports, and in its best seat this one makes no difference that can be told from zero.",
+   "price": "Hardened Scales leaves: the whole deck changes by -0.10 [-0.30, +0.11] W (measured)"
   }
  }
 }

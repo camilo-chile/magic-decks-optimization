@@ -135,10 +135,11 @@
     "es": 1
    },
    "held_by": {
-    "free": 4
+    "ezio-auditore-da-firenze": 1,
+    "free": 3
    },
    "free_by_language": {
-    "en": 3,
+    "en": 2,
     "es": 1
    },
    "printings": [
@@ -398,7 +399,7 @@
     "es": 2
    },
    "held_by": {
-    "toph-the-first-metalbender": 1,
+    "spanish-deck": 1,
     "ezio-auditore-da-firenze": 1
    },
    "free_by_language": {
@@ -1549,7 +1550,7 @@
     "es": 1
    },
    "held_by": {
-    "spanish-deck": 1,
+    "toph-the-first-metalbender": 1,
     "ezio-auditore-da-firenze": 1
    },
    "free_by_language": {
@@ -1619,10 +1620,10 @@
     "es": 1
    },
    "held_by": {
-    "spanish-deck": 1
+    "free": 1
    },
    "free_by_language": {
-    "es": 0
+    "es": 1
    },
    "printings": [
     {
@@ -3029,10 +3030,10 @@
     "es": 1
    },
    "held_by": {
-    "free": 1
+    "spanish-deck": 1
    },
    "free_by_language": {
-    "es": 1
+    "es": 0
    },
    "printings": [
     {
@@ -3108,10 +3109,10 @@
    },
    "held_by": {
     "spanish-deck": 1,
-    "ezio-auditore-da-firenze": 1
+    "free": 1
    },
    "free_by_language": {
-    "en": 0,
+    "en": 1,
     "es": 0
    },
    "printings": [
@@ -3297,10 +3298,10 @@
     "es": 1
    },
    "held_by": {
-    "free": 1
+    "spanish-deck": 1
    },
    "free_by_language": {
-    "es": 1
+    "es": 0
    },
    "printings": [
     {
@@ -3447,10 +3448,10 @@
     "es": 1
    },
    "held_by": {
-    "fire-lord-azula": 1
+    "free": 1
    },
    "free_by_language": {
-    "es": 0
+    "es": 1
    },
    "printings": [
     {
@@ -4145,10 +4146,10 @@
     "es": 1
    },
    "held_by": {
-    "spanish-deck": 1
+    "free": 1
    },
    "free_by_language": {
-    "es": 0
+    "es": 1
    },
    "printings": [
     {
@@ -4260,12 +4261,11 @@
     "es": 1
    },
    "held_by": {
-    "spanish-deck": 1,
-    "free": 2
+    "free": 3
    },
    "free_by_language": {
     "en": 2,
-    "es": 0
+    "es": 1
    },
    "printings": [
     {
@@ -4372,10 +4372,10 @@
     "es": 1
    },
    "held_by": {
-    "toph-the-first-metalbender": 1
+    "free": 1
    },
    "free_by_language": {
-    "es": 0
+    "es": 1
    },
    "printings": [
     {
@@ -4538,10 +4538,10 @@
     "es": 1
    },
    "held_by": {
-    "free": 1
+    "spanish-deck": 1
    },
    "free_by_language": {
-    "es": 1
+    "es": 0
    },
    "printings": [
     {
@@ -4700,16 +4700,7 @@
      "finish": "normal",
      "language": "es",
      "condition": "near_mint",
-     "quantity": 1,
-     "deck": "free"
-    },
-    {
-     "set": "ACR",
-     "number": "107",
-     "finish": "normal",
-     "language": "es",
-     "condition": "near_mint",
-     "quantity": 1,
+     "quantity": 2,
      "deck": "free"
     },
     {
@@ -5421,10 +5412,10 @@
     "es": 1
    },
    "held_by": {
-    "free": 1
+    "spanish-deck": 1
    },
    "free_by_language": {
-    "es": 1
+    "es": 0
    },
    "printings": [
     {
@@ -5723,10 +5714,10 @@
     "es": 1
    },
    "held_by": {
-    "free": 1
+    "spanish-deck": 1
    },
    "free_by_language": {
-    "es": 1
+    "es": 0
    },
    "printings": [
     {
@@ -6587,10 +6578,10 @@
     "es": 1
    },
    "held_by": {
-    "spanish-deck": 1
+    "free": 1
    },
    "free_by_language": {
-    "es": 0
+    "es": 1
    },
    "printings": [
     {
@@ -6625,10 +6616,10 @@
    "held_by": {
     "spanish-deck": 1,
     "fire-lord-azula": 1,
-    "ezio-auditore-da-firenze": 1
+    "free": 1
    },
    "free_by_language": {
-    "en": 0,
+    "en": 1,
     "es": 0
    },
    "printings": [
@@ -7204,10 +7195,10 @@
     "es": 1
    },
    "held_by": {
-    "free": 1
+    "spanish-deck": 1
    },
    "free_by_language": {
-    "es": 1
+    "es": 0
    },
    "printings": [
     {
@@ -7316,10 +7307,10 @@
     "es": 1
    },
    "held_by": {
-    "spanish-deck": 1
+    "free": 1
    },
    "free_by_language": {
-    "es": 0
+    "es": 1
    },
    "printings": [
     {
@@ -7870,12 +7861,11 @@
     "es": 1
    },
    "held_by": {
-    "spanish-deck": 1,
-    "free": 1
+    "free": 2
    },
    "free_by_language": {
     "en": 1,
-    "es": 0
+    "es": 1
    },
    "printings": [
     {

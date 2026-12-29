@@ -1,18 +1,147 @@
 {
- "_note": "Cards that always get a full (serious) verdict in every optimization, in every deck whose pool has them. Owner rule of 2026-12-25; sources in decks/phase2/owner-card-review-20261114.md, next-purchase.md section 5 and the gift export of 2026-12-25. Add a card here whenever the owner asks why it is out.",
+ "_note": "Cards that always get a full (serious) verdict in every optimization, in every deck whose pool has them. Owner rule of 2026-12-25; sources in decks/phase2/owner-card-review-20261114.md, next-purchase.md section 5 and the gift export of 2026-12-25. Add a card here whenever the owner asks why it is out. `only_in` (2026-12-28) names the decks he asked about when the card has no plan in the others: there the written reason of the first pass stays.",
  "cards": [
-  "Torrential Gearhulk", "Frostcliff Siege", "Aether Gale", "Imprisoned in the Moon", "Mana Leak", "Mystical Teachings",
-  "Return the Favor", "The Revelations of Ezio", "Lydia Frye", "Tome of Legends", "Royal Assassin", "Mortify", "Utter End",
-  "Deadeye Navigator", "Commander's Sphere", "Hardened Scales", "Inscription of Abundance", "The Stasis Coffin",
+  "Torrential Gearhulk",
+  "Frostcliff Siege",
+  "Aether Gale",
+  "Imprisoned in the Moon",
+  "Mana Leak",
+  "Mystical Teachings",
+  "Return the Favor",
+  "The Revelations of Ezio",
+  "Lydia Frye",
+  "Tome of Legends",
+  "Royal Assassin",
+  "Mortify",
+  "Utter End",
+  "Deadeye Navigator",
+  "Commander's Sphere",
+  "Hardened Scales",
+  "Inscription of Abundance",
+  "The Stasis Coffin",
   "Alibou, Ancient Witness",
-  "Merciless Harlequin", "Waterbending Lesson", "Evie Frye", "Jacob Frye",
-  "Blossoming Tortoise", "Embodiment of Fury", "Embodiment of Insight", "Horrid Vigor", "Lion Vulture",
-  "Senu, Keen-Eyed Protector", "Exorcise",
-  "Kolaghan's Command", "Chromatic Lantern", "Octopus Form", "Unleash Fury",
-  "The Earth King", "Seismic Tutelage", "Horizon Stone", "Propaganda", "Eagle Vision",
-  "Adéwalé, Breaker of Chains", "Arbaaz Mir", "Cathartic Reunion", "Cover of Darkness", "Fall of the First Civilization",
-  "Hookblade", "Loyal Inventor", "Overpowering Attack", "Ratonhnhaké:ton", "Shay Cormac", "Sokrates, Athenian Teacher",
+  "Merciless Harlequin",
+  "Waterbending Lesson",
+  "Evie Frye",
+  "Jacob Frye",
+  "Blossoming Tortoise",
+  "Embodiment of Fury",
+  "Embodiment of Insight",
+  "Horrid Vigor",
+  "Lion Vulture",
+  "Senu, Keen-Eyed Protector",
+  "Exorcise",
+  "Kolaghan's Command",
+  "Chromatic Lantern",
+  "Octopus Form",
+  "Unleash Fury",
+  "The Earth King",
+  "Seismic Tutelage",
+  "Horizon Stone",
+  "Propaganda",
+  "Eagle Vision",
+  "Adéwalé, Breaker of Chains",
+  "Arbaaz Mir",
+  "Cathartic Reunion",
+  "Cover of Darkness",
+  "Fall of the First Civilization",
+  "Hookblade",
+  "Loyal Inventor",
+  "Overpowering Attack",
+  "Ratonhnhaké:ton",
+  "Shay Cormac",
+  "Sokrates, Athenian Teacher",
   "Mindslaver",
-  "Moraug, Fury of Akoum"
- ]
+  "Moraug, Fury of Akoum",
+  "Rampaging Baloths",
+  "Chord of Calling",
+  "Glorious Sunrise",
+  "Godo, Bandit Warlord",
+  "Helm of the Host",
+  "Dal R'El, Augment Orphan",
+  "Lwaxana Troi, Charming Guest",
+  "Annie Joins Up",
+  "Terrasymbiosis",
+  "Electro, Assaulting Battery",
+  "Ozai, the Phoenix King",
+  "Etrata, the Silencer",
+  "Etrata, Deadly Fugitive",
+  "Ravenloft Adventurer",
+  "Magister Sphinx",
+  "Ramses, Assassin Lord",
+  "Bumi, Unleashed",
+  "Eivor, Wolf-Kissed",
+  "Ember Island Production",
+  "Assassin Initiate",
+  "Auditore Ambush",
+  "Combustion Man",
+  "Coastal Piracy",
+  "Black Market Connections",
+  "The Aesir Escape Valhalla",
+  "Poison-Blade Mentor"
+ ],
+ "only_in": {
+  "Rampaging Baloths": [
+   "toph-the-first-metalbender"
+  ],
+  "Glorious Sunrise": [
+   "toph-the-first-metalbender"
+  ],
+  "Terrasymbiosis": [
+   "toph-the-first-metalbender"
+  ],
+  "Bumi, Unleashed": [
+   "toph-the-first-metalbender"
+  ],
+  "Dal R'El, Augment Orphan": [
+   "toph-the-first-metalbender"
+  ],
+  "Electro, Assaulting Battery": [
+   "fire-lord-azula"
+  ],
+  "Etrata, the Silencer": [
+   "ezio-auditore-da-firenze"
+  ],
+  "Etrata, Deadly Fugitive": [
+   "ezio-auditore-da-firenze"
+  ],
+  "Ravenloft Adventurer": [
+   "ezio-auditore-da-firenze"
+  ],
+  "Ramses, Assassin Lord": [
+   "ezio-auditore-da-firenze"
+  ],
+  "Assassin Initiate": [
+   "ezio-auditore-da-firenze"
+  ],
+  "Auditore Ambush": [
+   "ezio-auditore-da-firenze"
+  ],
+  "Combustion Man": [
+   "ezio-auditore-da-firenze"
+  ],
+  "Coastal Piracy": [
+   "ezio-auditore-da-firenze"
+  ],
+  "Black Market Connections": [
+   "ezio-auditore-da-firenze",
+   "fire-lord-azula"
+  ],
+  "The Aesir Escape Valhalla": [
+   "toph-the-first-metalbender"
+  ],
+  "Poison-Blade Mentor": [
+   "ezio-auditore-da-firenze"
+  ],
+  "Ozai, the Phoenix King": [
+   "fire-lord-azula"
+  ],
+  "Ember Island Production": [
+   "fire-lord-azula",
+   "spanish-deck"
+  ],
+  "Eivor, Wolf-Kissed": [
+   "ezio-auditore-da-firenze"
+  ]
+ }
 }

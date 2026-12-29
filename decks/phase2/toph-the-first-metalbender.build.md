@@ -186,3 +186,4 @@ Against the list of 2026-12-26 (`decks/phase2/iter35/`):
 - Disagreement: the simulation prefers other cards in the seat of Liquimetal Coating (about +0.6), but 28 % of the real decks and the blind expert defend it, so it stays (rule of the three checks).
 - Reason of every card, in or out: `decks/phase2/optimal/toph-the-first-metalbender.reasons.json` and `.expert.json` (measured before the copies were shared; the swaps decided in the sharing step are in `owner-decisions.md` and `next-purchase.md` section 6).
 - Consistency gate PASS, Bracket 4 check PASS, all copies owned.
+- 2026-12-28: Dal R'El, Augment Orphan enters for Liquimetal Coating: +1.17 W [1.08, 1.26], 12 of 12 pilots. The Coating is a combo piece that does not pay alone (-0.5 to -0.65 against a normal card), so the disagreement above is closed. Commander Salt 7.2.

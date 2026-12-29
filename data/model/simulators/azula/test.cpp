@@ -293,6 +293,12 @@ s=mk({},{},{SOLARR},0);CK("Solar Array: any colour",can(s,parseCost("R"))&&can(s
  s=mk({CBRIDGE},{},{},0);playLand(s);CK("Command Bridge waits when nothing can be tapped",s.ln==0&&inHand(s,CBRIDGE));s=mk({CBRIDGE},{},{TOME},2);playLand(s);CK("Command Bridge taps the Tome, not a land",s.ln==3&&!s.l[0].tap&&s.p[0].tap);
  s=mk({GLIDER},{},{},3);CK("Mechanical Glider waits for a creature",!buyOne(s,false,false));s=mk({GLIDER},{AZULA},{},3);CK("and is cast with her in play",buyOne(s,true,true)&&(s.c[0].eq&EGL));
 
+ s=mk({OPT},{AZULA,LWAX},{},5);{int m0=manaAvail(s),k=0;while(k<4&&!(s.c[1].fl&TAP)&&buyOne(s,true,true))k++;printf("lwx steps %d mana %d->%d hand %d\n",k,m0,manaAvail(s),s.nh);CK("Lwaxana is activated on Azula",(s.c[1].fl&TAP)&&s.c[1].ctr==1&&lwz(s)==1&&manaAvail(s)<=m0-2);}
+ s=mk({FOF},{AZULA,LWAX},{},6,true);{s.c[1].fl|=TAP;s.c[1].ctr=1;CK("Lwaxana: two copies for each spell",nAz(s)==2);int h=s.nh;(void)h;int d0=s.stCopies;cast(s,FOF);CK("Lwaxana: Fact or Fiction is copied twice",s.stCopies-d0==2);}
+ s=mk({},{AZULA,LWAX},{},4);{s.c[1].fl|=TAP;s.c[1].ctr=1;loseCr(s,0,1);CK("Lwaxana: the link ends when Azula leaves",lwz(s)==0&&s.c[0].ctr==0);}
+ s=mk({FURY},{AZULA,LWAX},{},2,true);{s.c[1].fl|=TAP;s.c[1].ctr=1;cast(s,FURY);printf("fury power %d\n",stats(s,0).p);CK("Lwaxana: Unleash Fury resolves three times, 4 -> 32",stats(s,0).p==32);}
+ s=mk({FURY},{AZULA,LWAX},{},4);{s.c[1].fl|=TAP;s.c[1].ctr=1;for(int o=0;o<3;o++)s.o[o].n=0;s.turn=6;combat(s,0);CK("Lwaxana: Unleash Fury alone kills a player with no damage before",s.o[0].dead||s.o[1].dead||s.o[2].dead);}
+ s=mk({},{LWAX},{},4);{s.cz=false;bool did=buyOne(s,true,false);CK("Lwaxana alone does nothing",!(s.c[0].fl&TAP)&&nAz(s)==0&&lwz(s)==0);(void)did;}
  // --- switch norev: no win and no loop through the Reversal
  G.par.norev=1;
  s=mk({FSEARCH,NREV,TURN,COMET},{AZULA},{},5,true);CK("norev: Reversal + Frantic Search does not win",!tryWin(s)&&!s.won);

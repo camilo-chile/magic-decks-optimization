@@ -621,7 +621,7 @@
    "list_id": "toph-iter35",
    "deck": "Toph",
    "subtype": "Human",
-   "count": 8
+   "count": 9
   },
   {
    "id": "toph-iter35-Ally",
@@ -908,7 +908,14 @@
    "list_id": "ezio-iter35",
    "deck": "Ezio",
    "subtype": "Human",
-   "count": 24
+   "count": 23
+  },
+  {
+   "id": "ezio-iter35-Bird",
+   "list_id": "ezio-iter35",
+   "deck": "Ezio",
+   "subtype": "Bird",
+   "count": 2
   },
   {
    "id": "ezio-iter35-Vampire",
@@ -918,17 +925,10 @@
    "count": 2
   },
   {
-   "id": "ezio-iter35-Barbarian",
+   "id": "ezio-iter35-Cat",
    "list_id": "ezio-iter35",
    "deck": "Ezio",
-   "subtype": "Barbarian",
-   "count": 1
-  },
-  {
-   "id": "ezio-iter35-Bird",
-   "list_id": "ezio-iter35",
-   "deck": "Ezio",
-   "subtype": "Bird",
+   "subtype": "Cat",
    "count": 1
   },
   {

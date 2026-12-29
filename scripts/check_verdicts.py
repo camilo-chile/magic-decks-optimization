@@ -11,6 +11,7 @@ false. No network. With the "Run Python File" button (no arguments) it checks ev
   python scripts/check_verdicts.py check <slug>      the gate: every card, every reason, every claim
   python scripts/check_verdicts.py evidence <slug>   only the proof: every serious card measured inside the whole deck
   python scripts/check_verdicts.py reasons <slug>    only the four-point reason of every serious card left out
+  python scripts/check_verdicts.py combos <slug>     every combo piece must also help alone (owner, 2026-12-28)
   python scripts/check_verdicts.py conflicts         copies wanted by more decks than there are, and idle serious cards
 
 Files (formats in docs/proposals/iteration-3.5-brief-20261225.md): data/model/phase2/iter35/blind-<slug>.json and
@@ -78,6 +79,13 @@ def read_list(path):
     for entry in main:
         count[key(entry["name"])] += int(entry["qty"])
     return {key(e["name"]) for e in commanders}, dict(count)
+
+
+def mandatory_for(slug, listed):
+    """The owner's cards that need a full verdict in this deck: all of them, except those he asked about for other decks only
+    (`only_in`: {card: [slugs]}); there the written reason of the first pass is enough."""
+    only = {key(n): slugs for n, slugs in listed.get("only_in", {}).items()}
+    return {key(n) for n in listed["cards"] if slug in only.get(key(n), (slug,))}
 
 
 def forced_serious(card, mandatory):
@@ -426,6 +434,47 @@ def card_against_card(text, names):
     return bool(VERSUS.search(text)) and len(named) == 1 and not re.search(r"\b(deck|plan|list|pieces|copies|enough|already has|sweep)\b", text, re.I)
 
 
+def list_names(names, commander=""):
+    """{short name: full name} of the cards of a list, as a written reason would call them; "Toph, Hardheaded Teacher" keeps its full
+    name in the deck of another Toph."""
+    out, boss = {}, re.split(r"[,/]", commander)[0].strip()
+    for n in names:
+        short = re.split(r"[,/]", n)[0].strip()
+        if not is_basic(key(n)):
+            out[n if short in boss or len(short) < 4 else short] = n
+    return out
+
+
+def named_in(text, names):
+    """Cards of the list that a reason names (capital letters count: "Consider" is a card, "consider" is not)."""
+    return sorted({full for short, full in names.items() if re.search(r"(?<!\w)" + re.escape(short) + r"(?!\w)", text)})
+
+
+STALE_IN = re.compile(r"\b(it stays out|why it stays out|stays out because)\b|open decision for the owner", re.I)
+STALE_OUT = re.compile(r"so the card is in the list|open decision for the owner", re.I)
+
+
+def wording_problems(verdicts, reasons, commander=""):
+    """Reasons about the deck, never card against card, and in agreement with the final list (owner, 2026-12-28).
+
+    Until that day only comparisons with one single card and certain words were refused, so 524 short reasons still said "X does it
+    better". Now the reason of a card left out may name a card of the list only when that card is declared in `mentions` (a partner or
+    a victim of it, not its replacement). A text that says "it stays out" of a card that is in, or the opposite, is refused too."""
+    problems, names = [], list_names(verdicts.get("in", {}), commander)
+    for name, v in verdicts.get("out", {}).items():
+        extra = [c for c in named_in(v.get("why") or "", names) if c not in (v.get("mentions") or [])]
+        if extra:
+            problems.append(f"{name}: the reason names {', '.join(extra)}; say what the DECK gains or loses, or declare a partner in mentions")
+    rows = {key(n): r for n, r in (reasons or {}).get("cards", {}).items()}
+    for side, stale in (("in", STALE_IN), ("out", STALE_OUT)):
+        for name, v in verdicts.get(side, {}).items():
+            texts = [v.get("why")] + [x for x in rows.get(key(name), {}).values() if isinstance(x, str)]
+            hit = next((stale.search(x) for x in texts if x and stale.search(x)), None)
+            if hit:
+                problems.append(f'{name}: it is {side.upper()} but its text says "{hit.group(0)}"')
+    return problems
+
+
 def no_seat_pays(reason, row, defended=False):
     """The deck would use more pieces of this job and still has no seat for one: true only with proof, `seat_test` (the text and number of
     the block of such cards measured in the whole deck) and a row of this card under the mark. `needed` stays as the sweep says."""
@@ -477,12 +526,70 @@ def reason_problems(deck, verdicts, reasons, measure, defence=None):
     return problems + repeated([(n, r.get("fit")) for n, r in reasons.get("cards", {}).items()])
 
 
+def combo_pieces(sets, commanders, lands=()):
+    """{piece: its partners} of the combos inside a list. The commander is always at hand, so it is no partner; a land costs no seat."""
+    pieces = {}
+    for cards in sets:
+        names = {n for n in cards if key(n) not in {key(c) for c in commanders} | {key(x) for x in lands}}
+        if len(names) >= 2:
+            for n in names:
+                pieces.setdefault(n, set()).update(names - {n})
+    return pieces
+
+
+HUB = 3  # a card that makes a combo with this many different cards of the list is no exact pair (owner, 2026-10-26: "with many others")
+
+
+def combo_problems(pieces, alone, notes=None):
+    """A combo piece stays only when it also helps the deck alone (owner's lesson of iteration 3; broken again on 2026-12-27 because Godo
+    and Helm of the Host were measured only as a pair). Its row in <slug>.combo-alone.json: the partners replaced by normal cards
+    (`without`) and the piece against normal cards (`rivals`, delta_W > 0 favors the piece). On average it may not lose MIN_GAIN.
+    A hub (HUB partners or more) under the mark is not a problem but a line in `notes`, which is always printed for the owner."""
+    rows, problems = {key(n): r for n, r in (alone or {}).get("cards", {}).items()}, []
+    for name, partners in sorted(pieces.items()):
+        r = rows.get(key(name))
+        if not r or not r.get("rivals"):
+            problems.append(f"{name}: a combo piece with no measurement alone (partners: {', '.join(sorted(partners))})")
+            continue
+        missing = sorted(p for p in partners if key(p) not in {key(w) for w in r.get("without", ())})
+        if missing:
+            problems.append(f"{name}: measured alone with {', '.join(missing)} still in the deck")
+        mean = sum(float(v["delta_W"]) for v in r["rivals"].values()) / len(r["rivals"])
+        if mean <= -MIN_GAIN and len(partners) >= HUB:
+            if notes is not None:
+                notes.append(f"{name}: {mean:.2f} without all its {len(partners)} partners; it stays because it works with each of them")
+        elif mean <= -MIN_GAIN:
+            problems.append(f"{name}: alone it is {mean:.2f} against a normal card; a combo piece must help the deck by itself")
+    return problems
+
+
+def list_combos(path):
+    """(combos inside a list, its commanders, its lands), from the Commander Spellbook data and the Scryfall bulk file."""
+    index, spellbook = la.build_index(list(la.iter_cards(la.latest_bulk()))), la.load_spellbook()
+    commanders, main_cards, _ = la.parse_decklist(path.read_text(encoding="utf-8-sig"))
+    find = lambda e: index.get(la.normalize(e["name"])) or index.get(la.normalize(e["name"].split(" // ")[0]))  # noqa: E731
+    heads, cards = [find(e) for e in commanders], [find(e) for e in commanders + main_cards]
+    names = {c["oracle_id"]: c["name"] for c in cards if c}
+    included, _ = la.match_spellbook(spellbook, set(names), {c["oracle_id"] for c in heads if c})
+    lands = [c["name"] for c in cards if c and "Land" in c["type_line"].split("//")[0]]
+    return [[names[o] for o in v["_oids"]] for v in included], [c["name"] for c in heads if c], lands
+
+
+def check_combos(p):
+    notes = []
+    problems = combo_problems(combo_pieces(*list_combos(p["list"])), read_json(p["alone"]) if p["alone"].exists() else None, notes)
+    for n in notes:
+        print("  NOTE for the owner,", n)
+    return problems
+
+
 def paths(slug):
     final = DECKS / "optimal" / f"{slug}.txt"  # the list of the optimality round once it exists, else the draft
     return {"pool": MODEL / f"pool-{slug}.json", "blind": MODEL / "iter35" / f"blind-{slug}.json",
             "triage": MODEL / "iter35" / f"triage-{slug}.json", "list": final if final.exists() else DECKS / "iter35" / f"{slug}.txt",
             "verdicts": DECKS / "iter35" / f"{slug}.verdicts.json", "table": DECKS / "iter35" / f"{slug}.verdicts.md",
             "measure": DECKS / "optimal" / f"{slug}.measure.json", "reasons": DECKS / "optimal" / f"{slug}.reasons.json",
+            "alone": DECKS / "optimal" / f"{slug}.combo-alone.json",
             "current": ROOT / "decks" / "history" / f"{HISTORY_NAME[slug]}-iter3.txt"}  # the deck the drafts replaced
 
 
@@ -512,6 +619,8 @@ def run(command, slug, mandatory):
         return 0
     if command == "triage":
         return show(slug, "triage", check_triage(pool, read_json(p["triage"]), mandatory))
+    if command == "combos":
+        return show(slug, "combos", check_combos(p))
     verdicts = read_json(p["verdicts"])
     if command == "fill":
         added, missing = fill(pool, read_json(p["triage"]), verdicts)
@@ -529,7 +638,8 @@ def run(command, slug, mandatory):
     reasons = reason_problems(deck, verdicts, read_json(p["reasons"]) if p["reasons"].exists() else None, measure, seat_defence(slug, pool))
     if command == "reasons":
         return show(slug, "reasons", reasons)
-    problems = check_verdicts(pool, verdicts, deck, read_list(p["current"]), mandatory, others) + proof + reasons
+    problems = check_verdicts(pool, verdicts, deck, read_list(p["current"]), mandatory, others) + proof + reasons + check_combos(p) + wording_problems(
+        verdicts, read_json(p["reasons"]) if p["reasons"].exists() else None, pool["commander"])
     if not problems:
         p["table"].write_text(markdown(slug, verdicts), encoding="utf-8")
     return show(slug, "verdicts", problems)
@@ -537,7 +647,10 @@ def run(command, slug, mandatory):
 
 def main(argv=None):
     args = list(argv if argv is not None else sys.argv[1:])
-    mandatory = {key(n) for n in read_json(MANDATORY)["cards"]}
+    listed = read_json(MANDATORY)
+    mandatory = {key(n) for n in listed["cards"]}
+    if len(args) == 2:
+        mandatory = mandatory_for(args[1], listed)
     if args[:1] == ["conflicts"]:
         ready = [s for s in SLUGS if paths(s)["verdicts"].exists() and paths(s)["list"].exists()]
         short, idle = conflicts({s: read_json(paths(s)["pool"]) for s in ready}, {s: read_list(paths(s)["list"])[1] for s in ready},
@@ -548,7 +661,7 @@ def main(argv=None):
             print(f"IDLE {k}: in no list, serious for {', '.join(slugs)}")
         print(f"{len(ready)} decks, {len(short)} short, {len(idle)} idle")
         return 0
-    if len(args) == 2 and args[0] in ("blind", "triage", "fill", "check", "evidence", "reasons"):
+    if len(args) == 2 and args[0] in ("blind", "triage", "fill", "check", "evidence", "reasons", "combos"):
         return run(args[0], args[1], mandatory)
     if args:
         print(__doc__)
@@ -556,7 +669,7 @@ def main(argv=None):
     ready = [s for s in SLUGS if paths(s)["verdicts"].exists()]
     if not ready:
         print("No decks/phase2/iter35/<slug>.verdicts.json yet.")
-    return max([run("check", s, mandatory) for s in ready], default=0)
+    return max([run("check", s, mandatory_for(s, listed)) for s in ready], default=0)
 
 
 if __name__ == "__main__":

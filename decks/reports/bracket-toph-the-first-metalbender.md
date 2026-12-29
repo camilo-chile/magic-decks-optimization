@@ -7,7 +7,7 @@ Target Bracket 4; floor found 4; 100 cards, 100 recognized.
 - Mass land denial: none
 - Reversible cards (never allowed): none
 
-## Spellbook: 11 variants inside the list, 3 flagged, 234 one card away
+## Spellbook: 10 variants inside the list, 3 flagged, 233 one card away
 
 - floor 4 [two-card combo, late] ['Bumi, Unleashed', 'Ashaya, Soul of the Wild'] (tag S)
 - floor 1 [review: lock, skipped turns or control of opponents] ['Toph, the First Metalbender', 'The Stasis Coffin'] (tag S)

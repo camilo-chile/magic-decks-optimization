@@ -167,3 +167,8 @@ payoffs, counters; Kilo protection, tap outlets, proliferate. An expert "out" th
 - Kilo plays Spanish copies only. No purchases, no loans. Priority: Ezio, Toph, Azula, Kilo.
 - The search starts from today's list AND, when an earlier version (the precon included) is less than 2 W behind the result, from that version
   too: one start gives only a local best (Kilo, 2026-12-27: the precon with one change beat the list that the search had called final).
+- **Every combo piece must help alone** (owner's lesson of iteration 3; broken again on 2026-12-27, when Godo and Helm of the Host
+  entered Ezio because the pair measured +3.3, while each one alone was 0.8 worse than a normal card). Measure each piece with its
+  partners replaced by normal cards, never only the pair; a piece that loses 0.50 or more on average leaves, whatever the pair gives.
+  The commander is no partner (always at hand). A card that combines with three or more different cards of the list is broad synergy:
+  it may stay, with its number shown to the owner. `scripts/check_verdicts.py combos <slug>` enforces it.

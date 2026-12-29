@@ -52,6 +52,14 @@ def test_stage_files_picks_the_newest_per_stage_and_ignores_old_exports():
         assert got == {"ezio": "ManaBox_Collection_2026-11-02_ezio.csv", "azula": "ManaBox_Collection_2026-11-03_azula.csv"}
 
 
+def test_a_second_purchase_comes_after_the_gift():
+    with tempfile.TemporaryDirectory() as tmp:
+        for name in ("ManaBox_Collection_2026-11-01_rest.csv", "ManaBox_Collection_2026-11-13_purchase.csv",
+                     "ManaBox_Collection_2026-12-26_gift.csv", "ManaBox_Collection_2026-12-28_purchase.csv"):
+            (Path(tmp) / name).write_text("x", encoding="utf-8")
+        assert list(cs.stage_files(Path(tmp))) == ["rest", "gift", "purchase"]
+
+
 def test_latest_collection_csv_prefers_the_later_stage_of_the_same_day():
     with tempfile.TemporaryDirectory() as tmp:
         for name in ("ManaBox_Collection_2026-10-18.csv", "ManaBox_Collection_2026-11-03_toph.csv",

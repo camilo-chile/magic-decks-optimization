@@ -20,11 +20,11 @@ Pieces count the commander (guaranteed) and the tutors that can fetch for the fu
 
 | Function | Needed by | Required | Pieces | Without commander | P(1+ in 7 cards) | P(1+ in 12 cards) | P(1+ in 16 cards) | P(1+ in 20 cards) |
 |---|---|---|---|---|---|---|---|---|
-| attackers | early (judged at 12 cards) | 12 | 27 | 26 (commander guaranteed) | 89% | 98% | 100% | 100% |
-| through_wide_board | early (judged at 12 cards) | 10 | 17 | 17 | 74% | 91% | 96% | 99% |
-| through_big_creatures | early (judged at 12 cards) | 10 | 17 | 17 | 74% | 91% | 96% | 99% |
+| attackers | early (judged at 12 cards) | 12 | 29 | 28 (commander guaranteed) | 91% | 99% | 100% | 100% |
+| through_wide_board | early (judged at 12 cards) | 10 | 19 | 19 | 79% | 93% | 98% | 99% |
+| through_big_creatures | early (judged at 12 cards) | 10 | 18 | 18 | 77% | 92% | 97% | 99% |
 | condition_enablers | early (judged at 12 cards) | 10 | 22 | 21 (commander guaranteed) | 82% | 95% | 98% | 100% |
-| team_finishers | late (judged at 20 cards) | 6 | 9 | 9 | 50% | 70% | 81% | 88% |
+| team_finishers | late (judged at 20 cards) | 6 | 8 | 8 | 46% | 66% | 77% | 85% |
 
 ## Support lines
 
@@ -39,28 +39,27 @@ Pieces count the commander (guaranteed) and the tutors that can fetch for the fu
 
 ## Tags
 
-Plan cards (engine, payoff, backup): 34 of 63 non-land cards (54%). Plan cards in no function and no route: 0.
+Plan cards (engine, payoff, backup): 33 of 63 non-land cards (52%). Plan cards in no function and no route: 0.
 
 | Tag | Cards (primary tag) |
 |---|---|
 | backup | 2 |
-| draw | 7 |
-| engine | 21 |
+| draw | 8 |
+| engine | 22 |
 | land | 36 |
-| payoff | 11 |
+| payoff | 9 |
 | protection | 3 |
 | ramp | 8 |
 | removal | 8 |
 | tutor | 2 |
 | wipe | 1 |
 
-Base functions, counting second tags too: ramp 9, draw 13, removal 10, wipe 1, protection 3.
+Base functions, counting second tags too: ramp 9, draw 14, removal 11, wipe 1, protection 3.
 
 ## Win routes
 
 - One elimination, made a table win by Ramses (combat): magister sphinx, ramses, assassin lord, unstoppable slasher. Against three opponents: With Ramses out, any opponent who loses the game in a turn in which an Assassin of mine attacked him makes me win at once, so ONE elimination beats all three. The elimination: Ezio connects with a player at 10 or less and I pay {W}{U}{B}{R}{G}, or damage does it. Magister Sphinx sets a life total to 10, Unstoppable Slasher halves one. Without Ramses the route repeats once per opponent. Ramses is found by Diabolic Tutor, or by Entomb with Restart Sequence, Layla, Jacob, Altaïr or The Revelations of Ezio.
 - Assassin team beatdown (combat): arno dorian, bayek of siwa, overpowering attack. Against three opponents: The whole team hits every combat: Arno gives each other Assassin +2/+0, Bayek gives the historic attackers double strike, Overpowering Attack untaps the attackers for a second combat with every trigger again. The damage can be split over three opponents or put on one after another; each kill by damage also counts for Ramses.
 - Noncombat damage to each opponent (noncombat): arbaaz mir, shao jun. Against three opponents: Both hit EACH opponent and no blocker matters: Arbaaz Mir deals 1 to each opponent for every nontoken legend, artifact or Saga that enters, Shao Jun deals 1 to each opponent for every two untapped artifacts I tap. They bring all three opponents toward 10 at the same time.
-- Godo and Helm of the Host (combat): godo, bandit warlord, helm of the host. Against three opponents: Godo puts Helm of the Host onto the battlefield; once equipped (five mana) every combat makes a new hasty Godo whose first attack untaps the Godos (Samurai) and adds another combat: attacks without end against the three players. It needs neither Ezio nor Ramses.
 
-Cards bad when drawn (early and late only): {'early': 9, 'late': 3}
+Cards bad when drawn (early and late only): {'early': 7, 'late': 3}

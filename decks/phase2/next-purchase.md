@@ -13,14 +13,14 @@ English, Kilo takes Spanish only.
 
 No loan is open: the foil Arbaaz Mir of the gift boosters of 2026-12-24 replaced the last one (`loans.md`).
 
-## 2. Tokens (`decks/reports/tokens-20261227.md`)
+## 2. Tokens (`decks/reports/tokens-20261228.md`)
 
 Rule (owner, 2026-11-16): each deck keeps its own token copies: at least 2 of a token when one game can make several of
 it, 1 when it can make only one. Owned copies are shared out before buying. A surplus (owner, 2026-11-27) goes 2
 per deck that makes the token, more when the deck makes many in a game; whatever is left stays stored.
 Iteration 3.5 (2026-12-26) changed two rows: Rampaging Baloths makes a 4/4 Beast (none owned) and Fire Nation Archers left Toph,
 so the two red Soldiers go back to storage. The final lists of 2026-12-27 changed five more: Omnath makes a 5/5 Elemental and Threefold Thunderhulk a 1/1 Gnome,
-Golem Foundry makes the 3/3 Golem (the 9/9 Golems of Titan Forge go back to storage), Raven Eagle makes Clues, and Helm of the Host moved from Azula to Ezio.
+Golem Foundry makes the 3/3 Golem (the 9/9 Golems of Titan Forge go back to storage), Raven Eagle makes Clues. Helm of the Host is in no deck since 2026-12-28, so its Copy tokens are not needed.
 Physical split on 2026-11-27: Clue Toph 4 (Tireless Tracker on every landfall) and Kilo 2; Incubator Kilo 2, the two Spanish
 copies (the all-Spanish deck; the English copy stays stored); Copy 1 each to Azula, Ezio, Toph; Treasure 1 each to Azula and
 Ezio (Toph's Tireless Provisioner takes Food until Treasures are bought).
@@ -35,7 +35,7 @@ recount the owned tokens (`scripts/token_needs.py`) before buying any: more back
 | Token | Deck: copies (why) | Needed | Owned | To buy |
 |---|---|---|---|---|
 | Bird 2/2 blue, flying | Azula 2 (Swan Song, copied while Azula attacks) | 2 | 1 | 1 |
-| Copy | Ezio 2 (Helm of the Host each combat, Altaïr each attack), Toph 2 (Springheart Nantuko each landfall) | 4 | 4 | 0 |
+| Copy | Ezio 1 (Altaïr each attack), Toph 2 (Springheart Nantuko each landfall) | 4 | 4 | 0 |
 | Treasure | Azula 2 (Storm-Kiln Artist, Big Score), Ezio 2 (Black Market Connections), Toph 2 (Tireless Provisioner) | 6 | 2 | 4 |
 | Assassin 1/1 black, deathtouch and haste | Ezio 2 (Queen Marchesa each upkeep) | 2 | 0 | 2 |
 | Assassin 1/1 black, menace | Ezio 2 (Aya of Alexandria, Ratonhnhaké꞉ton) | 2 | 1 | 1 |
@@ -100,7 +100,6 @@ loses against its best replacement, measured on the whole deck. It replaces the 
 
 | Card | Decks that want it | Goes to | Deck without it: loss against its best replacement | Copies to buy (language; Kilo needs Spanish) |
 |---|---|---|---|---|
-| Godo, Bandit Warlord + Helm of the Host (the pair) | Ezio, Toph, Azula | Ezio (+3.33 W, and +3.14 against the hardest table) | Toph 1.80, but there the pair takes Commander Salt from 7.2 to 5.4, under his floor of 6.5; Azula up to 1.4, only if Narset's Reversal loops are ruled out | None for Toph. 1 pair EN for Azula only if the budget is left over |
 | Deflecting Swat | Ezio, Toph | Ezio (free with him on the table from turn 2) | Toph 0.62 in the best nonland seat that nobody defends of the final list, up to 1.32 in a defended one (measured 2026-12-28) | 1 EN |
 | Moraug, Fury of Akoum | Toph, Ezio | Toph | Ezio 1.04 | 1 EN |
 | Experimental Augury | Kilo, Azula | Kilo (Spanish copy) | Azula 0.99 | 1 EN |

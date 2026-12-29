@@ -42,12 +42,16 @@ DECK_SIZE = 100
 
 
 def stage_files(directory=COLLECTION_DIR):
-    """{stage: newest export of that stage}; exports without a stage suffix (the old collection) are ignored."""
+    """{stage: newest export of that stage}, oldest export first; exports without a stage suffix (the old collection) are ignored.
+
+    Every export is cumulative, so they are compared in DATE order, never in the order of STAGES: a second purchase comes after the
+    gift (found 2026-12-28: read before it, the two cards bought that day looked as if they had been removed)."""
     found = {}
-    for path in sorted(Path(directory).glob("ManaBox_Collection_*_*.csv")):
+    for path in sorted(Path(directory).glob("ManaBox_Collection_*_*.csv"), key=bi.collection_sort_key):
         m = bi.STAGE_FILE_RE.match(path.name)
         if m and m.group(2) in STAGES:
-            found[m.group(2)] = path  # sorted by name, so the latest date of a stage wins
+            found.pop(m.group(2), None)  # the newest export of a stage takes its place in the order
+            found[m.group(2)] = path
     return found
 
 
@@ -260,7 +264,7 @@ def report_markdown(stages, problems, deck_reports, today):
 
 def run(files, config, scanned_dir, today):
     """Compute everything from {stage: csv path}; write the deck files into scanned_dir; return the results."""
-    stage_rows = [(stage, bi.read_rows(files[stage])) for stage in STAGES if stage in files]
+    stage_rows = [(stage, bi.read_rows(path)) for stage, path in files.items()]
     split = split_stages(stage_rows)
     records = owned_records(split)
     problems = list(split["problems"]) + scan_problems(records)

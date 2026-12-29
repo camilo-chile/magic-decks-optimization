@@ -709,21 +709,6 @@
    ],
    "why": "Seven power with trample and haste the turn it lands, an Assassin that turns on freerunning by itself; the deck has few threats that force through big blockers, and each hit can put a land and a Saga onto the battlefield."
   },
-  "Godo, Bandit Warlord": {
-   "functions": [
-    "win_line",
-    "tutor",
-    "creature_body"
-   ],
-   "why": "Brings Helm of the Host straight onto the battlefield; the next copy of Godo makes combats without end, a win that does not need Ezio alive. Without the pair the list loses 3.33 W, and 3.14 at the hardest table."
-  },
-  "Helm of the Host": {
-   "functions": [
-    "win_line",
-    "payoff"
-   ],
-   "why": "With Godo it is a win in one card drawn; alone each combat adds a hasty copy of Ramses, Eivor or Ezio that is not legendary, so the attackers keep their triggers. Without the pair the list loses 3.33 W."
-  },
   "Raven Eagle": {
    "functions": [
     "evasion",
@@ -731,6 +716,26 @@
     "draw"
    ],
    "why": "A flying Assassin: it connects over a ground wall, which starts freerunning, and each attack takes a card out of a graveyard, with a Clue when it was a creature. The attacker sweep still pays for more bodies of this kind."
+  },
+  "Origin of the Hidden Ones": {
+   "functions": [
+    "attackers",
+    "removal",
+    "through_big_creatures",
+    "condition_enablers"
+   ],
+   "beats": "Godo, Bandit Warlord",
+   "why": "Four damage take a blocker or a small commander, then two Assassins with menace that start the freerunning turns, then a token for every attacker: three things the plan needs, each of them good alone."
+  },
+  "Lion Vulture": {
+   "functions": [
+    "attackers",
+    "draw",
+    "condition_enablers",
+    "creature_body"
+   ],
+   "beats": "Helm of the Host",
+   "why": "A flyer that grows and draws in every turn in which an opponent lost life, which this deck makes happen nearly every turn. The density sweep asks for 13 draw pieces and the list had 11, so the seat goes to the job that was short."
   }
  },
  "out": {
@@ -744,7 +749,7 @@
     "Fellwar Stone",
     "Viewpoint Synchronization"
    ],
-   "why": "Fellwar Stone usually makes both colors and others, and starts alone. The Dimir one repeats blue and black, the colors that my lands already give best, so it adds nothing to the payment that waits for green, red and white. Viewpoint Synchronization fetches those.",
+   "why": "One mana of {U}{B} from turn 2, but it needs another mana to start and repeats the two colors that the lands already give best. In its best seat the whole deck changes by +0.33, under the mark of +0.50.",
    "for_it": "The two early colors on turn 2, for {B}{B} on turn 3 even from a bad land draw."
   },
   "Waterbending Lesson": {
@@ -756,7 +761,7 @@
     "Eagle Vision",
     "Coastal Piracy"
    ],
-   "why": "Eagle Vision draws three for {1}{U} after a hit and keeps them all. The Lesson costs four, six to keep the third card unless creatures and artifacts tap for it. Coastal Piracy for the same four draws every turn.",
+   "why": "Three cards for four mana, and six to keep all of them: a full turn without an attacker. In its best seat the whole deck changes by +0.23, under the mark of +0.50.",
    "for_it": "Three cards that need no hit at all, the draw for the turn after a wipe, and untapped rocks and creatures help to pay the waterbend."
   },
   "Aang's Iceberg": {
@@ -783,7 +788,7 @@
    "better": [
     "Propaganda"
    ],
-   "why": "Propaganda costs three against five and holds every attacker back from the turn it lands, with no removal spell able to kill it as easily as a creature; Aang needs {W}{W} and only leaves small bodies as blockers.",
+   "why": "Five mana with {W}{W} for a flyer that keeps the team untapped as blockers; he is no Assassin, so the {B}{B} discount never applies and he comes after the turns in which the deck is fragile. In its best seat the whole deck changes by +0.45, under the mark of +0.50.",
    "for_it": "Vigilance for the whole team is the exact answer to being open after an attack, and he is a 5/4 flyer."
   },
   "Abundant Growth": {
@@ -795,7 +800,7 @@
    "better": [
     "Arcane Signet"
    ],
-   "why": "Arcane Signet makes any color AND adds a mana. Abundant Growth fixes one land, adds no mana, and asks for green on turn 1 or 2, the least available color of the list.",
+   "why": "It changes one land into any color and replaces itself, but it asks for green on turn 1 or 2, the least available early color here, and it adds no mana to the turn. In its best seat the whole deck changes by +0.64, but only in a seat that the blind expert or the real decks defend.",
    "for_it": "It replaces itself, so it costs one mana and no card for a five color land."
   },
   "Aether Gale": {
@@ -809,7 +814,7 @@
     "Day of Black Sun",
     "Assassin Gauntlet"
    ],
-   "why": "Day of Black Sun with X = 0 destroys all the small tokens for two mana and the big ones come after. Aether Gale is always five mana with {U}{U} here, before combat, so nothing else is cast that turn; Assassin Gauntlet opens the same path for three.",
+   "why": "Five mana with {U}{U} before combat empties two boards for one turn, but it leaves nothing for the freerunning spells that the hit was supposed to pay for. In its best seat the whole deck changes by +0.27, under the mark of +0.50.",
    "for_it": "Six permanents at once: the two big creatures and four blockers of one player leave, and tokens never return."
   },
   "Agate-Blade Assassin": {
@@ -822,7 +827,7 @@
     "Arbaaz Mir",
     "Desmond Miles"
    ],
-   "why": "Arbaaz Mir takes 1 from EACH opponent for each historic card, with no attack. The Lizard drains 1 from one player and then a 1/3 without evasion is blocked by any token. Desmond Miles costs the same two mana with menace and grows.",
+   "why": "One life from one player each attack, from a 1/3 with no evasion that any token stops after the trigger; the finish of the deck needs players at 10 or less, and one point a turn does not bring them there. In its best seat the whole deck changes by +0.27, under the mark of +0.50.",
    "for_it": "The drain happens on attack, even if blocked, and it is an Assassin for two mana."
   },
   "Airbender's Reversal": {
@@ -836,7 +841,7 @@
     "Enter the Avatar State",
     "Swords to Plowshares"
    ],
-   "why": "Enter the Avatar State keeps the creature on the battlefield with hexproof for one mana; the Reversal airbends mine and I pay {2} again. As removal Swords to Plowshares hits any creature for one mana, not only attackers.",
+   "why": "Two modes, both reactive: it saves a creature by exiling it at the price of casting it again, or kills an attacker. The turn in which the deck spends all its mana after combat leaves nothing for it. In its best seat the whole deck changes by +0.18, under the mark of +0.50.",
    "for_it": "Two modes on an instant, one of them real removal while my team is tapped."
   },
   "Alibou, Ancient Witness": {
@@ -848,8 +853,11 @@
    "better": [
     "Frostcliff Siege"
    ],
-   "why": "Frostcliff Siege gives haste to every creature for three mana. Alibou gives it to artifact creatures, and the list has two of them (Thopteryx and the Sphinx), so his damage trigger sleeps in most turns.",
-   "for_it": "With many tapped rocks his X damage hits any target at each attack of an artifact creature."
+   "why": "He gives haste and damage to artifact creatures, and the list has two (Gold-Forged Thopteryx and Magister Sphinx); in most games he is a five mana 4/5 without his text. In its best seat the whole deck changes by +0.22, under the mark of +0.50.",
+   "for_it": "With many tapped rocks his X damage hits any target at each attack of an artifact creature.",
+   "mentions": [
+    "Magister Sphinx"
+   ]
   },
   "Angelic Intervention": {
    "class": "serious",
@@ -861,7 +869,7 @@
    "better": [
     "Enter the Avatar State"
    ],
-   "why": "Enter the Avatar State costs one mana, gives flying over every ground blocker and hexproof against every color. The Intervention costs two and gets past blockers of one named color only, which a mixed board stops.",
+   "why": "It protects from one color and lets one creature past blockers of that color for two mana; a mixed board or a wipe that does not target ignores it. In its best seat the whole deck changes by +0.34, under the mark of +0.50.",
    "for_it": "Protection also dodges a block already declared and damage, and the counter stays."
   },
   "Annie Joins Up": {
@@ -876,7 +884,7 @@
     "Bayek of Siwa",
     "Ezio, Blade of Vengeance"
    ],
-   "why": "Bayek of Siwa doubles the connect triggers too and doubles the damage with them, for one mana more after his own body. Annie needs red, green and white together at four mana and does nothing with an empty board after the first 5 damage.",
+   "why": "Doubling the triggers of the legendary creatures is strong with Ezio, but {1}{R}{G}{W} has no black, comes on the turn when the deck wants two Assassins, and does nothing on an empty board after its 5 damage. In its best seat the whole deck changes by +0.09, under the mark of +0.50.",
    "for_it": "Every connect trigger of a legend happens twice (Blade of Vengeance, Aya, Jacob) and the 5 damage kills a blocker on entry."
   },
   "Appa, Steadfast Guardian": {
@@ -906,7 +914,7 @@
     "Hookblade Veteran",
     "Brotherhood Spy"
    ],
-   "why": "Hookblade Veteran flies for free and Brotherhood Spy is unblockable for free; the Initiate asks {1} at every attack and hits for 1, so on turn 2 it leaves one mana and no {B}{B}, and late it is the weakest body.",
+   "why": "She connects from turn 2 when she pays {1} to fly, so she can start freerunning, and the attacker sweep still pays for bodies like hers. She pays that {1} on every attack to hit for 1, so after the first turns she leaves one mana less for the discounted Assassins. Tested again on 28 December in ten seats of the final list, 70,000 games each: from -0.67 to +0.30 for the whole deck, under the mark of +0.50. First reserve of the attackers.",
    "for_it": "A one mana Assassin that connects from turn 2, with deathtouch or lifelink when those matter more."
   },
   "Aveline de Grandpré": {
@@ -919,7 +927,7 @@
     "Arno Dorian",
     "Desmond Miles"
    ],
-   "why": "Arno Dorian gives all other Assassins +2/+0 at once; Aveline gives counters only after a deathtouch creature has hit, and {G}{G} is the hardest cost for this mana base. Desmond Miles is the cheap attacker that grows alone.",
+   "why": "Her counters come after a hit by a creature with deathtouch, so she pays only when the deck already connects; {G}{G} is the hardest cost of this mana base. In its best seat the whole deck changes by +0.56, but only in a seat that the blind expert or the real decks defend.",
    "for_it": "A 3/3 deathtouch Assassin that grows and makes Ramses, Arno, Slasher and the Queen grow with their own hits."
   },
   "Aven Heartstabber": {
@@ -933,7 +941,7 @@
     "Hookblade Veteran",
     "Brotherhood Spy"
    ],
-   "why": "Hookblade Veteran gives a flying attack for one mana with a sturdier body. The Heartstabber stays 1/1 until five mana values are in my graveyard, which exile effects of Jacob and Altaïr keep small. Brotherhood Spy hits for two or more.",
+   "why": "A 1/1 flyer until five mana values lie in the graveyard, which Altaïr empties by exiling the best Assassins; it grows late, when a small flyer matters least. In its best seat the whole deck changes by +0.41, under the mark of +0.50.",
    "for_it": "A flying Assassin for two mana that replaces itself when it dies."
   },
   "Beast Within": {
@@ -945,7 +953,7 @@
    "better": [
     "Assassin's Trophy"
    ],
-   "why": "Assassin's Trophy answers the same permanents for two mana. Beast Within costs three and gives a 3/3, a blocker that stops most Assassins of the list, to the player I attack.",
+   "why": "It answers anything for three, but it leaves a 3/3 blocker in front of the very player this deck wants to attack. In its best seat the whole deck changes by +0.11, under the mark of +0.50.",
    "for_it": "Any permanent, instant speed, one green mana."
   },
   "Big Score": {
@@ -958,7 +966,7 @@
     "Eagle Vision",
     "Commander's Sphere"
    ],
-   "why": "Eagle Vision draws three for two mana after a hit. Big Score spends four mana and a card to draw two; its Treasures pay only one turn, and Commander's Sphere pays every turn and is a card at the end.",
+   "why": "Four mana and a discard for two cards and two Treasures: a full turn 4 without a creature that attacks, in a deck that must connect that turn.",
    "for_it": "Two Treasures of any color on the turn before the payment, at instant speed."
   },
   "Bitter Triumph": {
@@ -971,7 +979,7 @@
     "Infernal Grasp",
     "Terminate"
    ],
-   "why": "Infernal Grasp makes the same kill for 2 life and Terminate for none. Bitter Triumph takes 3 life or a card, and its planeswalker clause matters less than Mortify's enchantments and two colors.",
+   "why": "An unconditional kill for two at the price of three life; the deck gains by it exactly what any clean kill gives, one blocker or one commander once. In its best seat the whole deck changes by +0.16, under the mark of +0.50.",
    "for_it": "Two mana, instant, no restriction on the creature, planeswalkers too, and the discard can feed Jacob or Altaïr."
   },
   "Blasphemous Act": {
@@ -983,7 +991,7 @@
    "better": [
     "Day of Black Sun"
    ],
-   "why": "Day of Black Sun picks the size: X = 0 for tokens, or one above my own cheap creatures, and strips indestructible. The Act deals 13 to all of my team also, on a plan that lives with creatures on the battlefield.",
+   "why": "It kills the whole team too, and the deck has the largest board in most of its good games; it would be cast only when already losing. In its best seat the whole deck changes by +0.21, under the mark of +0.50.",
    "for_it": "One red mana against a table full of creatures, and it takes the two big ones together with the wall."
   },
   "Bleeding Effect": {
@@ -996,7 +1004,7 @@
     "Cover of Darkness",
     "Frostcliff Siege"
    ],
-   "why": "Cover of Darkness costs two and works at once. Bleeding Effect needs a flying creature card in MY graveyard (Thopteryx or the Sphinx; Shao Jun and the Veteran fly only on the battlefield) and four mana. Menace from dead Assassins does not pass a wide wall.",
+   "why": "It gives the team the keywords found in the graveyard, and only six creatures of the deck have evasion to lend; Altaïr exiles from the same graveyard. Often it is an empty four mana enchantment. In its best seat the whole deck changes by +0.37, under the mark of +0.50.",
    "for_it": "With the Sphinx or Desmond in the graveyard the whole team gains flying, menace, deathtouch or double strike each combat."
   },
   "Blossoming Tortoise": {
@@ -1011,7 +1019,7 @@
     "Layla Hassan",
     "Viewpoint Synchronization"
    ],
-   "why": "Layla Hassan returns the best card of the graveyard, not a land. The Tortoise needs {G}{G} for one tapped land per attack with a 3/3 that any wall blocks. Viewpoint Synchronization brings three basics for one mana less.",
+   "why": "{2}{G}{G} on turn 4 for a land each attack from a 3/3 that is no Assassin; double green is out of reach early, and the milled lands are mostly basics. In its best seat the whole deck changes by +0.35, under the mark of +0.50.",
    "for_it": "It mills three each time (food for Jacob and Altaïr) and makes Secret Tunnel cost three."
   },
   "Brotherhood Patriarch": {
@@ -1024,7 +1032,7 @@
     "Arbaaz Mir",
     "Arno Dorian"
    ],
-   "why": "Arbaaz Mir drains all three each time a historic card enters, for two mana. The Patriarch takes 2 once, and only when he dies; as an attacker Arno Dorian does more at the same freerunning cost.",
+   "why": "A 4/1 that drains 2 when it dies; it trades with a token and the drain comes once. In its best seat the whole deck changes by +0.28, under the mark of +0.50.",
    "for_it": "A 4/1 Assassin nobody blocks gladly, and his death takes 2 from each opponent."
   },
   "Cathartic Reunion": {
@@ -1036,7 +1044,7 @@
     "Eagle Vision",
     "Evie Frye"
    ],
-   "why": "Eagle Vision gains two cards net. The Reunion trades three cards for three and loses all if countered; Evie Frye loots each turn for the same graveyard use.",
+   "why": "Three cards for two mana and two discards, the same number of cards in hand; it helps the graveyard cards, but it does not refill the deck after a freerunning turn, when there is nothing to discard. In its best seat the whole deck changes by +0.63, but only in a seat that the blind expert or the real decks defend.",
    "for_it": "It bins two big Assassins for Jacob, Altaïr and Restart Sequence and digs three deep for two mana."
   },
   "Champion's Helm": {
@@ -1048,7 +1056,7 @@
    "better": [
     "Swiftfoot Boots"
    ],
-   "why": "Swiftfoot Boots give hexproof with haste for two plus one mana. The Helm costs three plus one and adds +2/+2, which gets through nothing. Gold-Forged Thopteryx covers all the legends at once.",
+   "why": "Hexproof and +2/+2 on one legend for four mana in all; the deck can pay it on turn 4 or cast two Assassins, and the Helm does not help the creature connect. In its best seat the whole deck changes by +0.04, under the mark of +0.50.",
    "for_it": "Ezio becomes a 5/4 hexproof menace attacker, and each hit counts more toward 10 life."
   },
   "Chaos Warp": {
@@ -1060,7 +1068,7 @@
    "better": [
     "Assassin's Trophy"
    ],
-   "why": "Utter End exiles without giving anything back, Assassin's Trophy costs one mana less. Chaos Warp turns up another permanent for its owner more than half of the time.",
+   "why": "It removes anything but may put a permanent back; the deck gains one open attack at three mana. In its best seat the whole deck changes by +0.14, under the mark of +0.50.",
    "for_it": "Any permanent for three mana with one red, indestructible ones included."
   },
   "Chord of Calling": {
@@ -1071,8 +1079,11 @@
    "better": [
     "Diabolic Tutor"
    ],
-   "why": "Diabolic Tutor finds any card for four mana. Chord for Ramses is seven mana with {G}{G}{G}, in a list with three Forests, and convoke taps the attackers that must make the hit.",
-   "for_it": "It puts Ramses directly onto the battlefield during combat at instant speed."
+   "why": "It could find Ramses, but {G}{G}{G} plus four, even with convoke, taps the attackers that must connect; it asks for more green than the lands give.",
+   "for_it": "It puts Ramses directly onto the battlefield during combat at instant speed.",
+   "mentions": [
+    "Ramses, Assassin Lord"
+   ]
   },
   "Cobbled Wings": {
    "class": "serious",
@@ -1099,7 +1110,7 @@
     "Swiftfoot Boots",
     "Assassin's Trophy"
    ],
-   "why": "Swiftfoot Boots protect every turn. The Resistance needs green at two mana, and its artifact and enchantment modes do nothing about a creature. Assassin's Trophy hits any of the three types.",
+   "why": "Hexproof and indestructible for {1}{G} plus {G}: green mana held open in a deck that spends every mana in its own turn. In its best seat the whole deck changes by +0.20, under the mark of +0.50.",
    "for_it": "Up to three effects for four mana: an artifact, an enchantment and a protected Ezio."
   },
   "Combustion Man": {
@@ -1114,7 +1125,7 @@
     "Royal Assassin",
     "Bayek of Siwa"
    ],
-   "why": "Royal Assassin destroys a tapped creature every turn from the third turn on. Combustion Man waits for his attack and the opponent chooses between losing the permanent or 4 life, always what hurts him less; {R}{R} is hard outside freerunning. At five mana Bayek of Siwa ends games.",
+   "why": "He forces a permanent or 4 damage with each attack and is an Assassin, so Ezio casts him for {B}{B}; the opponent chooses the smaller loss, and he has no evasion. In its best seat the whole deck changes by +0.22, under the mark of +0.50.",
    "for_it": "Either answer helps this deck: a permanent destroyed each turn, or 4 life toward 10, on a 4/6 Assassin."
   },
   "Comet Storm": {
@@ -1128,7 +1139,7 @@
     "Ramses, Assassin Lord",
     "Arbaaz Mir"
    ],
-   "why": "Ramses turns one kill into three. Comet Storm to take three players from 10 needs X = 10, two red and two kicks: fourteen mana, which this deck never makes. Arbaaz Mir gives the same reach a point at a time from turn 2.",
+   "why": "It wants much red mana at once; the deck makes five colors in small amounts. In its best seat the whole deck changes by +0.08, under the mark of +0.50.",
    "for_it": "An instant that ends one player at 10 or less without any combat, for X and {R}{R}."
   },
   "Crystal Skull, Isu Spyglass": {
@@ -1143,7 +1154,7 @@
     "Ezio, Blade of Vengeance",
     "Coastal Piracy"
    ],
-   "why": "Coastal Piracy and Ezio, Blade of Vengeance draw for each creature that connects. The Skull lets me play only historic cards off the top (32 of 99, plus one legendary land), so it stops at the first other card, and it does nothing to reach a hit.",
+   "why": "Playing historic cards from the top of the library is real advantage here, but it costs four mana with {U}{U}, gives only blue, and leaves turn 4 without a creature. In its best seat the whole deck changes by +0.35, under the mark of +0.50.",
    "for_it": "It is card flow without attacking, freerunning works from the top, and it taps for blue."
   },
   "Crystalline Crawler": {
@@ -1157,7 +1168,7 @@
     "Chromatic Lantern",
     "Commander's Sphere"
    ],
-   "why": "Chromatic Lantern fixes every land for three mana. The Crawler costs four of different colors and gives five mana once; Commander's Sphere gives one each turn from turn 3.",
+   "why": "Four mana of four colors for a body that gives mana once per counter; the deck does not have four colors on turn 4 in most games. In its best seat the whole deck changes by +0.09, under the mark of +0.50.",
    "for_it": "Cast with five colors it stores five mana of any color, the complete payment on one card."
   },
   "Deadeye Navigator": {
@@ -1170,7 +1181,7 @@
     "Altaïr Ibn-La'Ahad",
     "Swiftfoot Boots"
    ],
-   "why": "Altaïr is the engine that repeats Assassins at each attack, for three mana or {B}{B} and nothing more after that. The Navigator is no Assassin, so it always costs six with {U}{U} plus two for each blink, and the list has five entry effects worth repeating (Adéwalé, Sphinx, Layla, Thorn, Ravenloft Adventurer). Swiftfoot Boots protect for two.",
+   "why": "Six mana with {U}{U} and two more for each blink; five creatures here have an entry worth repeating, and it is no Assassin, so it is never cheaper. In its best seat the whole deck changes by +0.21, under the mark of +0.50.",
    "for_it": "Paired with Magister Sphinx it sets a new player to 10 for each {1}{U}, and any pair dodges removal."
   },
   "Deathcap Cultivator": {
@@ -1184,7 +1195,7 @@
     "Arcane Signet",
     "Fellwar Stone"
    ],
-   "why": "Arcane Signet gives any color, needs no green to cast and survives small sweepers. The Cultivator asks for the least available color on turn 2 and makes black or green. Fellwar Stone reaches more colors.",
+   "why": "A mana body that needs green on turn 2 and dies to every sweeper; it gives black or green. In its best seat the whole deck changes by +0.09, under the mark of +0.50.",
    "for_it": "A mana body that later blocks with deathtouch."
   },
   "Deserter's Disciple": {
@@ -1198,8 +1209,11 @@
     "Brotherhood Spy",
     "Waterbender Ascension"
    ],
-   "why": "Brotherhood Spy connects itself for free. The Disciple reaches only creatures of power 2 or less, and Ezio has 3, so do most attackers here; he also waits a turn to tap. Waterbender Ascension lets any creature through.",
-   "for_it": "A free unblockable each turn for Basim, Desmond at the start, Arbaaz or the menace tokens."
+   "why": "It makes one creature of power 2 or less unblockable; with Ramses, Arno or any counter out, most of the team has more power than that. In its best seat the whole deck changes by +0.18, under the mark of +0.50.",
+   "for_it": "A free unblockable each turn for Basim, Desmond at the start, Arbaaz or the menace tokens.",
+   "mentions": [
+    "Ramses, Assassin Lord"
+   ]
   },
   "Drannith Magistrate": {
    "class": "serious",
@@ -1211,7 +1225,7 @@
    "better": [
     "Royal Assassin"
    ],
-   "why": "Mana Leak stops what really breaks this plan, the wipe. The Magistrate only prevents commander recasts and graveyard or exile casting; on turn 2 I want Ezio himself on the battlefield, and a 1/3 that is no Assassin turns nothing on. Royal Assassin is the utility body that changes combat each turn.",
+   "why": "It keeps opposing commanders at home, a strong tax effect for two mana, on a 1/3 that never attacks; the engine sees it only through the commanders that do not arrive, so its number is a floor.",
    "for_it": "A Game Changer for two mana: a table that has not cast its commanders, or loses them, plays without them."
   },
   "Earth Kingdom Jailer": {
@@ -1225,7 +1239,7 @@
     "Assassin's Trophy",
     "Mortify"
    ],
-   "why": "Assassin's Trophy destroys any permanent for two mana. The Jailer takes one permanent of value 3 or greater and gives it back when a 3/3 body dies. Mortify is final.",
+   "why": "An answer on a 3/3 body that gives the permanent back when it dies, which in this deck happens at the first wipe. In its best seat the whole deck changes by +0.09, under the mark of +0.50.",
    "for_it": "Removal and a 3/3 body in one three mana card, artifacts and enchantments included."
   },
   "Embodiment of Fury": {
@@ -1239,7 +1253,7 @@
     "Arno Dorian",
     "Ravenloft Adventurer"
    ],
-   "why": "Arno Dorian adds +2/+0 to each Assassin for the same four mana. The Embodiment is no Assassin, and each landfall risks a land of a five color base as a 3/3 attacker for one turn. As a body, Ravenloft Adventurer gives cards.",
+   "why": "It animates one land per land drop, which puts the mana of the deck at risk in combat for a 3/3 without evasion. In its best seat the whole deck changes by -0.04, under the mark of +0.50.",
    "for_it": "A 4/3 trampler that makes a 3/3 trample haste attacker from each land drop."
   },
   "Embodiment of Insight": {
@@ -1252,7 +1266,7 @@
    "better": [
     "Aya of Alexandria"
    ],
-   "why": "Aya of Alexandria makes a new permanent attacker for each historic hit. The Embodiment costs five, is no Assassin and exposes my lands to every removal. As a vigilant body Hakoda costs less and saves the team.",
+   "why": "Five mana for a body that turns lands into attackers; the deck cannot afford to lose lands in combat and makes one land drop a turn. In its best seat the whole deck changes by +0.17, under the mark of +0.50.",
    "for_it": "A 4/4 vigilant body that adds a 3/3 vigilant haste attacker for each land drop."
   },
   "Energybending": {
@@ -1265,7 +1279,7 @@
     "Chromatic Lantern",
     "Evie Frye"
    ],
-   "why": "Chromatic Lantern fixes all five colors every turn and taps for one more. Energybending spends two mana in the payment turn, so the kill costs seven. As a two mana draw, Evie Frye loots each turn.",
+   "why": "For one turn the lands pay all five colors, which is what the commander's trigger asks, and it draws a card; on every other turn it is a two mana cantrip. In its best seat the whole deck changes by +0.50, but only in a seat that the blind expert or the real decks defend.",
    "for_it": "An instant that makes every land all five colors and replaces itself: never a dead card."
   },
   "Enter the Enigma": {
@@ -1278,7 +1292,7 @@
    "better": [
     "Waterbender Ascension"
    ],
-   "why": "Mechanical Glider gives a permanent flight for the same one mana, so it works turn after turn and on any creature. The Enigma needs blue on turn 3 for one hit; Waterbender Ascension repeats the unblockable every turn.",
+   "why": "One creature unblockable and a card, for {U}: it opens the first hit of a freerunning turn once, and it is gone when the next turn needs the same. In its best seat the whole deck changes by +0.52, but only in a seat that the blind expert or the real decks defend.",
    "for_it": "One mana, certain connection for Ezio, and it draws a card, so it never costs one."
   },
   "Exorcise": {
@@ -1290,7 +1304,7 @@
    "better": [
     "Swords to Plowshares"
    ],
-   "why": "Swords to Plowshares costs one mana, at instant speed, and has no size limit. Exorcise is a sorcery that ignores creatures of power 3 or less. Utter End covers artifacts and enchantments too, and is multicolored.",
+   "why": "It exiles creatures of power 4 or more only, and at sorcery speed; tokens and small blockers, which stop most attacks, are out of reach. In its best seat the whole deck changes by +0.21, under the mark of +0.50.",
    "for_it": "Exile for two mana over three permanent types, and the big creatures are exactly its targets."
   },
   "Expedite": {
@@ -1303,7 +1317,7 @@
     "Swiftfoot Boots",
     "Queen Marchesa"
    ],
-   "why": "Swiftfoot Boots give haste every turn plus hexproof. Expedite works once, and most of my Assassins come down AFTER combat for {B}{B}, when haste adds nothing without a second attack.",
+   "why": "Haste for one creature once and a card; the Assassins come after combat, so it needs a second combat to matter. In its best seat the whole deck changes by +0.39, under the mark of +0.50.",
    "for_it": "One red mana for haste on a recast Ezio, and it draws a card."
   },
   "Ezio, Brash Novice": {
@@ -1316,7 +1330,7 @@
     "Desmond Miles",
     "Brotherhood Spy"
    ],
-   "why": "Desmond Miles is a two mana Assassin from the start, with menace. The Novice is a Human until his second attack, so he neither turns freerunning on nor can be cast for it, and he has no evasion.",
+   "why": "A 1/1 that must attack twice to become an Assassin with first strike; on turn 3 a single token stops it. In its best seat the whole deck changes by +0.31, under the mark of +0.50.",
    "for_it": "A cheap legend that grows with each attack, historic for Basim, Arbaaz and Bayek."
   },
   "Fact or Fiction": {
@@ -1328,7 +1342,7 @@
     "Eagle Vision",
     "Coastal Piracy"
    ],
-   "why": "Eagle Vision draws three real cards for two mana. Fact or Fiction costs four at any time and the opponent makes the piles; Coastal Piracy for the same mana draws each turn.",
+   "why": "Two or three good cards for four mana at instant speed, but the deck has no mana left in the turns of the others, so it takes a whole turn of its own.",
    "for_it": "Instant, five cards deep, and what goes to the graveyard feeds Jacob, Altaïr and Restart Sequence."
   },
   "Fall of the First Civilization": {
@@ -1342,7 +1356,7 @@
     "Day of Black Sun",
     "Eagle Vision"
    ],
-   "why": "Day of Black Sun removes the wall on the turn I need it. The third chapter comes two turns later, announced, and each player keeps the three best permanents while I lose my own team, rocks and engines. As draw it gives an opponent two cards too, where Eagle Vision gives me three.",
+   "why": "It gives cards to an opponent and at the third chapter cuts my board to three permanents, the opposite of what an attacking team wants. In its best seat the whole deck changes by +0.14, under the mark of +0.50.",
    "for_it": "Two cards now, an artifact exiled next, and a wipe that leaves me my three best permanents."
   },
   "Fatal Push": {
@@ -1355,7 +1369,7 @@
     "Swords to Plowshares",
     "Terminate"
    ],
-   "why": "Swords to Plowshares also costs one and has no size limit. Push kills value 2 or less, or 4 or less after a permanent of mine left, and the big creatures that stopped this deck cost more. Terminate has no limit for one mana more.",
+   "why": "It kills only cheap creatures here, since revolt needs a permanent of mine to leave; the blockers that matter cost three or more. In its best seat the whole deck changes by +0.22, under the mark of +0.50.",
    "for_it": "One black mana at instant speed, and Treasures, Commander's Sphere or a dead token turn revolt on."
   },
   "Fateful Absence": {
@@ -1368,7 +1382,7 @@
     "Terminate",
     "Mortify"
    ],
-   "why": "Terminate is two colors, so a commander with protection from monocolored can still be destroyed, and gives nothing in return. The Absence leaves the victim a Clue. Mortify adds enchantments for one mana more.",
+   "why": "A clean answer for two that also takes planeswalkers and gives a Clue to the victim. In its best seat the whole deck changes by +0.23, under the mark of +0.50.",
    "for_it": "Two mana, instant, any creature or planeswalker, and white is a color the black pile lacks."
   },
   "Feed the Swarm": {
@@ -1381,7 +1395,7 @@
     "Mortify",
     "Infernal Grasp"
    ],
-   "why": "Mortify does both jobs at instant speed with two colors and no life. Feed the Swarm costs life equal to the value, five or six against the creatures that matter. Infernal Grasp kills the same creature for 2 life at instant speed.",
+   "why": "A sorcery that also destroys enchantments, paid with life that the deck needs while its team is tapped. In its best seat the whole deck changes by +0.08, under the mark of +0.50.",
    "for_it": "Two mana for a creature or an enchantment, all in black."
   },
   "Garruk's Uprising": {
@@ -1397,7 +1411,7 @@
     "Frostcliff Siege",
     "Cover of Darkness"
    ],
-   "why": "Frostcliff Siege has trample with haste and +1/+0 in one mode. The Uprising draws only from power 4 creatures (four here, plus a grown Desmond), and trample alone gives little with attackers of 2 and 3 power. Cover of Darkness lets nothing block.",
+   "why": "Trample for the team and a card for each creature of power 4 or more; five creatures of the list have that power, so it is mostly trample for three mana, and tokens of toughness 1 are where trample helps the least.",
    "for_it": "Team trample for three mana that also replaces itself with Ramses, Aya, Blade of Vengeance, the Sphinx or a raised Desmond."
   },
   "Glider Staff": {
@@ -1411,7 +1425,7 @@
    "better": [
     "Infernal Grasp"
    ],
-   "why": "Mechanical Glider does the flying for one mana, attached at once. The Staff costs five mana before the first flight, and the airbent creature comes back for {2}. Infernal Grasp destroys any creature for two.",
+   "why": "It bounces a blocker at the price of {2} for its owner and gives flight, but the first hit costs five mana in all. In its best seat the whole deck changes by +0.12, under the mark of +0.50.",
    "for_it": "One card moves a blocker out of the way for a turn cycle and later gives +1/+1 and flying to any Assassin."
   },
   "Goblin Bombardment": {
@@ -1424,7 +1438,7 @@
     "Arbaaz Mir",
     "Day of Black Sun"
    ],
-   "why": "Arbaaz Mir takes 1 from each opponent by playing the deck normally. Bombardment pays each point with a creature of mine, in a deck that wins by keeping attackers. Against a wall Day of Black Sun removes every token for {B}{B}.",
+   "why": "It turns dying creatures into 1 damage each; the deck has few tokens, and it wants its Assassins alive to connect. In its best seat the whole deck changes by +0.03, under the mark of +0.50.",
    "for_it": "It turns a wipe into damage, menace tokens into removal of small blockers, and finishes a player at the last points."
   },
   "Great Divide Guide": {
@@ -1437,7 +1451,7 @@
    "better": [
     "Chromatic Lantern"
    ],
-   "why": "Chromatic Lantern is the same fixing on a card that ordinary removal and small sweepers leave alone, and it taps for one more mana. The Guide needs green on turn 2, the scarcest color of the mana base, and is no Assassin.",
+   "why": "All lands give all colors, which solves the payment, but the body needs green on turn 2 and dies to any sweeper. In its best seat the whole deck changes by +0.24, under the mark of +0.50.",
    "for_it": "All lands make all colors for two mana, a turn before the Lantern, on a 2/3 blocker."
   },
   "Hardened Scales": {
@@ -1450,7 +1464,7 @@
     "Bayek of Siwa",
     "Altaïr Ibn-La'Ahad"
    ],
-   "why": "Bayek of Siwa multiplies all damage and triggers. Scales adds one counter whenever one is placed, and only Basim, The Revelations of Ezio and a dungeon room place them here, so it changes no game by itself.",
+   "why": "Counters appear on Desmond, Ratonhnhaké:ton and a few others; most turns it adds nothing. In its best seat the whole deck changes by +0.06, under the mark of +0.50.",
    "for_it": "One mana, permanent, and Basim or the attack chapter of The Revelations would grow twice as fast."
   },
   "Hardlight Containment": {
@@ -1463,7 +1477,7 @@
     "Swords to Plowshares",
     "Go for the Throat"
    ],
-   "why": "Swords to Plowshares is an instant and nothing gives the creature back. Containment needs an artifact of mine on the battlefield (twelve in the list), at sorcery speed, and any artifact removal returns the blocker.",
+   "why": "One mana to exile a blocker, but it needs an artifact of mine and comes undone when that artifact dies. In its best seat the whole deck changes by +0.27, under the mark of +0.50.",
    "for_it": "One white mana exiles any creature, and the artifact under it gains ward {1}."
   },
   "Harrow": {
@@ -1475,7 +1489,7 @@
    "better": [
     "Viewpoint Synchronization"
    ],
-   "why": "Viewpoint Synchronization nets two lands and a card without losing one, for the same three mana after a hit. Harrow trades a land for two and loses everything to a counterspell.",
+   "why": "One land more for three mana and a card; two basics of the right colors, with green needed on turn 3. In its best seat the whole deck changes by +0.13, under the mark of +0.50.",
    "for_it": "Instant, two untapped lands of missing types on the payment turn, at any stage of the game."
   },
   "Haunted Cloak": {
@@ -1488,7 +1502,7 @@
     "Frostcliff Siege",
     "Swiftfoot Boots"
    ],
-   "why": "Frostcliff Siege gives haste and trample to the whole team and not to one creature, plus +1/+0. Swiftfoot Boots give haste and hexproof for less. Vigilance on a single creature leaves the rest of the team tapped.",
+   "why": "Haste, trample and vigilance on one creature for four mana the first time; most Assassins arrive after combat. In its best seat the whole deck changes by +0.36, under the mark of +0.50.",
    "for_it": "Vigilance, trample and haste on one card, with equip {1}, and Ezio can hit and still block."
   },
   "Haywire Mite": {
@@ -1502,7 +1516,7 @@
     "Assassin's Trophy",
     "Mortify"
    ],
-   "why": "Assassin's Trophy answers creatures too. The Mite needs green to sacrifice and never touches the blockers or the commander that stop this deck; as a 1/1 it is one block. Mortify covers enchantments with a second use.",
+   "why": "It exiles an artifact or enchantment for {1}{G} and gains 2 life; no blocker is moved by it. In its best seat the whole deck changes by +0.28, under the mark of +0.50.",
    "for_it": "One colorless mana for a chump block, 2 life and an exile effect that dodges indestructible."
   },
   "Headsplitter": {
@@ -1516,7 +1530,7 @@
     "Brotherhood Spy",
     "Hookblade Veteran"
    ],
-   "why": "Brotherhood Spy cannot be blocked while I control a legendary Assassin, which Ezio is. The Headsplitter token is a 2/1 menace that two chump blockers stop, and a new home costs two mana.",
+   "why": "A 1/1 menace Assassin with +1/+0 for two mana; it connects early at 2 damage and is the smallest body of the list later. In its best seat the whole deck changes by +0.24, under the mark of +0.50.",
    "for_it": "One card gives an Assassin body and an Equipment that Ratonhnhaké꞉ton can return for a second body."
   },
   "Heartless Act": {
@@ -1529,7 +1543,7 @@
     "Terminate",
     "Infernal Grasp"
    ],
-   "why": "Terminate kills creatures with counters as well, and pierces protection from monocolored. Heartless Act fails on the creature that has grown, often the one that needs to die. Infernal Grasp has no clause.",
+   "why": "A clean kill for two that fails only on creatures with counters. In its best seat the whole deck changes by +0.27, under the mark of +0.50.",
    "for_it": "Two mana, instant, no drawback, and few creatures carry counters."
   },
   "Hero's Downfall": {
@@ -1542,7 +1556,7 @@
     "Mortify",
     "The Revelations of Ezio"
    ],
-   "why": "Mortify costs the same three mana, hits enchantments, which hurt this deck more than planeswalkers, and is multicolored. The Revelations of Ezio adds two more chapters to its kill.",
+   "why": "An unconditional kill at instant speed for {1}{B}{B}; it costs the mana of one freerunning Assassin. In its best seat the whole deck changes by +0.15, under the mark of +0.50.",
    "for_it": "Instant and it takes a planeswalker, which attackers blocked by a wall cannot reach."
   },
   "Hidden Blade": {
@@ -1555,7 +1569,7 @@
     "Swiftfoot Boots",
     "Enter the Avatar State"
    ],
-   "why": "Swiftfoot Boots protect from the removal that beats this deck. The Blade wins one combat with a surprise and then gives +1/+0 and first strike, which does not get a creature past anybody. Enter the Avatar State wins that combat and also connects.",
+   "why": "First strike and +1/+0 on one creature, a surprise kill of a blocker once; the plan is not to be blocked. In its best seat the whole deck changes by -0.15, under the mark of +0.50.",
    "for_it": "Flash with deathtouch and first strike kills any single blocker, and as an artifact it feeds Basim, Arbaaz and Shao Jun."
   },
   "Hidden Footblade": {
@@ -1569,7 +1583,7 @@
     "Swiftfoot Boots",
     "Frostcliff Siege"
    ],
-   "why": "Swiftfoot Boots give the same haste with hexproof and move for one mana. The Footblade moves for two, and most Assassins here arrive after combat, when one more hasty creature does not attack. Frostcliff Siege gives haste to all.",
+   "why": "Haste for {R} once and {2} to move it; creatures that arrive after combat do not use it. In its best seat the whole deck changes by -0.01, under the mark of +0.50.",
    "for_it": "One red mana at instant speed: a recast Ezio attacks at once, and it stays as a historic artifact."
   },
   "Honest Work": {
@@ -1583,7 +1597,7 @@
     "Swords to Plowshares",
     "Go for the Throat"
    ],
-   "why": "Swords to Plowshares removes the creature. Honest Work leaves a 1/1 that still chump-blocks one Assassin every turn, and an enchantment removal gives it back. Against a wall it adds one more wall piece.",
+   "why": "One mana turns a big blocker into a 1/1 that still chump-blocks one Assassin each turn. In its best seat the whole deck changes by +0.26, under the mark of +0.50.",
    "for_it": "One blue mana shuts down a commander for good without sending it to the command zone, and lets the blow through that turn."
   },
   "Hookblade": {
@@ -1594,7 +1608,7 @@
    "better": [
     "Waterbender Ascension"
    ],
-   "why": "Mechanical Glider gives flying for one mana of any kind on turn 3 with Ezio, which leaves {B}{B} open with three lands. Hookblade costs two with a white, so that turn has one mana left; the +1/+0 does not pay for the lost freerunning. Waterbender Ascension moves the evasion to any creature without an equip.",
+   "why": "Flight for one creature on my turn, attached on arrival, for {1}{W}; on turn 3 that is the whole turn, so the first hit comes with no Assassin after it. In its best seat the whole deck changes by +0.32, under the mark of +0.50.",
    "for_it": "Flying on my turn and one more damage on every hit, and the wearer still blocks as a ground creature."
   },
   "Horizon Stone": {
@@ -1607,7 +1621,7 @@
     "Chromatic Lantern",
     "Commander's Sphere"
    ],
-   "why": "Chromatic Lantern makes the five colors that the payment asks for. The Stone keeps mana only as COLORLESS, so nothing it saves ever pays {W}{U}{B}{R}{G}, and freerunning turns spend all the mana anyway. Five mana for no ramp of its own.",
+   "why": "It keeps unspent mana as colorless, and this deck spends all its mana every turn; the payment needs five colors. In its best seat the whole deck changes by +0.14, under the mark of +0.50.",
    "for_it": "The owner's proven card elsewhere: a turn of double mana kept for a long later turn."
   },
   "Horrid Vigor": {
@@ -1622,7 +1636,7 @@
     "Enter the Avatar State",
     "Swords to Plowshares"
    ],
-   "why": "Enter the Avatar State costs one, gives hexproof against exile too and makes the creature connect. Vigor saves from destruction only and wins a combat I would rather avoid; Swords to Plowshares removes the blocker outright.",
+   "why": "It saves from destruction or wins one combat for {1}{G}, not both plans at once, and green is not open early. In its best seat the whole deck changes by +0.21, under the mark of +0.50.",
    "for_it": "Two mana: Ezio survives a wipe or kills any blocker, large or small."
   },
   "Hullcarver": {
@@ -1636,7 +1650,7 @@
     "Royal Assassin",
     "Hookblade Veteran"
    ],
-   "why": "Royal Assassin holds back every attacker for no mana. The Hullcarver attacks into a wall that trades a token for it. As a one drop Hookblade Veteran is the one that connects.",
+   "why": "A 1/1 deathtouch Assassin for {B}; big creatures do not want to block it, tokens do, and tokens are what stops this deck. In its best seat the whole deck changes by +0.42, under the mark of +0.50.",
    "for_it": "One black mana for a deathtouch Assassin that big creatures neither attack into nor block, and artifact for Shao Jun."
   },
   "Hunter's Bow": {
@@ -1648,7 +1662,7 @@
    "better": [
     "Swords to Plowshares"
    ],
-   "why": "Gold-Forged Thopteryx gives ward {2} to every legend, not one. The Bow's bite equals my power, 2 or 3 in the early turns, so it kills small bodies only; Swords to Plowshares kills any for one mana.",
+   "why": "The bite equals the power of my creature, two or three early on, and ward {2} protects one creature; green on turn 2 is rare. In its best seat the whole deck changes by +0.25, under the mark of +0.50.",
    "for_it": "Removal, ward and reach on one card for two mana, and Ratonhnhaké꞉ton brings it back for a second bite."
   },
   "Imprisoned in the Moon": {
@@ -1660,7 +1674,7 @@
    "better": [
     "Terminate"
    ],
-   "why": "Terminate kills the blocker for one mana less, at instant speed; commanders that return cost their owner two more mana each time. Utter End for one more mana hits any permanent. The Moon also gives its controller a land.",
+   "why": "It turns a commander into a land for good, and gives its owner a land; three mana at sorcery speed. In its best seat the whole deck changes by +0.25, under the mark of +0.50.",
    "for_it": "The one clean way to shut down a commander for the whole game, and lands or planeswalkers fall to it too."
   },
   "Inscription of Abundance": {
@@ -1674,7 +1688,7 @@
     "Swiftfoot Boots",
     "Infernal Grasp"
    ],
-   "why": "Infernal Grasp kills any creature for two mana. The fight needs a body larger than the blocker, and my early Assassins have 2 or 3 power; the kicked version costs five with {G}{G}. Swiftfoot Boots protect every turn.",
+   "why": "The fight needs a creature of mine larger than the blocker, which the early Assassins with 2 or 3 power are not. In its best seat the whole deck changes by +0.31, under the mark of +0.50.",
    "for_it": "All three modes at once on a deathtouch Assassin: a removal spell, a large life gain and a lasting +2/+2."
   },
   "Izzet Signet": {
@@ -1687,7 +1701,7 @@
     "Arcane Signet",
     "Golgari Signet"
    ],
-   "why": "Arcane Signet starts alone and gives all five colors. The Izzet one gives no black, the color of {B}{B}, and Golgari Signet gives black with the green that the lands miss.",
+   "why": "Blue and red with the help of another mana, and no black. In its best seat the whole deck changes by +0.25, under the mark of +0.50.",
    "for_it": "Turn 2 acceleration that pays two of the five payment colors with a single colorless mana."
   },
   "Jhoira, Weatherlight Captain": {
@@ -1713,23 +1727,8 @@
     "Arbaaz Mir",
     "Black Market Connections"
    ],
-   "why": "Arbaaz Mir drains all three for each historic card for two mana. Kaya drains 2 from each per turn for four, loses loyalty with it, and I defend her with a team that is tapped. As a card a turn Black Market Connections arrives earlier and nobody attacks it.",
+   "why": "Two life from each opponent a turn for four mana, while nobody stays untapped at home to defend her. In its best seat the whole deck changes by +0.46, under the mark of +0.50.",
    "for_it": "Six life out of each opponent over three turns, no combat needed, or a flicker that hides Ezio from a wipe."
-  },
-  "Lion Vulture": {
-   "class": "serious",
-   "functions": [
-    "attackers",
-    "draw",
-    "condition_enablers",
-    "creature_body"
-   ],
-   "better": [
-    "Ravenloft Adventurer",
-    "Thorn of the Black Rose"
-   ],
-   "why": "Ravenloft Adventurer and Thorn of the Black Rose cost {B}{B} after a hit and are Assassins. The Vulture always costs four, lands on turn 9 on average in the simulation, draws two cards a game and none in 22 of a hundred; the owner played it and found it slow. In the slot of Etrata, the Silencer it wins 1.4 more games of a hundred by turn 15, but the simulator undervalues removal and with Haytham gone she stays.",
-   "for_it": "A card in each of my end steps when anyone lost life, on a flyer that grows every turn."
   },
   "Lotus Cobra": {
    "class": "serious",
@@ -1742,7 +1741,7 @@
     "Arcane Signet",
     "Relic of Legends"
    ],
-   "why": "Arcane Signet gives its mana every turn. The Cobra gives one only when a land enters, about four times in the first six turns, needs green on turn 2 and dies to any sweeper. Relic of Legends gives its mana each turn and more for each legend.",
+   "why": "One mana for each land drop, on a body that needs green on turn 2 and dies to every sweeper. In its best seat the whole deck changes by +0.26, under the mark of +0.50.",
    "for_it": "With Viewpoint Synchronization it returns two mana of any color at once, and a land drop on the payment turn is one more color."
   },
   "Loyal Inventor": {
@@ -1755,8 +1754,11 @@
    "better": [
     "Diabolic Tutor"
    ],
-   "why": "Diabolic Tutor for the same four mana finds ANY card: Ramses, Cover of Darkness, Overpowering Attack. The Inventor finds artifacts, and those of this list are support, apart from the Sphinx at seven mana; he is no Assassin, so {B}{B} never pays for him.",
-   "for_it": "A 2/3 vigilant body and a tutor in one card: Lantern before the payment, Gauntlet before the attack or the Sphinx for the kill."
+   "why": "It finds an artifact, and the artifacts of the list are support, Magister Sphinx apart; it is no Assassin and never costs {B}{B}. In its best seat the whole deck changes by +0.59, but only in a seat that the blind expert or the real decks defend.",
+   "for_it": "A 2/3 vigilant body and a tutor in one card: Lantern before the payment, Gauntlet before the attack or the Sphinx for the kill.",
+   "mentions": [
+    "Magister Sphinx"
+   ]
   },
   "Lydia Frye": {
    "class": "serious",
@@ -1770,7 +1772,7 @@
     "Ratonhnhaké꞉ton",
     "Basim Ibn Ishaq"
    ],
-   "why": "Ratonhnhaké꞉ton for the same three mana cannot be blocked at all on his first hit and has hexproof. Small tokens CAN block Lydia, and a wide wall of them is what beat this deck. Basim puts cards in hand where her surveil of 2 to 4 only selects them.",
+   "why": "Big creatures cannot block her and she surveils for each tapped Assassin; tokens and small walls do block her, and surveil does not add cards. In its best seat the whole deck changes by +0.50, but only in a seat that the blind expert or the real decks defend.",
    "for_it": "Large blockers never stop her, and surveil for each tapped Assassin fills the graveyard for Jacob and Altaïr every turn."
   },
   "Make a Stand": {
@@ -1799,7 +1801,7 @@
     "Assassin's Trophy",
     "Mortify"
    ],
-   "why": "Assassin's Trophy takes the same permanent and creatures as well at instant speed, and Mortify takes the enchantment or a creature. The Vandal needs green, a dead creature of mine and leaves a 1/3 that nobody fears.",
+   "why": "It answers an artifact or enchantment at the price of a creature card in my graveyard; as a 1/3 changeling it counts as an Assassin that hits for one. In its best seat the whole deck changes by +0.06, under the mark of +0.50.",
    "for_it": "A changeling is an Assassin, so its hits turn freerunning on, and it exiles an artifact or enchantment for two mana."
   },
   "Merciless Harlequin": {
@@ -1813,7 +1815,7 @@
     "Evie Frye",
     "Queen Marchesa"
    ],
-   "why": "Evie Frye brings a whole second legend for two mana. The Harlequin is a 2/1 without evasion that draws one card, and after a hit costs the same two mana as a five drop does. The Queen draws every turn and attacks at once.",
+   "why": "A card for {1}{B} after a hit, on a 2/1 body without evasion; one card once, where the plan wants a card every turn. In its best seat the whole deck changes by +0.50, but only in a seat that the blind expert or the real decks defend.",
    "for_it": "Three mana for a body of the right type and a card, never dead, cheap to rebuild with after a wipe."
   },
   "Mystical Teachings": {
@@ -1825,7 +1827,7 @@
     "Diabolic Tutor",
     "Entomb"
    ],
-   "why": "Diabolic Tutor finds Ramses, an engine or a land for the same four mana. Teachings reaches only the thirteen instants, since no other card of the list has flash, and none of them is the win. Entomb puts a creature to work for one mana.",
+   "why": "It finds instants and flash cards, which are answers here, for four mana; the cards that win are creatures. In its best seat the whole deck changes by +0.12, under the mark of +0.50.",
    "for_it": "An instant that finds the right answer twice in a game, the second time from the graveyard."
   },
   "Narset, Parter of Veils": {
@@ -1839,7 +1841,7 @@
     "Black Market Connections",
     "Coastal Piracy"
    ],
-   "why": "Black Market Connections gives a card each turn, creature or not, and a Treasure. Narset digs four deep twice for one noncreature card, in a list with 26 creatures and 36 lands, costs {U}{U} on turn 3, and dies to the first attack while my team is tapped. Coastal Piracy keeps drawing.",
+   "why": "Two cards for three mana with {U}{U}, looking for noncreature cards in a deck of creatures; her static effect hurts the opponents, which the engine does not count. In its best seat the whole deck changes by +0.42, under the mark of +0.50.",
    "for_it": "A Game Changer: each opponent keeps to one card a turn, which hurts the blue decks that beat an attack plan with answers."
   },
   "Negate": {
@@ -1851,7 +1853,7 @@
    "better": [
     "Deflecting Swat"
    ],
-   "why": "Mana Leak costs the same and answers creatures too, the blocker or the body that beats this deck. Deflecting Swat saves Ezio for no mana on the turn everything is spent. Close: Negate is the best answer to a wipe left out.",
+   "why": "It stops a wipe or a removal spell for two open mana; the deck empties its mana after combat.",
    "for_it": "A hard counter to a wipe on any turn, with no gift to the opponent."
   },
   "Nekrataal": {
@@ -1866,7 +1868,7 @@
     "Royal Assassin",
     "Etrata, the Silencer"
    ],
-   "why": "Royal Assassin destroys a creature of any color every turn for three mana. Nekrataal cannot touch black or artifact creatures, precisely the ones Cover of Darkness leaves able to block. Etrata exiles one at each hit and cannot be blocked.",
+   "why": "A kill on an Assassin body that Ezio casts for {B}{B}, but only against nonblack, nonartifact creatures, and the 2/1 body does not connect. In its best seat the whole deck changes by +0.02, under the mark of +0.50.",
    "for_it": "{B}{B} after a hit for a removal spell with an Assassin body attached, and Restart Sequence repeats it."
   },
   "Nightshade Assassin": {
@@ -1881,7 +1883,7 @@
     "Royal Assassin",
     "Terminate"
    ],
-   "why": "Royal Assassin needs no cards in hand. Nightshade counts black cards I still hold, and after a freerunning turn the hand is almost empty, so it kills a small creature at best. Terminate kills any for two mana.",
+   "why": "Its -X/-X counts the black cards in hand, and after a freerunning turn the hand is empty. In its best seat the whole deck changes by +0.06, under the mark of +0.50.",
    "for_it": "A 2/1 first strike Assassin with a removal effect for {B}{B}, and madness when Evie Frye discards it."
   },
   "Octopus Form": {
@@ -1894,7 +1896,7 @@
     "Enter the Avatar State",
     "Swiftfoot Boots"
    ],
-   "why": "Enter the Avatar State gives hexproof for one mana as well AND flying, first strike and lifelink, so it is also the way to connect. The Form adds +1/+1 and an untap. Swiftfoot Boots last the whole game.",
+   "why": "Hexproof for {U} saves one creature from one spell, never from a wipe. In its best seat the whole deck changes by +0.38, under the mark of +0.50.",
    "for_it": "One blue mana to save Ezio, and the untap gives a blocker or a second Royal Assassin shot."
   },
   "Origin of Metalbending": {
@@ -1907,23 +1909,8 @@
     "Assassin's Trophy",
     "Swiftfoot Boots"
    ],
-   "why": "Assassin's Trophy destroys creatures too. The protection mode does not stop exile, bounce or a steal, which Swiftfoot Boots do every turn, and both modes hold {1}{G} open in the color with the fewest sources.",
+   "why": "It destroys an artifact or enchantment, or saves a creature from destruction, for {1}{G}. In its best seat the whole deck changes by +0.18, under the mark of +0.50.",
    "for_it": "A two mana instant with two modes that are rarely dead at the same time."
-  },
-  "Origin of the Hidden Ones": {
-   "class": "serious",
-   "functions": [
-    "attackers",
-    "removal",
-    "through_big_creatures",
-    "condition_enablers"
-   ],
-   "better": [
-    "The Revelations of Ezio",
-    "Aya of Alexandria"
-   ],
-   "why": "The Revelations of Ezio kills a creature of any size, not 4 damage, and brings an Assassin back. The Origin gives tokens over two turns that small blockers stop, and the third chapter is one attack. Aya makes the same tokens every turn.",
-   "for_it": "Removal, then two Assassins, then a token for every attacker: up to six bodies from one card."
   },
   "Orzhov Signet": {
    "class": "serious",
@@ -1935,7 +1922,7 @@
     "Viewpoint Synchronization",
     "Fellwar Stone"
    ],
-   "why": "Viewpoint Synchronization gives two colors that last on lands for one mana more after a hit, and Fellwar Stone starts alone. A ninth rock adds about one point to the payment on turn 7 (57 against 55 in a hundred); a removal spell changes the combat that comes before the payment.",
+   "why": "White and black with the help of another mana; it does not start alone on turn 2 after a tapped land. In its best seat the whole deck changes by +0.26, under the mark of +0.50.",
    "for_it": "Turn 2 acceleration in white and black, the two colors of Mortify, Utter End and the early turns."
   },
   "Path to Redemption": {
@@ -1949,7 +1936,7 @@
     "Swords to Plowshares",
     "Go for the Throat"
    ],
-   "why": "Swords to Plowshares exiles for one mana at instant speed. The Aura leaves the creature with its abilities, falls to enchantment removal, and the exile costs five more mana.",
+   "why": "It holds one creature for two mana and exiles it for five more; abilities of the creature go on working. In its best seat the whole deck changes by +0.18, under the mark of +0.50.",
    "for_it": "Two mana now stop an attacker or a blocker of any size, and later the same card exiles it."
   },
   "Pentad Prism": {
@@ -1962,7 +1949,7 @@
     "Fellwar Stone",
     "Arcane Signet"
    ],
-   "why": "Fellwar Stone gives one mana every turn. The Prism gives two mana in the whole game, one if I cast it with a single color, so it helps a turn and is then an empty artifact.",
+   "why": "Two mana once: it speeds up one turn and is then an empty card. In its best seat the whole deck changes by +0.35, under the mark of +0.50.",
    "for_it": "Two mana of any colors saved for the payment turn, and an artifact for Basim and Arbaaz."
   },
   "Petty Larceny": {
@@ -1975,7 +1962,7 @@
     "Eagle Vision",
     "Etrata, Deadly Fugitive"
    ],
-   "why": "Eagle Vision draws three of my own cards for the same two mana. Larceny gives two of an opponent's cards, lands or spells without a plan here, and a Treasure. Etrata takes one with each hit.",
+   "why": "Two cards of an opponent and a Treasure for {1}{B} after a hit; the cards are often reactive or cost more than the deck can add to its own turn. In its best seat the whole deck changes by +0.47, under the mark of +0.50.",
    "for_it": "Two cards I can cast with any mana plus a Treasure for {1}{B}: almost free after a hit, and Jacob repeats it."
   },
   "Phantom Blade": {
@@ -1990,7 +1977,7 @@
     "Terminate",
     "Infernal Grasp"
    ],
-   "why": "Terminate does the kill for two mana. The Blade costs five at sorcery speed, never less, and the menace it leaves is stopped by two tokens. Infernal Grasp hits any creature for two mana.",
+   "why": "Five mana for a kill and menace, all of a turn 5. In its best seat the whole deck changes by -0.08, under the mark of +0.50.",
    "for_it": "A kill and an attached Equipment in one card, which Ratonhnhaké꞉ton returns for a second kill."
   },
   "Poison-Blade Mentor": {
@@ -2004,7 +1991,7 @@
     "Desmond Miles",
     "Brotherhood Spy"
    ],
-   "why": "Desmond Miles has menace and grows for the same two mana. The Mentor's 2/1 does not get past tokens; deathtouch makes big creatures unwilling to block, not small ones. Brotherhood Spy connects for free.",
+   "why": "Deathtouch for himself and another Assassin keeps big creatures from blocking; tokens still block both. In its best seat the whole deck changes by +0.20, under the mark of +0.50.",
    "for_it": "Two deathtouch attackers from one two drop, so the two big creatures of a table block badly."
   },
   "Rakdos Signet": {
@@ -2017,7 +2004,7 @@
     "Arcane Signet",
     "Golgari Signet"
    ],
-   "why": "Arcane Signet gives all five colors and starts alone, and Golgari Signet brings green. The Rakdos one repeats black and red, which the Summit, the Marsh and the Ruins already make; without it the payment odds on turn 7 stay where they were (55 against 54 in a hundred).",
+   "why": "Black and red with the help of another mana; the lands already give both. In its best seat the whole deck changes by +0.17, under the mark of +0.50.",
    "for_it": "Black and red on turn 2, the colors of Terminate, Arno and Overpowering Attack."
   },
   "Rampant Growth": {
@@ -2029,7 +2016,7 @@
     "Viewpoint Synchronization",
     "Arcane Signet"
    ],
-   "why": "Viewpoint Synchronization puts two basics down and one in hand for three mana. Rampant Growth asks for green on turn 2 with ten green lands and brings one; Arcane Signet makes any color for the same two mana.",
+   "why": "One basic for {1}{G}; green comes from 7 of the 36 lands. In its best seat the whole deck changes by +0.28, under the mark of +0.50.",
    "for_it": "Turn 2 ramp that fetches the missing color and that no artifact sweeper touches."
   },
   "Reckless Handling": {
@@ -2040,7 +2027,7 @@
    "better": [
     "Diabolic Tutor"
    ],
-   "why": "Diabolic Tutor finds the win. Handling finds one artifact (twelve in the list, none of which decides a game except the Sphinx) and then discards at random, which may be that same card or the Ramses in hand.",
+   "why": "It finds an artifact and then discards at random, perhaps that same card. In its best seat the whole deck changes by +0.34, under the mark of +0.50.",
    "for_it": "Two mana for a tutor to Sol Ring, Lantern, Gauntlet or the Sphinx, and a discarded Sphinx is one Restart Sequence away."
   },
   "Redirect Lightning": {
@@ -2053,7 +2040,7 @@
     "Deflecting Swat",
     "Swiftfoot Boots"
    ],
-   "why": "Deflecting Swat makes the same change of target for nothing with Ezio out. Lightning costs three mana or 5 life, too much for a deck that has spent all its mana in the second main phase. Swiftfoot Boots stop the spell before it is cast.",
+   "why": "It turns a removal spell away for {R} and 5 life; the deck pays that life while its team is tapped.",
    "for_it": "One red mana and 5 life save Ezio at any moment, commander or not."
   },
   "Return the Favor": {
@@ -2066,7 +2053,7 @@
    "better": [
     "Deflecting Swat"
    ],
-   "why": "Deflecting Swat redirects for no mana where the Favor needs three with {R}{R}. Its copy mode wants big spells or triggers on the stack while I hold mana, and this deck spends it all after combat. Mana Leak answers a creature or a wipe for two.",
+   "why": "Three mana with {R}{R} to turn a spell away or copy a trigger. In its best seat the whole deck changes by +0.30, under the mark of +0.50.",
    "for_it": "Two jobs on one instant: turn a removal spell around, or copy an opponent's best spell, or my own payment trigger."
   },
   "Return to Nature": {
@@ -2079,7 +2066,7 @@
     "Assassin's Trophy",
     "Abstergo Entertainment"
    ],
-   "why": "Assassin's Trophy destroys creatures, artifacts and enchantments. Return to Nature stands idle against the blockers; its graveyard mode takes one card where Abstergo Entertainment takes them all from a land slot.",
+   "why": "It touches no creature; artifacts and enchantments are seldom what stops the attack. In its best seat the whole deck changes by +0.05, under the mark of +0.50.",
    "for_it": "Three modes for two mana at instant speed, and one graveyard card exiled can stop a reanimation."
   },
   "Rogue's Passage": {
@@ -2092,7 +2079,7 @@
    "better": [
     "Secret Tunnel"
    ],
-   "why": "Secret Tunnel costs the same {4} and lets TWO attackers through as long as they share a type, which all the Assassins do. The Passage works on any creature, and the four that are no Assassins are the few that gain from it.",
+   "why": "An unblockable creature for four mana each turn from a land seat, paid with a colorless land in a five-color deck. In its best seat the whole deck changes by -0.01, under the mark of +0.50.",
    "for_it": "A land that forces Ezio's last hit through any board, with no condition of type, and that no counterspell stops."
   },
   "Rooftop Assassin": {
@@ -2108,7 +2095,7 @@
     "Royal Assassin",
     "Etrata, the Silencer"
    ],
-   "why": "Royal Assassin destroys a tapped creature every turn. The Rooftop Assassin kills only a creature already damaged that turn, which means after a block, and deathtouch blocks have killed it before. Etrata removes one at each hit.",
+   "why": "His kill needs a creature that was dealt damage this turn, that is after a block; his flying lifelink body is only a 2/2 for four mana. In its best seat the whole deck changes by +0.44, under the mark of +0.50.",
    "for_it": "Flash with a flying lifelink Assassin body, and freerunning brings it for {B}{B} after combat on a damaged blocker."
   },
   "Rooftop Bypass": {
@@ -2122,7 +2109,7 @@
     "Aya of Alexandria",
     "Coastal Piracy"
    ],
-   "why": "Aya of Alexandria makes one token for EACH historic creature that hits, on a 4/3 body. The Bypass makes one per player hit, and a 1/1 with menace is the attacker a wall of tokens stops best. Coastal Piracy turns the same hits into cards.",
+   "why": "One menace token for each player hit by a nontoken creature; it grows the board slowly after the deck already connects. In its best seat the whole deck changes by +0.23, under the mark of +0.50.",
    "for_it": "A new Assassin each turn for three mana, food for Desmond, Arno and Ramses, that a creature sweeper does not stop."
   },
   "Roshan, Hidden Magister": {
@@ -2137,7 +2124,7 @@
     "Arno Dorian",
     "Etrata, Deadly Fugitive"
    ],
-   "why": "Arno Dorian makes each attacker better. Roshan's type change adds three creatures to the twenty-two Assassins already here, and her face-down clause needs Etrata's cloaks or the disguises of Arno and Bayek. Etrata makes those cards by herself.",
+   "why": "A 4/4 that makes every creature an Assassin; the list has only three creatures that are none, so his text changes little, and he has no evasion. In its best seat the whole deck changes by +0.26, under the mark of +0.50.",
    "for_it": "A 4/4 Assassin for {B}{B} that lets the Sphinx use freerunning, and draws when a cloaked card turns up."
   },
   "Sakura-Tribe Elder": {
@@ -2150,7 +2137,7 @@
     "Viewpoint Synchronization",
     "Fellwar Stone"
    ],
-   "why": "Viewpoint Synchronization gives three basics on one card. The Elder needs green on turn 2 with ten green lands, for one tapped land and a chump block. Fellwar Stone needs no color.",
+   "why": "A basic for {1}{G} and a chump block; green on turn 2 is rare. In its best seat the whole deck changes by +0.24, under the mark of +0.50.",
    "for_it": "A block and a land of the missing color, in an instant way that no removal prevents."
   },
   "Seismic Tutelage": {
@@ -2163,7 +2150,7 @@
     "Desmond Miles",
     "Bayek of Siwa"
    ],
-   "why": "Desmond Miles grows without an Aura. The Tutelage gives 2, 4, 8 counters over three attacks to ONE creature that Swords or a bounce answers with two cards of mine, and it adds no evasion. Bayek of Siwa doubles the whole team at once.",
+   "why": "Counters that double at each attack on ONE creature: two cards are lost to one removal spell, and it gives no evasion. In its best seat the whole deck changes by +0.36, under the mark of +0.50.",
    "for_it": "The owner's proven card: on an unblockable or flying Assassin it ends a player alone in three attacks."
   },
   "Selesnya Signet": {
@@ -2176,7 +2163,7 @@
     "Arcane Signet",
     "Viewpoint Synchronization"
    ],
-   "why": "Arcane Signet makes green and white too, starts alone and adds black, blue and red. The Selesnya one makes none of the two early colors. Viewpoint Synchronization fetches Forest and Plains for one more mana.",
+   "why": "Green and white with the help of another mana, none of the early colors. In its best seat the whole deck changes by +0.14, under the mark of +0.50.",
    "for_it": "The two payment colors with the fewest sources on a single two mana card."
   },
   "Senu, Keen-Eyed Protector": {
@@ -2190,7 +2177,7 @@
    "better": [
     "Hookblade Veteran"
    ],
-   "why": "Gold-Forged Thopteryx flies for the same two mana and protects the legends. Senu is no Assassin, so her 2 flying damage turns nothing on, and her exile loop saves only herself. Hookblade Veteran flies and starts freerunning.",
+   "why": "A 2/1 flyer who is no Assassin, so her hit turns nothing on; she comes back attacking for free when a legend is unblocked. In its best seat the whole deck changes by +0.46, under the mark of +0.50.",
    "for_it": "She escapes any removal by exiling herself and comes back attacking for free with an unblocked legend."
   },
   "Shared Roots": {
@@ -2202,7 +2189,7 @@
     "Viewpoint Synchronization",
     "Arcane Signet"
    ],
-   "why": "Viewpoint Synchronization brings two lands to the battlefield and one to the hand after a hit. Shared Roots is one tapped land for {1}{G}, with green in ten lands only; Arcane Signet asks for no color.",
+   "why": "One tapped basic for {1}{G}. In its best seat the whole deck changes by +0.28, under the mark of +0.50.",
    "for_it": "A basic of any missing type on turn 2, safe from artifact removal."
   },
   "Shay Cormac": {
@@ -2215,7 +2202,7 @@
    "better": [
     "Royal Assassin"
    ],
-   "why": "Royal Assassin destroys a creature every turn. Shay needs one mana and then a real removal spell to do anything: he takes away hexproof or indestructible, seldom the reason an attack fails. He is a Knight and no Assassin. Utter End already ignores indestructible.",
+   "why": "He takes hexproof and indestructible away, which seldom is why an attack fails; a Knight, no Assassin. In its best seat the whole deck changes by +0.14, under the mark of +0.50.",
    "for_it": "For {1} he strips ward, protection and indestructible from the whole table, commanders included, and grows with each bounty."
   },
   "Shred Memory": {
@@ -2228,8 +2215,11 @@
     "Diabolic Tutor",
     "Entomb"
    ],
-   "why": "Diabolic Tutor finds any card for four mana. The transmute is a sorcery for three that finds value 2 only: Terminate, Basim, Cover of Darkness. Entomb costs one and reaches Ramses.",
-   "for_it": "Four cards exiled from one graveyard at instant speed, or Cover of Darkness for three mana."
+   "why": "Three mana at sorcery speed to find a two-drop: Cover of Darkness, Basim or a kill, one turn late. In its best seat the whole deck changes by +0.45, under the mark of +0.50.",
+   "for_it": "Four cards exiled from one graveyard at instant speed, or Cover of Darkness for three mana.",
+   "mentions": [
+    "Cover of Darkness"
+   ]
   },
   "Silumgar Assassin": {
    "class": "serious",
@@ -2245,7 +2235,7 @@
     "Royal Assassin",
     "Brotherhood Spy"
    ],
-   "why": "Royal Assassin kills any tapped creature turn after turn. The flip kills once, for six mana in all and only at power 3 or less. As an attacker of 2 power its evasion stops at tokens, which can block it; Brotherhood Spy cannot be blocked at all.",
+   "why": "A 2/1 that big creatures cannot block; the kill of a creature of power 3 or less takes six mana over two turns. In its best seat the whole deck changes by +0.15, under the mark of +0.50.",
    "for_it": "A two mana Assassin that large creatures cannot block, and later a removal spell on the same card."
   },
   "Sokka, Lateral Strategist": {
@@ -2259,7 +2249,7 @@
     "Coastal Piracy",
     "Black Market Connections"
    ],
-   "why": "Coastal Piracy draws a card per connecting creature and risks nobody. Sokka must attack with his 2/4 each turn into the wall to draw one card, he is no Assassin and costs double hybrid in white or blue. Black Market Connections gives its card with nobody at risk.",
+   "why": "A card each time he attacks with another creature, with vigilance to stay as a blocker; a 2/4 that is no Assassin and that the deck must send into blockers. In its best seat the whole deck changes by +0.55, but only in a seat that the blind expert or the real decks defend.",
    "for_it": "A card on every attack even if nothing connects, with vigilance, so he still blocks."
   },
   "Sokrates, Athenian Teacher": {
@@ -2273,7 +2263,7 @@
     "Royal Assassin",
     "Propaganda"
    ],
-   "why": "Royal Assassin removes the attacker for good. Sokrates prevents one creature's damage and gives that opponent cards; used on mine he cancels the damage that this deck lives on. Propaganda holds a whole army.",
+   "why": "A 0/4 defender that prevents damage by letting an opponent draw; he does not attack. In its best seat the whole deck changes by +0.18, under the mark of +0.50.",
    "for_it": "A hexproof 0/4 blocker for three mana, and with a large unblocked creature the Dialogue draws several cards for each side."
   },
   "Soul-Guide Lantern": {
@@ -2286,7 +2276,7 @@
     "Abstergo Entertainment",
     "Eagle Vision"
    ],
-   "why": "Abstergo Entertainment exiles every graveyard and gets back a legend, from a land that taps for mana all the game. The Lantern uses a card slot for a job that only some tables ask for; as a draw it costs two mana for one card, where Eagle Vision costs two for three.",
+   "why": "It exiles a graveyard and replaces itself; real value depends on the graveyards of the table, which the engine does not simulate. The 1 pieces are all the sweep can test, because the free pool has no other.",
    "for_it": "One mana, never dead, and it leaves my own graveyard intact while it exiles the others."
   },
   "Spell Pierce": {
@@ -2298,7 +2288,7 @@
    "better": [
     "Deflecting Swat"
    ],
-   "why": "Mana Leak taxes one more and hits creatures; Spell Pierce fails against a wipe on turn 6 or 8, when two more mana are easy to pay. Deflecting Swat never asks what they can pay and costs less still.",
+   "why": "It stops a wipe for {U} early on; dead when the others have two mana spare. In its best seat the whole deck changes by +0.24, under the mark of +0.50.",
    "for_it": "One blue mana, no bird for the opponent, and it stops artifacts and planeswalkers early."
   },
   "Stroke of Midnight": {
@@ -2310,7 +2300,7 @@
    "better": [
     "Mortify"
    ],
-   "why": "Mortify also costs three, hits creature or enchantment and is multicolored. The Stroke's Human is a blocker for the player I attack. Utter End exiles with nothing in return for one mana more.",
+   "why": "It destroys any nonland permanent for three and leaves a 1/1 blocker. In its best seat the whole deck changes by +0.13, under the mark of +0.50.",
    "for_it": "Any nonland permanent for three mana at instant speed in one color."
   },
   "Talisman of Conviction": {
@@ -2323,7 +2313,7 @@
     "Relic of Legends",
     "Arcane Signet"
    ],
-   "why": "Relic of Legends gives any color and one mana more for each untapped legend, for one mana more. The Talisman gives red and white at 1 life each time and never black. Arcane Signet has every color for the same cost.",
+   "why": "Red or white for a life, colorless otherwise; no black. In its best seat the whole deck changes by +0.31, under the mark of +0.50.",
    "for_it": "It taps for colorless without a second mana, a smoother turn 2 than any Signet, in two payment colors."
   },
   "Talisman of Impulse": {
@@ -2336,7 +2326,7 @@
     "Commander's Sphere",
     "Arcane Signet"
    ],
-   "why": "Commander's Sphere makes any of the five colors and cashes in for a card. The Talisman helps with red and green and never with {B}{B} or the early blue and white. Arcane Signet costs the same and does it all.",
+   "why": "Red or green for a life and colorless otherwise; the deck pays {B}{B} for its Assassins, and this rock never gives black.",
    "for_it": "Green and red on one two mana rock with no start mana, and green is the scarcest color."
   },
   "Talisman of Progress": {
@@ -2349,7 +2339,7 @@
     "Viewpoint Synchronization",
     "Fellwar Stone"
    ],
-   "why": "Viewpoint Synchronization finds the missing colors as lands, and Fellwar Stone usually makes white and blue too. The simulated payment odds do not fall without the Talisman (55 against 54 in a hundred on turn 7), so its place goes to Adéwalé, who brings another Assassin.",
+   "why": "White or blue for a life, colorless otherwise; no black. In its best seat the whole deck changes by +0.49, under the mark of +0.50.",
    "for_it": "White and blue, the colors of Swords, Mana Leak and Propaganda, on turn 2 with no start mana."
   },
   "The Animus": {
@@ -2375,7 +2365,7 @@
    "better": [
     "Viewpoint Synchronization"
    ],
-   "why": "Viewpoint Synchronization brings three basics at once for three mana. The Bear is his one sure attacker of power 4, and a 4/4 without evasion runs into the wall each turn to fetch one land. As a four mana body Hakoda saves the team.",
+   "why": "A land for each attacking creature of power 4 or more; early on only his own Bear has that power, and he costs green mana on turn 4.",
    "for_it": "The owner's proven card: a 4/4 and a 2/2 for four mana, and a tapped basic for every attacker of power 4 or more, blocked or not."
   },
   "The Stasis Coffin": {
@@ -2388,7 +2378,7 @@
     "Swiftfoot Boots",
     "Propaganda"
    ],
-   "why": "Swiftfoot Boots protect Ezio or Ramses, which are what loses the game when they go, for the whole game. The Coffin protects me for one turn cycle and is gone. Propaganda cuts every attack for the same three mana.",
+   "why": "One turn in which nothing can hurt ME, for five mana; the team is not protected. In its best seat the whole deck changes by -0.02, under the mark of +0.50.",
    "for_it": "Five mana spread over two turns buy a whole turn cycle in which nobody can attack or target me after an all-out attack."
   },
   "Tome of Legends": {
@@ -2400,7 +2390,7 @@
     "Black Market Connections",
     "Commander's Sphere"
    ],
-   "why": "Black Market Connections gives a card a turn with nothing else on the battlefield. The Tome asks for one mana for each card, and a counter only comes when Ezio enters or attacks, so it stops when he is held or removed. Commander's Sphere is mana first and a card later.",
+   "why": "It draws a card each time Ezio enters or attacks, for {1}: exactly the rhythm of this deck, for two mana.",
    "for_it": "Two mana for one card a turn while Ezio attacks, even if he does not connect, starting with a card at once."
   },
   "Torrential Gearhulk": {
@@ -2414,7 +2404,7 @@
     "Restart Sequence",
     "Magister Sphinx"
    ],
-   "why": "Restart Sequence returns the best creature for {1}{B}. The Gearhulk is no Assassin and costs six with {U}{U} to repeat an instant of one to three mana, thirteen in the list and none a finisher. As a big artifact creature the Sphinx flies and sets a life total to 10.",
+   "why": "It casts an instant again, and the instants of this list are answers; six mana with {U}{U}. In its best seat the whole deck changes by +0.22, under the mark of +0.50.",
    "for_it": "Flash with a 5/6 blocker while the team is tapped, plus a free Utter End from the graveyard."
   },
   "Trapped in the Screen": {
@@ -2426,7 +2416,7 @@
    "better": [
     "Mortify"
    ],
-   "why": "Mortify is an instant for the same three mana and the creature does not come back. The Screen returns it when an opponent pays through ward. Utter End also takes planeswalkers and is multicolored.",
+   "why": "It exiles an artifact, creature or enchantment for three until the enchantment leaves. In its best seat the whole deck changes by +0.19, under the mark of +0.50.",
    "for_it": "Exile of an artifact, creature or enchantment for three mana with ward {2} to guard it."
   },
   "Turnabout": {
@@ -2438,7 +2428,7 @@
    "better": [
     "Assassin Gauntlet"
    ],
-   "why": "Assassin Gauntlet taps all creatures of one player for three mana and stays as an Equipment that draws and discards. Turnabout costs four with {U}{U} for the same tap once.",
+   "why": "It taps all blockers of one player for {2}{U}{U}: one open attack for a whole turn of mana. In its best seat the whole deck changes by +0.24, under the mark of +0.50.",
    "for_it": "Instant with six modes: it taps attackers before they come, taps lands on an upkeep, or untaps mine in the payment turn."
   },
   "Ultimate Price": {
@@ -2451,7 +2441,7 @@
     "Terminate",
     "Infernal Grasp"
    ],
-   "why": "Terminate has no color clause. Ultimate Price fails against multicolored and colorless creatures, and many commanders and finishers are one or the other. Infernal Grasp asks for 2 life instead.",
+   "why": "It kills monocolored creatures only; most commanders have two or more colors. In its best seat the whole deck changes by +0.20, under the mark of +0.50.",
    "for_it": "Two mana, instant, no cost at all against the utility creatures and tokens of one color."
   },
   "Undying Malice": {
@@ -2466,8 +2456,11 @@
     "Enter the Avatar State",
     "Restart Sequence"
    ],
-   "why": "Enter the Avatar State saves a creature from exile too and leaves it on the battlefield. The Malice saves one creature once, not from exile, and returns it tapped, out of the attack. Restart Sequence chooses the best of the whole graveyard afterwards.",
-   "for_it": "One black mana turns a removal spell into a second entry of Adéwalé or the Sphinx, with a counter."
+   "why": "It returns one creature that dies, tapped, for {B}: it saves Ramses from a wipe or a kill, not from exile. In its best seat the whole deck changes by +0.44, under the mark of +0.50.",
+   "for_it": "One black mana turns a removal spell into a second entry of Adéwalé or the Sphinx, with a counter.",
+   "mentions": [
+    "Ramses, Assassin Lord"
+   ]
   },
   "Unleash Fury": {
    "class": "serious",
@@ -2480,7 +2473,7 @@
     "Overpowering Attack",
     "Bayek of Siwa"
    ],
-   "why": "Overpowering Attack repeats the whole combat with every trigger for three mana. Fury doubles one creature once and does nothing if it is blocked. Bayek of Siwa doubles everybody each turn.",
+   "why": "It doubles the power of one unblocked attacker once. In its best seat the whole deck changes by +0.24, under the mark of +0.50.",
    "for_it": "Two red-side mana after blocks: an unblocked Ramses or Sphinx deals ten in a surprise and drops a player under 10."
   },
   "What Must Be Done": {
@@ -2494,7 +2487,7 @@
     "Restart Sequence",
     "Day of Black Sun"
    ],
-   "why": "Restart Sequence returns the same creature for {1}{B} after a hit. This one costs five always, and its wipe also takes my team and all my mana rocks, where Day of Black Sun chooses the size and leaves artifacts.",
+   "why": "It returns the best historic permanent for five mana, or clears the board with my team in it. In its best seat the whole deck changes by +0.49, under the mark of +0.50.",
    "for_it": "Two cards in one: a full artifact and creature wipe when I am behind, or Ramses back with two counters."
   },
   "Winter Soldier, Icy Assassin": {
@@ -2508,7 +2501,7 @@
     "Desmond Miles",
     "Altaïr Ibn-La'Ahad"
    ],
-   "why": "Desmond Miles has the same menace and grows with the team and the graveyard. The Soldier stays a 2/2 without Equipment (three here) and his return is once for five mana. Altaïr returns the best Assassins every attack.",
+   "why": "A 2/2 menace vigilance Assassin for {W}{B} that comes back once for five mana; +2/+0 per Equipment, and the list has two. In its best seat the whole deck changes by +0.33, under the mark of +0.50.",
    "for_it": "Two mana, vigilance with menace, so he attacks and defends, and he comes back alone after a wipe."
   },
   "Wrenn and Realmbreaker": {
@@ -2522,7 +2515,7 @@
     "Chromatic Lantern",
     "Commander's Sphere"
    ],
-   "why": "Chromatic Lantern gives the same five colors and one more mana for three without {G}{G}, and nobody can attack it. Wrenn asks for double green on turn 3 with ten green lands, and her other abilities make one attacker that is no Assassin.",
+   "why": "All lands give all colors, which pays the commander's trigger, and she brings a card a turn; {1}{G}{G} on turn 3 is out of reach and nobody defends her.",
    "for_it": "All lands make all colors, a hexproof hasty 3/3 each turn, or a card from three milled: something every turn."
   },
   "Adarkar Wastes": {
@@ -2533,7 +2526,7 @@
    "better": [
     "Battlefield Forge"
    ],
-   "why": "Prairie Stream gives the same white and blue without damage and turns on the check and reveal lands as a Plains and Island. The Wastes make no black and hurt each time. Battlefield Forge brings red, which Stream does not.",
+   "why": "White or blue without black: on turns 2 to 4 the deck needs {1}{B}, then {B}{B}, and this land pays neither. In its best seat the whole deck changes by +0.13, under the mark of +0.50.",
    "for_it": "Always untapped, a painless colorless mana, and two of the payment colors."
   },
   "Cascade Bluffs": {
@@ -2544,7 +2537,7 @@
    "better": [
     "Battlefield Forge"
    ],
-   "why": "Sulfur Falls taps for blue or red alone. The Bluffs need a first colored mana and make blue and red pairs, and the list has only Coastal Piracy and Overpowering Attack at full price that ask for a pair of them. Battlefield Forge needs no first mana.",
+   "why": "It gives colorless alone and turns red or blue mana into red and blue: nothing for {1}{B} or {B}{B}. In its best seat the whole deck changes by +0.21, under the mark of +0.50.",
    "for_it": "It turns one red into blue or the reverse, untapped always."
   },
   "Clifftop Retreat": {
@@ -2556,7 +2549,7 @@
     "Battlefield Forge",
     "Isolated Chapel"
    ],
-   "why": "Battlefield Forge gives red and white untapped from turn 1. The Retreat needs one of the few Mountains or Plains on the table and has no black. Isolated Chapel gives white with black beside any Swamp.",
+   "why": "Red or white, no black; it helps only the payment of the commander's trigger. In its best seat the whole deck changes by -0.17, under the mark of +0.50.",
    "for_it": "Red and white without damage in the late turns."
   },
   "Crop Rotation": {
@@ -2571,8 +2564,11 @@
     "Diabolic Tutor",
     "Command Tower"
    ],
-   "why": "Diabolic Tutor brings a card that wins. The Rotation trades a land and a card for a land, and the best targets are Secret Tunnel, whose ability costs four more, or a color. Command Tower does the fixing alone. The list has no land that decides a game.",
-   "for_it": "A Game Changer: for one green mana, at instant speed, the missing color of the payment or Abstergo against a graveyard deck."
+   "why": "It turns a land into another one for a card; Secret Tunnel is the only land worth finding, and its ability costs four. In its best seat the whole deck changes by +0.08, under the mark of +0.50.",
+   "for_it": "A Game Changer: for one green mana, at instant speed, the missing color of the payment or Abstergo against a graveyard deck.",
+   "mentions": [
+    "Secret Tunnel"
+   ]
   },
   "Darkwater Catacombs": {
    "class": "serious",
@@ -2583,7 +2579,7 @@
     "Drowned Catacomb",
     "Underground River"
    ],
-   "why": "Drowned Catacomb and Underground River tap for blue or black alone. Darkwater Catacombs give nothing without another mana, so with it in the opening hand turn 1 is empty and Ezio on turn 2 depends on the other land being right.",
+   "why": "{U}{B} for {1}: it gives nothing alone, so it is a dead first or second land. In its best seat the whole deck changes by -0.08, under the mark of +0.50.",
    "for_it": "Once running it makes {U}{B} together, untapped on any turn."
   },
   "Evolving Wilds": {
@@ -2595,7 +2591,7 @@
     "Path of Ancestry",
     "Exotic Orchard"
    ],
-   "why": "Path of Ancestry is tapped too and then gives five colors for the whole game. The Wilds give one color, from the basics, a turn late, and thin one card. Exotic Orchard is untapped.",
+   "why": "One basic a turn late: it finds the missing color and costs the tempo of the turn. In its best seat the whole deck changes by -0.13, under the mark of +0.50.",
    "for_it": "It finds exactly the missing basic type and feeds the battle lands, which want two basics."
   },
   "Fortified Village": {
@@ -2606,7 +2602,7 @@
    "better": [
     "Concealed Courtyard"
    ],
-   "why": "Concealed Courtyard is untapped early with white and black. The Village offers green and white untapped only with one of the few Forest or Plains cards in hand, and never black. Glacial Fortress looks for twice as many cards and only on the table.",
+   "why": "Green or white and never black; tapped when the hand is empty. In its best seat the whole deck changes by -0.22, under the mark of +0.50.",
    "for_it": "Green and white, the scarcest payment colors, on one possible untapped land."
   },
   "Frostboil Snarl": {
@@ -2617,7 +2613,7 @@
    "better": [
     "Smoldering Marsh"
    ],
-   "why": "Sulfur Falls gives the same blue and red and stays untapped once an Island or a Mountain is out. The Snarl needs the card in hand, gets worse as the hand empties and gives no {B}{B}. Smoldering Marsh gives red with black.",
+   "why": "Blue or red and no black, and it needs an Island or Mountain in hand. In its best seat the whole deck changes by -0.04, under the mark of +0.50.",
    "for_it": "Blue and red together for Shao Jun and Frostcliff Siege without any damage."
   },
   "Furycalm Snarl": {
@@ -2628,7 +2624,7 @@
    "better": [
     "Battlefield Forge"
    ],
-   "why": "Battlefield Forge gives red and white and is always untapped. The Snarl depends on one of my few Mountains or Plains being in hand. Glacial Fortress gives white beside an Island as well.",
+   "why": "Red or white and no black, with only four basics of the list that untap it. In its best seat the whole deck changes by -0.16, under the mark of +0.50.",
    "for_it": "Red and white untapped on turn 1 when the reveal is there."
   },
   "Game Trail": {
@@ -2640,7 +2636,7 @@
     "Sulfurous Springs",
     "Woodland Cemetery"
    ],
-   "why": "Sulfurous Springs gives red with black, untapped on any turn, and Woodland Cemetery green with black beside a Swamp. The Trail gives red and green with one of two basics in hand and helps no early play.",
+   "why": "Red or green and no black, with two basics of the list that untap it. In its best seat the whole deck changes by -0.23, under the mark of +0.50.",
    "for_it": "Green and red on one land, for Viewpoint Synchronization and the payment."
   },
   "Mystic Monastery": {
@@ -2652,7 +2648,7 @@
     "Path of Ancestry",
     "Exotic Orchard"
    ],
-   "why": "Path of Ancestry, tapped too, gives all five colors and a scry. The Monastery lacks black, the color of every early play, and green, the scarcest of the payment. Exotic Orchard is untapped.",
+   "why": "Blue, red or white, tapped, and no black. In its best seat the whole deck changes by -0.22, under the mark of +0.50.",
    "for_it": "Three payment colors on one land with the early blue among them."
   },
   "Rootbound Crag": {
@@ -2664,7 +2660,7 @@
     "Woodland Cemetery",
     "Sulfurous Springs"
    ],
-   "why": "Woodland Cemetery gives green and the black of every early play. The Crag needs a Mountain or a Forest, three cards of the list, and gives red and green only. Sulfurous Springs gives the red with black from turn 1.",
+   "why": "Red or green and no black, with two basics that untap it. In its best seat the whole deck changes by -0.23, under the mark of +0.50.",
    "for_it": "Red and green untapped later in the game, for two of the five payment colors."
   },
   "Rugged Prairie": {
@@ -2675,7 +2671,7 @@
    "better": [
     "Battlefield Forge"
    ],
-   "why": "Battlefield Forge gives red or white alone. The Prairie needs a red or white mana first and makes pairs of colors that the list asks for once, in Overpowering Attack at full price. Glacial Fortress brings white with blue and needs no other mana.",
+   "why": "Colorless alone, red and white with help; no black. In its best seat the whole deck changes by +0.14, under the mark of +0.50.",
    "for_it": "It changes a red into a white or a white into a red, always untapped."
   },
   "Shadowblood Ridge": {
@@ -2687,7 +2683,7 @@
     "Dragonskull Summit",
     "Sulfurous Springs"
    ],
-   "why": "Dragonskull Summit and Sulfurous Springs give black or red without help. The Ridge gives nothing from its own tap without another source, which is an empty turn 1 and a risk on turn 2.",
+   "why": "{B}{R} for {1}: nothing on turn 1 and a risk on turn 2. In its best seat the whole deck changes by -0.06, under the mark of +0.50.",
    "for_it": "It makes black and red together, for Terminate or Arno, untapped."
   },
   "Shivan Reef": {
@@ -2699,7 +2695,7 @@
     "Drowned Catacomb",
     "Dragonskull Summit"
    ],
-   "why": "Drowned Catacomb and Dragonskull Summit give blue or red with black in the pair, and black is the color of Ezio and of every freerunning cost. The Reef never helps with {B}{B}.",
+   "why": "Blue or red and no black. In its best seat the whole deck changes by +0.20, under the mark of +0.50.",
    "for_it": "Blue and red always untapped, for Mana Leak, Shao Jun and Frostcliff Siege."
   },
   "Spire of Industry": {
@@ -2712,7 +2708,7 @@
     "Command Tower",
     "Exotic Orchard"
    ],
-   "why": "Command Tower and Exotic Orchard give colors without life and without an artifact. The Spire is colorless until one of twelve artifacts is on the battlefield, so it does not cast Ezio on turn 2 in most games.",
+   "why": "Any color for a life, but only with an artifact out: not on turn 2. In its best seat the whole deck changes by +0.20, under the mark of +0.50.",
    "for_it": "Any color, usable for the payment, from the moment a rock or Equipment is there."
   },
   "Sunpetal Grove": {
@@ -2723,7 +2719,7 @@
    "better": [
     "Woodland Cemetery"
    ],
-   "why": "Woodland Cemetery pairs green with black. The Grove needs a Forest or Plains on the table and does not cast one early play of the list except Swords and Path. Glacial Fortress gives the white with blue and looks for more cards.",
+   "why": "Green or white and no black. In its best seat the whole deck changes by -0.34, under the mark of +0.50.",
    "for_it": "The two scarcest payment colors on one land that is untapped later on."
   },
   "Terramorphic Expanse": {
@@ -2734,7 +2730,7 @@
    "better": [
     "Path of Ancestry"
    ],
-   "why": "Prairie Stream gives two colors and counts as two basic types; the Expanse gives a single basic a turn late. Path of Ancestry has the same tapped turn and then every color.",
+   "why": "One basic of any type, a turn late. In its best seat the whole deck changes by -0.13, under the mark of +0.50.",
    "for_it": "It chooses the missing basic, and basics on the battlefield untap the four battle lands."
   },
   "Vibrant Cityscape": {
@@ -2746,7 +2742,7 @@
     "Path of Ancestry",
     "Exotic Orchard"
    ],
-   "why": "Path of Ancestry enters tapped as well and then makes every color with a scry. The Cityscape is one basic, a turn late. Exotic Orchard is untapped and gives what the opponents' lands give.",
+   "why": "One basic of any type, a turn late. In its best seat the whole deck changes by -0.13, under the mark of +0.50.",
    "for_it": "The same service as Evolving Wilds: any missing basic type, chosen when it matters."
   },
   "Auditore Ambush": {
@@ -2760,8 +2756,11 @@
     "Diabolic Tutor",
     "Terminate"
    ],
-   "why": "Diabolic Tutor finds Blade of Vengeance, Ramses or any other card for the same four mana. The bounce at sorcery speed removes a blocker for one attack; Terminate removes it for good for two mana.",
-   "for_it": "Tempo and card in one: a big blocker leaves and the best draw engine of the deck comes to hand."
+   "why": "It fetches one named card, Ezio, Blade of Vengeance, and bounces a blocker, for four mana at sorcery speed; the deck gets its best draw engine a turn later instead of a card that ends the game. In its best seat the whole deck changes by +0.58, but only in a seat that the blind expert or the real decks defend.",
+   "for_it": "Tempo and card in one: a big blocker leaves and the best draw engine of the deck comes to hand.",
+   "mentions": [
+    "Ezio, Blade of Vengeance"
+   ]
   },
   "Barrels of Blasting Jelly": {
    "class": "serious",
@@ -2774,7 +2773,7 @@
     "Arcane Signet",
     "Terminate"
    ],
-   "why": "Arcane Signet adds a mana of any color every turn. The Barrels only change the color of one mana, so they never accelerate, and the kill costs five more. Terminate costs two.",
+   "why": "It changes the color of one mana a turn and adds none, and the kill costs five more; the deck is short of early black mana, not of filters. In its best seat the whole deck changes by +0.26, under the mark of +0.50.",
    "for_it": "One mana for a filter of any color each turn, and later 5 damage to a blocker."
   },
   "Brotherhood Ambushers": {
@@ -2788,7 +2787,7 @@
     "Ramses, Assassin Lord",
     "Ravenloft Adventurer"
    ],
-   "why": "Ramses costs {2}{U}{B} or {B}{B} after a hit; the Ambushers cost {3}{B} even with freerunning, or {B}{B} through Ezio, for a 6/3 without evasion that one token stops each turn. Ravenloft Adventurer gives cards for the same mana.",
+   "why": "A 6/3 that costs four after a hit by its own text, or {B}{B} with Ezio; one chump block stops it and it has no second ability. In its best seat the whole deck changes by +0.28, under the mark of +0.50.",
    "for_it": "Six power for {B}{B} with Ezio on the battlefield is the largest body for that cost, and with Frostcliff Siege it tramples."
   },
   "Caduceus, Staff of Hermes": {
@@ -2800,7 +2799,7 @@
    "better": [
     "Swiftfoot Boots"
    ],
-   "why": "Swiftfoot Boots protect at any life total. The Staff's indestructible +5/+5 needs 30 or more life, and three opponents take me below that; then it is lifelink with an equip of {W}{W} in five colors. Gold-Forged Thopteryx gives lifelink with ward for all legends.",
+   "why": "Its indestructible +5/+5 asks for 30 or more life, which this deck, tapped after each attack, loses by turn 7 or 8; below that it is lifelink with an equip of {W}{W}. In its best seat the whole deck changes by +0.50, but only in a seat that the blind expert or the real decks defend.",
    "for_it": "Early in the game Ezio becomes an 8/7 lifelinker that cannot be damaged or destroyed, and lifelink helps to stay above 30."
   },
   "Epic Downfall": {
@@ -2813,7 +2812,7 @@
     "Swords to Plowshares",
     "Infernal Grasp"
    ],
-   "why": "Swords to Plowshares exiles any size for one mana at instant speed. The Downfall is a sorcery that ignores creatures of value 2 or less. Infernal Grasp kills at instant speed, so it also answers an attacker.",
+   "why": "It exiles a bigger blocker at sorcery speed, so it never answers an attacker or a combo in the turn of an opponent. In its best seat the whole deck changes by +0.27, under the mark of +0.50.",
    "for_it": "Exile for two mana with no gift, and the big creatures are always legal targets."
   },
   "Hired Blade": {
@@ -2826,7 +2825,7 @@
     "Jacob Frye",
     "Unstoppable Slasher"
    ],
-   "why": "Jacob Frye is a 3/2 for the same three mana that casts a copy from the graveyard on every hit. The Blade is a 3/2 with flash and nothing else; its best use, a surprise blocker, trades one for one. Unstoppable Slasher returns after dying.",
+   "why": "A 3/2 flash body with no ability; as an ambush it blocks once, and as an attacker any token stops it. In its best seat the whole deck changes by +0.21, under the mark of +0.50.",
    "for_it": "An Assassin at instant speed: it avoids sorcery wipes and attacks as if it had haste when cast in the previous end step."
   },
   "Mephitic Vapors": {
@@ -2839,8 +2838,11 @@
    "better": [
     "Day of Black Sun"
    ],
-   "why": "Day of Black Sun with X = 0 kills every token for {B}{B} and none of my creature cards, and with more mana takes larger ones. The Vapors cost three, kill only toughness 1 and also my Evie, Royal Assassin and tokens.",
-   "for_it": "It clears a wall of 1/1 tokens for three mana with a single black and surveils 2 for the graveyard."
+   "why": "-1/-1 to everything clears tokens for one turn, and kills Royal Assassin, Evie and my own tokens too. In its best seat the whole deck changes by +0.31, under the mark of +0.50.",
+   "for_it": "It clears a wall of 1/1 tokens for three mana with a single black and surveils 2 for the graveyard.",
+   "mentions": [
+    "Royal Assassin"
+   ]
   },
   "Murder": {
    "class": "serious",
@@ -2852,7 +2854,7 @@
     "Terminate",
     "Mortify"
    ],
-   "why": "Terminate does the same for two mana. Mortify, at the same three mana, also destroys enchantments and passes protection from monocolored. {1}{B}{B} gives Murder nothing over either.",
+   "why": "A clean kill for {1}{B}{B}, the mana of one freerunning Assassin. In its best seat the whole deck changes by +0.15, under the mark of +0.50.",
    "for_it": "Three mana, instant, any creature, no condition, castable from black alone."
   },
   "Rally the Peasants": {
@@ -2867,7 +2869,7 @@
     "Overpowering Attack",
     "Arno Dorian"
    ],
-   "why": "Overpowering Attack gives the team's damage AND all its triggers a second time for three mana. Rally adds +2 to creatures that already connect, in two payments of three. Arno Dorian gives +2/+0 every turn.",
+   "why": "+2/+0 for the team once or twice: it makes hits larger on the attackers that already got through. In its best seat the whole deck changes by +0.55, but only in a seat that the blind expert or the real decks defend.",
    "for_it": "At instant speed after blocks, twice from one card: with four unblocked attackers it is eight damage each time."
   },
   "Wayfarer's Bauble": {
@@ -2880,7 +2882,7 @@
     "Fellwar Stone",
     "Viewpoint Synchronization"
    ],
-   "why": "Fellwar Stone costs two and gives a mana on the next turn without another payment. The Bauble costs three in all for one tapped basic. Viewpoint Synchronization costs three after a hit for two basics and one in hand.",
+   "why": "One basic for three mana over two turns. In its best seat the whole deck changes by +0.25, under the mark of +0.50.",
    "for_it": "It needs no color, fetches the missing type and is a land that artifact sweepers cannot take."
   },
   "Kitesail": {
@@ -2895,7 +2897,7 @@
     "Brotherhood Spy",
     "Evie Frye"
    ],
-   "why": "Two mana and {2} to equip before the first flight, four in all, so Ezio flies a turn later than with an Equipment that attaches itself for one; the +1/+0 does not repay that turn."
+   "why": "Four mana in all before Ezio flies for the first time, a turn late for a deck whose discounts start with the first hit; the +1/+0 does not repay that turn."
   },
   "Snap": {
    "class": "no",
@@ -2906,7 +2908,7 @@
    "better": [
     "Enter the Avatar State"
    ],
-   "why": "Bounces one creature and untaps two lands, so it is nearly free, but it moves one blocker for one turn, or saves Ezio by making me cast him again with his attack lost."
+   "why": "It moves one blocker for one turn; the deck needs its attackers to connect every turn, and used on Ezio it costs his attack and casting him again."
   },
   "Starfall Invocation": {
    "class": "no",
@@ -4215,7 +4217,7 @@
     "Ravenloft Adventurer",
     "The Revelations of Ezio"
    ],
-   "why": "Six damage at four mana at sorcery speed; its other door pays life for spells, and Ezio's kill is a trigger that asks for mana, so it does not help there."
+   "why": "Six damage for four mana at sorcery speed takes the turn in which the deck wants two Assassins; the other door pays life for spells, and Ezio's kill is a trigger that asks for mana."
   },
   "Crescent Island Temple": {
    "class": "no",
@@ -4616,7 +4618,7 @@
    "better": [
     "Waterbender Ascension"
    ],
-   "why": "A plain sorcery draw two for three mana, poor beside Eagle Vision and the combat draw."
+   "why": "Three mana at sorcery speed for two cards adds no attacker, no evasion and no answer; this deck draws by connecting, and a turn spent here is a turn without a hit."
   },
   "Dragon Moose": {
    "class": "no",
@@ -7198,7 +7200,7 @@
     "Magister Sphinx",
     "Overpowering Attack"
    ],
-   "why": "Ten mana before it does anything, and then it is one turn of one of three opponents, while the other two unite against me: the owner played it and that is what happened. Magister Sphinx leaves a player at 10, within reach of Ezio's payment, for seven or by Entomb and a reanimation, and Overpowering Attack is a second full attack for three.",
+   "why": "Ten mana to play one opponent's turn. The owner has played it and does not want it: the whole table then attacks him. In its best seat the whole deck changes by +0.16, under the mark of +0.50.",
    "for_it": "Taking the turn of the player with the wall sends that wall into another board and leaves him tapped and open for my attack, and it can spend his removal and his life."
   },
   "Mirrodin Avenged": {
@@ -7332,7 +7334,7 @@
     "Overpowering Attack",
     "Bayek of Siwa"
    ],
-   "why": "Six mana with no freerunning cost, and each extra combat asks for a land kept in hand for a main phase, in a deck with one land a turn and no landfall. Overpowering Attack gives the second combat for three on the turn of the hit, and Bayek of Siwa doubles every hit of the historic team for five and is an Assassin.",
+   "why": "A second combat for each land drop, with bigger attackers; six mana and no {B}{B} discount, since he is no Assassin.",
    "for_it": "A permanent extra combat with every land drop, plus power that grows for the whole team in each one; Viewpoint Synchronization would give two combats more in one turn."
   },
   "Mossfire Valley": {
@@ -8036,7 +8038,10 @@
    "better": [
     "Diabolic Tutor"
    ],
-   "why": "Finds one specific Eivor card and gives +2/+0 and trample to a single attacker."
+   "why": "It looks for one Eivor card and gives trample and +2/+0 to a single attacker; the deck wins with several evasive bodies, and red with white is its scarcest pair of colors.",
+   "mentions": [
+    "Eivor, Wolf-Kissed"
+   ]
   },
   "Razor Rings": {
    "class": "no",
@@ -8838,7 +8843,7 @@
    "better": [
     "Altaïr Ibn-La'Ahad"
    ],
-   "why": "Two mana for each copy; doubling Unstoppable Slasher's trigger is strong, but it needs that one creature connecting, and on the turn of the hit the mana goes into Assassins."
+   "why": "It needs a creature that already connects and two mana on the turn of the hit, when the deck spends its mana on the discounted Assassins."
   },
   "Submerged Boneyard": {
    "class": "no",
@@ -9111,7 +9116,7 @@
    "better": [
     "The Revelations of Ezio"
    ],
-   "why": "A saga that exiles my own card for counters and returns it three turns later."
+   "why": "It needs a dear permanent already in my graveyard, and its counters go to one creature a turn later. The deck wins by connecting with many cheap Assassins after the first hit: a slow Saga that helps one body adds nothing to that turn."
   },
   "The Boulder, Ready to Rumble": {
    "class": "no",
@@ -10325,7 +10330,7 @@
     "Terminate",
     "The Revelations of Ezio"
    ],
-   "why": "Three mana in black and red for two small effects: 2 damage does not touch the big creatures that stop this deck, which Terminate kills for two mana, and The Revelations of Ezio returns an Assassin straight to the battlefield instead of to the hand.",
+   "why": "Two small effects for three mana in three colors: a creature back to the hand and 2 damage; the damage kills no blocker that matters. In its best seat the whole deck changes by +0.06, under the mark of +0.50.",
    "for_it": "Always two for one, it takes an artifact at instant speed, and an Assassin in hand costs {B}{B} after a hit."
   },
   "Swan Song": {
@@ -10338,7 +10343,7 @@
    "better": [
     "Deflecting Swat"
    ],
-   "why": "Mana Leak stops creatures too, and at the turn-4 wipe three more mana are seldom there. Deflecting Swat saves Ezio with no blue mana held up. Swan Song leaves a 2/2 flyer that blocks my flyers.",
+   "why": "It counters a wipe for {U}, but blue must stay open on every turn of the others, and the 2/2 flyer it gives away blocks the attackers that must connect.",
    "for_it": "One blue mana counters the sorcery wipe for good at any stage of the game, the cheapest answer to the card that beats this deck."
   },
   "Sunken Ruins": {
@@ -10350,7 +10355,7 @@
     "Drowned Catacomb",
     "Underground River"
    ],
-   "why": "Alone it makes only colorless, so a hand with it and one off-color land does not cast Ezio on turn 2. Drowned Catacomb and Underground River tap for blue or black by themselves, and nine Swamps make the double black.",
+   "why": "Colorless alone; with a black or blue mana it gives {B}{B}, which is exactly the freerunning cost. In its best seat the whole deck changes by +0.32, under the mark of +0.50.",
    "for_it": "It turns one blue or black into {B}{B}, the freerunning cost itself, always untapped."
   },
   "Theater of Horrors": {
@@ -10364,7 +10369,7 @@
     "Black Market Connections",
     "Coastal Piracy"
    ],
-   "why": "Its pile opens only after an opponent loses life, so it is closed exactly when the attack has been stopped. Black Market Connections gives the card to hand and a Treasure with no hit at all; Coastal Piracy gives a card for each creature that connects. With the Connections in its place the simulation wins more games by turn 10 and by turn 15.",
+   "why": "One card a turn, playable when an opponent lost life that turn, which the deck does every turn; {1}{B}{R} on turn 3 delays the attackers. In its best seat the whole deck changes by +0.40, under the mark of +0.50.",
    "for_it": "A card set aside every turn for no life, one hit opens the whole pile, and {3}{R} opens it with no attack."
   },
   "Imp's Mischief": {
@@ -10376,7 +10381,7 @@
    "better": [
     "Deflecting Swat"
    ],
-   "why": "Two black mana held back on the attack turn are one Assassin less, and it moves only spells with one target, for life equal to their cost. Deflecting Swat does it for nothing with Ezio out and moves abilities; Mana Leak also answers the wipe and the big blocker.",
+   "why": "It redirects a removal spell for {1}{B} and life equal to its cost; it does not touch wipes, which hurt this deck the most. In its best seat the whole deck changes by +0.41, under the mark of +0.50.",
    "for_it": "It works with Ezio in the command zone and can take a draw spell or an extra turn from an opponent."
   },
   "Get Out": {
@@ -10388,7 +10393,7 @@
    "better": [
     "Deflecting Swat"
    ],
-   "why": "Double blue in a black deck: castable on turn 4 in 58 games of a hundred, and only with every land untapped, which this deck never leaves. Mana Leak needs one blue for nearly the same job, and Deflecting Swat needs nothing.",
+   "why": "{U}{U} open for a counterspell on creatures or to save two of mine; the deck has {B}{B} open, not {U}{U}. In its best seat the whole deck changes by +0.05, under the mark of +0.50.",
    "for_it": "It counters a creature or an enchantment for good, or saves two Assassins from a wipe, which come back for {B}{B} each after a hit."
   },
   "Bender's Waterskin": {
@@ -10401,7 +10406,7 @@
     "Relic of Legends",
     "Commander's Sphere"
    ],
-   "why": "Its extra mana comes in the turns of the opponents, and the list holds few cards to spend it on there. Relic of Legends gives the extra mana in our own second main phase, one for each untapped legend, where the chain of Assassins and the five-color payment happen; Commander's Sphere becomes a card.",
+   "why": "A three mana rock whose extra untaps pay only for instants, and the deck spends its mana in its own second main phase. In its best seat the whole deck changes by +0.30, under the mark of +0.50.",
    "for_it": "Any color, untapped again in each opponent's turn, so Mana Leak never costs a land."
   },
   "Foreboding Ruins": {
@@ -10413,7 +10418,7 @@
     "Sulfurous Springs",
     "Dragonskull Summit"
    ],
-   "why": "Sulfurous Springs gives the same two colors with no card to show, and Dragonskull Summit is untapped beside any Swamp. In the whole-game simulation the Ruins and Sulfur Falls are level, and red with blue is the pair the payment lacks.",
+   "why": "Black or red, untapped only with a Swamp or Mountain in hand; late it enters tapped. In its best seat the whole deck changes by -0.11, under the mark of +0.50.",
    "for_it": "Black or red untapped early for no life, in most opening hands."
   },
   "Radiant Summit": {
@@ -10424,7 +10429,7 @@
    "better": [
     "Battlefield Forge"
    ],
-   "why": "Tapped unless two basics are already out, so in the first turns it costs tempo. Battlefield Forge gives red and white untapped from turn 1, and Glacial Fortress brings white with blue beside any Plains or Island.",
+   "why": "Red or white and no black; it enters untapped late. In its best seat the whole deck changes by +0.03, under the mark of +0.50.",
    "for_it": "It is a Mountain and a Plains by type, so it switches on the check lands."
   },
   "Hinterland Harbor": {
@@ -10436,7 +10441,7 @@
     "Underground River",
     "Woodland Cemetery"
    ],
-   "why": "No black, so it does not help Ezio on turn 2 nor {B}{B}. Underground River casts both early plays untapped, and Woodland Cemetery brings the green with black. The simulation wins 0.4 more games of a hundred by turn 10 without it.",
+   "why": "Green or blue without black, tapped unless a Forest or an Island is out: four cards of the list. In its best seat the whole deck changes by -0.04, under the mark of +0.50.",
    "for_it": "Green and blue are two of the scarcest colors of the payment."
   },
   "Woodland Chasm": {
@@ -10448,7 +10453,7 @@
     "Sulfurous Springs",
     "Woodland Cemetery"
    ],
-   "why": "It always enters tapped, and a deck that wants a play on each of the first four turns pays for that. Sulfurous Springs is untapped from turn 1, and Woodland Cemetery gives the same black and green untapped beside any Swamp.",
+   "why": "Black and green, always tapped, a Swamp and a Forest for the check lands. In its best seat the whole deck changes by -0.11, under the mark of +0.50.",
    "for_it": "A Swamp and a Forest by type, black and green in one card."
   },
   "Choked Estuary": {
@@ -10460,7 +10465,7 @@
     "Underground River",
     "Drowned Catacomb"
    ],
-   "why": "It has to show an Island or a Swamp card or it enters tapped, more often as the hand empties. Underground River gives the same two colors on any turn and Drowned Catacomb beside any Swamp; in the simulation a plain Swamp in its place already does slightly better.",
+   "why": "Blue or black, untapped only with an Island or a Swamp in hand; the hand is empty by turn 5 in this deck, so it then enters tapped. In its best seat the whole deck changes by +0.27, under the mark of +0.50.",
    "for_it": "Blue or black untapped on turn 1 or 2 in most hands, and no life lost."
   },
   "Jungle Shrine": {
@@ -10472,7 +10477,7 @@
     "Path of Ancestry",
     "Exotic Orchard"
    ],
-   "why": "It always enters tapped and gives neither black nor blue, the colors of every early play. Path of Ancestry, tapped as well, gives all five colors and a scry, and Exotic Orchard is untapped. An Island in its place wins one more game of a hundred by turn 15 in the simulation.",
+   "why": "Red, green or white, tapped, and no black. In its best seat the whole deck changes by -0.26, under the mark of +0.50.",
    "for_it": "Red, green and white from one land, three of the colors the five-color payment lacks most."
   },
   "Haytham Kenway": {
@@ -10486,8 +10491,12 @@
     "Royal Assassin",
     "Go for the Throat"
    ],
-   "why": "Royal Assassin destroys a tapped creature every turn and is an Assassin; Go for the Throat kills for good at two mana. Haytham is no Assassin, always costs four, and the exiled creatures come back when he leaves. His slot goes to Adéwalé: 0.6 more games of a hundred won by turn 10 and 1.35 by turn 15.",
-   "for_it": "Up to three blockers, one of each opponent, leave on the turn of the attack."
+   "why": "Exiles up to three creatures, one per opponent, for four mana; he is a Knight with protection from Assassins, so {B}{B} never pays for him, Ramses, Cover of Darkness and Arno do not count him, and a wipe gives all three back. In its best seat the whole deck changes by +0.24, under the mark of +0.50.",
+   "for_it": "Up to three blockers, one of each opponent, leave on the turn of the attack.",
+   "mentions": [
+    "Cover of Darkness",
+    "Ramses, Assassin Lord"
+   ]
   },
   "Haystack": {
    "class": "serious",
@@ -10498,8 +10507,11 @@
    "better": [
     "Swiftfoot Boots"
    ],
-   "why": "Swiftfoot Boots stop targeted removal without holding mana and give haste. Mana Leak stops the whole wipe where Haystack saves one creature and asks for two mana open every turn. Its slot goes to Thorn of the Black Rose: 2.0 more games of a hundred won by turn 15 and 1.2 fewer first deaths.",
-   "for_it": "Repeatable: one creature each turn cycle phases out of removal, a wipe or a bad block."
+   "why": "It phases one creature out each turn for {2}: it saves Ramses from removal or a wipe, but the two mana must stay open in every turn of the others, and the creature that hides does not block. In its best seat the whole deck changes by +0.25, under the mark of +0.50.",
+   "for_it": "Repeatable: one creature each turn cycle phases out of removal, a wipe or a bad block.",
+   "mentions": [
+    "Ramses, Assassin Lord"
+   ]
   },
   "Glacial Fortress": {
    "class": "serious",
@@ -10649,6 +10661,55 @@
     "Mortify"
    ],
    "why": "Four mana for one fight, and the attackers of this deck are small: they lose the fight against the blockers that matter."
+  },
+  "Godo, Bandit Warlord": {
+   "class": "serious",
+   "functions": [
+    "win_line",
+    "payoff"
+   ],
+   "better": [
+    "Ramses, Assassin Lord",
+    "Overpowering Attack"
+   ],
+   "why": "Six mana for a 3/3 that brings an Equipment, and the only one that ends the game is Helm of the Host. With the Helm replaced by a normal card the deck is about 0.8 worse than with a normal card in his place too: he helps the pair, not the plan, and the owner's rule is that each combo piece must also help alone.",
+   "for_it": "With Helm of the Host he makes combats without end, a win that does not need Ezio alive: the pair together is worth 2.2 games of a hundred."
+  },
+  "Helm of the Host": {
+   "class": "serious",
+   "functions": [
+    "win_line",
+    "payoff"
+   ],
+   "better": [
+    "Ramses, Assassin Lord",
+    "Overpowering Attack"
+   ],
+   "why": "Four mana and five more to equip before the first copy. With Godo replaced by a normal card the deck is about 0.8 worse than with a normal card in its place too: nine mana is a whole freerunning turn, and the owner's rule is that each combo piece must also help alone.",
+   "for_it": "Copies Ramses, Eivor or Ezio each combat with haste, and with Godo it wins on the spot."
+  },
+  "Dal R'El, Augment Orphan": {
+   "class": "no",
+   "functions": [
+    "ramp"
+   ],
+   "compared_as": "ramp",
+   "better": [
+    "Arcane Signet"
+   ],
+   "why": "Red or green mana only when a land enters, in a deck with one land drop a turn that needs {B}{B}; the body is no Assassin."
+  },
+  "Lwaxana Troi, Charming Guest": {
+   "class": "serious",
+   "functions": [
+    "payoff"
+   ],
+   "better": [
+    "Ramses, Assassin Lord",
+    "Overpowering Attack"
+   ],
+   "why": "She waits a turn, taps and needs {2} to repeat the trigger of ONE creature, in turns when the mana goes to Assassins after the first hit. She is no Assassin, so she does not start the freerunning turn, and Ezio's own trigger would have to be paid twice with five colors.",
+   "for_it": "A second trigger of Ramses, Unstoppable Slasher or an Ezio that connects can decide a game."
   }
  },
  "floors": {
@@ -10866,15 +10927,15 @@
   },
   {
    "out": "Hakoda, Selfless Commander",
-   "in": "Godo, Bandit Warlord",
+   "in": "Origin of the Hidden Ones",
    "margin": "clear",
-   "why": "In: Brings Helm of the Host straight onto the battlefield; the next copy of Godo makes combats without end, a win that does not need Ezio alive. Without the pair the list loses 3.33 W, and 3.14 at the hardest table. Out: Four mana for a body that is not an Assassin and does not get through; he must wait untouched on the battlefield until the wipe comes, and he does nothing against exile or bounce."
+   "why": "In: Four damage take a blocker or a small commander, then two Assassins with menace that start the freerunning turns, then a token for every attacker: three things the plan needs, each of them good alone. Out: Four mana for a body that is not an Assassin and does not get through; he must wait untouched on the battlefield until the wipe comes, and he does nothing against exile or bounce."
   },
   {
    "out": "Mana Leak",
-   "in": "Helm of the Host",
+   "in": "Lion Vulture",
    "margin": "clear",
-   "why": "In: With Godo it is a win in one card drawn; alone each combat adds a hasty copy of Ramses, Eivor or Ezio that is not legendary, so the attackers keep their triggers. Without the pair the list loses 3.33 W. Out: The deck spends its mana in its own turn to attack and pay freerunning costs, so two open mana in other turns are rare, and late in the game three mana are easy to pay. Real decks of this commander do not play it."
+   "why": "In: A flyer that grows and draws in every turn in which an opponent lost life, which this deck makes happen nearly every turn. The density sweep asks for 13 draw pieces and the list had 11, so the seat goes to the job that was short. Out: The deck spends its mana in its own turn to attack and pay freerunning costs, so two open mana in other turns are rare, and late in the game three mana are easy to pay. Real decks of this commander do not play it."
   },
   {
    "out": "Mechanical Glider",

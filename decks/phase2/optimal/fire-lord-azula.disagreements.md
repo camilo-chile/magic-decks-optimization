@@ -14,6 +14,7 @@ The simulator gains with the rival, but a card leaves only when the simulator, t
 | Electrodominance | Energybending | +0.51 | 55% of the real decks play it; the blind expert says in for it and out for the rival; the plan would fall under its minimum of removal (9) |
 | Everflowing Chalice | Notion Rain | +0.71 | the blind expert says in for it and out for the rival |
 | Haunted Cloak | Cathartic Reunion | +1.25 | the blind expert says in for it and out for the rival |
+| Haunted Cloak | Lwaxana Troi, Charming Guest | +0.55 | the blind expert says in for it and nothing for the rival |
 | Horizon Stone | Notion Rain | +1.00 | proven by the owner at the table |
 | Kolaghan's Command | Cathartic Reunion | +0.79 | the blind expert says in for it and out for the rival; the plan would fall under its minimum of removal (9) |
 | Mana Leak | Professor Zei, Anthropologist | +0.67 | the blind expert says in for it and close for the rival; the plan would fall under its minimum of protection (10) |

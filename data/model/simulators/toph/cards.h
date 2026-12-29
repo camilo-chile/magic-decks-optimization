@@ -497,4 +497,6 @@ X(T_THOPTER,"token Thopter 1/1","",CR|TKN|ART,1,1,FLY,0) \
 X(T_FACED,"token manifest 2/2","",CR|TKN,2,2,0,0) \
 X(T_GODO,"token Godo","",CR|TKN,3,3,HASTE,0) \
 X(T_BIG,"token group","",CR|TKN,1,1,0,0) \
-X(EARTH_RUMBLE,"Earth Rumble","3G",SOR,0,0,0,4)
+X(EARTH_RUMBLE,"Earth Rumble","3G",SOR,0,0,0,4) \
+X(DAL_REL,"Dal R'El, Augment Orphan","1RG",CR|LEG|HUM,3,3,0,3) \
+X(LWAXANA,"Lwaxana Troi, Charming Guest","1R",CR|LEG,2,2,0,2)

@@ -270,14 +270,6 @@
    "beats": "Badgermole",
    "why": "Earthbend 4 is a hasty 4/4 land at once, the 5/4 trampler untaps all our lands on a hit, and with Ashaya or the Coating he attacks without end. Badgermole gives trample and no finish."
   },
-  "Liquimetal Coating": {
-   "functions": [
-    "engine",
-    "removal"
-   ],
-   "beats": "Path to Exile",
-   "why": "With Toph out it makes Bumi a land, which ends the game when he connects; it also lets the Origin or the Resistance destroy any permanent. Toph can earthbend a creature it touches so that it returns if it dies, at a price: it becomes a 0/0 with two counters. Path is one answer to one creature."
-  },
   "Ashaya, Soul of the Wild": {
    "functions": [
     "payoff",
@@ -632,6 +624,16 @@
     "creature_body"
    ],
    "why": "Each land entry is a 5/5 and each one that dies is 3 damage, so the entries the deck already makes become a board that a wipe punishes the table for. Without it the final deck loses 0.42 W."
+  },
+  "Dal R'El, Augment Orphan": {
+   "functions": [
+    "ramp",
+    "payoff",
+    "draw",
+    "engine"
+   ],
+   "beats": "Liquimetal Coating",
+   "why": "Every land entry of our turn gives a mana, so a fetch, Harrow or an earthbent land that returns pays for the next spell, and with Toph out artifacts count too; later {3} turns a land into a card, and an earthbent land comes back for another entry. The whole deck wins 1.17 more games of a hundred with it, with all 12 pilots and at every harder table."
   }
  },
  "out": {
@@ -645,7 +647,7 @@
    "better": [
     "Reckless Fireweaver"
    ],
-   "why": "The Archers cost four, then five mana per activation for 2 damage to each opponent. Reckless Fireweaver costs two and does 1 for each artifact that enters, with no mana: with it the simulator wins 42 % by turn 10, with the Archers 39 %.",
+   "why": "Every 2 damage costs five mana, so the deck would stop making entries to use it; its plan is damage that comes with the entries at no price. In its best seat the whole deck changes by -0.38, under the mark of +0.50.",
    "for_it": "They need nothing else on the table, drain through any board and leave a 2/2 each time, so they win a stalled game with the commander gone."
   },
   "Legion Guildmage": {
@@ -658,7 +660,7 @@
    "better": [
     "Tannuk, Memorial Ensign"
    ],
-   "why": "Six mana and a tap for 3 damage to each opponent, once a turn on a 2/2. Ragost does the same 3 damage for {1} and an artifact that comes back, and Tannuk pings all three for each land with no mana.",
+   "why": "Six mana and a tap for 3 damage to each opponent; the deck would spend a whole turn, making no entry, on what three entries already do. In its best seat the whole deck changes by -0.20, under the mark of +0.50.",
    "for_it": "A two-mana body that is never dead: it taps a blocker or an attacker early and drains without any other piece late."
   },
   "Toph, the Blind Bandit": {
@@ -673,7 +675,7 @@
     "Bumi, Unleashed",
     "Toph, Hardheaded Teacher"
    ],
-   "why": "Nearly level in the model. She earthbends 2 once and is a big body with no trample or evasion, one chump block a turn. Toph, Hardheaded Teacher earthbends on every spell for one mana more, and Bumi, Unleashed earthbends 4 and gives another combat.",
+   "why": "She earthbends 2 once and then is a large body that one blocker stops; the deck gets one entry from her when the land dies and nothing on the later turns. In its best seat the whole deck changes by +0.30, under the mark of +0.50.",
    "for_it": "For three mana a fetch goes and returns at once, and with Ashaya plus Bombardment or Zuran Orb she is an endless loop that Chord finds."
   },
   "Druid Class": {
@@ -700,7 +702,7 @@
     "Rampaging Baloths",
     "Ashaya, Soul of the Wild"
    ],
-   "why": "Six mana, and only Forests entering count: the list has ten, and artifacts are lands with Toph but never Forests. Rampaging Baloths costs the same and counts every land, artifacts included.",
+   "why": "She counts Forests and dead ones, so half of the entries, the artifacts, pay nothing; the sweep adds a twelfth payoff with no gain, and she costs six. In its best seat the whole deck changes by +0.33, under the mark of +0.50.",
    "for_it": "With Ashaya out every creature is a Forest, so each one brings a 5/3, and she replays Forests from the graveyard."
   },
   "Embodiment of Fury": {
@@ -714,7 +716,7 @@
     "Rampaging Baloths",
     "Sabotender"
    ],
-   "why": "Its bodies are our own lands for one turn: each 3/3 that attacks costs a mana and a normal land that dies in combat is gone. For two mana more Rampaging Baloths makes 4/4s that stay; Sabotender turns the same entry into damage no blocker stops.",
+   "why": "It turns each entry into a hasty attacker, so it pays in combat only, and risks the real lands of a deck that needs them all; against wide boards the attackers trade. In its best seat the whole deck changes by -0.12, under the mark of +0.50.",
    "for_it": "Four mana, trample for every earthbent land, and a hasty 3/3 per entry on the turn it lands: with Bumi's extra combat it is a real kill."
   },
   "Embodiment of Insight": {
@@ -728,7 +730,7 @@
     "Springheart Nantuko",
     "Earthbender Ascension"
    ],
-   "why": "Five mana for 3/3s that last one turn and have no trample, so any small blocker stops them. Springheart Nantuko makes bodies that stay for two; Earthbender Ascension earthbends and adds a counter with trample for each entry.",
+   "why": "Five mana to animate lands with vigilance and no trample: the deck exposes its mana to blockers and removal and gets no damage past a wide board. In its best seat the whole deck changes by +0.06, under the mark of +0.50.",
    "for_it": "Vigilance is better than it looks: the earthbent lands attack and still tap for mana, and the bodies do not cost a land's mana as with Fury."
   },
   "Alibou, Ancient Witness": {
@@ -754,7 +756,7 @@
    "better": [
     "Reckless Fireweaver"
    ],
-   "why": "One damage to each opponent a turn plus one for each instant and sorcery we cast. Reckless Fireweaver counts every artifact that enters, returns included, and every token of Provisioner and Tracker: about 4 points more by turn 10. Arbaaz Mir also gains life.",
+   "why": "One damage a turn and one more for each instant or sorcery, eighteen in the list; the deck does two or three entries a turn, which it does not count. In its best seat the whole deck changes by -0.08, under the mark of +0.50.",
    "for_it": "Two mana, works on turn 3 without the commander or any other card, and blocks as a 0/3. The first card to take if the Fireweaver is missing."
   },
   "Bumi, Eclectic Earthbender": {
@@ -769,7 +771,7 @@
     "Bumi, Unleashed",
     "Hardened Scales"
    ],
-   "why": "Five mana for earthbend 1 and counters only when he attacks and survives. Bumi, Unleashed costs the same, earthbends 4 at once and has the endless combat with Ashaya or the Coating.",
+   "why": "His counters come when he attacks as a small body without evasion, so the deck gets one earthbend for five mana unless the table is already open. In its best seat the whole deck changes by +0.23, under the mark of +0.50.",
    "for_it": "Two counters on every land creature each attack grow a wide earthbent team fast, and with Ashaya and an outlet his entry is a loop."
   },
   "Badgermole": {
@@ -782,7 +784,7 @@
    "better": [
     "Bumi, Unleashed"
    ],
-   "why": "Five mana for earthbend 2 and trample. Bumi, Unleashed is the same price with twice the earthbend, trample on the body and a finish; one five-drop of this kind is what the curve bears beside Ashaya and two six-drops.",
+   "why": "Five mana for one earthbend and trample for lands with counters: the deck already earthbends for free each turn, and at five mana its curve holds the cards that end the game. In its best seat the whole deck changes by +0.24, under the mark of +0.50.",
    "for_it": "Trample on everything with a counter solves the chump blockers for the whole land army, and its entry loops with Ashaya and Bombardment."
   },
   "The Boulder, Ready to Rumble": {
@@ -796,7 +798,7 @@
     "Annie Joins Up",
     "Earthbender Ascension"
    ],
-   "why": "It earthbends only when it attacks, and as many as our creatures of power 4: one or two in most turns. Annie Joins Up costs the same, kills a creature and doubles Toph's own earthbend every turn without combat.",
+   "why": "He must attack to earthbend, as a 4/4 with no evasion at four mana, so the deck gets his value only on an open table. In its best seat the whole deck changes by +0.03, under the mark of +0.50.",
    "for_it": "Four mana for a 4/4 that counts itself, so it earthbends at least once per attack and grows with each earthbent land."
   },
   "Earth Kingdom General": {
@@ -810,7 +812,7 @@
     "Earthbender Ascension",
     "Toph, Hardheaded Teacher"
    ],
-   "why": "Four mana for one earthbend 2 and 2 life or so a turn. Earthbender Ascension does the earthbend for three, brings a land and keeps adding counters.",
+   "why": "A 2/2 with one earthbend at four mana, in the slot of the curve where Toph comes down; the deck would repeat in that turn what she does alone each turn. In its best seat the whole deck changes by +0.26, under the mark of +0.50.",
    "for_it": "With Ashaya and an outlet it loops, and the life each turn untaps Ragost."
   },
   "Haru, Hidden Talent": {
@@ -822,7 +824,7 @@
    "better": [
     "Toph, Hardheaded Teacher"
    ],
-   "why": "Earthbends when another Ally enters, and the list has four besides the commander. Toph, Hardheaded Teacher earthbends on each of the other spells too.",
+   "why": "He earthbends 1 each time another Ally enters, and the deck has about five with the commander, so in most games he is a small body that waits for company. In its best seat the whole deck changes by +0.02, under the mark of +0.50.",
    "for_it": "Two mana, and with Ashaya every Ally that dies comes back and earthbends itself again: a loop with any free outlet."
   },
   "Earthbending Lesson": {
@@ -834,7 +836,7 @@
     "Bumi, Unleashed",
     "Ba Sing Se"
    ],
-   "why": "Four mana at sorcery speed for one hasty 4/4 land. Bumi, Unleashed adds one mana and brings the same earthbend plus a 5/4 trampler that wins games.",
+   "why": "One earthbend 4 for four mana and no card afterwards; the deck gains one attacker and no entry, on the turn of its commander. In its best seat the whole deck changes by -0.11, under the mark of +0.50.",
    "for_it": "A surprise attacker that returns if it dies, and as a Lesson the Teacher puts two more counters on a land."
   },
   "Rockalanche": {
@@ -847,7 +849,7 @@
     "Bumi, Unleashed",
     "Seismic Tutelage"
    ],
-   "why": "X is the Forests in play: with ten in the list it is two or three on the turn it matters. Bumi, Unleashed always earthbends 4; Seismic Tutelage doubles what is already there each attack.",
+   "why": "One large land without evasion for three mana and six for the second use; it makes no entry, and a single blocker or removal spell undoes it. In its best seat the whole deck changes by +0.02, under the mark of +0.50.",
    "for_it": "Three mana, a second use from the graveyard, and with Ashaya every creature counts as a Forest."
   },
   "The Cave of Two Lovers": {
@@ -860,7 +862,7 @@
    "better": [
     "Earthbender Ascension"
    ],
-   "why": "It earthbends on its third turn and its land goes to the hand. Earthbender Ascension earthbends and puts the land onto the battlefield the turn it is cast, for one mana less.",
+   "why": "Four mana spread over three turns for tokens, a land in hand and one earthbend: each part is something the deck does already on the way. In its best seat the whole deck changes by +0.02, under the mark of +0.50.",
    "for_it": "It finds Secret Tunnel, the best carrier of Tutelage, and leaves two bodies for Bombardment."
   },
   "Awakening of Vitu-Ghazi": {
@@ -873,7 +875,7 @@
    "better": [
     "Seismic Tutelage"
    ],
-   "why": "Five mana for nine counters on one land, which a single chump blocker stops. Seismic Tutelage costs four, stays, and on Secret Tunnel its counters connect every turn; Make a Stand protects the counters already there for three.",
+   "why": "Five mana and a real land bet on one attacker with no evasion; the list wins by paying off every entry, and this makes none and loses a land for good when it is removed. In its best seat the whole deck changes by -0.00, under the mark of +0.50.",
    "for_it": "Instant and hasty: at the end of an opponent's turn, or on an unblockable Tunnel, it is 9 damage from nowhere and nine cards with Terrasymbiosis."
   },
   "Banefire": {
@@ -886,7 +888,7 @@
    "better": [
     "Bumi, Unleashed"
    ],
-   "why": "All our mana hits one of three players. Ragost gives 3 to each for {1} every turn, and Bumi turns the lands into attackers and attacks again after each hit.",
+   "why": "One spell for one opponent of three. The deck has much mana in the late turns, but it is made during entries, so what it lacks is something that repeats, not one large shot. In its best seat the whole deck changes by -0.31, under the mark of +0.50.",
    "for_it": "It cannot be countered or prevented from X 5 on, and it kills a creature when needed."
   },
   "Comet Storm": {
@@ -899,7 +901,7 @@
    "better": [
     "Goblin Bombardment"
    ],
-   "why": "Three targets for 5 each cost nine mana. Ragost does 9 damage around the table for {1} each turn, and Goblin Bombardment is the free outlet of two endless loops.",
+   "why": "To hit three players it asks for nine mana or more at once; the deck makes its mana in pieces while lands enter, and gains most from cards that count those entries. In its best seat the whole deck changes by -0.07, under the mark of +0.50.",
    "for_it": "Instant, one-sided wipe of several creatures in the middle game, and a finish that ignores blockers."
   },
   "Mindslaver": {
@@ -912,7 +914,7 @@
     "Goblin Bombardment",
     "Bumi, Unleashed"
    ],
-   "why": "Ten mana for the first turn (six and four), then four each round and Toph's only earthbend, so no fetch or Harvest comes back: some two entries a turn lost. It takes one opponent of three; the other two play on and unite against us, which is what happened when the owner played it. If she dies, or it is bounced, it does not return: nothing in the list fetches it or brings it back from the graveyard. Bumi, Unleashed ends the game with one connection, and Goblin Bombardment is the outlet of the loops at two mana.",
+   "why": "Ten mana and then four each round to take one opponent's turn. Two others stay free to act, the table unites against us, as the owner saw when he played it, and the simulator does not see that cost; it is his choice. In its best seat the whole deck changes by +0.51, but only in a seat that the blind expert or the real decks defend.",
    "for_it": "With Toph it is a lock without any other card: earthbent it comes back even when exiled, and against the last opponent it is a won game. It also lets us spend his removal on his friends."
   },
   "Overpowering Attack": {
@@ -923,7 +925,7 @@
    "better": [
     "Bumi, Unleashed"
    ],
-   "why": "One extra combat, for three mana only if Toph hit a player that turn, otherwise five. Bumi gives one at every hit, untaps the lands and stays for the next turns with four counters on a land.",
+   "why": "One extra combat that needs Toph to have connected or five mana; the attack must already be winning, so it adds to games that the deck wins. In its best seat the whole deck changes by +0.35, under the mark of +0.50.",
    "for_it": "The untap covers all attackers, not only lands, and with Tutelage it is one more doubling. A card of the owner."
   },
   "Unleash Fury": {
@@ -935,7 +937,7 @@
    "better": [
     "Seismic Tutelage"
    ],
-   "why": "It doubles the power of one creature for one combat, and does nothing if it is blocked. Seismic Tutelage doubles the counters for good at every attack, and Make a Stand works for the whole team, also in defense.",
+   "why": "It kills one opponent of three when an attacker is not blocked, and is a dead card on every other turn; the deck ends games over all three at once. In its best seat the whole deck changes by -0.15, under the mark of +0.50.",
    "for_it": "Two mana at instant speed: on an unblocked Secret Tunnel with 10 counters it is 20 damage by surprise."
   },
   "Wake the Past": {
@@ -948,7 +950,7 @@
     "Blossoming Tortoise",
     "Wrenn and Realmbreaker"
    ],
-   "why": "Seven mana, and our sacrificed artifacts mostly return by earthbend, so the graveyard holds two or three. Blossoming Tortoise puts land back for four and again at each attack.",
+   "why": "Seven mana for all the artifacts back, a win when the graveyard is full; but the artifacts of this deck return by themselves, so the graveyard seldom is. In its best seat the whole deck changes by +0.03, under the mark of +0.50.",
    "for_it": "After an artifact wipe it is a full rebuild and five or more entries at once."
   },
   "Bitter Work": {
@@ -962,7 +964,7 @@
     "Terrasymbiosis",
     "Ba Sing Se"
    ],
-   "why": "One card per attack with power 4, and one earthbend 4 a game for four mana. Terrasymbiosis draws two or three each turn without attacking.",
+   "why": "It draws only when a creature with power 4 attacks, so it adds cards in games that already go well and none while the deck rebuilds, which is when the hand is empty. In its best seat the whole deck changes by +0.62, but only in a seat that the blind expert or the real decks defend.",
    "for_it": "It sees each player attacked, so a spread attack can draw three, and the earthbend 4 is a real body late."
   },
   "Aang's Iceberg": {
@@ -974,7 +976,7 @@
     "Beast Within",
     "Fateful Absence"
    ],
-   "why": "Three mana for an exile that ends when the enchantment leaves. Beast Within costs the same, is final and hits lands; Fateful Absence takes a creature for two.",
+   "why": "The plan spends turns 3 to 5 on Toph and entries, so its answers must work for one or two mana or hit everything; at three mana this one competes with a landfall turn, and as an enchantment it is no land entry. In its best seat the whole deck changes by +0.02, under the mark of +0.50.",
    "for_it": "Flash, exile, any nonland permanent: it answers indestructible commanders and can be recast to the table's surprise by its own sacrifice."
   },
   "Abrade": {
@@ -986,7 +988,7 @@
     "Collective Resistance",
     "Fateful Absence"
    ],
-   "why": "Three damage misses most creatures worth a card after turn 5. Collective Resistance also destroys the artifact and can do three jobs at once; Fateful Absence kills any size for the same two mana.",
+   "why": "The deck meets early creatures with ten answers and gains no new kind of target here: three damage misses the large creatures that beat us late, and the artifact half is covered in six of the ten. In its best seat the whole deck changes by +0.02, under the mark of +0.50.",
    "for_it": "Early it kills the mana creature or the rock for two mana, whichever is there: it is never without a target."
   },
   "Allies at Last": {
@@ -999,7 +1001,7 @@
     "Fateful Absence",
     "Annie Joins Up"
    ],
-   "why": "It needs two creatures with power on our side, so it is dead on an empty board, just when a wipe or a commander has put us behind. Fateful Absence asks for nothing; Annie does 5 and stays.",
+   "why": "It needs creatures with power on our side, and before turn 5 the board is lands and artifacts, so the deck would hold a dead answer in the turns when it is behind. In its best seat the whole deck changes by +0.14, under the mark of +0.50.",
    "for_it": "With Toph and one more Ally it costs {G}, and two earthbent lands add their power, so it kills anything at instant speed without risk."
   },
   "Bumi Bash": {
@@ -1011,7 +1013,7 @@
     "Fateful Absence",
     "Swords to Plowshares"
    ],
-   "why": "Four mana at sorcery speed for one creature. Swords and Fateful Absence do it at instant speed for one and two.",
+   "why": "Four mana at sorcery speed in the turn of Toph or of two entries; the deck cannot answer a lethal attack or a combo with it. In its best seat the whole deck changes by -0.17, under the mark of +0.50.",
    "for_it": "With artifacts counted as lands the damage is ten or more by turn 7, and the second mode takes a problem land."
   },
   "Close Encounter": {
@@ -1023,7 +1025,7 @@
     "Fateful Absence",
     "Beast Within"
    ],
-   "why": "Needs a creature of ours with power at that moment. Fateful Absence needs none for the same two mana, and Beast Within takes any permanent for one more.",
+   "why": "Its damage is the power of a creature of ours, one to three in the early turns, so the deck would hold an answer that does not kill what beats it. In its best seat the whole deck changes by +0.24, under the mark of +0.50.",
    "for_it": "One-sided damage at instant speed, so the earthbent land never risks its counters."
   },
   "Dispatch": {
@@ -1035,7 +1037,7 @@
     "Swords to Plowshares",
     "Fateful Absence"
    ],
-   "why": "Until three artifacts are out it only taps a creature, and with about sixteen artifacts in 99 cards that is a middle-game state. Swords exiles from turn 1 and Fateful Absence kills on turn 2.",
+   "why": "One mana, but it only taps until three artifacts are on the table, so in the turns 2 to 4 when the deck has no blockers it does not remove anything. In its best seat the whole deck changes by +0.00, under the mark of +0.50.",
    "for_it": "One mana, exile, no gift to the opponent; Treasures, Foods and Clues count for metalcraft, so Provisioner turns it on alone."
   },
   "Earth Kingdom Jailer": {
@@ -1048,7 +1050,7 @@
     "Beast Within",
     "Fateful Absence"
    ],
-   "why": "Sorcery speed on a 3-mana body that any wipe removes, giving the permanent back, and it misses everything under mana value 3. Beast Within is instant and final.",
+   "why": "It misses everything of mana value two or less, and the exile ends when the small body dies, which happens in every wipe that the deck expects to survive. In its best seat the whole deck changes by +0.34, under the mark of +0.50.",
    "for_it": "A body and an answer in one card, and with Toph's Coating trick or Ashaya its return exiles again."
   },
   "Exorcise": {
@@ -1060,7 +1062,7 @@
     "Fateful Absence",
     "Origin of Metalbending"
    ],
-   "why": "A sorcery that misses creatures of power 3 or less, the engines that beat us most often. Fateful Absence kills any creature or planeswalker at instant speed for the same two mana; the Origin covers artifacts and enchantments at instant speed.",
+   "why": "A sorcery, so it does not stop a combo or an attack; the deck already takes its own turn for entries and wants its answers in the turns of the others. In its best seat the whole deck changes by +0.18, under the mark of +0.50.",
    "for_it": "Exile for two mana over three card types: it answers indestructible and recursive permanents that destroy effects do not. A card of the owner."
   },
   "Hardlight Containment": {
@@ -1072,7 +1074,7 @@
     "Swords to Plowshares",
     "Fateful Absence"
    ],
-   "why": "Sorcery speed, needs an artifact in play, and the creature returns when that artifact is destroyed, by a sweep or by one Naturalize. Swords exiles for one mana for good, and Fateful Absence works from an empty board at instant speed.",
+   "why": "It hangs from one of our artifacts, and this deck sacrifices and returns its artifacts all the time, so the exiled creature comes back when the engine works. In its best seat the whole deck changes by +0.27, under the mark of +0.50.",
    "for_it": "One white mana for any creature, no gift to its owner, and ward for the Coffin or the Lantern it sits on."
   },
   "Hunter's Bow": {
@@ -1098,7 +1100,7 @@
    "better": [
     "Haywire Mite"
    ],
-   "why": "Destroys for {2} and is gone. Haywire Mite costs one too, exiles for {G}, is an entry with Toph and returns when earthbent.",
+   "why": "It answers artifacts and enchantments, which six of the ten answers do, and as a creature that is not an artifact it neither enters as a land nor returns when it is sacrificed. In its best seat the whole deck changes by +0.27, under the mark of +0.50.",
    "for_it": "One mana, found by the Gearhulk, and when there is nothing to destroy it draws and puts a land onto the battlefield."
   },
   "Master's Rebuke": {
@@ -1110,7 +1112,7 @@
     "Fateful Absence",
     "Beast Within"
    ],
-   "why": "A bite that needs a creature of ours with power. Fateful Absence works on an empty board for the same mana, and Beast Within has no wrong target.",
+   "why": "Damage equal to the power of a creature of ours, and lands with two counters do not kill what beats the deck; before Toph it has nobody to use. In its best seat the whole deck changes by +0.24, under the mark of +0.50.",
    "for_it": "Instant, one-sided, hits planeswalkers, and an earthbent land with five counters kills nearly anything."
   },
   "Rocky Rebuke": {
@@ -1122,7 +1124,7 @@
     "Fateful Absence",
     "Beast Within"
    ],
-   "why": "The same bite without the planeswalkers, equally dead when we have no creature. Fateful Absence kills either with no board, and Beast Within takes any permanent for one mana more.",
+   "why": "The same weakness that the deck has early: no creature with power to hit with, so the spell is dead in the turns when it is behind. In its best seat the whole deck changes by +0.24, under the mark of +0.50.",
    "for_it": "Two green-heavy mana at instant speed, easy to cast on any hand of this deck."
   },
   "Return to Nature": {
@@ -1135,7 +1137,7 @@
     "Collective Resistance",
     "Soul-Guide Lantern"
    ],
-   "why": "One target per card. Collective Resistance destroys both an artifact and an enchantment and protects; Soul-Guide Lantern exiles whole graveyards and draws a card.",
+   "why": "Artifacts, enchantments or one graveyard card, targets that six of the ten answers cover, and it does nothing against the creatures that attack the deck. In its best seat the whole deck changes by +0.08, under the mark of +0.50.",
    "for_it": "Three modes at instant speed for two mana, so it always finds a target in a pod."
   },
   "Sandbenders' Storm": {
@@ -1148,7 +1150,7 @@
     "Fateful Absence",
     "Ba Sing Se"
    ],
-   "why": "Four mana for either half, and it misses creatures of power 3 or less. Fateful Absence kills any size for two; Ba Sing Se earthbends again each turn.",
+   "why": "Four mana for a conditional answer or for one earthbend, each half at a price that the deck does not pay anywhere else. In its best seat the whole deck changes by -0.11, under the mark of +0.50.",
    "for_it": "Never dead: at instant speed it is a big creature killed or a surprise 3/3 blocker, or a fetch cycle on their turn."
   },
   "Trapped in the Screen": {
@@ -1160,7 +1162,7 @@
     "Beast Within",
     "Fateful Absence"
    ],
-   "why": "A sorcery-speed exile for three that any enchantment removal undoes. Beast Within is instant, final and hits more types.",
+   "why": "Three mana at sorcery speed for an answer that leaves when an enchantment sweeper comes; it covers no target that the ten answers miss. In its best seat the whole deck changes by +0.10, under the mark of +0.50.",
    "for_it": "Ward {2} makes it hard to undo, and it exiles, so recursion and indestructible do not help them."
   },
   "Barrels of Blasting Jelly": {
@@ -1173,7 +1175,7 @@
     "Wayfarer's Bauble",
     "Fateful Absence"
    ],
-   "why": "It nets no mana (one in, one out) and its shot costs five and hits a creature only. Wayfarer's Bauble costs one too and brings a real land each cycle.",
+   "why": "An entry for one mana that filters and nets nothing; the shot costs five and hits a creature only, so the deck would pay a whole turn for an answer it holds for one or two mana. In its best seat the whole deck changes by +0.15, under the mark of +0.50.",
    "for_it": "A one-mana artifact that fixes any color once a turn from turn 1, and earthbent it is 5 damage every turn late."
   },
   "Blasphemous Act": {
@@ -1184,7 +1186,7 @@
    "better": [
     "Planar Outburst"
    ],
-   "why": "Thirteen damage kills Toph, the artifact creatures and every earthbent land with its counters, so we start again too. Planar Outburst leaves the lands, the Gearhulk and all counters standing.",
+   "why": "It clears everything for little mana and our lands come back, but the creatures that turn entries into damage die too; the deck keeps one wipe that spares the land army, and a second asks for a game where we are behind twice. In its best seat the whole deck changes by +0.05, under the mark of +0.50.",
    "for_it": "It costs one red mana against a real wide board, often on turn 5, where the Outburst always costs five, and earthbent lands return tapped. The closest call among the wipes."
   },
   "Boompile": {
@@ -1195,7 +1197,7 @@
    "better": [
     "Planar Outburst"
    ],
-   "why": "Four mana and a coin each turn, starting a turn later: the wipe we need arrives when the coin says. Planar Outburst arrives when cast.",
+   "why": "Half of the time nothing happens for four mana, and when it works Toph and the enchantments that draw and drain go with it; the deck cannot plan a turn around that. In its best seat the whole deck changes by -0.14, under the mark of +0.50.",
    "for_it": "With Toph out it is a repeatable wipe that spares all our lands and artifacts and that a pod must respect."
   },
   "Chain Reaction": {
@@ -1206,7 +1208,7 @@
    "better": [
     "Planar Outburst"
    ],
-   "why": "Four mana, and with six creatures out it deals 6 to ours as well, earthbent lands included. Planar Outburst spares them for one mana more.",
+   "why": "It costs four and needs a crowded table to kill what matters, and it takes our own creature payoffs along; the deck has one wipe for the lost board and wants the land army to survive it. In its best seat the whole deck changes by -0.12, under the mark of +0.50.",
    "for_it": "A mana cheaper, and the earthbent lands come back tapped, each one an entry."
   },
   "Hour of Revelation": {
@@ -1217,7 +1219,7 @@
    "better": [
     "Planar Outburst"
    ],
-   "why": "It destroys our eight enchantments, Wrenn and all our creatures with theirs, and if Toph is not out our artifacts too; it asks for {W}{W}{W} with 17 white lands of 38. Planar Outburst keeps the engine and asks for two.",
+   "why": "Three white in one spell in a deck with green as its main color, and it takes our enchantments and Toph with the rest, so we rebuild from lands without the engine. In its best seat the whole deck changes by -0.13, under the mark of +0.50.",
    "for_it": "For three mana on a normal table it takes every rock, enchantment and creature of three opponents and leaves our artifact-lands: the strongest swing of the pool when we hold few enchantments."
   },
   "Karn's Sylex": {
@@ -1228,7 +1230,7 @@
    "better": [
     "Planar Outburst"
    ],
-   "why": "Three mana, enters tapped, then X more at sorcery speed, and X of 3 to 5 takes our own drains with it. While it is out Redirect Lightning cannot be paid with life. Planar Outburst is one payment on the turn we need it.",
+   "why": "With X at the height of what beats us it also takes our payoffs, and it is slow by a turn; as wipe of a deck that is behind it comes too late. In its best seat the whole deck changes by +0.03, under the mark of +0.50.",
    "for_it": "Its exile cost brings it back when earthbent: a one-sided wipe of small permanents every turn while Toph lives."
   },
   "Organic Extinction": {
@@ -1239,7 +1241,7 @@
    "better": [
     "Planar Outburst"
    ],
-   "why": "Ten mana less our untapped artifacts, four or five on a good turn, and it kills the earthbent lands. Planar Outburst costs five whatever we have and spares them.",
+   "why": "Its price falls with artifacts, and the deck that is behind has few; it leaves artifact creatures alive on the other side and takes our creature payoffs. In its best seat the whole deck changes by -0.14, under the mark of +0.50.",
    "for_it": "With six artifacts it costs about the same and spares the Gearhulk and the Mite."
   },
   "Planar Cleansing": {
@@ -1264,7 +1266,7 @@
     "Planar Outburst",
     "Terrasymbiosis"
    ],
-   "why": "The wipe comes two turns later, everyone sees it, and each player keeps the best three. Planar Outburst acts at once. The two cards also go to an opponent.",
+   "why": "It gives cards at first and sweeps two turns later, with everybody warned; the deck needs its wipe on the turn when the table is about to kill it. In its best seat the whole deck changes by +0.33, under the mark of +0.50.",
    "for_it": "Three mana for two cards, an artifact exiled and a wipe that spares our artifact-lands. A card of the owner."
   },
   "Starfall Invocation": {
@@ -1276,7 +1278,7 @@
    "better": [
     "Planar Outburst"
    ],
-   "why": "Five mana destroys all creatures, earthbent lands too. Planar Outburst costs the same and spares lands and artifact creatures. Its endless loop with Dualcaster Mage costs eight mana, empties the board and only decks one opponent.",
+   "why": "Five mana for a clean table and one creature back; it is as slow as the wipe the deck has, and the turn that needs a second one is a turn in which the deck cannot rebuild and sweep. In its best seat the whole deck changes by -0.14, under the mark of +0.50.",
    "for_it": "With the gift it brings back Bumi or Moraug at once, and with the Mage it is a two-card combo now allowed."
   },
   "Dualcaster Mage": {
@@ -1290,7 +1292,7 @@
     "Goblin Bombardment",
     "Bumi, Unleashed"
    ],
-   "why": "Alone it copies a Harrow or a removal spell for three mana with two red. Its combo with Starfall Invocation leaves an empty table and one opponent without library. Goblin Bombardment is the outlet of two real loops, and Bumi ends the game from one connection with Ashaya or the Coating.",
+   "why": "The list holds no spell that closes a loop with it, so it waits in hand for somebody's spell while the deck wants permanents that count entries. In its best seat the whole deck changes by -0.05, under the mark of +0.50.",
    "for_it": "Flash and a copy of the opponent's best spell; two-card combos are allowed now and the pool has its partner."
   },
   "Appa, Steadfast Guardian": {
@@ -1314,7 +1316,7 @@
     "Redirect Lightning",
     "The Stasis Coffin"
    ],
-   "why": "Three mana and one more to guard a single legend against targeted effects only. Redirect Lightning protects any permanent for one red mana and turns the spell on them.",
+   "why": "Three mana and an equip for one legend in our own turn, so it covers neither a wipe nor the turn she lands. The deck protects the whole land army or answers at instant speed. In its best seat the whole deck changes by +0.08, under the mark of +0.50.",
    "for_it": "It is an artifact, an entry with Toph, and hexproof for the whole game."
   },
   "Swiftfoot Boots": {
@@ -1327,7 +1329,7 @@
     "The Stasis Coffin",
     "Redirect Lightning"
    ],
-   "why": "Two mana and {1} in our own turn to guard one creature from targeting; wipes and edicts still take it. Redirect Lightning acts on the winning turn and for any permanent; the Coffin guards us against attacks and burn each round.",
+   "why": "Two mana and an equip in our own turn, for one creature and against targeting only; the turn when she lands and the turn of a wipe stay uncovered. In its best seat the whole deck changes by +0.35, under the mark of +0.50.",
    "for_it": "Permanent, an entry with Toph, haste for Bumi so he attacks the turn he lands, and 38 % of the public Toph decks play it. One of the closest calls."
   },
   "Enter the Avatar State": {
@@ -1350,7 +1352,7 @@
     "The Stasis Coffin",
     "Redirect Lightning"
    ],
-   "why": "Two mana and two more each time to save one creature, and Toph phased out means our artifacts stop being lands until our turn. Redirect Lightning keeps her on the table and hurts them.",
+   "why": "It phases out one creature for two mana. With Toph gone until our turn the artifacts stop being lands, so the deck saves her and loses the engine for the round. In its best seat the whole deck changes by +0.32, under the mark of +0.50.",
    "for_it": "It repeats every turn, beats exile, wipes and bounce, and is an entry with Toph."
   },
   "Horrid Vigor": {
@@ -1375,7 +1377,7 @@
     "Hardened Scales",
     "Seismic Tutelage"
    ],
-   "why": "Three mana to move two or three counters when an earthbent land goes, one or two small gains a turn. Seismic Tutelage doubles a whole pile each attack; Hardened Scales adds from the first turn for one mana.",
+   "why": "It keeps the counters of dead lands, but those lands return and are earthbent again, so the deck saves size, which is not what limits it. In its best seat the whole deck changes by -0.02, under the mark of +0.50.",
    "for_it": "Every fetch cycle leaves its counters on another land, so the army grows although the lands keep dying, and it softens a wipe."
   },
   "Return the Favor": {
@@ -1387,7 +1389,7 @@
    "better": [
     "Redirect Lightning"
    ],
-   "why": "Three mana for one mode. Redirect Lightning does the same change of target for one red mana and life, and for the same three mana Make a Stand answers the wipe that no redirect touches.",
+   "why": "Two red held open in every turn cycle, in a deck whose third color is red by count; the turn that needs protection is the turn when the mana goes into entries. In its best seat the whole deck changes by +0.23, under the mark of +0.50.",
    "for_it": "Copying is real here: Toph's trigger, Harrow, or an opponent's best spell. A card of the owner, never dead."
   },
   "Ghostly Prison": {
@@ -1412,7 +1414,7 @@
     "Harrow",
     "Shared Roots"
    ],
-   "why": "Harrow is the same card with untapped lands, two mana better. Against Shared Roots it is even in the simulator, and Roots brings Toph a turn earlier: the built card stays.",
+   "why": "Two entries at instant speed for three mana, tapped. In the seat of a card of the same count its number is level, and as an extra piece it competes with draw, which the deck lacks more. In its best seat the whole deck changes by +0.62, but only in a seat that the blind expert or the real decks defend.",
    "for_it": "With an earthbent land it is three entries at instant speed, thins two basics and feeds the Tortoise. The next ramp card to enter."
   },
   "Burnished Hart": {
@@ -1426,7 +1428,7 @@
     "Heaped Harvest",
     "Cycle of Renewal"
    ],
-   "why": "Six mana in two payments for two lands, and {3} again each cycle. Heaped Harvest costs three, gives the first land at once and repeats for {2}.",
+   "why": "Six mana in total for its two lands. It repeats when earthbent, but by then the deck has the mana, and before that it delays Toph by a turn. In its best seat the whole deck changes by -0.06, under the mark of +0.50.",
    "for_it": "Colorless, a body, and earthbent it is three entries and two lands every turn, the biggest cycle of the pool."
   },
   "Explore": {
@@ -1440,7 +1442,7 @@
     "Rampant Growth",
     "Mishra's Bauble"
    ],
-   "why": "It needs a second land in hand to be ramp, and on turn 2 that costs the land of turn 3. Rampant Growth finds the color by itself.",
+   "why": "It needs a second land in hand to be an entry, and the deck keeps few because it plays them; without that land it is a cantrip on a turn meant for ramp. In its best seat the whole deck changes by +0.19, under the mark of +0.50.",
    "for_it": "It never costs a card, and late with a fetch in hand it is two entries and a draw for two mana."
   },
   "Elemental Teachings": {
@@ -1453,7 +1455,7 @@
     "Cycle of Renewal",
     "Harrow"
    ],
-   "why": "Five mana for two lands chosen by an opponent. Cycle of Renewal gives two basics for three at the same instant speed.",
+   "why": "Two lands for five mana, late for ramp and early for a finish; in the turns when the deck has five mana it wants the payoff that makes those lands count. In its best seat the whole deck changes by +0.44, under the mark of +0.50.",
    "for_it": "It can name Gruul Turf, Secret Tunnel, a fetch and a dual, and the two in the graveyard are fuel for the Tortoise."
   },
   "Mycosynth Wellspring": {
@@ -1466,7 +1468,7 @@
     "Ichor Wellspring",
     "Heaped Harvest"
    ],
-   "why": "It finds a basic for the hand, not the battlefield, and we play one land a turn. Ichor Wellspring draws any card; Heaped Harvest puts the land in play.",
+   "why": "It puts basics in the hand, not on the table, so it feeds one land drop a turn that the deck seldom misses; it is an entry and half a card. In its best seat the whole deck changes by +0.56, but only in a seat that the blind expert or the real decks defend.",
    "for_it": "Two basics from one card secure every land drop and thin the library, and it cycles with earthbend."
   },
   "Chromatic Star": {
@@ -1479,7 +1481,7 @@
     "Mishra's Bauble",
     "Soul-Guide Lantern"
    ],
-   "why": "One mana and one more to turn it over; the mana comes back only in color. Mishra's Bauble does the same for nothing and Soul-Guide Lantern adds the graveyards.",
+   "why": "A cheap entry that replaces itself and returns when earthbent, a piece of the kind the draw count asks for. In a seat with no dispute the deck stays level with it, and the copy is in use elsewhere. It was not in the draw blocks: every copy plays in the Spanish deck.",
    "for_it": "It fixes a color, draws even when destroyed or used as fuel for Harrow, and cycles for {1} that it returns."
   },
   "Nutrient Block": {
@@ -1492,7 +1494,7 @@
     "Soul-Guide Lantern",
     "Mishra's Bauble"
    ],
-   "why": "{2} for each card. Soul-Guide Lantern draws for {1} and exiles graveyards; the Bauble for zero.",
+   "why": "An entry for one mana and then two more for its card; what the draw count lacks is cards that come with the entries, and this one asks mana of the same turn. In its best seat the whole deck changes by +0.62, but only in a seat that the blind expert or the real decks defend.",
    "for_it": "Indestructible, so it survives artifact wipes, and its 3 life untaps Ragost."
   },
   "Brainstone": {
@@ -1505,7 +1507,7 @@
     "Mishra's Bauble",
     "Soul-Guide Lantern"
    ],
-   "why": "{2} each time and no card gained: three drawn, two put back. Mishra's Bauble gains one for free.",
+   "why": "An entry that sees three cards for two more mana and keeps one, best with a shuffle at hand; it improves the hand without making it larger, and late the deck runs out of cards, not of choice. In its best seat the whole deck changes by +0.11, under the mark of +0.50.",
    "for_it": "With a fetch or Harrow the two bad cards are shuffled away, which is real selection toward a combo piece."
   },
   "Boros Locket": {
@@ -1518,7 +1520,7 @@
     "Talisman of Conviction",
     "Ichor Wellspring"
    ],
-   "why": "Three mana, only red or white, and four colored mana for its two cards. Talisman of Conviction gives the same colors a turn earlier, and Ichor Wellspring draws its two for nothing more.",
+   "why": "Three mana for two of our three colors and then four colored mana for two cards; it slows the turn of Toph, and late the deck spends its mana on entries. In its best seat the whole deck changes by +0.27, under the mark of +0.50.",
    "for_it": "Two cards per cycle when earthbent is the most any rock here draws, and hybrid costs are easy late."
   },
   "Mind Stone": {
@@ -1531,7 +1533,7 @@
     "Talisman of Impulse",
     "Soul-Guide Lantern"
    ],
-   "why": "Colorless mana does not cast {R}{G}{W}. Talisman of Impulse makes a color on turn 2; for the card, Soul-Guide Lantern asks the same {1} and costs one less.",
+   "why": "A two-mana rock that becomes a card, useful at both ends of the game, but colorless when three colors are due; its number is level and the copy is Azula's.",
    "for_it": "A rock early and, earthbent, a card for {1} every turn late, so it is never a dead draw."
   },
   "Fellwar Stone": {
@@ -1542,7 +1544,7 @@
    "better": [
     "Talisman of Conviction"
    ],
-   "why": "Its color depends on the opponents' lands. Talisman of Conviction always gives red or white, our scarcer colors; the measured difference is 0.4 points for Toph by turn 4, noise, so the built card stays.",
+   "why": "Two mana and usually one of our colors, the kind of rock that puts Toph down on turn 3; it raises the deck a little and the copy plays in Ezio.",
    "for_it": "In a pod of three it usually gives any of our colors, without damage."
   },
   "Selesnya Signet": {
@@ -1554,7 +1556,7 @@
     "Talisman of Conviction",
     "Arcane Signet"
    ],
-   "why": "It needs {1} to make {G}{W}, so it does nothing alone after Toph taps us out, and it never makes red. Talisman of Conviction gives red or white by itself.",
+   "why": "It ramps on turn 2 and is an entry later, but it needs another mana to work and makes no red; one more ramp piece adds a third of a point to the deck, under the mark. In its best seat the whole deck changes by +0.87, but only in a seat that the blind expert or the real decks defend.",
    "for_it": "It turns a colorless mana from Sol Ring or Secret Tunnel into two of the three colors of the commander."
   },
   "Everflowing Chalice": {
@@ -1567,7 +1569,7 @@
     "Talisman of Conviction",
     "Mishra's Bauble"
    ],
-   "why": "For {2} it makes colorless: in the Talisman's slot Toph by turn 4 falls from 82.2 to 80.4 %. As a zero-mana entry, Mishra's Bauble also draws.",
+   "why": "At two it is colorless mana for a commander with three colors, at zero a bare entry; both help a little and neither changes the turn on which the deck starts. In its best seat the whole deck changes by +0.71, but only in a seat that the blind expert or the real decks defend.",
    "for_it": "It scales: free entry and loop piece at zero, a rock at two, two mana at four."
   },
   "Bender's Waterskin": {
@@ -1578,7 +1580,7 @@
    "better": [
     "Great Divide Guide"
    ],
-   "why": "Three mana for one mana, though in every turn. Great Divide Guide gives a color to all lands for two, and Wood Elves for the same three is a land entry and a body.",
+   "why": "Three mana before Toph delays her a turn. The mana on the opponents' turns has few buyers here, because most of the deck acts in its own main phase. In its best seat the whole deck changes by +0.36, under the mark of +0.50.",
    "for_it": "It untaps in each opponent's turn, so it pays Swords, the Mite and part of the Coffin without touching our lands."
   },
   "Relic of Legends": {
@@ -1590,7 +1592,7 @@
     "Wrenn and Realmbreaker",
     "Great Divide Guide"
    ],
-   "why": "It is one mana without a legend, and Toph is the only sure one. Wrenn and Realmbreaker gives mana to every artifact-land, survives artifact removal and digs a card; in Wrenn's slot the Relic measured a tie. Great Divide Guide fixes the lands before Toph for one mana less.",
+   "why": "Three mana on the turn before Toph. Its second mana needs a legend untapped, and in the turns when that would matter the deck has only her.",
    "for_it": "The first pass undersold it: tapping a legend needs no haste, so with Toph out it costs one net mana on arrival and gives two or three every turn, any color."
   },
   "Abundant Growth": {
@@ -1603,7 +1605,7 @@
     "Mishra's Bauble",
     "Great Divide Guide"
    ],
-   "why": "One mana, a card and one color, but it is no artifact, so no entry, and the land that carries it cannot be sacrificed. Mishra's Bauble costs nothing and repeats.",
+   "why": "It fixes one land and replaces itself, but under Toph an enchantment is no land, so the deck gets a card without the entry that its cheap permanents are chosen for. In its best seat the whole deck changes by +0.86, but only in a seat that the blind expert or the real decks defend.",
    "for_it": "It never costs a card, fixes on turn 1, and on an idle artifact it creates a mana that lasts."
   },
   "Foundry Inspector": {
@@ -1616,7 +1618,7 @@
     "Lotus Cobra",
     "Great Divide Guide"
    ],
-   "why": "It saves one on each of 16 artifacts, half of them at zero or one mana already. Lotus Cobra returns a mana for every entry, artifacts included.",
+   "why": "He saves one mana on each of about fourteen artifacts, many of which cost zero or one, and as a creature he dies in every wipe: little mana and late. In its best seat the whole deck changes by +0.13, under the mark of +0.50.",
    "for_it": "An artifact body itself, it makes the turns with Harvest, Coating and Coffin cheaper and the one-mana ones free."
   },
   "Horizon Stone": {
@@ -1629,7 +1631,7 @@
     "Great Divide Guide",
     "Lotus Cobra"
    ],
-   "why": "Five mana to keep what we did not spend, and the deck has sinks at any moment: Ba Sing Se, Clues, Ragost, the Cave. Lotus Cobra makes new mana with every entry for two.",
+   "why": "It keeps mana between turns. This deck makes mana with the entry and spends it in the same main phase, and at five mana it takes the turn of a payoff. In its best seat the whole deck changes by -0.14, under the mark of +0.50.",
    "for_it": "With Cobra's landfall mana and Bumi's untaps it stores a turn's surplus to pay both six-drops the next. A proven card of the owner in Azula."
   },
   "Heartbeat of Spring": {
@@ -1641,7 +1643,7 @@
     "Lotus Cobra",
     "Tireless Provisioner"
    ],
-   "why": "It doubles our lands and those of three opponents, who untap before us. Lotus Cobra and Tireless Provisioner give extra mana only to us, and they close the Nantuko loop as well as it does.",
+   "why": "It doubles the mana of all four players, and a deck that wins some turns after its engine starts gives three opponents more than it takes.",
    "for_it": "With seven lands it is seven more mana the turn after, enough for a six-drop and a Chord in the same turn."
   },
   "Energybending": {
@@ -1654,7 +1656,7 @@
     "Mishra's Bauble",
     "Great Divide Guide"
    ],
-   "why": "One turn of basic types and a card for {2}. Great Divide Guide gives the colors every turn, the Bauble the card for nothing.",
+   "why": "A cantrip with a burst of mana that needs Toph and four artifacts untapped; before that it is a card for two mana with no entry. In its best seat the whole deck changes by +0.28, under the mark of +0.50.",
    "for_it": "With five idle artifact-lands it nets three mana and a card at instant speed, and it is a Lesson."
   },
   "Crystalline Crawler": {
@@ -1669,7 +1671,7 @@
     "Great Divide Guide",
     "Hardened Scales"
    ],
-   "why": "Four mana, the turn of Toph, and returned by earthbend it enters without the counters, a plain 1/1. Great Divide Guide costs two and does not depend on counters.",
+   "why": "It costs the same four mana as Toph and gives part of it back; the deck would choose between its commander and a mana source, and she always goes first. In its best seat the whole deck changes by +0.10, under the mark of +0.50.",
    "for_it": "Cast with three colors it returns three mana at once, four with Scales, and earthbent it adds a mana of any color each turn."
   },
   "Storm-Kiln Artist": {
@@ -1682,7 +1684,7 @@
    "better": [
     "Tireless Provisioner"
    ],
-   "why": "Four mana, and Treasures for our 17 instants and sorceries only. Tireless Provisioner costs three and makes one for every land entry, almost three a turn.",
+   "why": "Treasures for each instant and sorcery, and the list has eighteen, mostly answers that wait for a target; the mana would come in the wrong turns. In its best seat the whole deck changes by +0.08, under the mark of +0.50.",
    "for_it": "It copies nothing but turns each Harrow, Swords or free Swat into a mana, and with 16 artifacts it hits hard."
   },
   "Altanak, the Thrice-Called": {
@@ -1697,7 +1699,7 @@
     "Blossoming Tortoise",
     "Rampant Growth"
    ],
-   "why": "Its discard needs a land in the graveyard, so on turn 2 it is dead where Rampant Growth is not; later it returns one land once. Blossoming Tortoise returns one on each attack.",
+   "why": "The seven-mana body is never the plan and the discard needs a land in the graveyard, while earthbend sends the dead lands back to the battlefield and leaves the graveyard thin. In its best seat the whole deck changes by +0.48, under the mark of +0.50.",
    "for_it": "Two mana at instant speed that cannot be countered, a fetch returned is two entries, and late it is an 8/8 trampler that draws when targeted."
   },
   "Kyoshi Island Plaza": {
@@ -1709,7 +1711,7 @@
    "better": [
     "Heaped Harvest"
    ],
-   "why": "Alone it counts itself: four mana, one basic. Heaped Harvest is three mana, one basic now and one each cycle.",
+   "why": "Four mana for one basic in a list with no other Shrine, on the turn of Toph: the deck pays double for an entry. In its best seat the whole deck changes by +0.14, under the mark of +0.50.",
    "for_it": "An enchantment that brings a land untouched by creature or artifact removal."
   },
   "Cathartic Reunion": {
@@ -1721,7 +1723,7 @@
     "Seismic Sense",
     "Terrasymbiosis"
    ],
-   "why": "Two cards from hand to see three: a net loss with the Reunion itself, and dead with an empty hand. Seismic Sense takes the best of six or more for one mana.",
+   "why": "It turns three cards into three, so the deck ends with no more than it had, and it must hold two spare cards in a plan that empties its hand on purpose. In its best seat the whole deck changes by +0.33, under the mark of +0.50.",
    "for_it": "Discarded lands are not lost with the Tortoise, and it turns two late basics into three cards. A card of the owner."
   },
   "Tome of Legends": {
@@ -1733,7 +1735,7 @@
     "Stocking the Pantry",
     "Soul-Guide Lantern"
    ],
-   "why": "After its first page it draws only if Toph enters again or attacks, and a 3/3 without evasion that keeps our artifacts as lands should not attack. Stocking the Pantry counts every earthbend instead.",
+   "why": "A card when Toph enters or attacks, and she should not attack; it is a cheap entry and about one card a game. The deck gains from it only in a ramp seat, and level or less where no seat is disputed. It was not in the draw blocks: every copy plays in Azula.",
    "for_it": "Two mana, an entry and a sure card; earthbent and sacrificed it returns with a new page. A card of the owner."
   },
   "Reckless Handling": {
@@ -1745,7 +1747,7 @@
     "Brightglass Gearhulk",
     "Chord of Calling"
    ],
-   "why": "It finds one artifact and may discard it at random; measured in three different slots it wins nothing beyond the error. Brightglass Gearhulk finds two and leaves a body; Chord puts Bumi or Baloths into play.",
+   "why": "It finds an artifact, and the pieces that decide games here are creatures and enchantments; the random discard can also take the card it found. In its best seat the whole deck changes by +0.01, under the mark of +0.50.",
    "for_it": "Two mana for the Coating, the Coffin or the Orb, and 2 damage to all when it discards an artifact; with Bumi in hand it completes the fastest win of the list."
   },
   "True Ancestry": {
@@ -1757,7 +1759,7 @@
     "Toph, Hardheaded Teacher",
     "Blossoming Tortoise"
    ],
-   "why": "It needs a good card dead already, so it is a poor draw in the first five turns. Toph, Hardheaded Teacher returns a spell and stays as an engine; Blossoming Tortoise returns a land to the battlefield at each attack.",
+   "why": "It returns any permanent and leaves a Clue, good after a wipe and dead before turn 5; one more piece of recursion adds +0.17 to the deck because earthbend already returns what dies. In its best seat the whole deck changes by +0.84, but only in a seat that the blind expert or the real decks defend.",
    "for_it": "Two mana, any permanent: a destroyed Moraug, Bumi or Coating back in hand, a Clue, and a Lesson for the Teacher."
   },
   "Reconstruct History": {
@@ -1794,7 +1796,7 @@
     "Hardened Scales",
     "Seismic Tutelage"
    ],
-   "why": "It grows our counters when opponents commit crimes, so its value is in their hands. Hardened Scales acts on each of our triggers from turn 1 for one mana.",
+   "why": "It proliferates when opponents target something, which the deck cannot cause; the counters on two or three lands grow by one a round at most. In its best seat the whole deck changes by +0.44, under the mark of +0.50.",
    "for_it": "In a pod somebody is targeted nearly every turn, each time all earthbent lands grow, and as an artifact it returns with its two counters."
   },
   "Surge Conductor": {
@@ -1821,7 +1823,7 @@
     "Gruul Turf",
     "Ba Sing Se"
    ],
-   "why": "Colorless, and five mana with its own tap for one counter on each. Ba Sing Se makes green and earthbends 2 for three.",
+   "why": "Colorless, with a proliferate at four mana; counters sit on two or three lands at a time, so the deck gains little size and risks its colors. In its best seat the whole deck changes by +0.26, under the mark of +0.50.",
    "for_it": "It costs no spell slot and late, with four earthbent lands, it is four power a turn at instant speed."
   },
   "Strionic Resonator": {
@@ -1833,8 +1835,11 @@
     "Annie Joins Up",
     "Springheart Nantuko"
    ],
-   "why": "{2} each time for one copied trigger. Annie Joins Up copies them all for nothing. Measured against six cards of the list it never gained more than a point.",
-   "for_it": "Two mana, an entry, and a second earthbend each turn is a second fetch cycle; with Bumi's trigger it untaps itself again and again."
+   "why": "Two mana for each copied trigger, and with Bumi a loop. Without him the deck pays for what one more entry gives; the loop needs both drawn, and the measured whole deck loses. In its best seat the whole deck changes by -0.07, under the mark of +0.50.",
+   "for_it": "Two mana, an entry, and a second earthbend each turn is a second fetch cycle; with Bumi's trigger it untaps itself again and again.",
+   "mentions": [
+    "Bumi, Unleashed"
+   ]
   },
   "Lithoform Engine": {
    "class": "serious",
@@ -1859,7 +1864,7 @@
     "Rampaging Baloths",
     "Sakura-Tribe Elder"
    ],
-   "why": "Mana for size: X of 2 costs four for a 2/2 and two flyers. Returned by earthbend it enters with X 0, dies at once and gives nothing the second time. Rampaging Baloths makes a 4/4 for each land that enters.",
+   "why": "It grows with mana and leaves flyers that serve no part of the plan; counters are wanted on lands, where they feed draw, and its best use asks for turns with nothing else to do. In its best seat the whole deck changes by +0.02, under the mark of +0.50.",
    "for_it": "Earthbent it is a land with extra counters, each one a flyer when it dies, so it is insurance against wipes and good fuel for Bombardment."
   },
   "Steel Overseer": {
@@ -1871,7 +1876,7 @@
    "better": [
     "Hardened Scales"
    ],
-   "why": "It counts only artifact creatures: the Gearhulk, the Mite, itself and an earthbent artifact. Hardened Scales grows every earthbent land.",
+   "why": "It grows artifact creatures, and the lands that Toph earthbends are few at a time; it must also live a turn and stay untapped, in a deck that expects wipes. In its best seat the whole deck changes by +0.19, under the mark of +0.50.",
    "for_it": "With haste from an earthbend it starts at once, and an early Overseer that survives grows every turn."
   },
   "Meticulous Excavation": {
@@ -1884,7 +1889,7 @@
     "Goblin Bombardment",
     "Redirect Lightning"
    ],
-   "why": "{2}{W} a time, only in our turn, and the permanent must be cast again. Goblin Bombardment resets earthbent artifacts for free; Redirect Lightning protects in their turn, the Excavation cannot.",
+   "why": "Three mana each time, only in our turn, to cast again what we return; earthbend gives the deck the same second entry without mana. In its best seat the whole deck changes by -0.20, under the mark of +0.50.",
    "for_it": "One mana to cast, and with spare mana it buys back the entry of the Gearhulk, Solemn or the Harvest as often as we can pay; cheap artifacts become a land entry for {2}{W} plus their cost."
   },
   "Meteor Sword": {
@@ -1897,7 +1902,7 @@
     "Beast Within",
     "Annie Joins Up"
    ],
-   "why": "Seven mana for a removal spell. Beast Within does it for three at instant speed; to repeat the Sword we need Toph's earthbend, an outlet and a full turn each time.",
+   "why": "Seven mana to destroy one permanent; the deck reaches that mana, but it is the turn in which it should win. In its best seat the whole deck changes by -0.10, under the mark of +0.50.",
    "for_it": "With Toph, an earthbent Sword and Bombardment destroy any permanent, lands included, every turn: a slow lock on three opponents."
   },
   "Astral Cornucopia": {
@@ -1910,7 +1915,7 @@
     "Mishra's Bauble",
     "Sol Ring"
    ],
-   "why": "Three mana for one, six for two. At X 0 it is a free entry and nothing else, where Mishra's Bauble draws.",
+   "why": "For zero it is a bare entry and for three it is one mana on the turn of Toph; the twenty ramp pieces are counted on to put her down on turn 3 or 4, and this one does not. In its best seat the whole deck changes by +0.39, under the mark of +0.50.",
    "for_it": "A zero-mana artifact for the Gruul Turf loop and for Fireweaver, and a land that never costs a card's mana early."
   },
   "The Mycosynth Gardens": {
@@ -1922,7 +1927,7 @@
     "Urza's Cave",
     "Gruul Turf"
    ],
-   "why": "Colorless, and to copy an artifact it pays its value again, late. Urza's Cave finds the land we need and returns when earthbent.",
+   "why": "Colorless until it copies an artifact, and the copy costs mana; as a land it delays the three colors of Toph. In its best seat the whole deck changes by +0.31, under the mark of +0.50.",
    "for_it": "A land that becomes a second Sol Ring for {1} or a second Harvest, without using a spell slot."
   },
   "Haunted Cloak": {
@@ -1935,7 +1940,7 @@
     "Bumi, Unleashed",
     "Secret Tunnel"
    ],
-   "why": "Three mana and an equip for one attacker: earthbent lands already have haste. Secret Tunnel gives real evasion as a land.",
+   "why": "Three mana and an equip each turn for one attacker, while the damage of the deck comes mostly from entries; the lands that Toph earthbends have haste already. In its best seat the whole deck changes by +0.35, under the mark of +0.50.",
    "for_it": "Haste and trample for Baloths or Ashaya, vigilance on an earthbent land that still taps, and an entry with Toph."
   },
   "Hookblade": {
@@ -1946,7 +1951,7 @@
    "better": [
     "Secret Tunnel"
    ],
-   "why": "Flying for one creature, and two mana to move it when that land dies. Secret Tunnel cannot be blocked at all, is itself the attacker and costs a land drop.",
+   "why": "Flying for one creature that must live a turn first; most of our attackers are lands that change every turn, so the deck pays the equip again and again. In its best seat the whole deck changes by +0.26, under the mark of +0.50.",
    "for_it": "Two mana, attaches free on entry, and Tutelage with Hookblade is a clock over any ground board. A card of the owner."
   },
   "Senu, Keen-Eyed Protector": {
@@ -1959,7 +1964,7 @@
     "Secret Tunnel",
     "Sakura-Tribe Elder"
    ],
-   "why": "A small flyer whose return needs a legend of ours unblocked, and our legends are not attackers except Bumi. Secret Tunnel connects each turn without help.",
+   "why": "A small flyer that returns only with an unblocked legend, and our legends stay at home to keep the artifacts as lands; the return is not modelled, so this is judgment.",
    "for_it": "Two mana, blocks flyers, scries, dodges removal by exiling itself and comes back attacking for free. A card of the owner."
   },
   "Lightning Axe": {
@@ -1985,7 +1990,7 @@
     "Valakut Exploration",
     "Tireless Tracker"
    ],
-   "why": "Three mana for each card, which must be played the same turn. Valakut Exploration exiles a playable card for each entry with no mana; Tracker's Clue costs {2} and waits.",
+   "why": "Three mana for each card, to be played in the same turn: the deck pays an entry's price for a card and has no mana left to use it; judged by hand, he is a declared blind card.",
    "for_it": "A real sink with no limit per turn: with Cobra and nine lands it is three cards every turn from one creature."
   },
   "United Front": {
@@ -1999,7 +2004,7 @@
     "Bumi, Unleashed",
     "Hardened Scales"
    ],
-   "why": "X tokens that wait a turn and die to any wipe. Bumi puts four counters on a land and attacks again at each hit, and Hardened Scales adds to every counter for one mana.",
+   "why": "X tokens with counters that wait a turn and die to the first wipe; they enter once and are not lands, so none of the eleven payoffs counts them. In its best seat the whole deck changes by +0.09, under the mark of +0.50.",
    "for_it": "It is a whole army from an empty board, and the counter on every earthbent land draws through Terrasymbiosis and Pantry."
   },
   "Ancient Den": {
@@ -2011,7 +2016,7 @@
     "Clifftop Retreat",
     "Battlefield Forge"
    ],
-   "why": "One color, and artifact removal takes it. Clifftop Retreat gives white or red; basics, which twelve cards of the list can fetch, cover the single-color sources.",
+   "why": "One color in a three-color mana base whose commander asks for all three, exposed to every artifact sweeper; as a land drop it is one entry, which any land gives. In its best seat the whole deck changes by +0.18, under the mark of +0.50.",
    "for_it": "Untapped white that pings with Arbaaz and Fireweaver when played, and Ragost can eat it."
   },
   "Great Furnace": {
@@ -2023,7 +2028,7 @@
     "Game Trail",
     "Battlefield Forge"
    ],
-   "why": "A red source that dies to artifact removal, does not turn on Crag or Clifftop Retreat and cannot be fetched. Game Trail makes two colors. In a Mountain's place it measured 82.1 against 82.2 % for Toph by turn 4.",
+   "why": "A red source with no second color and exposed to artifact sweepers; the deck needs green on turn 1 and all three colors on turn 3. In its best seat the whole deck changes by +0.13, under the mark of +0.50.",
    "for_it": "It costs nearly nothing over a Mountain and adds a hit with Arbaaz and Fireweaver each time it enters."
   },
   "Darksteel Citadel": {
@@ -2035,7 +2040,7 @@
     "Secret Tunnel",
     "Ba Sing Se"
    ],
-   "why": "Colorless in a deck of three colors, and resistance is little since earthbent lands return. Secret Tunnel, our colorless land, cannot be blocked.",
+   "why": "Colorless on the turns when three colors are due. Being indestructible matters little to a deck whose earthbent lands return when they die. In its best seat the whole deck changes by +0.18, under the mark of +0.50.",
    "for_it": "Indestructible: earthbent it blocks all day, carries Tutelage without risk and stays after a wipe with its counters."
   },
   "Rustvale Bridge": {
@@ -2047,7 +2052,7 @@
     "Clifftop Retreat",
     "Furycalm Snarl"
    ],
-   "why": "Always tapped. Clifftop Retreat and Furycalm Snarl make the same colors untapped on the turns when Toph is due.",
+   "why": "Always tapped, in the two lesser colors; it survives sweepers, and the lands of this deck already return. In its best seat the whole deck changes by +0.03, under the mark of +0.50.",
    "for_it": "Indestructible and an artifact: it pings with Arbaaz and Fireweaver and carries counters through a wipe."
   },
   "Slagwoods Bridge": {
@@ -2059,7 +2064,7 @@
     "Rootbound Crag",
     "Game Trail"
    ],
-   "why": "Always tapped, while Rootbound Crag and Game Trail are the same pair untapped with 15 basics to support them.",
+   "why": "Red and green, always tapped; one more tapped land raises the odds of Toph on turn 5, and it brings no second entry in exchange. In its best seat the whole deck changes by +0.14, under the mark of +0.50.",
    "for_it": "Red and green, indestructible, and one more artifact for Ragost and the drains."
   },
   "Thornglint Bridge": {
@@ -2071,7 +2076,7 @@
     "Sunpetal Grove",
     "Fortified Village"
    ],
-   "why": "Always tapped. Sunpetal Grove and Fortified Village give green or white at once with 16 basics behind them.",
+   "why": "Green and white, the right pair, and always tapped; the deck accepts a tapped land only when it brings a second entry. In its best seat the whole deck changes by +0.17, under the mark of +0.50.",
    "for_it": "Green and white that survives any destroy effect, a safe home for Tutelage and its counters."
   },
   "Jungle Shrine": {
@@ -2083,7 +2088,7 @@
     "Vibrant Cityscape",
     "Furycalm Snarl"
    ],
-   "why": "The three colors, a turn late. Vibrant Cityscape is a turn late too, finds the color, gives two entries and cycles every turn with Toph. In Furycalm Snarl's slot the Shrine measured 82.6 against 82.2 %, noise.",
+   "why": "Three colors, one turn late. The deck has four lands that lose tempo on purpose because they give two entries; this one loses it and gives one. In its best seat the whole deck changes by +0.37, under the mark of +0.50.",
    "for_it": "It is the best fixer the list lacks: in Urza's Cave's slot Toph arrives by turn 4 in 83.6 % of the games instead of 82.2 %."
   },
   "Radiant Summit": {
@@ -2094,7 +2099,7 @@
    "better": [
     "Furycalm Snarl"
    ],
-   "why": "Tapped before two basics are out, just when red or white is urgent. Furycalm Snarl needs only a basic in hand. Measured 82.6 against 82.2 %: a tie, and the built card stays.",
+   "why": "The two lesser colors, tapped until two basics are out, and no spell of the list finds it; the basics that the searchers fetch are worth more to the plan. In its best seat the whole deck changes by +0.27, under the mark of +0.50.",
    "for_it": "It is a Mountain and a Plains by type, so it turns on the Crag, the Grove and the Retreat, and enters untapped from turn 3 on."
   },
   "Rumble Arena": {
@@ -2106,7 +2111,7 @@
     "Exotic Orchard",
     "Command Tower"
    ],
-   "why": "A color costs {1}, so on turn 4 it does not cast Toph with four lands. Exotic Orchard gives the color free against three opponents.",
+   "why": "It fixes for one mana, so in the first four turns the deck pays a mana for its colors and Toph comes later; the scry does not return that. In its best seat the whole deck changes by +0.35, under the mark of +0.50.",
    "for_it": "Any color late, a scry on every entry, also when it returns, and vigilance once earthbent: it attacks and taps."
   },
   "Spire of Industry": {
@@ -2118,7 +2123,7 @@
     "Exotic Orchard",
     "Battlefield Forge"
    ],
-   "why": "Without an artifact it is colorless, and most hands have none by turn 3: in the Snarl's slot Toph by turn 4 falls to 80.8 %. Exotic Orchard works from turn 1.",
+   "why": "It needs an artifact on the table to give color, and about one hand in five has seen none by turn 3, so the deck would have colorless mana on the turns that decide. In its best seat the whole deck changes by +0.18, under the mark of +0.50.",
    "for_it": "With Toph out and 16 artifacts it is any color, untapped, for one life."
   },
   "Cabaretti Courtyard": {
@@ -2131,7 +2136,7 @@
     "Evolving Wilds",
     "Gruul Turf"
    ],
-   "why": "It sacrifices itself on entering, so it is never there for Toph's end-step trigger. Evolving Wilds waits for it and repeats every turn. In the Snarl's slot Toph by turn 4 falls to 81.5 %.",
+   "why": "Two entries on the turn it is played and none later, since it is gone before the end step in which Toph could earthbend it; the fetch lands of the list wait for her and repeat. In its best seat the whole deck changes by +0.56, but only in a seat that the blind expert or the real decks defend.",
    "for_it": "Two entries with no activation and one life for Ragost the moment it is played."
   },
   "Kyoshi Village": {
@@ -2144,7 +2149,7 @@
     "Fortified Village",
     "Soul-Guide Lantern"
    ],
-   "why": "Tapped, and {4} for the card. Fortified Village gives the same colors untapped.",
+   "why": "A tapped dual, one entry, with a card for five mana when the deck has better sinks; three more tapped lands and Toph comes a turn later. In its best seat the whole deck changes by +0.07, under the mark of +0.50.",
    "for_it": "It replaces itself late, and earthbent it is a card every turn for {4} without a spell slot."
   },
   "Omashu City": {
@@ -2157,7 +2162,7 @@
     "Game Trail",
     "Soul-Guide Lantern"
    ],
-   "why": "Tapped on the turns that count; the card costs {4}. Game Trail makes red or green at once.",
+   "why": "A tapped dual with a card at five mana; what the deck needs from a land is a color on time or a second entry. In its best seat the whole deck changes by +0.13, under the mark of +0.50.",
    "for_it": "A dual that becomes a card in long games, and again each turn with an earthbend."
   },
   "Sun-Blessed Peak": {
@@ -2170,7 +2175,7 @@
     "Clifftop Retreat",
     "Soul-Guide Lantern"
    ],
-   "why": "Tapped, and its card asks {4}. Clifftop Retreat is the same pair, untapped with any of 13 basics.",
+   "why": "A tapped dual with a late card; four tapped lands is what the plan accepts, and all four give a second entry. In its best seat the whole deck changes by -0.08, under the mark of +0.50.",
    "for_it": "The hardest color pair of the deck on a land that late in the game is a card every turn."
   },
   "Buried Ruin": {
@@ -2183,7 +2188,7 @@
     "Urza's Cave",
     "Wrenn and Realmbreaker"
    ],
-   "why": "Colorless, and it returns one artifact to hand for {2}. Urza's Cave puts any land onto the battlefield, the Turf included.",
+   "why": "A colorless land in three colors for one artifact back; earthbend already returns the artifacts that die as lands, so few pieces wait in the graveyard. In its best seat the whole deck changes by +0.17, under the mark of +0.50.",
    "for_it": "It answers a destroyed Coating, Harvest or Coffin at no spell slot, and earthbent it does it again."
   },
   "Rogue's Passage": {
@@ -2195,7 +2200,7 @@
    "better": [
     "Secret Tunnel"
    ],
-   "why": "{4} each turn for one creature. Secret Tunnel is unblockable for free as an earthbent attacker and offers the same help for two creatures that share a type.",
+   "why": "Four mana each turn for one attacker, and colorless; most of the damage of the deck needs no attack at all, so it would be used in few games. In its best seat the whole deck changes by +0.11, under the mark of +0.50.",
    "for_it": "It works for any creature: Ashaya as large as our lands or a land with Tutelage kills a player from behind any board."
   },
   "Adrestia": {
@@ -2273,7 +2278,7 @@
    ],
    "compared_as": "other",
    "better": [],
-   "why": "Four mana before it copies one Harrow or Swords a turn, and with 17 instants and sorceries the seventh deals 20 damage to us."
+   "why": "Four mana before it copies anything, on the turn of Toph, in a deck with about 17 instants and sorceries; its counters also deal 20 damage to us in a long game."
   },
   "Firebender Ascension": {
    "class": "no",
@@ -2282,9 +2287,10 @@
    ],
    "compared_as": "engine",
    "better": [
-    "Liquimetal Coating"
+    "Elsewhere Flask",
+    "Annie Joins Up"
    ],
-   "why": "It needs four attack triggers from our own creatures before it copies one, and Bumi and the Tortoise are the main ones with such a trigger."
+   "why": "It needs four attack triggers of our own creatures to wake, and only two or three creatures of the list have one; as an enchantment it is no entry with Toph."
   },
   "Citanul Hierophants": {
    "class": "no",
@@ -2295,7 +2301,7 @@
    "better": [
     "Talisman of Conviction"
    ],
-   "why": "Four mana on Toph's turn for green mana from creatures, earthbent lands that could already tap included; it dies to the same removal that hits the team."
+   "why": "Four mana on the turn of Toph, for mana from creatures that in this deck are mostly lands that already tap for it."
   },
   "Abstergo Entertainment": {
    "class": "no",
@@ -2318,7 +2324,7 @@
    "better": [
     "Redirect Lightning"
    ],
-   "why": "Two mana to save one creature from one color with a counter; Redirect Lightning costs one red mana, covers any permanent and hurts the caster."
+   "why": "It saves one creature from one color for two mana; what sets this deck back is losing artifacts, lands and enchantments with her, and it covers none of them."
   },
   "Electrodominance": {
    "class": "no",
@@ -2341,7 +2347,7 @@
    "better": [
     "Fateful Absence"
    ],
-   "why": "Seven mana less the artifacts in play, and each sacrifice costs {1} for one damage; Goblin Bombardment does it free from turn 2."
+   "why": "Seven mana less the artifacts in play, and then a mana and an artifact for each point of damage: the deck would eat its own lands to do little by little what its entries do for nothing."
   },
   "Trusty Boomerang": {
    "class": "no",
@@ -2352,7 +2358,7 @@
    "better": [
     "Redirect Lightning"
    ],
-   "why": "With Toph each recast is a land entry, but the round trip of cast, equip and use costs three mana to tap one creature."
+   "why": "With Toph each recast is an entry, but the round trip costs three mana to tap one creature; the deck finds entries at one mana each."
   },
   "Verge Rangers": {
    "class": "no",
@@ -2364,7 +2370,7 @@
    "better": [
     "Soul-Guide Lantern"
    ],
-   "why": "It plays lands from the library only while an opponent has more lands, and with Toph our artifacts count as lands, so that is rare after turn 5."
+   "why": "They play lands from the top only while an opponent has more lands, and this deck is ahead on lands from turn 4 or 5 because its artifacts count."
   },
   "Raucous Audience": {
    "class": "no",
@@ -2384,7 +2390,8 @@
    ],
    "compared_as": "engine",
    "better": [
-    "Liquimetal Coating"
+    "Elsewhere Flask",
+    "Annie Joins Up"
    ],
    "why": "Three mana and two attacks on players before the first discover 4 at sorcery speed; the drain plan attacks late."
   },
@@ -2398,7 +2405,7 @@
    "better": [
     "Fateful Absence"
    ],
-   "why": "Four mana to exile a permanent that its owner casts again for {2}: a delay, and with Toph it cannot reset our own artifacts because they are lands."
+   "why": "Four mana on the turn of Toph for a delay of one permanent, and with her in play our artifacts are lands, so he cannot reuse them either."
   },
   "Water Tribe Rallier": {
    "class": "no",
@@ -2410,7 +2417,7 @@
    "better": [
     "Soul-Guide Lantern"
    ],
-   "why": "Each look costs five taps of artifacts, creatures or lands and finds a creature of power 3 or less in the top four, or nothing; the big pieces, Bumi and Baloths, are out of its reach."
+   "why": "Five taps a look for a creature of power 3 or less among four cards; the creatures that win games in this deck are larger, and the taps are the mana of its entries."
   },
   "Aang's Defense": {
    "class": "no",
@@ -2563,7 +2570,7 @@
    "better": [
     "Sakura-Tribe Elder"
    ],
-   "why": "Six mana; its airbend mode targets only our nonland permanents, so artifacts and earthbent lands are excluded under Toph."
+   "why": "Six mana, and the airbend reaches only nonland permanents: under Toph that leaves out the artifacts and the animated lands, which are most of the board."
   },
   "Apple of Eden, Isu Relic": {
    "class": "no",
@@ -2653,7 +2660,7 @@
    "better": [
     "Soul-Guide Lantern"
    ],
-   "why": "Four mana and a discard to draw two and make two Treasure tokens, which are not lands under Toph."
+   "why": "Four mana and a discard on the turn of Toph; the Treasures are tokens, so they are not lands with her and give the deck no entry."
   },
   "Blazing Crescendo": {
    "class": "no",
@@ -2777,7 +2784,8 @@
    ],
    "compared_as": "engine",
    "better": [
-    "Liquimetal Coating"
+    "Elsewhere Flask",
+    "Annie Joins Up"
    ],
    "why": "Only shaves one generic mana from one card type and makes no mana, so as a rock it is worse than any signet."
   },
@@ -2883,7 +2891,7 @@
     "Valakut Exploration",
     "Tannuk, Memorial Ensign"
    ],
-   "why": "A +3/+1 pump with a Clue; the Clue is a token, so it is not even a land with Toph."
+   "why": "A pump for one attacker in a deck that wins with the damage of its entries, and the Clue is a token, so it is not a land with Toph."
   },
   "Curator Beastie": {
    "class": "no",
@@ -3389,7 +3397,7 @@
    ],
    "compared_as": "other",
    "better": [],
-   "why": "Borrows a creature for one turn at sorcery speed; only with Goblin Bombardment on the table does it not go back."
+   "why": "Three mana to borrow a creature for a turn: the threat goes back to its owner, and the deck has only one free way to sacrifice it."
   },
   "Galadhrim Bow": {
    "class": "no",
@@ -4757,16 +4765,16 @@
    "why": "A tapped red-white dual with scry 1."
   },
   "The Aesir Escape Valhalla": {
-   "class": "no",
+   "class": "serious",
    "functions": [
     "counters",
     "recursion"
    ],
-   "compared_as": "counters",
    "better": [
     "Hardened Scales"
    ],
-   "why": "Three-chapter Saga that needs a big permanent card in the graveyard to do much."
+   "why": "A Saga is no artifact, so Toph does not make it a land and it is no entry. It needs a dear permanent in the graveyard, takes two turns to give the counters to ONE creature and then goes back to the hand, while the plan spends its turns 3 to 5 on Toph and entries.",
+   "for_it": "It returns itself and the exiled card to the hand, so in a long game it repeats life, counters and a card."
   },
   "The Animus": {
    "class": "no",
@@ -4862,7 +4870,8 @@
    ],
    "compared_as": "engine",
    "better": [
-    "Liquimetal Coating"
+    "Elsewhere Flask",
+    "Annie Joins Up"
    ],
    "why": "Manifest dread once; the upper door needs six mana for attack-only double strike."
   },
@@ -5203,7 +5212,7 @@
    "better": [
     "Fateful Absence"
    ],
-   "why": "Five mana to exile one permanent; far costlier than Swords, Beast Within or Exorcise."
+   "why": "Five mana for one exile is a whole turn without entries for this deck, which answers threats with what is left after its own play."
   },
   "Zuko's Offense": {
    "class": "no",
@@ -5228,7 +5237,7 @@
     "Bumi, Unleashed",
     "Rampaging Baloths"
    ],
-   "why": "Eleven mana over one or two turns for a win that uses nothing the deck does, and with the Helm drawn or exiled he is a plain 3/3. Bumi, Unleashed gives the extra combats at five with four counters on a land, and Rampaging Baloths turns the land entries that come anyway into 4/4s.",
+   "why": "Alone he fetches nothing here and is a six-mana body; with Helm of the Host he is a complete win for eleven mana, which the deck can pay. Both copies are in Azula, so it is an exchange between decks and not a cut. In its best seat the whole deck changes by -0.19, under the mark of +0.50.",
    "for_it": "The fastest finish by far in the simulator: with the Helm the ideal list won 56 games of a hundred by turn 10, this one about 41; he wins alone from an empty board."
   },
   "Helm of the Host": {
@@ -5241,7 +5250,7 @@
     "Annie Joins Up",
     "Bumi, Unleashed"
    ],
-   "why": "Four mana and five to equip before the first copy, and the creature must live until combat. Annie Joins Up doubles every trigger of our legends for four mana and deals 5 to a creature on entry; Bumi, Unleashed ends the game from one connection.",
+   "why": "Nine mana before the first copy unless Godo brings it, and the copies of our creatures are small; without him the deck has no use for it, with him it is the exchange described for Godo. In its best seat the whole deck changes by -0.03, under the mark of +0.50.",
    "for_it": "Untouched it copies the Gearhulk, Baloths or Moraug each combat, and with Godo it is a complete win."
   },
   "Path to Exile": {
@@ -5253,7 +5262,7 @@
     "Swords to Plowshares",
     "Stroke of Midnight"
    ],
-   "why": "It answers creatures only and gives a land to the opponent. Swords to Plowshares is the same mana with life instead, and Stroke of Midnight takes the artifact or enchantment that locks or combos as well, which creature removal cannot.",
+   "why": "One mana and exile, as good an answer as the ten of the list, held out only by the number: the answers stay at ten, nobody claims that one of them is worse, and the copy is Ezio's. In its best seat the whole deck changes by +0.26, under the mark of +0.50.",
    "for_it": "One mana at instant speed that exiles, the cheapest tempo there is on the turn of Toph."
   },
   "Deflecting Swat": {
@@ -5264,7 +5273,7 @@
    "better": [
     "Redirect Lightning"
    ],
-   "why": "It covers one target, and the earthbent army dies to wipes, which aim at nothing. Make a Stand saves the whole team from those, and Redirect Lightning turns the removal spell around for one red mana and life.",
+   "why": "Free while Toph is out, so it guards the winning turn without slowing the entries; it raises the deck, and only the copy stops it.",
    "for_it": "Free while Toph is out, so the winning turn spends all its mana with protection up, and it covers exile and bounce."
   },
   "Inscription of Abundance": {
@@ -5279,7 +5288,7 @@
     "Beast Within",
     "Chaos Warp"
    ],
-   "why": "As an answer it needs a creature of ours bigger than theirs and only touches creatures. Beast Within and Chaos Warp take any permanent from an empty board for one mana more; as counters it is two on one creature, where Hardened Scales works every turn.",
+   "why": "Each mode is small in this list: few creatures to fight with, life that is not under pressure, counters that Toph gives free; it needs six mana to be more than one of them. In its best seat the whole deck changes by +0.17, under the mark of +0.50.",
    "for_it": "Two mana and never dead: two counters that draw two with Terrasymbiosis, life, or a fight with an earthbent land that returns if it dies. The owner's card."
   },
   "Chromatic Lantern": {
@@ -5292,7 +5301,7 @@
     "Great Divide Guide",
     "Wrenn and Realmbreaker"
    ],
-   "why": "Great Divide Guide gives the same color from every land and Ally for one mana less and is there on turn 2; Wrenn and Realmbreaker does it for the artifact-lands and also digs. The three-mana place goes to a land entry, level with the Lantern in the simulator.",
+   "why": "It makes every artifact a rock of any color once Toph is out, which is mana the deck then has in excess; before her it is a three-mana rock on the turn she should come. In its best seat the whole deck changes by +0.45, under the mark of +0.50.",
    "for_it": "Fixes all three colors on turn 3, survives creature removal, and with Toph out every artifact taps for mana."
   },
   "Titania, Protector of Argoth": {
@@ -5306,7 +5315,7 @@
     "Rampaging Baloths",
     "Blossoming Tortoise"
    ],
-   "why": "Five mana with a double green for one 5/3 at a time, and only when a land of ours dies. Rampaging Baloths makes a body for each entry, two or three a turn, without losing anything, and Blossoming Tortoise returns a land now and at each attack. Level in the simulator (40 against 41).",
+   "why": "She pays when a land dies, about once a turn here, and returns one on entry; she was the next payoff of the sweep, whose curve is flat after eleven. In its best seat the whole deck changes by +0.94, but only in a seat that the blind expert or the real decks defend.",
    "for_it": "A wipe or our own sacrifices leave 5/3s behind, the best insurance for an army of earthbent lands."
   },
   "Solemn Simulacrum": {
@@ -5320,7 +5329,7 @@
    "better": [
     "Heaped Harvest"
    ],
-   "why": "Four mana on the turn of Toph, the slowest of 21 ramp cards: with an empty card in his place the deck wins as often (18.8 against 18.7 of a hundred by turn 10). Heaped Harvest repeats for {2} and Wood Elves bring a dual or a Forest untapped for three.",
+   "why": "Four mana on the turn of Toph for one land, and its card waits until it dies; the ramp sweep gives +0.33 for one more piece, under the mark, and this card gives as much. In its best seat the whole deck changes by +0.64, but only in a seat that the blind expert or the real decks defend.",
    "for_it": "Two entries, a card when it dies and a body that blocks; earthbent it fetches again each time."
   },
   "Arbaaz Mir": {
@@ -5376,7 +5385,6 @@
     "removal"
    ],
    "better": [
-    "Liquimetal Coating",
     "Annie Joins Up",
     "Swords to Plowshares",
     "Fateful Absence"
@@ -5413,6 +5421,33 @@
    ],
    "why": "Four mana for one fight that needs a creature of ours already on the table, so it does nothing after a wipe; the deck keeps answers that work from an empty board.",
    "for_it": "It adds an earthbent land and removes a creature with the same card."
+  },
+  "Liquimetal Coating": {
+   "class": "serious",
+   "functions": [
+    "engine",
+    "removal"
+   ],
+   "better": [
+    "Dal R'El, Augment Orphan",
+    "Annie Joins Up"
+   ],
+   "why": "It earthbends nothing by itself: it gives Toph's trigger a creature to touch and makes Bumi a land for the win. The deck draws both in few games, and in the others the seat is an entry and nothing more, which costs the plan half a game of a hundred. In its best seat the whole deck changes by -1.17, under the mark of +0.50.",
+   "for_it": "28 % of the real decks play it and the blind expert wants it: with Toph and Bumi it is a win for two mana.",
+   "mentions": [
+    "Bumi, Unleashed"
+   ]
+  },
+  "Lwaxana Troi, Charming Guest": {
+   "class": "serious",
+   "functions": [
+    "engine"
+   ],
+   "better": [
+    "Annie Joins Up"
+   ],
+   "why": "She does nothing on the turn she lands: from the next one, {2} and her tap repeat the trigger of ONE creature, while the main triggers of the deck are of artifacts, enchantments and Toph at the end of the turn. The two mana and the turn cost an entry, and the whole deck loses in four of the five seats and gains nothing in the fifth.",
+   "for_it": "Two mana for a second Toph trigger every turn, or two more tokens per landfall with Omnath or the Baloths."
   }
  },
  "floors": {
@@ -5449,8 +5484,8 @@
    "why": "Kills from Secret Tunnel in three attacks with no other card; the owner has won with it."
   },
   "engine": {
-   "card": "Liquimetal Coating",
-   "why": "An entry for two mana that makes Bumi a land and the game end when he connects."
+   "card": "Elsewhere Flask",
+   "why": "Two mana for an entry and a card, and with Toph out it comes back to do it again; an engine has to give this much when it is the only one on the battlefield."
   },
   "payoff": {
    "card": "Springheart Nantuko",
@@ -5548,9 +5583,9 @@
   },
   {
    "out": "Path to Exile",
-   "in": "Liquimetal Coating",
-   "margin": "slight",
-   "why": "One answer less, eight instant or repeatable ones remain, against a two-mana entry that ends the game with Bumi and lets the Origin and the Resistance destroy any permanent: 41 % against 38 % by turn 10 with another card in its slot. Stroke of Midnight and Chaos Warp stay, so the answers to any permanent are as many as today."
+   "in": "Dal R'El, Augment Orphan",
+   "margin": "clear",
+   "why": "Every land entry of our turn gives a mana, so a fetch, Harrow or an earthbent land that returns pays for the next spell, and with Toph out artifacts count too; later {3} turns a land into a card, and an earthbent land comes back for another entry. The whole deck wins 1.17 more games of a hundred with it, with all 12 pilots and at every harder table."
   },
   {
    "out": "Arbaaz Mir",

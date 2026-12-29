@@ -20,7 +20,6 @@
     "Ashaya, Soul of the Wild",
     "Blossoming Tortoise",
     "Bumi, Unleashed",
-    "Liquimetal Coating",
     "Rampaging Baloths",
     "Seismic Tutelage",
     "The Earth King",
@@ -87,7 +86,8 @@
     "Earthbender Ascension",
     "Rampaging Baloths",
     "Omnath, Locus of Rage",
-    "Moraug, Fury of Akoum"
+    "Moraug, Fury of Akoum",
+    "Dal R'El, Augment Orphan"
    ],
    "needed_by": "early"
   },
@@ -156,7 +156,6 @@
     "Talisman of Conviction",
     "The Stasis Coffin",
     "Brightglass Gearhulk",
-    "Liquimetal Coating",
     "Elsewhere Flask",
     "Commander's Sphere"
    ],
@@ -262,7 +261,6 @@
   "Ichor Wellspring": "draw",
   "Mishra's Bauble": "draw",
   "Soul-Guide Lantern": "draw",
-  "Liquimetal Coating": "engine",
   "Tireless Tracker": [
    "draw",
    "payoff"
@@ -337,6 +335,10 @@
   "Commander's Sphere": [
    "ramp",
    "draw"
+  ],
+  "Dal R'El, Augment Orphan": [
+   "ramp",
+   "payoff"
   ]
  },
  "bad_when_drawn": {

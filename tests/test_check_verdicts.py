@@ -240,6 +240,39 @@ def test_a_card_that_leaves_the_draft_needs_its_reason_too():
     has(cv.evidence_problems(final, verdicts, {"cards": {}}), f"{gone}: no measurement")
 
 
+def test_a_mandatory_card_can_be_for_some_decks_only():
+    listed = {"cards": ["Sol Ring", "Ramses"], "only_in": {"Ramses": ["ezio"]}}
+    assert cv.mandatory_for("ezio", listed) == {cv.key("Sol Ring"), cv.key("Ramses")}
+    assert cv.mandatory_for("toph", listed) == {cv.key("Sol Ring")}
+
+
+def test_a_reason_may_name_only_partners_and_must_agree_with_the_list():
+    v = {"in": {"Gale": {"why": "The only answer of the deck."}, "Toph, Hardheaded Teacher": {"why": "Entries."}},
+         "out": {"Storm": {"why": "Gale kills any creature for two mana at instant speed."}}}
+    has(cv.wording_problems(v, None, "Toph, the First Metalbender"), "Storm: the reason names Gale")
+    v["out"]["Storm"]["mentions"] = ["Gale"]
+    assert cv.wording_problems(v, None, "Toph, the First Metalbender") == []
+    v["out"]["Storm"] = {"why": "Five mana on the turn of Toph, in a deck that keeps its mana when a gale blows."}
+    assert cv.wording_problems(v, None, "Toph, the First Metalbender") == []
+    has(cv.wording_problems(v, {"cards": {"Gale": {"fit": "The gain is small, so it stays out of the list."}}}), "Gale: it is IN but")
+    has(cv.wording_problems(v, {"cards": {"Storm": {"fit": "It passes the mark: an open decision for the owner."}}}), "Storm: it is OUT but")
+
+
+def test_a_combo_piece_must_help_alone():
+    pieces = cv.combo_pieces([["Godo", "Helm"], ["Boss", "Coffin"], ["Boss", "Orb", "Turf", "Teacher"]], ["Boss"], ["Turf"])
+    assert pieces == {"Godo": {"Helm"}, "Helm": {"Godo"}, "Orb": {"Teacher"}, "Teacher": {"Orb"}}  # the commander is no partner
+    row = lambda d, w: {"without": w, "rivals": {"A": {"delta_W": d}, "B": {"delta_W": d}}}  # noqa: E731
+    good = {"cards": {"Godo": row(.1, ["Helm"]), "Helm": row(-.4, ["Godo"]), "Orb": row(.8, ["Teacher"]), "Teacher": row(0, ["Orb"])}}
+    assert not cv.combo_problems(pieces, good)
+    has(cv.combo_problems(pieces, None), "Godo: a combo piece with no measurement alone")
+    good["cards"]["Helm"] = row(-.8, ["Godo"])  # the case of 2026-12-27: great as a pair, bad alone
+    has(cv.combo_problems(pieces, good), "Helm: alone it is -0.80")
+    hub, notes = {"Reversal": {"A", "B", "C"}}, []  # three different partners: broad synergy, shown to the owner instead of refused
+    assert not cv.combo_problems(hub, {"cards": {"Reversal": row(-.6, ["A", "B", "C"])}}, notes) and "-0.60" in notes[0]
+    good["cards"]["Orb"] = row(.8, [])
+    has(cv.combo_problems(pieces, good), "Orb: measured alone with Teacher still in the deck")
+
+
 if __name__ == "__main__":
     for test_name, fn in list(globals().items()):
         if test_name.startswith("test_") and callable(fn):

@@ -62,18 +62,19 @@ static int returnLand(State&s,bool any=true);
 static void landfall(State&s,int idx){ s.entN++; int id=idx>=0?s.p[idx].id:0;
  if(s.won||s.dead)return;
  if(HAS(LOTUS_COBRA)&&s.ourTurn&&s.inMain)s.fl[7]=(u8)std::min(100,s.fl[7]+s.cnt[LOTUS_COBRA]);
- if(HAS(TIRELESS_PROVISIONER))treasure(s,s.cnt[TIRELESS_PROVISIONER]); if(HAS(TIRELESS_TRACKER))clueTok(s,s.cnt[TIRELESS_TRACKER]);
- if(HAS(SABOTENDER))drainAll(s,s.cnt[SABOTENDER]);
- if(HAS(TANNUK_MEMORIAL_ENSIGN))for(int k=0;k<dbl(s);k++){drainAll(s,1);if(++s.tannuk==2)draw(s,1);}
+ if(HAS(DAL_REL)&&s.ourTurn&&s.inMain)s.fl[6]=(u8)std::min(100,s.fl[6]+s.cnt[DAL_REL]*(dbl(s)+lwx(s,DAL_REL)));
+ if(HAS(TIRELESS_PROVISIONER))treasure(s,s.cnt[TIRELESS_PROVISIONER]+lwx(s,TIRELESS_PROVISIONER)); if(HAS(TIRELESS_TRACKER))clueTok(s,s.cnt[TIRELESS_TRACKER]+lwx(s,TIRELESS_TRACKER));
+ if(HAS(SABOTENDER))drainAll(s,s.cnt[SABOTENDER]+lwx(s,SABOTENDER));
+ if(HAS(TANNUK_MEMORIAL_ENSIGN))for(int k=0,kn=dbl(s)+lwx(s,TANNUK_MEMORIAL_ENSIGN);k<kn;k++){drainAll(s,1);if(++s.tannuk==2)draw(s,1);}
  if(HAS(VALAKUT_EXPLORATION)&&s.nl>0&&s.nex<58){int c=G.deck[s.lib[--s.nl]];s.ex[s.nex]=(u16)c;s.exT[s.nex++]=0;LOG("      Valakut exiles %s\n",K[c].name);}
  if(HAS(DRUID_CLASS))gainLife(s,1);
  if(HAS(EARTHBENDER_ASCENSION))for(int i=0;i<s.np;i++)if(s.p[i].id==EARTHBENDER_ASCENSION){if(++s.p[i].aux>=4){int b=bestAttacker(s);if(b<0)for(int k=0;k<s.np;k++)if(isCr(s.p[k])&&(b<0||s.p[k].ctr>s.p[b].ctr))b=k;if(b>=0){s.p[b].fl|=TTR;counters(s,b,1);}}}
  auto tok=[&](int t,int n){for(int k=0;k<n;k++){int g=-1,c=0;for(int i=0;i<s.np;i++)if(s.p[i].id==t)c++;if(c<14)arrive(s,t,TOK);else s.unlim=std::max(s.unlim,0);}};
- if(HAS(RAMPAGING_BALOTHS))tok(T_BEAST,s.cnt[RAMPAGING_BALOTHS]); if(HAS(OMNATH_LOCUS_OF_RAGE))tok(T_ELEM55,dbl(s)*s.cnt[OMNATH_LOCUS_OF_RAGE]); if(id==FOREST||(HAS(ASHAYA_SOUL_OF_THE_WILD)&&idx>=0&&is(id,CR)&&!(s.p[idx].fl&TOK)))if(HAS(TITANIA_NATURES_FORCE))tok(T_ELEM53,dbl(s));
- if(HAS(MORAUG_FURY_OF_AKOUM)&&s.ourTurn&&s.inMain)s.xc+=dbl(s)*s.cnt[MORAUG_FURY_OF_AKOUM];
+ if(HAS(RAMPAGING_BALOTHS))tok(T_BEAST,s.cnt[RAMPAGING_BALOTHS]+lwx(s,RAMPAGING_BALOTHS)); if(HAS(OMNATH_LOCUS_OF_RAGE))tok(T_ELEM55,dbl(s)*s.cnt[OMNATH_LOCUS_OF_RAGE]+lwx(s,OMNATH_LOCUS_OF_RAGE)); if(id==FOREST||(HAS(ASHAYA_SOUL_OF_THE_WILD)&&idx>=0&&is(id,CR)&&!(s.p[idx].fl&TOK)))if(HAS(TITANIA_NATURES_FORCE))tok(T_ELEM53,dbl(s));
+ if(HAS(MORAUG_FURY_OF_AKOUM)&&s.ourTurn&&s.inMain)s.xc+=dbl(s)*s.cnt[MORAUG_FURY_OF_AKOUM]+lwx(s,MORAUG_FURY_OF_AKOUM);
  if((HAS(EMBODIMENT_OF_FURY)||HAS(EMBODIMENT_OF_INSIGHT))&&s.ourTurn&&s.preC)for(int r=0;r<s.cnt[EMBODIMENT_OF_FURY]+s.cnt[EMBODIMENT_OF_INSIGHT];r++){int b=-1;double v=-1;for(int i=0;i<s.np;i++){P&p=s.p[i];if(!isLand(s,p)||(p.fl&(TAP|T33)))continue;if(is(p.id,CR)&&!(p.fl&EB))continue;double x=(p.fl&EB?5+p.ctr:0)+(p.id==SECRET_TUNNEL?4:0)+(isArt(p)&&!is(p.id,LAND)?1:0)-(is(p.id,BASIC)?0:.5);if(x>v){v=x;b=i;}}if(b>=0)s.p[b].fl|=T33;}
  if(HAS(SPRINGHEART_NANTUKO))for(int i=0;i<s.np;i++){ if(s.p[i].id!=SPRINGHEART_NANTUKO)continue; int h=s.p[i].host?idxU(s,s.p[i].host):-1; bool made=false;
-   if(h>=0&&s.ourTurn&&s.inMain){ Cost c=pc("1G"); Units U;build(s,U); int hid=s.p[h].id; bool loop=untappedLandSource(s,hid)&&(HAS(LOTUS_COBRA)||HAS(TIRELESS_PROVISIONER)||HAS(HEARTBEAT_OF_SPRING)); if(loop&&!s.infDone&&can(U,c)&&!s.noNew){int u=s.p[i].host;infinite(s,true,HAS(TIRELESS_PROVISIONER)||HAS(TIRELESS_TRACKER),false,false,u);if(s.won||s.dead)return;i=idxOf(s,SPRINGHEART_NANTUKO);if(i<0)return;h=s.p[i].host?idxU(s,s.p[i].host):-1;if(h<0)break;}
+   if(h>=0&&s.ourTurn&&s.inMain){ Cost c=pc("1G"); Units U;build(s,U); int hid=s.p[h].id; bool loop=untappedLandSource(s,hid)&&(HAS(LOTUS_COBRA)||HAS(DAL_REL)||HAS(TIRELESS_PROVISIONER)||HAS(HEARTBEAT_OF_SPRING)); if(loop&&!s.infDone&&can(U,c)&&!s.noNew){int u=s.p[i].host;infinite(s,true,HAS(TIRELESS_PROVISIONER)||HAS(TIRELESS_TRACKER),false,false,u);if(s.won||s.dead)return;i=idxOf(s,SPRINGHEART_NANTUKO);if(i<0)return;h=s.p[i].host?idxU(s,s.p[i].host):-1;if(h<0)break;}
      build(s,U); if(s.np<100&&s.recur<12&&can(U,c)&&U.tot>=2+s.want&&!(is(hid,LEG))){pay(s,c);made=true;s.recur++;LOG("      Nantuko copies %s\n",K[hid].name);int tf=TOK;if(is(hid,LAND)&&landEntersTapped(s,hid,false))tf|=TAP;arrive(s,hid,tf);s.recur--;} }
    if(!made)tok(T_INSECT,1); if(!HAS(SPRINGHEART_NANTUKO))break; }
 }

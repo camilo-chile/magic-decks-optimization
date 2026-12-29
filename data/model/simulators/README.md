@@ -18,3 +18,7 @@ kinds of table: wide, mid, control and the friends' pod (Teval, Ghyrson Starn, N
 `<deck>` is `ezio`, `toph`, `azula` or `kilo`. The lists come from `decks/phase2/`. Programs, temporary files and results are ignored by
 version control (`.gitignore`). Checked on 2026-12-28: a fresh build gives the same results as the programs used in iteration 3.5
 (three swaps per deck, same seeds). The results of that iteration stay in `data/cache/optimality/` on the owner's PC.
+
+Added on 2026-12-28: Dal R'El, Augment Orphan (Toph) and Lwaxana Troi, Charming Guest (Toph and Azula), with their tests. Every other card plays as before.
+The combo pieces of a list are also measured alone, with their partners replaced by normal cards: `close/alone.py`, results in
+`decks/phase2/optimal/<slug>.combo-alone.json`, checked by `scripts/check_verdicts.py combos <slug>`.

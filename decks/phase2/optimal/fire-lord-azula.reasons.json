@@ -2139,6 +2139,22 @@
    "needed_from": "density sweep 'team evasion' (3 pieces today; one, two and three more, net of the same number of good cards of other jobs): -0.78/-1.20/no free card as measured, -0.66/-1.22/no free card with the Reversal combination off; one less for a good card of another job +1.15 / +1.21. The simulator pays this job too little, so the sweep shows no gain from more pieces and cannot prove that fewer would be right; the number is the minimum of the plan (through_wide_board, 10). Ceiling measured apart: if she could never be blocked in any game, W would rise by 2.67 as measured and 2.98 with the combination off",
    "job": "A second evasive attacker",
    "fit": "It is a permanent cast before combat in a deck that wants instants during it; one small flyer does not change how the deck wins or defends."
+  },
+  "Lwaxana Troi, Charming Guest": {
+   "job": "Reward each spell or copy, or copy once more on top of the commander.",
+   "doers": [
+    "Archmage Emeritus",
+    "Dualcaster Mage",
+    "Electro, Assaulting Battery",
+    "Return the Favor",
+    "Storm-Kiln Artist",
+    "Torrential Gearhulk",
+    "Fire Lord Azula"
+   ],
+   "needed": 6,
+   "needed_from": "density sweep 'payoffs' (9 pieces today; one, two and three more, net of the same number of good cards of other jobs): -0.68/-1.71/-2.18 as measured, -0.51/-1.25/-1.68 with the Reversal combination off; one less for a good card of another job +0.15 / +0.76; the minimum of the plan is 6 with the commander",
+   "fit": "A third copy of every spell from the second turn, for four mana in all and one more creature that must survive; the plan is short of haste, not of payoffs. She is the first reserve of this deck if Haunted Cloak disappoints at the table.",
+   "price": "In the seat of Haunted Cloak the whole deck changes by +0.55 [+0.38, +0.72] (75,000 games); the seat is defended."
   }
  }
 }

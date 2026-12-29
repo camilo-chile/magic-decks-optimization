@@ -109,7 +109,8 @@ static St stats(const State&s,int i){const Cr&c=s.c[i];const Card&k=K[c.id];St r
  if((c.id==AZULA||c.id==OZAI||c.id==AZHUNT||c.id==ZUKOX||c.id==ZUKOAH)){if(permIdx(s,COVER)>=0)r.kw|=FEAR;if(crIdx(s,LOLI)>=0)r.kw|=LL;}
  if(c.id==DEPTHG&&r.p>=5)r.kw&=~DEFN;int mo=crCnt(s,MORAUG);if(mo&&s.combats>0)r.p+=s.combats; return r;}
 static int fbOf(int id){return id==AZULA?2:id==OZAI?4:id==AZHUNT?2:id==ZUKOX?3:id==RANSHAW||id==ZHAO?2:id==T_SOLDIER?1:id==FSAGES?1:0;}
-static int nAz(const State&s){int n=0;for(int i=0;i<s.nc;i++)n+=s.c[i].id==AZULA&&(s.c[i].fl&ATT);return n;}
+static int lwz(const State&s){bool l=false,c=false;for(int i=0;i<s.nc;i++){l|=s.c[i].id==LWAX&&(s.c[i].fl&TAP)&&s.c[i].ctr==1;c|=s.c[i].id==AZULA&&!(s.c[i].fl&TOK);}return l&&c;} // Lwaxana Troi, tapped and linked to Azula: each trigger of hers happens once more
+static int nAz(const State&s){int n=0;for(int i=0;i<s.nc;i++)n+=s.c[i].id==AZULA&&(s.c[i].fl&ATT);return n?n+lwz(s):0;}
 // ---------------- mana
 struct Un{u8 mask;i8 kind,idx,pri;u8 pain;}; // kind 0 land,1 perm,2 treasure,3 pool,4 fire,5 filter output,6 crawler counter
 struct Fil{i8 kind,idx;u8 out[2];i8 nout;u8 need;bool idle;};

@@ -4059,199 +4059,199 @@
    "side": "out",
    "evidence": "measured",
    "slot": "Haywire Mite",
-   "delta_W": -0.09,
+   "delta_W": -0.11,
    "ci99": [
-    -0.3,
-    0.11
+    -0.31,
+    0.1
    ],
    "pods": {
-    "wide": -0.23,
-    "mid": -0.27,
-    "control": -0.26,
-    "friends": 0.15
+    "wide": -0.19,
+    "mid": -0.31,
+    "control": -0.2,
+    "friends": 0.08
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Allies at Last": {
    "side": "out",
    "evidence": "measured",
-   "slot": "Hardened Scales",
-   "delta_W": 0.28,
+   "slot": "Haywire Mite",
+   "delta_W": 0.14,
    "ci99": [
-    0.09,
-    0.47
+    -0.06,
+    0.34
    ],
    "pods": {
-    "wide": 0.44,
-    "mid": 0.48,
-    "control": 0.09,
-    "friends": 0.19
+    "wide": 0.14,
+    "mid": 0.04,
+    "control": 0.04,
+    "friends": 0.24
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Close Encounter": {
    "side": "out",
    "evidence": "measured",
    "slot": "Hardened Scales",
-   "delta_W": 0.17,
+   "delta_W": 0.24,
    "ci99": [
-    -0.02,
-    0.35
+    0.05,
+    0.42
    ],
    "pods": {
-    "wide": 0.36,
-    "mid": 0.32,
-    "control": -0.07,
-    "friends": 0.11
+    "wide": 0.39,
+    "mid": 0.44,
+    "control": 0.03,
+    "friends": 0.16
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Earth Kingdom Jailer": {
    "side": "out",
    "evidence": "measured",
    "slot": "Hardened Scales",
-   "delta_W": 0.23,
+   "delta_W": 0.34,
    "ci99": [
-    0.04,
+    0.15,
+    0.54
+   ],
+   "pods": {
+    "wide": 0.77,
+    "mid": 0.26,
+    "control": -0.15,
+    "friends": 0.42
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-28 in the final list."
+  },
+  "Hookblade": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Haywire Mite",
+   "delta_W": 0.26,
+   "ci99": [
+    0.06,
+    0.46
+   ],
+   "pods": {
+    "wide": 0.12,
+    "mid": 0.06,
+    "control": -0.14,
+    "friends": 0.63
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-28 in the final list."
+  },
+  "Horizon Stone": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Haywire Mite",
+   "delta_W": -0.14,
+   "ci99": [
+    -0.33,
+    0.06
+   ],
+   "pods": {
+    "wide": -0.24,
+    "mid": -0.45,
+    "control": -0.11,
+    "friends": 0.06
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-28 in the final list."
+  },
+  "Karn's Bastion": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Urza's Cave",
+   "delta_W": 0.26,
+   "ci99": [
+    0.08,
     0.43
    ],
    "pods": {
-    "wide": 0.64,
-    "mid": 0.18,
-    "control": -0.16,
-    "friends": 0.26
+    "wide": 0.31,
+    "mid": 0.28,
+    "control": -0.02,
+    "friends": 0.35
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
-  "Hookblade": {
+  "Lightning Axe": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": -0.26,
+   "ci99": [
+    -0.46,
+    -0.06
+   ],
+   "pods": {
+    "wide": 0.06,
+    "mid": -0.33,
+    "control": -0.1,
+    "friends": -0.46
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-28 in the final list."
+  },
+  "Master's Rebuke": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": 0.24,
+   "ci99": [
+    0.05,
+    0.42
+   ],
+   "pods": {
+    "wide": 0.39,
+    "mid": 0.44,
+    "control": 0.03,
+    "friends": 0.16
+   },
+   "games": 30000,
+   "note": "Measured on 2026-12-28 in the final list."
+  },
+  "Patrolling Peacemaker": {
    "side": "out",
    "evidence": "measured",
    "slot": "Hardened Scales",
    "delta_W": 0.44,
    "ci99": [
     0.25,
-    0.63
+    0.62
    ],
    "pods": {
-    "wide": 0.58,
-    "mid": 0.57,
-    "control": 0.06,
-    "friends": 0.48
+    "wide": 0.74,
+    "mid": 0.46,
+    "control": 0.12,
+    "friends": 0.43
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
-  },
-  "Horizon Stone": {
-   "side": "out",
-   "evidence": "measured",
-   "slot": "Haywire Mite",
-   "delta_W": -0.12,
-   "ci99": [
-    -0.31,
-    0.08
-   ],
-   "pods": {
-    "wide": -0.32,
-    "mid": -0.45,
-    "control": -0.11,
-    "friends": 0.16
-   },
-   "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
-  },
-  "Karn's Bastion": {
-   "side": "out",
-   "evidence": "measured",
-   "slot": "Urza's Cave",
-   "delta_W": 0.21,
-   "ci99": [
-    0.04,
-    0.39
-   ],
-   "pods": {
-    "wide": 0.24,
-    "mid": 0.14,
-    "control": -0.06,
-    "friends": 0.37
-   },
-   "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
-  },
-  "Lightning Axe": {
-   "side": "out",
-   "evidence": "measured",
-   "slot": "Hardened Scales",
-   "delta_W": -0.3,
-   "ci99": [
-    -0.5,
-    -0.1
-   ],
-   "pods": {
-    "wide": -0.09,
-    "mid": -0.41,
-    "control": -0.17,
-    "friends": -0.41
-   },
-   "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
-  },
-  "Master's Rebuke": {
-   "side": "out",
-   "evidence": "measured",
-   "slot": "Hardened Scales",
-   "delta_W": 0.17,
-   "ci99": [
-    -0.02,
-    0.35
-   ],
-   "pods": {
-    "wide": 0.36,
-    "mid": 0.32,
-    "control": -0.07,
-    "friends": 0.11
-   },
-   "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
-  },
-  "Patrolling Peacemaker": {
-   "side": "out",
-   "evidence": "measured",
-   "slot": "Hardened Scales",
-   "delta_W": 0.37,
-   "ci99": [
-    0.18,
-    0.56
-   ],
-   "pods": {
-    "wide": 0.62,
-    "mid": 0.41,
-    "control": 0.02,
-    "friends": 0.4
-   },
-   "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Reconstruct History": {
    "side": "out",
    "evidence": "measured",
    "slot": "Haywire Mite",
-   "delta_W": 0.24,
+   "delta_W": 0.27,
    "ci99": [
-    0.04,
-    0.45
+    0.06,
+    0.47
    ],
    "pods": {
-    "wide": -0.07,
-    "mid": -0.02,
-    "control": 0.22,
-    "friends": 0.55
+    "wide": 0.03,
+    "mid": 0.15,
+    "control": 0.2,
+    "friends": 0.48
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Senu, Keen-Eyed Protector": {
    "side": "out",
@@ -4275,127 +4275,127 @@
    "side": "out",
    "evidence": "measured",
    "slot": "Hardened Scales",
-   "delta_W": 0.1,
+   "delta_W": 0.19,
    "ci99": [
-    -0.09,
-    0.28
+    0.01,
+    0.38
    ],
    "pods": {
-    "wide": 0.45,
-    "mid": 0.17,
-    "control": -0.25,
-    "friends": 0.06
+    "wide": 0.5,
+    "mid": 0.36,
+    "control": -0.1,
+    "friends": 0.11
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Storm-Kiln Artist": {
    "side": "out",
    "evidence": "measured",
    "slot": "Hardened Scales",
-   "delta_W": -0.03,
+   "delta_W": 0.08,
    "ci99": [
-    -0.21,
-    0.16
+    -0.11,
+    0.26
    ],
    "pods": {
-    "wide": 0.29,
-    "mid": 0.04,
-    "control": -0.03,
-    "friends": -0.22
+    "wide": 0.53,
+    "mid": 0.19,
+    "control": 0.07,
+    "friends": -0.2
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Sun-Blessed Peak": {
    "side": "out",
    "evidence": "measured",
    "slot": "Urza's Cave",
-   "delta_W": -0.14,
+   "delta_W": -0.08,
    "ci99": [
-    -0.32,
-    0.04
+    -0.26,
+    0.1
    ],
    "pods": {
     "wide": -0.11,
-    "mid": -0.36,
-    "control": -0.2,
-    "friends": -0.01
+    "mid": -0.16,
+    "control": -0.1,
+    "friends": -0.02
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Surge Conductor": {
    "side": "out",
    "evidence": "measured",
    "slot": "Hardened Scales",
-   "delta_W": 0.15,
+   "delta_W": 0.18,
    "ci99": [
-    -0.04,
-    0.34
+    -0.01,
+    0.37
    ],
    "pods": {
-    "wide": 0.62,
-    "mid": 0.16,
-    "control": -0.08,
-    "friends": 0.03
+    "wide": 0.69,
+    "mid": 0.14,
+    "control": -0.05,
+    "friends": 0.06
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "United Front": {
    "side": "out",
    "evidence": "measured",
-   "slot": "Hardened Scales",
-   "delta_W": 0.26,
+   "slot": "Haywire Mite",
+   "delta_W": 0.09,
    "ci99": [
-    0.07,
-    0.45
+    -0.12,
+    0.3
    ],
    "pods": {
-    "wide": 0.6,
-    "mid": 0.26,
-    "control": -0.15,
-    "friends": 0.29
+    "wide": -0.04,
+    "mid": -0.29,
+    "control": -0.12,
+    "friends": 0.45
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Unleash Fury": {
    "side": "out",
    "evidence": "measured",
-   "slot": "Hardened Scales",
-   "delta_W": -0.0,
+   "slot": "Haywire Mite",
+   "delta_W": -0.15,
    "ci99": [
-    -0.18,
-    0.17
+    -0.34,
+    0.05
    ],
    "pods": {
-    "wide": 0.17,
-    "mid": 0.07,
-    "control": -0.05,
-    "friends": -0.1
+    "wide": -0.25,
+    "mid": -0.45,
+    "control": -0.15,
+    "friends": 0.06
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Aang's Iceberg": {
    "side": "out",
    "evidence": "measured",
-   "slot": "Hardened Scales",
-   "delta_W": 0.12,
+   "slot": "Haywire Mite",
+   "delta_W": 0.02,
    "ci99": [
-    -0.06,
-    0.31
+    -0.18,
+    0.22
    ],
    "pods": {
-    "wide": 0.29,
-    "mid": 0.25,
-    "control": -0.08,
-    "friends": 0.07
+    "wide": -0.11,
+    "mid": -0.1,
+    "control": -0.03,
+    "friends": 0.18
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Aang, Air Nomad": {
    "side": "out",
@@ -4418,20 +4418,20 @@
   "Abrade": {
    "side": "out",
    "evidence": "measured",
-   "slot": "Hardened Scales",
-   "delta_W": 0.17,
+   "slot": "Haywire Mite",
+   "delta_W": 0.02,
    "ci99": [
-    -0.02,
-    0.35
+    -0.18,
+    0.22
    ],
    "pods": {
-    "wide": 0.37,
-    "mid": 0.3,
-    "control": -0.04,
-    "friends": 0.1
+    "wide": -0.15,
+    "mid": -0.1,
+    "control": 0.1,
+    "friends": 0.12
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Abstergo Entertainment": {
    "side": "out",
@@ -4455,19 +4455,19 @@
    "side": "out",
    "evidence": "measured",
    "slot": "Hardened Scales",
-   "delta_W": 0.78,
+   "delta_W": 0.86,
    "ci99": [
-    0.57,
-    0.99
+    0.66,
+    1.07
    ],
    "pods": {
-    "wide": 0.94,
-    "mid": 0.86,
-    "control": 0.17,
-    "friends": 0.96
+    "wide": 1.04,
+    "mid": 0.99,
+    "control": 0.29,
+    "friends": 1.0
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Airbender's Reversal": {
    "side": "out",
@@ -4491,37 +4491,37 @@
    "side": "out",
    "evidence": "measured",
    "slot": "Hardened Scales",
-   "delta_W": 0.42,
+   "delta_W": 0.48,
    "ci99": [
-    0.21,
-    0.62
+    0.28,
+    0.68
    ],
    "pods": {
-    "wide": 0.56,
-    "mid": 0.65,
-    "control": 0.27,
-    "friends": 0.31
+    "wide": 0.59,
+    "mid": 0.79,
+    "control": 0.29,
+    "friends": 0.36
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Ancient Den": {
    "side": "out",
    "evidence": "measured",
    "slot": "Urza's Cave",
-   "delta_W": 0.11,
+   "delta_W": 0.18,
    "ci99": [
-    -0.07,
-    0.29
+    -0.0,
+    0.36
    ],
    "pods": {
-    "wide": 0.06,
-    "mid": 0.12,
-    "control": -0.18,
-    "friends": 0.27
+    "wide": 0.1,
+    "mid": 0.25,
+    "control": -0.15,
+    "friends": 0.35
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Angel of the Ruins": {
    "side": "out",
@@ -4563,19 +4563,19 @@
    "side": "out",
    "evidence": "measured",
    "slot": "Haywire Mite",
-   "delta_W": -0.21,
+   "delta_W": -0.25,
    "ci99": [
-    -0.4,
-    -0.02
+    -0.45,
+    -0.05
    ],
    "pods": {
-    "wide": -0.44,
-    "mid": -0.54,
-    "control": -0.31,
-    "friends": 0.13
+    "wide": -0.45,
+    "mid": -0.52,
+    "control": -0.29,
+    "friends": 0.01
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Apple of Eden, Isu Relic": {
    "side": "out",
@@ -4599,19 +4599,19 @@
    "side": "out",
    "evidence": "measured",
    "slot": "Haywire Mite",
-   "delta_W": 0.33,
+   "delta_W": 0.39,
    "ci99": [
-    0.13,
-    0.54
+    0.18,
+    0.59
    ],
    "pods": {
-    "wide": 0.28,
-    "mid": 0.05,
-    "control": 0.01,
-    "friends": 0.66
+    "wide": 0.37,
+    "mid": 0.09,
+    "control": 0.17,
+    "friends": 0.65
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Avatar Destiny": {
    "side": "out",
@@ -4635,91 +4635,91 @@
    "side": "out",
    "evidence": "measured",
    "slot": "Haywire Mite",
-   "delta_W": 0.02,
+   "delta_W": -0.0,
    "ci99": [
-    -0.18,
-    0.22
+    -0.21,
+    0.2
    ],
    "pods": {
-    "wide": -0.25,
-    "mid": -0.17,
-    "control": -0.08,
-    "friends": 0.31
+    "wide": -0.18,
+    "mid": -0.23,
+    "control": -0.04,
+    "friends": 0.22
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Badgermole": {
    "side": "out",
    "evidence": "measured",
-   "slot": "Hardened Scales",
-   "delta_W": 0.38,
+   "slot": "Haywire Mite",
+   "delta_W": 0.24,
    "ci99": [
-    0.18,
-    0.58
+    0.03,
+    0.46
    ],
    "pods": {
-    "wide": 0.84,
-    "mid": 0.28,
-    "control": 0.01,
-    "friends": 0.39
+    "wide": 0.3,
+    "mid": -0.27,
+    "control": 0.04,
+    "friends": 0.57
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Banefire": {
    "side": "out",
    "evidence": "measured",
-   "slot": "Hardened Scales",
-   "delta_W": -0.18,
+   "slot": "Haywire Mite",
+   "delta_W": -0.31,
    "ci99": [
-    -0.36,
-    0.0
+    -0.51,
+    -0.11
    ],
    "pods": {
-    "wide": -0.04,
-    "mid": 0.03,
-    "control": -0.07,
-    "friends": -0.41
+    "wide": -0.32,
+    "mid": -0.65,
+    "control": -0.23,
+    "friends": -0.18
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Barrels of Blasting Jelly": {
    "side": "out",
    "evidence": "measured",
    "slot": "Haywire Mite",
-   "delta_W": 0.16,
+   "delta_W": 0.15,
    "ci99": [
-    -0.03,
+    -0.04,
     0.35
    ],
    "pods": {
-    "wide": 0.29,
-    "mid": -0.21,
+    "wide": 0.24,
+    "mid": -0.07,
     "control": -0.05,
-    "friends": 0.37
+    "friends": 0.33
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Bender's Waterskin": {
    "side": "out",
    "evidence": "measured",
    "slot": "Haywire Mite",
-   "delta_W": 0.33,
+   "delta_W": 0.36,
    "ci99": [
-    0.12,
-    0.54
+    0.16,
+    0.57
    ],
    "pods": {
-    "wide": 0.31,
-    "mid": -0.02,
-    "control": 0.07,
-    "friends": 0.64
+    "wide": 0.29,
+    "mid": 0.06,
+    "control": 0.16,
+    "friends": 0.66
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Big Score": {
    "side": "out",
@@ -4744,109 +4744,109 @@
    "side": "out",
    "evidence": "measured",
    "slot": "Hardened Scales",
-   "delta_W": 0.58,
+   "delta_W": 0.62,
    "ci99": [
-    0.38,
-    0.78
+    0.42,
+    0.82
    ],
    "pods": {
-    "wide": 0.87,
-    "mid": 0.43,
-    "control": 0.24,
-    "friends": 0.68
+    "wide": 0.95,
+    "mid": 0.55,
+    "control": 0.27,
+    "friends": 0.67
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Blasphemous Act": {
    "side": "out",
    "evidence": "measured",
    "slot": "Haywire Mite",
-   "delta_W": 0.1,
+   "delta_W": 0.05,
    "ci99": [
-    -0.1,
-    0.29
+    -0.15,
+    0.25
    ],
    "pods": {
-    "wide": -0.01,
-    "mid": -0.27,
-    "control": -0.28,
-    "friends": 0.52
+    "wide": -0.02,
+    "mid": -0.36,
+    "control": -0.21,
+    "friends": 0.41
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Boompile": {
    "side": "out",
    "evidence": "measured",
    "slot": "Haywire Mite",
-   "delta_W": -0.08,
+   "delta_W": -0.14,
    "ci99": [
-    -0.28,
-    0.11
+    -0.34,
+    0.06
    ],
    "pods": {
-    "wide": -0.25,
-    "mid": -0.49,
-    "control": -0.12,
-    "friends": 0.22
+    "wide": -0.19,
+    "mid": -0.57,
+    "control": -0.11,
+    "friends": 0.08
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Boros Locket": {
    "side": "out",
    "evidence": "measured",
    "slot": "Hardened Scales",
-   "delta_W": 0.19,
+   "delta_W": 0.27,
    "ci99": [
-    -0.02,
-    0.39
+    0.07,
+    0.47
    ],
    "pods": {
-    "wide": 0.56,
-    "mid": 0.19,
-    "control": -0.05,
-    "friends": 0.12
+    "wide": 0.73,
+    "mid": 0.3,
+    "control": 0.06,
+    "friends": 0.13
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Brainstone": {
    "side": "out",
    "evidence": "measured",
    "slot": "Haywire Mite",
-   "delta_W": 0.12,
+   "delta_W": 0.11,
    "ci99": [
     -0.07,
     0.3
    ],
    "pods": {
-    "wide": 0.15,
-    "mid": -0.11,
-    "control": -0.08,
-    "friends": 0.32
+    "wide": 0.12,
+    "mid": -0.06,
+    "control": -0.02,
+    "friends": 0.25
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Bumi Bash": {
    "side": "out",
    "evidence": "measured",
    "slot": "Haywire Mite",
-   "delta_W": -0.09,
+   "delta_W": -0.17,
    "ci99": [
-    -0.28,
-    0.1
+    -0.37,
+    0.03
    ],
    "pods": {
-    "wide": -0.36,
-    "mid": -0.4,
-    "control": -0.17,
-    "friends": 0.23
+    "wide": -0.4,
+    "mid": -0.51,
+    "control": -0.13,
+    "friends": 0.1
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Bumi, Eclectic Earthbender": {
    "side": "out",
@@ -4858,121 +4858,121 @@
     0.44
    ],
    "pods": {
-    "wide": 0.08,
-    "mid": -0.12,
-    "control": 0.04,
-    "friends": 0.58
+    "wide": 0.11,
+    "mid": -0.08,
+    "control": 0.15,
+    "friends": 0.48
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Buried Ruin": {
    "side": "out",
    "evidence": "measured",
    "slot": "Urza's Cave",
-   "delta_W": 0.12,
+   "delta_W": 0.17,
    "ci99": [
-    -0.04,
-    0.27
+    0.02,
+    0.33
    ],
    "pods": {
-    "wide": 0.22,
-    "mid": -0.04,
-    "control": -0.07,
-    "friends": 0.24
+    "wide": 0.21,
+    "mid": 0.09,
+    "control": 0.01,
+    "friends": 0.28
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Burnished Hart": {
    "side": "out",
    "evidence": "measured",
    "slot": "Hardened Scales",
-   "delta_W": -0.12,
+   "delta_W": -0.06,
    "ci99": [
-    -0.34,
-    0.1
+    -0.28,
+    0.16
    ],
    "pods": {
-    "wide": 0.35,
-    "mid": -0.09,
-    "control": -0.21,
-    "friends": -0.32
+    "wide": 0.44,
+    "mid": 0.02,
+    "control": -0.17,
+    "friends": -0.31
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Cabaretti Courtyard": {
    "side": "out",
    "evidence": "measured",
    "slot": "Urza's Cave",
-   "delta_W": 0.48,
+   "delta_W": 0.56,
    "ci99": [
-    0.27,
-    0.68
+    0.35,
+    0.76
    ],
    "pods": {
     "wide": 0.53,
-    "mid": 0.57,
-    "control": 0.07,
-    "friends": 0.61
+    "mid": 0.61,
+    "control": 0.17,
+    "friends": 0.74
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Cathartic Reunion": {
    "side": "out",
    "evidence": "measured",
-   "slot": "Hardened Scales",
-   "delta_W": 0.41,
+   "slot": "Haywire Mite",
+   "delta_W": 0.33,
    "ci99": [
-    0.21,
-    0.61
+    0.12,
+    0.54
    ],
    "pods": {
-    "wide": 0.64,
-    "mid": 0.56,
-    "control": 0.2,
-    "friends": 0.33
+    "wide": 0.35,
+    "mid": -0.13,
+    "control": 0.14,
+    "friends": 0.64
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Chain Reaction": {
    "side": "out",
    "evidence": "measured",
    "slot": "Haywire Mite",
-   "delta_W": -0.09,
+   "delta_W": -0.12,
    "ci99": [
-    -0.28,
-    0.1
+    -0.31,
+    0.07
    ],
    "pods": {
-    "wide": -0.31,
-    "mid": -0.45,
-    "control": -0.24,
-    "friends": 0.27
+    "wide": -0.24,
+    "mid": -0.53,
+    "control": -0.17,
+    "friends": 0.16
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Champion's Helm": {
    "side": "out",
    "evidence": "measured",
-   "slot": "Hardened Scales",
-   "delta_W": 0.26,
+   "slot": "Haywire Mite",
+   "delta_W": 0.08,
    "ci99": [
-    0.07,
-    0.45
+    -0.12,
+    0.28
    ],
    "pods": {
-    "wide": 0.29,
-    "mid": 0.11,
-    "control": 0.01,
-    "friends": 0.45
+    "wide": -0.13,
+    "mid": 0.07,
+    "control": -0.11,
+    "friends": 0.29
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Chromatic Lantern": {
    "side": "out",
@@ -4984,13 +4984,13 @@
     0.66
    ],
    "pods": {
-    "wide": 0.35,
-    "mid": 0.2,
-    "control": 0.04,
-    "friends": 0.82
+    "wide": 0.36,
+    "mid": 0.21,
+    "control": 0.16,
+    "friends": 0.76
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Chromatic Star": {
    "side": "out",
@@ -5050,19 +5050,19 @@
    "side": "out",
    "evidence": "measured",
    "slot": "Haywire Mite",
-   "delta_W": 0.0,
+   "delta_W": -0.07,
    "ci99": [
-    -0.19,
-    0.19
+    -0.27,
+    0.12
    ],
    "pods": {
-    "wide": -0.19,
-    "mid": -0.29,
-    "control": -0.13,
-    "friends": 0.31
+    "wide": -0.29,
+    "mid": -0.28,
+    "control": -0.09,
+    "friends": 0.15
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Commander's Sphere": {
    "side": "in",
@@ -5086,19 +5086,19 @@
    "side": "out",
    "evidence": "measured",
    "slot": "Hardened Scales",
-   "delta_W": 0.02,
+   "delta_W": 0.1,
    "ci99": [
-    -0.18,
-    0.22
+    -0.1,
+    0.3
    ],
    "pods": {
-    "wide": 0.25,
-    "mid": 0.14,
+    "wide": 0.39,
+    "mid": 0.2,
     "control": -0.23,
-    "friends": -0.02
+    "friends": 0.08
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Curious Farm Animals": {
    "side": "out",
@@ -5140,19 +5140,19 @@
    "side": "out",
    "evidence": "measured",
    "slot": "Urza's Cave",
-   "delta_W": 0.11,
+   "delta_W": 0.18,
    "ci99": [
-    -0.06,
-    0.29
+    0.0,
+    0.35
    ],
    "pods": {
-    "wide": 0.17,
-    "mid": 0.05,
-    "control": -0.0,
-    "friends": 0.17
+    "wide": 0.19,
+    "mid": 0.2,
+    "control": 0.04,
+    "friends": 0.23
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Deflecting Swat": {
    "side": "out",
@@ -5177,20 +5177,20 @@
   "Dispatch": {
    "side": "out",
    "evidence": "measured",
-   "slot": "Hardened Scales",
-   "delta_W": 0.16,
+   "slot": "Haywire Mite",
+   "delta_W": 0.0,
    "ci99": [
-    -0.02,
-    0.33
+    -0.19,
+    0.2
    ],
    "pods": {
-    "wide": 0.29,
-    "mid": 0.37,
-    "control": -0.06,
-    "friends": 0.09
+    "wide": -0.12,
+    "mid": -0.38,
+    "control": -0.05,
+    "friends": 0.28
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Drill Too Deep": {
    "side": "out",
@@ -5214,55 +5214,55 @@
    "side": "out",
    "evidence": "measured",
    "slot": "Haywire Mite",
-   "delta_W": 0.19,
+   "delta_W": 0.17,
    "ci99": [
-    -0.01,
-    0.4
+    -0.04,
+    0.38
    ],
    "pods": {
-    "wide": -0.09,
-    "mid": 0.18,
-    "control": -0.07,
-    "friends": 0.47
+    "wide": -0.1,
+    "mid": 0.16,
+    "control": -0.03,
+    "friends": 0.42
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Dualcaster Mage": {
    "side": "out",
    "evidence": "measured",
    "slot": "Hardened Scales",
-   "delta_W": -0.08,
+   "delta_W": -0.05,
    "ci99": [
-    -0.26,
-    0.1
+    -0.23,
+    0.13
    ],
    "pods": {
-    "wide": 0.18,
-    "mid": -0.06,
-    "control": -0.15,
-    "friends": -0.18
+    "wide": 0.29,
+    "mid": -0.05,
+    "control": -0.04,
+    "friends": -0.21
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Earth Kingdom General": {
    "side": "out",
    "evidence": "measured",
    "slot": "Haywire Mite",
-   "delta_W": 0.23,
+   "delta_W": 0.26,
    "ci99": [
-    0.02,
-    0.43
+    0.05,
+    0.46
    ],
    "pods": {
-    "wide": 0.16,
-    "mid": -0.07,
-    "control": -0.12,
-    "friends": 0.58
+    "wide": 0.24,
+    "mid": -0.12,
+    "control": 0.03,
+    "friends": 0.57
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Earth Kingdom Protectors": {
    "side": "out",
@@ -5285,38 +5285,38 @@
   "Earth Rumble": {
    "side": "out",
    "evidence": "measured",
-   "slot": "Cycle of Renewal",
-   "delta_W": -0.32,
+   "slot": "Haywire Mite",
+   "delta_W": 0.03,
    "ci99": [
-    -0.55,
-    -0.1
+    -0.17,
+    0.23
    ],
    "pods": {
-    "wide": -0.43,
-    "mid": -0.34,
-    "control": -0.2,
-    "friends": -0.33
+    "wide": -0.1,
+    "mid": -0.32,
+    "control": 0.04,
+    "friends": 0.27
    },
-   "games": 20000,
-   "note": "The most favorable seat found, Cycle of Renewal; leaving it would even break the ramp count of 20, and the deck still gains nothing worth the mark."
+   "games": 30000,
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Earthbending Lesson": {
    "side": "out",
    "evidence": "measured",
    "slot": "Haywire Mite",
-   "delta_W": -0.07,
+   "delta_W": -0.11,
    "ci99": [
-    -0.27,
-    0.13
+    -0.31,
+    0.09
    ],
    "pods": {
-    "wide": -0.37,
-    "mid": -0.45,
-    "control": -0.05,
-    "friends": 0.27
+    "wide": -0.3,
+    "mid": -0.42,
+    "control": -0.03,
+    "friends": 0.11
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Electrodominance": {
    "side": "out",
@@ -5341,55 +5341,55 @@
    "side": "out",
    "evidence": "measured",
    "slot": "Haywire Mite",
-   "delta_W": 0.34,
+   "delta_W": 0.44,
    "ci99": [
-    0.13,
-    0.55
+    0.23,
+    0.65
    ],
    "pods": {
-    "wide": 0.2,
-    "mid": -0.18,
-    "control": 0.09,
-    "friends": 0.8
+    "wide": 0.38,
+    "mid": 0.03,
+    "control": 0.27,
+    "friends": 0.75
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Embodiment of Fury": {
    "side": "out",
    "evidence": "measured",
    "slot": "Hardened Scales",
-   "delta_W": -0.14,
+   "delta_W": -0.12,
    "ci99": [
-    -0.35,
-    0.07
+    -0.32,
+    0.09
    ],
    "pods": {
-    "wide": 0.33,
-    "mid": -0.3,
-    "control": -0.27,
+    "wide": 0.36,
+    "mid": -0.26,
+    "control": -0.23,
     "friends": -0.23
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Embodiment of Insight": {
    "side": "out",
    "evidence": "measured",
-   "slot": "Hardened Scales",
-   "delta_W": 0.1,
+   "slot": "Fateful Absence",
+   "delta_W": 0.06,
    "ci99": [
-    -0.1,
-    0.3
+    -0.12,
+    0.24
    ],
    "pods": {
-    "wide": 0.43,
-    "mid": 0.05,
-    "control": -0.02,
-    "friends": 0.03
+    "wide": 0.16,
+    "mid": 0.13,
+    "control": 0.0,
+    "friends": -0.0
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Empowered Autogenerator": {
    "side": "out",
@@ -5414,37 +5414,37 @@
    "side": "out",
    "evidence": "measured",
    "slot": "Haywire Mite",
-   "delta_W": 0.25,
+   "delta_W": 0.28,
    "ci99": [
-    0.04,
-    0.46
+    0.07,
+    0.5
    ],
    "pods": {
-    "wide": 0.18,
-    "mid": -0.04,
-    "control": -0.01,
-    "friends": 0.56
+    "wide": 0.29,
+    "mid": -0.03,
+    "control": 0.11,
+    "friends": 0.52
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Enter the Avatar State": {
    "side": "out",
    "evidence": "measured",
-   "slot": "Hardened Scales",
-   "delta_W": 0.34,
+   "slot": "Fateful Absence",
+   "delta_W": 0.19,
    "ci99": [
-    0.16,
-    0.51
+    0.03,
+    0.35
    ],
    "pods": {
-    "wide": 0.4,
-    "mid": 0.48,
-    "control": 0.14,
-    "friends": 0.33
+    "wide": 0.1,
+    "mid": 0.2,
+    "control": 0.32,
+    "friends": 0.17
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Escarpment Fortress": {
    "side": "out",
@@ -5487,55 +5487,55 @@
    "side": "out",
    "evidence": "measured",
    "slot": "Hardened Scales",
-   "delta_W": 0.64,
+   "delta_W": 0.71,
    "ci99": [
-    0.43,
-    0.86
+    0.49,
+    0.93
    ],
    "pods": {
-    "wide": 0.89,
-    "mid": 0.5,
-    "control": 0.27,
-    "friends": 0.78
+    "wide": 0.92,
+    "mid": 0.67,
+    "control": 0.33,
+    "friends": 0.81
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Exorcise": {
    "side": "out",
    "evidence": "measured",
    "slot": "Hardened Scales",
-   "delta_W": 0.15,
+   "delta_W": 0.18,
    "ci99": [
-    -0.03,
-    0.34
+    0.0,
+    0.37
    ],
    "pods": {
-    "wide": 0.26,
+    "wide": 0.38,
     "mid": 0.23,
-    "control": -0.02,
+    "control": 0.02,
     "friends": 0.15
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Explore": {
    "side": "out",
    "evidence": "measured",
-   "slot": "Hardened Scales",
-   "delta_W": 0.78,
+   "slot": "Blossoming Tortoise",
+   "delta_W": 0.19,
    "ci99": [
-    0.56,
-    1.0
+    -0.02,
+    0.41
    ],
    "pods": {
-    "wide": 0.96,
-    "mid": 1.03,
-    "control": 0.0,
-    "friends": 0.95
+    "wide": 0.05,
+    "mid": 0.65,
+    "control": -0.07,
+    "friends": 0.18
    },
-   "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "games": 40000,
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Ezio, Brash Novice": {
    "side": "out",
@@ -5577,19 +5577,19 @@
    "side": "out",
    "evidence": "measured",
    "slot": "Haywire Mite",
-   "delta_W": 0.34,
+   "delta_W": 0.33,
    "ci99": [
-    0.12,
-    0.56
+    0.11,
+    0.55
    ],
    "pods": {
-    "wide": 0.25,
-    "mid": -0.06,
+    "wide": 0.34,
+    "mid": -0.05,
     "control": 0.13,
-    "friends": 0.7
+    "friends": 0.61
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Fellwar Stone": {
    "side": "out",
@@ -5630,20 +5630,20 @@
   "Fire Nation Archers": {
    "side": "out",
    "evidence": "measured",
-   "slot": "Hardened Scales",
-   "delta_W": -0.16,
+   "slot": "Fateful Absence",
+   "delta_W": -0.38,
    "ci99": [
-    -0.37,
-    0.05
+    -0.58,
+    -0.19
    ],
    "pods": {
-    "wide": 0.18,
-    "mid": -0.04,
-    "control": -0.3,
-    "friends": -0.32
+    "wide": -0.2,
+    "mid": -0.46,
+    "control": -0.27,
+    "friends": -0.5
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Fire Nation Cadets": {
    "side": "out",
@@ -5703,19 +5703,19 @@
    "side": "out",
    "evidence": "measured",
    "slot": "Hardened Scales",
-   "delta_W": 0.12,
+   "delta_W": 0.13,
    "ci99": [
     -0.07,
-    0.31
+    0.32
    ],
    "pods": {
-    "wide": 0.58,
-    "mid": -0.02,
-    "control": -0.22,
-    "friends": 0.14
+    "wide": 0.59,
+    "mid": 0.06,
+    "control": -0.19,
+    "friends": 0.08
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Frog-Squirrels": {
    "side": "out",
@@ -5793,19 +5793,19 @@
    "side": "out",
    "evidence": "measured",
    "slot": "Haywire Mite",
-   "delta_W": 0.36,
+   "delta_W": 0.35,
    "ci99": [
-    0.15,
-    0.56
+    0.14,
+    0.55
    ],
    "pods": {
     "wide": 0.26,
-    "mid": 0.28,
-    "control": -0.39,
-    "friends": 0.81
+    "mid": 0.23,
+    "control": -0.35,
+    "friends": 0.8
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Glittering Massif": {
    "side": "out",
@@ -5865,109 +5865,109 @@
    "side": "out",
    "evidence": "measured",
    "slot": "Urza's Cave",
-   "delta_W": 0.09,
+   "delta_W": 0.13,
    "ci99": [
-    -0.09,
-    0.27
+    -0.05,
+    0.32
    ],
    "pods": {
-    "wide": 0.21,
-    "mid": 0.11,
-    "control": -0.23,
-    "friends": 0.18
+    "wide": 0.18,
+    "mid": 0.23,
+    "control": -0.25,
+    "friends": 0.26
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Hangarback Walker": {
    "side": "out",
    "evidence": "measured",
    "slot": "Haywire Mite",
-   "delta_W": 0.01,
+   "delta_W": 0.02,
    "ci99": [
-    -0.2,
-    0.21
+    -0.18,
+    0.23
    ],
    "pods": {
-    "wide": -0.21,
+    "wide": -0.18,
     "mid": -0.01,
-    "control": -0.15,
-    "friends": 0.2
+    "control": -0.01,
+    "friends": 0.15
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Hardlight Containment": {
    "side": "out",
    "evidence": "measured",
    "slot": "Hardened Scales",
-   "delta_W": 0.26,
+   "delta_W": 0.27,
    "ci99": [
-    0.07,
-    0.45
+    0.08,
+    0.46
    ],
    "pods": {
-    "wide": 0.25,
-    "mid": 0.38,
-    "control": -0.05,
-    "friends": 0.36
+    "wide": 0.4,
+    "mid": 0.4,
+    "control": 0.0,
+    "friends": 0.27
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Haru, Hidden Talent": {
    "side": "out",
    "evidence": "measured",
    "slot": "Hardened Scales",
-   "delta_W": -0.03,
+   "delta_W": 0.02,
    "ci99": [
-    -0.21,
-    0.16
+    -0.17,
+    0.2
    ],
    "pods": {
-    "wide": 0.28,
-    "mid": 0.02,
-    "control": -0.17,
-    "friends": -0.13
+    "wide": 0.3,
+    "mid": 0.05,
+    "control": -0.1,
+    "friends": -0.08
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Haunted Cloak": {
    "side": "out",
    "evidence": "measured",
    "slot": "Hardened Scales",
-   "delta_W": 0.28,
+   "delta_W": 0.35,
    "ci99": [
-    0.09,
-    0.47
+    0.17,
+    0.54
    ],
    "pods": {
-    "wide": 0.56,
-    "mid": 0.27,
-    "control": -0.08,
-    "friends": 0.32
+    "wide": 0.7,
+    "mid": 0.38,
+    "control": 0.0,
+    "friends": 0.34
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Haystack": {
    "side": "out",
    "evidence": "measured",
    "slot": "Hardened Scales",
-   "delta_W": 0.26,
+   "delta_W": 0.32,
    "ci99": [
-    0.08,
-    0.45
+    0.14,
+    0.51
    ],
    "pods": {
-    "wide": 0.47,
-    "mid": 0.39,
-    "control": 0.07,
-    "friends": 0.19
+    "wide": 0.56,
+    "mid": 0.55,
+    "control": 0.14,
+    "friends": 0.18
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Healer's Hawk": {
    "side": "out",
@@ -6062,38 +6062,38 @@
   "Horrid Vigor": {
    "side": "out",
    "evidence": "measured",
-   "slot": "Hardened Scales",
-   "delta_W": 0.09,
+   "slot": "Haywire Mite",
+   "delta_W": -0.09,
    "ci99": [
-    -0.09,
-    0.27
+    -0.29,
+    0.1
    ],
    "pods": {
-    "wide": 0.27,
-    "mid": 0.22,
-    "control": 0.01,
-    "friends": -0.02
+    "wide": -0.21,
+    "mid": -0.4,
+    "control": -0.15,
+    "friends": 0.15
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Hour of Revelation": {
    "side": "out",
    "evidence": "measured",
-   "slot": "Hardened Scales",
-   "delta_W": 0.05,
+   "slot": "Haywire Mite",
+   "delta_W": -0.13,
    "ci99": [
-    -0.14,
-    0.23
+    -0.32,
+    0.07
    ],
    "pods": {
-    "wide": 0.25,
-    "mid": 0.09,
-    "control": -0.05,
-    "friends": -0.03
+    "wide": -0.18,
+    "mid": -0.5,
+    "control": -0.16,
+    "friends": 0.1
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Hunted Witness": {
    "side": "out",
@@ -6117,37 +6117,37 @@
    "side": "out",
    "evidence": "measured",
    "slot": "Hardened Scales",
-   "delta_W": 0.31,
+   "delta_W": 0.41,
    "ci99": [
-    0.11,
-    0.51
+    0.22,
+    0.61
    ],
    "pods": {
-    "wide": 0.34,
-    "mid": 0.34,
-    "control": -0.01,
-    "friends": 0.44
+    "wide": 0.46,
+    "mid": 0.47,
+    "control": 0.12,
+    "friends": 0.51
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Inscription of Abundance": {
    "side": "out",
    "evidence": "measured",
-   "slot": "Hardened Scales",
-   "delta_W": 0.3,
+   "slot": "Haywire Mite",
+   "delta_W": 0.17,
    "ci99": [
-    0.12,
-    0.48
+    -0.04,
+    0.37
    ],
    "pods": {
-    "wide": 0.4,
-    "mid": 0.38,
-    "control": 0.01,
-    "friends": 0.36
+    "wide": -0.16,
+    "mid": -0.07,
+    "control": 0.0,
+    "friends": 0.53
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Insidious Fungus": {
    "side": "out",
@@ -6155,17 +6155,17 @@
    "slot": "Hardened Scales",
    "delta_W": 0.27,
    "ci99": [
-    0.08,
-    0.47
+    0.07,
+    0.46
    ],
    "pods": {
-    "wide": 0.5,
-    "mid": 0.25,
-    "control": -0.22,
-    "friends": 0.41
+    "wide": 0.55,
+    "mid": 0.3,
+    "control": -0.14,
+    "friends": 0.31
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Inspiring Overseer": {
    "side": "out",
@@ -6225,37 +6225,37 @@
    "side": "out",
    "evidence": "measured",
    "slot": "Urza's Cave",
-   "delta_W": 0.27,
+   "delta_W": 0.37,
    "ci99": [
-    0.07,
-    0.48
+    0.17,
+    0.57
    ],
    "pods": {
-    "wide": 0.27,
-    "mid": 0.15,
-    "control": -0.12,
-    "friends": 0.53
+    "wide": 0.35,
+    "mid": 0.29,
+    "control": 0.03,
+    "friends": 0.59
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Karn's Sylex": {
    "side": "out",
    "evidence": "measured",
    "slot": "Hardened Scales",
-   "delta_W": -0.02,
+   "delta_W": 0.03,
    "ci99": [
-    -0.2,
-    0.17
+    -0.16,
+    0.21
    ],
    "pods": {
-    "wide": 0.18,
-    "mid": -0.07,
-    "control": -0.05,
-    "friends": -0.07
+    "wide": 0.3,
+    "mid": -0.0,
+    "control": -0.01,
+    "friends": -0.08
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Kavaron Harrier": {
    "side": "out",
@@ -6296,38 +6296,38 @@
   "Kyoshi Island Plaza": {
    "side": "out",
    "evidence": "measured",
-   "slot": "Haywire Mite",
-   "delta_W": -0.11,
+   "slot": "Hardened Scales",
+   "delta_W": 0.14,
    "ci99": [
-    -0.3,
-    0.09
+    -0.04,
+    0.33
    ],
    "pods": {
-    "wide": -0.31,
-    "mid": -0.51,
-    "control": -0.17,
-    "friends": 0.22
+    "wide": 0.4,
+    "mid": 0.26,
+    "control": 0.06,
+    "friends": 0.0
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Kyoshi Village": {
    "side": "out",
    "evidence": "measured",
    "slot": "Urza's Cave",
-   "delta_W": 0.03,
+   "delta_W": 0.07,
    "ci99": [
-    -0.17,
-    0.22
+    -0.12,
+    0.27
    ],
    "pods": {
-    "wide": 0.09,
-    "mid": -0.21,
-    "control": -0.16,
-    "friends": 0.21
+    "wide": 0.11,
+    "mid": -0.14,
+    "control": -0.12,
+    "friends": 0.26
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Lava Coil": {
    "side": "out",
@@ -6370,37 +6370,37 @@
    "side": "out",
    "evidence": "measured",
    "slot": "Hardened Scales",
-   "delta_W": -0.18,
+   "delta_W": -0.2,
    "ci99": [
-    -0.38,
-    0.01
+    -0.39,
+    -0.0
    ],
    "pods": {
-    "wide": 0.14,
-    "mid": -0.07,
-    "control": -0.29,
-    "friends": -0.34
+    "wide": 0.06,
+    "mid": -0.08,
+    "control": -0.26,
+    "friends": -0.35
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Lithoform Engine": {
    "side": "out",
    "evidence": "measured",
    "slot": "Hardened Scales",
-   "delta_W": -0.1,
+   "delta_W": -0.04,
    "ci99": [
-    -0.29,
-    0.09
+    -0.23,
+    0.16
    ],
    "pods": {
-    "wide": 0.07,
-    "mid": -0.13,
-    "control": -0.08,
-    "friends": -0.19
+    "wide": 0.15,
+    "mid": -0.01,
+    "control": -0.01,
+    "friends": -0.15
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Lux Cannon": {
    "side": "out",
@@ -6443,37 +6443,37 @@
    "side": "out",
    "evidence": "measured",
    "slot": "Haywire Mite",
-   "delta_W": -0.05,
+   "delta_W": -0.1,
    "ci99": [
-    -0.25,
-    0.15
+    -0.3,
+    0.1
    ],
    "pods": {
-    "wide": -0.21,
-    "mid": -0.34,
-    "control": -0.12,
-    "friends": 0.21
+    "wide": -0.23,
+    "mid": -0.38,
+    "control": -0.09,
+    "friends": 0.1
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Meticulous Excavation": {
    "side": "out",
    "evidence": "measured",
-   "slot": "Hardened Scales",
-   "delta_W": 0.05,
+   "slot": "Haywire Mite",
+   "delta_W": -0.2,
    "ci99": [
-    -0.13,
-    0.24
+    -0.4,
+    0.0
    ],
    "pods": {
-    "wide": 0.31,
-    "mid": 0.08,
-    "control": -0.07,
-    "friends": -0.03
+    "wide": -0.14,
+    "mid": -0.54,
+    "control": -0.19,
+    "friends": -0.07
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Mind Stone": {
    "side": "out",
@@ -6515,109 +6515,109 @@
    "side": "out",
    "evidence": "measured",
    "slot": "Hardened Scales",
-   "delta_W": 0.53,
+   "delta_W": 0.51,
    "ci99": [
-    0.33,
-    0.72
+    0.32,
+    0.71
    ],
    "pods": {
-    "wide": 0.88,
-    "mid": 0.61,
-    "control": 0.02,
-    "friends": 0.56
+    "wide": 0.92,
+    "mid": 0.63,
+    "control": 0.04,
+    "friends": 0.49
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Mycosynth Wellspring": {
    "side": "out",
    "evidence": "measured",
    "slot": "Haywire Mite",
-   "delta_W": 0.49,
+   "delta_W": 0.56,
    "ci99": [
-    0.28,
-    0.7
+    0.35,
+    0.78
    ],
    "pods": {
-    "wide": 0.39,
-    "mid": 0.32,
-    "control": 0.05,
-    "friends": 0.85
+    "wide": 0.44,
+    "mid": 0.37,
+    "control": 0.23,
+    "friends": 0.89
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Nutrient Block": {
    "side": "out",
    "evidence": "measured",
-   "slot": "Hardened Scales",
-   "delta_W": 0.65,
+   "slot": "Haywire Mite",
+   "delta_W": 0.62,
    "ci99": [
-    0.46,
-    0.85
+    0.43,
+    0.81
    ],
    "pods": {
-    "wide": 0.84,
-    "mid": 0.85,
-    "control": 0.3,
-    "friends": 0.64
+    "wide": 0.81,
+    "mid": 0.48,
+    "control": 0.19,
+    "friends": 0.81
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Omashu City": {
    "side": "out",
    "evidence": "measured",
-   "slot": "Battlefield Forge",
-   "delta_W": -0.19,
+   "slot": "Urza's Cave",
+   "delta_W": 0.13,
    "ci99": [
-    -0.38,
-    0.01
+    -0.07,
+    0.32
    ],
    "pods": {
-    "wide": -0.04,
-    "mid": -0.31,
-    "control": -0.09,
-    "friends": -0.25
+    "wide": 0.12,
+    "mid": 0.05,
+    "control": -0.07,
+    "friends": 0.27
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Organic Extinction": {
    "side": "out",
    "evidence": "measured",
-   "slot": "Hardened Scales",
-   "delta_W": 0.01,
+   "slot": "Haywire Mite",
+   "delta_W": -0.14,
    "ci99": [
-    -0.17,
-    0.19
+    -0.33,
+    0.06
    ],
    "pods": {
-    "wide": 0.15,
-    "mid": 0.14,
-    "control": -0.07,
-    "friends": -0.09
+    "wide": -0.22,
+    "mid": -0.53,
+    "control": -0.19,
+    "friends": 0.13
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Overpowering Attack": {
    "side": "out",
    "evidence": "measured",
    "slot": "Hardened Scales",
-   "delta_W": 0.27,
+   "delta_W": 0.35,
    "ci99": [
-    0.09,
-    0.46
+    0.17,
+    0.53
    ],
    "pods": {
-    "wide": 0.47,
-    "mid": 0.31,
-    "control": 0.24,
-    "friends": 0.18
+    "wide": 0.66,
+    "mid": 0.49,
+    "control": 0.27,
+    "friends": 0.17
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Path of Ancestry": {
    "side": "out",
@@ -6641,20 +6641,20 @@
   "Path to Exile": {
    "side": "out",
    "evidence": "measured",
-   "slot": "Hardened Scales",
-   "delta_W": 0.31,
+   "slot": "Haywire Mite",
+   "delta_W": 0.26,
    "ci99": [
-    0.12,
-    0.5
+    0.06,
+    0.47
    ],
    "pods": {
-    "wide": 0.39,
-    "mid": 0.42,
-    "control": 0.02,
-    "friends": 0.36
+    "wide": 0.0,
+    "mid": -0.07,
+    "control": 0.09,
+    "friends": 0.64
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Pentad Prism": {
    "side": "out",
@@ -6679,37 +6679,37 @@
    "side": "out",
    "evidence": "measured",
    "slot": "Haywire Mite",
-   "delta_W": -0.05,
+   "delta_W": -0.09,
    "ci99": [
-    -0.24,
-    0.14
+    -0.29,
+    0.1
    ],
    "pods": {
-    "wide": -0.23,
-    "mid": -0.4,
-    "control": -0.23,
-    "friends": 0.3
+    "wide": -0.17,
+    "mid": -0.48,
+    "control": -0.16,
+    "friends": 0.17
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Radiant Summit": {
    "side": "out",
    "evidence": "measured",
    "slot": "Urza's Cave",
-   "delta_W": 0.17,
+   "delta_W": 0.27,
    "ci99": [
-    -0.02,
-    0.36
+    0.08,
+    0.46
    ],
    "pods": {
-    "wide": 0.24,
-    "mid": 0.08,
-    "control": -0.12,
-    "friends": 0.32
+    "wide": 0.28,
+    "mid": 0.27,
+    "control": -0.06,
+    "friends": 0.43
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Raucous Audience": {
    "side": "out",
@@ -6732,20 +6732,20 @@
   "Reckless Handling": {
    "side": "out",
    "evidence": "measured",
-   "slot": "Hardened Scales",
-   "delta_W": 0.19,
+   "slot": "Haywire Mite",
+   "delta_W": 0.01,
    "ci99": [
-    -0.01,
-    0.39
+    -0.2,
+    0.22
    ],
    "pods": {
-    "wide": 0.61,
-    "mid": 0.21,
-    "control": -0.04,
-    "friends": 0.08
+    "wide": -0.07,
+    "mid": -0.16,
+    "control": -0.17,
+    "friends": 0.23
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Relic of Legends": {
    "side": "out",
@@ -6768,182 +6768,182 @@
   "Resourceful Defense": {
    "side": "out",
    "evidence": "measured",
-   "slot": "Hardened Scales",
-   "delta_W": 0.09,
+   "slot": "Haywire Mite",
+   "delta_W": -0.02,
    "ci99": [
-    -0.09,
-    0.27
+    -0.22,
+    0.17
    ],
    "pods": {
-    "wide": 0.25,
-    "mid": 0.29,
-    "control": -0.0,
-    "friends": -0.05
+    "wide": -0.23,
+    "mid": -0.18,
+    "control": -0.09,
+    "friends": 0.19
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Return the Favor": {
    "side": "out",
    "evidence": "measured",
    "slot": "Hardened Scales",
-   "delta_W": 0.22,
+   "delta_W": 0.23,
    "ci99": [
-    0.04,
-    0.4
+    0.05,
+    0.41
    ],
    "pods": {
-    "wide": 0.38,
-    "mid": 0.1,
-    "control": 0.15,
-    "friends": 0.23
+    "wide": 0.48,
+    "mid": 0.21,
+    "control": 0.25,
+    "friends": 0.1
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Return to Nature": {
    "side": "out",
    "evidence": "measured",
    "slot": "Hardened Scales",
-   "delta_W": 0.07,
+   "delta_W": 0.08,
    "ci99": [
     -0.1,
-    0.25
+    0.26
    ],
    "pods": {
-    "wide": 0.31,
-    "mid": 0.31,
-    "control": 0.04,
-    "friends": -0.14
+    "wide": 0.38,
+    "mid": 0.38,
+    "control": 0.06,
+    "friends": -0.21
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Rockalanche": {
    "side": "out",
    "evidence": "measured",
-   "slot": "Hardened Scales",
-   "delta_W": 0.07,
+   "slot": "Haywire Mite",
+   "delta_W": 0.02,
    "ci99": [
-    -0.12,
-    0.26
+    -0.18,
+    0.23
    ],
    "pods": {
-    "wide": 0.19,
-    "mid": 0.16,
-    "control": 0.1,
-    "friends": -0.05
+    "wide": -0.06,
+    "mid": -0.22,
+    "control": -0.02,
+    "friends": 0.2
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Rocky Rebuke": {
    "side": "out",
    "evidence": "measured",
    "slot": "Hardened Scales",
-   "delta_W": 0.17,
+   "delta_W": 0.24,
    "ci99": [
-    -0.02,
-    0.35
+    0.05,
+    0.42
    ],
    "pods": {
-    "wide": 0.36,
-    "mid": 0.32,
-    "control": -0.07,
-    "friends": 0.11
+    "wide": 0.39,
+    "mid": 0.44,
+    "control": 0.03,
+    "friends": 0.16
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Rogue's Passage": {
    "side": "out",
    "evidence": "measured",
    "slot": "Urza's Cave",
-   "delta_W": 0.09,
+   "delta_W": 0.11,
    "ci99": [
-    -0.09,
-    0.27
+    -0.07,
+    0.29
    ],
    "pods": {
     "wide": 0.12,
-    "mid": 0.12,
-    "control": -0.18,
-    "friends": 0.2
+    "mid": 0.26,
+    "control": -0.14,
+    "friends": 0.16
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Roiling Regrowth": {
    "side": "out",
    "evidence": "measured",
    "slot": "Hardened Scales",
-   "delta_W": 0.53,
+   "delta_W": 0.62,
    "ci99": [
-    0.33,
-    0.74
+    0.41,
+    0.82
    ],
    "pods": {
-    "wide": 0.73,
-    "mid": 0.46,
-    "control": 0.19,
-    "friends": 0.65
+    "wide": 0.95,
+    "mid": 0.64,
+    "control": 0.27,
+    "friends": 0.61
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Rumble Arena": {
    "side": "out",
    "evidence": "measured",
    "slot": "Urza's Cave",
-   "delta_W": 0.29,
+   "delta_W": 0.35,
    "ci99": [
-    0.11,
-    0.47
+    0.17,
+    0.53
    ],
    "pods": {
-    "wide": 0.3,
-    "mid": 0.27,
-    "control": 0.03,
-    "friends": 0.43
+    "wide": 0.44,
+    "mid": 0.32,
+    "control": 0.06,
+    "friends": 0.46
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Rustvale Bridge": {
    "side": "out",
    "evidence": "measured",
    "slot": "Urza's Cave",
-   "delta_W": -0.08,
+   "delta_W": 0.03,
    "ci99": [
-    -0.27,
-    0.11
+    -0.16,
+    0.22
    ],
    "pods": {
-    "wide": -0.09,
-    "mid": -0.08,
-    "control": -0.21,
-    "friends": -0.0
+    "wide": 0.01,
+    "mid": 0.11,
+    "control": -0.1,
+    "friends": 0.07
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Sandbenders' Storm": {
    "side": "out",
    "evidence": "measured",
-   "slot": "Hardened Scales",
-   "delta_W": 0.04,
+   "slot": "Haywire Mite",
+   "delta_W": -0.11,
    "ci99": [
-    -0.14,
-    0.22
+    -0.31,
+    0.09
    ],
    "pods": {
-    "wide": 0.29,
-    "mid": 0.03,
-    "control": -0.13,
-    "friends": -0.0
+    "wide": -0.23,
+    "mid": -0.44,
+    "control": -0.27,
+    "friends": 0.2
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Say Its Name": {
    "side": "out",
@@ -6967,19 +6967,19 @@
    "side": "out",
    "evidence": "measured",
    "slot": "Hardened Scales",
-   "delta_W": 0.77,
+   "delta_W": 0.87,
    "ci99": [
-    0.55,
-    0.99
+    0.66,
+    1.09
    ],
    "pods": {
-    "wide": 0.89,
-    "mid": 0.74,
-    "control": 0.34,
-    "friends": 0.93
+    "wide": 0.93,
+    "mid": 1.0,
+    "control": 0.47,
+    "friends": 0.98
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Sigiled Sentinel": {
    "side": "out",
@@ -7020,20 +7020,20 @@
   "Slagwoods Bridge": {
    "side": "out",
    "evidence": "measured",
-   "slot": "Battlefield Forge",
-   "delta_W": -0.12,
+   "slot": "Urza's Cave",
+   "delta_W": 0.14,
    "ci99": [
-    -0.31,
-    0.06
+    -0.07,
+    0.34
    ],
    "pods": {
-    "wide": 0.13,
-    "mid": -0.09,
-    "control": -0.23,
-    "friends": -0.22
+    "wide": 0.06,
+    "mid": 0.21,
+    "control": -0.08,
+    "friends": 0.25
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Sledding Otter-Penguin": {
    "side": "out",
@@ -7074,20 +7074,20 @@
   "Solemn Simulacrum": {
    "side": "out",
    "evidence": "measured",
-   "slot": "Tireless Tracker",
-   "delta_W": 0.0,
+   "slot": "Haywire Mite",
+   "delta_W": 0.64,
    "ci99": [
-    -0.08,
-    0.09
+    0.42,
+    0.86
    ],
    "pods": {
-    "wide": -0.38,
-    "mid": 0.06,
-    "control": 0.06,
-    "friends": 0.15
+    "wide": 0.76,
+    "mid": 0.25,
+    "control": 0.45,
+    "friends": 0.87
    },
-   "games": 200000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "games": 30000,
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Sparring Dummy": {
    "side": "out",
@@ -7110,38 +7110,38 @@
   "Spire of Industry": {
    "side": "out",
    "evidence": "measured",
-   "slot": "Urza's Cave",
-   "delta_W": 0.33,
+   "slot": "Rugged Prairie",
+   "delta_W": 0.18,
    "ci99": [
-    0.15,
-    0.51
+    0.05,
+    0.31
    ],
    "pods": {
-    "wide": 0.36,
-    "mid": 0.33,
-    "control": -0.1,
-    "friends": 0.53
+    "wide": 0.13,
+    "mid": 0.17,
+    "control": 0.12,
+    "friends": 0.23
    },
-   "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "games": 40000,
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Starfall Invocation": {
    "side": "out",
    "evidence": "measured",
-   "slot": "Hardened Scales",
-   "delta_W": 0.01,
+   "slot": "Haywire Mite",
+   "delta_W": -0.14,
    "ci99": [
-    -0.17,
-    0.19
+    -0.33,
+    0.05
    ],
    "pods": {
-    "wide": 0.15,
-    "mid": 0.06,
-    "control": -0.05,
-    "friends": -0.05
+    "wide": -0.24,
+    "mid": -0.5,
+    "control": -0.17,
+    "friends": 0.11
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Stone Quarry": {
    "side": "out",
@@ -7164,20 +7164,20 @@
   "Strionic Resonator": {
    "side": "out",
    "evidence": "measured",
-   "slot": "Hardened Scales",
-   "delta_W": 0.17,
+   "slot": "Haywire Mite",
+   "delta_W": -0.07,
    "ci99": [
-    -0.02,
-    0.36
+    -0.28,
+    0.13
    ],
    "pods": {
-    "wide": 0.45,
-    "mid": 0.23,
-    "control": -0.07,
-    "friends": 0.13
+    "wide": -0.04,
+    "mid": -0.41,
+    "control": -0.04,
+    "friends": 0.06
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Swiftfoot Boots": {
    "side": "out",
@@ -7186,16 +7186,16 @@
    "delta_W": 0.35,
    "ci99": [
     0.16,
-    0.55
+    0.54
    ],
    "pods": {
-    "wide": 0.5,
-    "mid": 0.4,
-    "control": 0.04,
-    "friends": 0.41
+    "wide": 0.48,
+    "mid": 0.47,
+    "control": 0.12,
+    "friends": 0.35
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Tax Collector": {
    "side": "out",
@@ -7218,92 +7218,92 @@
   "The Boulder, Ready to Rumble": {
    "side": "out",
    "evidence": "measured",
-   "slot": "Hardened Scales",
-   "delta_W": 0.1,
+   "slot": "Haywire Mite",
+   "delta_W": 0.03,
    "ci99": [
-    -0.09,
-    0.3
+    -0.18,
+    0.25
    ],
    "pods": {
-    "wide": 0.32,
-    "mid": -0.03,
-    "control": -0.05,
-    "friends": 0.14
+    "wide": 0.18,
+    "mid": -0.45,
+    "control": -0.08,
+    "friends": 0.26
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "The Cave of Two Lovers": {
    "side": "out",
    "evidence": "measured",
    "slot": "Haywire Mite",
-   "delta_W": 0.04,
+   "delta_W": 0.02,
    "ci99": [
-    -0.16,
-    0.24
+    -0.18,
+    0.22
    ],
    "pods": {
-    "wide": -0.06,
+    "wide": 0.04,
     "mid": -0.32,
-    "control": -0.18,
-    "friends": 0.37
+    "control": -0.15,
+    "friends": 0.26
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "The Mycosynth Gardens": {
    "side": "out",
    "evidence": "measured",
    "slot": "Urza's Cave",
-   "delta_W": 0.26,
+   "delta_W": 0.31,
    "ci99": [
-    0.08,
-    0.44
+    0.13,
+    0.49
    ],
    "pods": {
-    "wide": 0.36,
-    "mid": 0.19,
-    "control": -0.09,
+    "wide": 0.42,
+    "mid": 0.35,
+    "control": -0.04,
     "friends": 0.41
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Thermo-Alchemist": {
    "side": "out",
    "evidence": "measured",
    "slot": "Hardened Scales",
-   "delta_W": -0.1,
+   "delta_W": -0.08,
    "ci99": [
-    -0.3,
-    0.1
+    -0.28,
+    0.11
    ],
    "pods": {
-    "wide": 0.2,
-    "mid": -0.03,
-    "control": -0.36,
-    "friends": -0.16
+    "wide": 0.21,
+    "mid": 0.1,
+    "control": -0.26,
+    "friends": -0.23
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Thornglint Bridge": {
    "side": "out",
    "evidence": "measured",
    "slot": "Urza's Cave",
-   "delta_W": 0.08,
+   "delta_W": 0.17,
    "ci99": [
-    -0.13,
-    0.28
+    -0.04,
+    0.37
    ],
    "pods": {
-    "wide": 0.02,
-    "mid": 0.1,
-    "control": -0.26,
-    "friends": 0.26
+    "wide": 0.04,
+    "mid": 0.27,
+    "control": -0.18,
+    "friends": 0.35
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Thriving Grove": {
    "side": "out",
@@ -7345,37 +7345,37 @@
    "side": "out",
    "evidence": "measured",
    "slot": "Hardened Scales",
-   "delta_W": 0.26,
+   "delta_W": 0.33,
    "ci99": [
-    0.05,
-    0.47
+    0.13,
+    0.54
    ],
    "pods": {
-    "wide": 0.66,
-    "mid": 0.34,
-    "control": -0.16,
-    "friends": 0.23
+    "wide": 0.73,
+    "mid": 0.42,
+    "control": -0.11,
+    "friends": 0.31
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Titania, Protector of Argoth": {
    "side": "out",
    "evidence": "measured",
    "slot": "Hardened Scales",
-   "delta_W": 0.88,
+   "delta_W": 0.94,
    "ci99": [
-    0.66,
-    1.1
+    0.71,
+    1.16
    ],
    "pods": {
-    "wide": 1.51,
-    "mid": 0.61,
-    "control": 0.49,
-    "friends": 0.89
+    "wide": 1.52,
+    "mid": 0.72,
+    "control": 0.46,
+    "friends": 0.99
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Tome of Legends": {
    "side": "out",
@@ -7398,20 +7398,20 @@
   "Toph, the Blind Bandit": {
    "side": "out",
    "evidence": "measured",
-   "slot": "Hardened Scales",
-   "delta_W": 0.52,
+   "slot": "Haywire Mite",
+   "delta_W": 0.3,
    "ci99": [
-    0.32,
-    0.72
+    0.07,
+    0.52
    ],
    "pods": {
-    "wide": 0.83,
-    "mid": 0.53,
-    "control": 0.28,
-    "friends": 0.48
+    "wide": 0.19,
+    "mid": -0.01,
+    "control": 0.29,
+    "friends": 0.51
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Towering Viewpoint": {
    "side": "out",
@@ -7435,19 +7435,19 @@
    "side": "out",
    "evidence": "measured",
    "slot": "Hardened Scales",
-   "delta_W": 0.07,
+   "delta_W": 0.1,
    "ci99": [
-    -0.12,
-    0.25
+    -0.08,
+    0.29
    ],
    "pods": {
-    "wide": 0.31,
-    "mid": 0.12,
-    "control": -0.04,
-    "friends": -0.03
+    "wide": 0.38,
+    "mid": 0.16,
+    "control": -0.01,
+    "friends": -0.01
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Travel Preparations": {
    "side": "out",
@@ -7471,19 +7471,19 @@
    "side": "out",
    "evidence": "measured",
    "slot": "Hardened Scales",
-   "delta_W": 0.75,
+   "delta_W": 0.84,
    "ci99": [
-    0.55,
-    0.95
+    0.63,
+    1.04
    ],
    "pods": {
-    "wide": 0.98,
-    "mid": 0.57,
-    "control": 0.37,
-    "friends": 0.91
+    "wide": 1.12,
+    "mid": 0.71,
+    "control": 0.57,
+    "friends": 0.9
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Tundra Wall": {
    "side": "out",
@@ -7525,19 +7525,19 @@
    "side": "out",
    "evidence": "measured",
    "slot": "Hardened Scales",
-   "delta_W": 0.68,
+   "delta_W": 0.7,
    "ci99": [
-    0.49,
-    0.88
+    0.51,
+    0.89
    ],
    "pods": {
-    "wide": 1.01,
-    "mid": 0.58,
-    "control": 0.19,
-    "friends": 0.82
+    "wide": 1.06,
+    "mid": 0.67,
+    "control": 0.27,
+    "friends": 0.75
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Viewpoint Synchronization": {
    "side": "out",
@@ -7560,20 +7560,20 @@
   "Wake the Past": {
    "side": "out",
    "evidence": "measured",
-   "slot": "Hardened Scales",
-   "delta_W": 0.21,
+   "slot": "Haywire Mite",
+   "delta_W": 0.03,
    "ci99": [
-    0.02,
-    0.39
+    -0.16,
+    0.23
    ],
    "pods": {
-    "wide": 0.53,
-    "mid": 0.3,
-    "control": 0.09,
-    "friends": 0.06
+    "wide": -0.01,
+    "mid": -0.37,
+    "control": -0.08,
+    "friends": 0.32
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Water Tribe Rallier": {
    "side": "out",
@@ -7669,19 +7669,19 @@
    "side": "out",
    "evidence": "measured",
    "slot": "Haywire Mite",
-   "delta_W": 0.31,
+   "delta_W": 0.36,
    "ci99": [
-    0.09,
-    0.52
+    0.14,
+    0.57
    ],
    "pods": {
-    "wide": 0.13,
-    "mid": 0.04,
-    "control": 0.02,
-    "friends": 0.67
+    "wide": 0.18,
+    "mid": 0.12,
+    "control": 0.13,
+    "friends": 0.68
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Arbaaz Mir": {
    "side": "out",
@@ -7705,19 +7705,19 @@
    "side": "out",
    "evidence": "measured",
    "slot": "Hardened Scales",
-   "delta_W": -0.14,
+   "delta_W": -0.13,
    "ci99": [
-    -0.34,
-    0.06
+    -0.33,
+    0.07
    ],
    "pods": {
-    "wide": 0.19,
-    "mid": -0.08,
+    "wide": 0.33,
+    "mid": -0.12,
     "control": -0.29,
-    "friends": -0.26
+    "friends": -0.3
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Sol Ring": {
    "side": "in",
@@ -8064,20 +8064,20 @@
   "Blossoming Tortoise": {
    "side": "in",
    "evidence": "measured",
-   "slot": "Solemn Simulacrum",
-   "delta_W": -0.12,
+   "slot": "Explore",
+   "delta_W": -0.19,
    "ci99": [
-    -0.38,
-    0.14
+    -0.41,
+    0.02
    ],
    "pods": {
-    "wide": -0.16,
-    "mid": -0.41,
-    "control": 0.02,
-    "friends": -0.02
+    "wide": -0.05,
+    "mid": -0.65,
+    "control": 0.07,
+    "friends": -0.18
    },
-   "games": 20000,
-   "note": "Best rival that keeps every rule of the deck."
+   "games": 40000,
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Terrasymbiosis": {
    "side": "in",
@@ -8352,20 +8352,20 @@
   "Justice Strike": {
    "side": "out",
    "evidence": "measured",
-   "slot": "Hardened Scales",
-   "delta_W": 0.12,
+   "slot": "Haywire Mite",
+   "delta_W": -0.04,
    "ci99": [
-    -0.06,
-    0.31
+    -0.23,
+    0.16
    ],
    "pods": {
-    "wide": 0.36,
-    "mid": 0.33,
-    "control": 0.02,
-    "friends": -0.05
+    "wide": -0.2,
+    "mid": -0.16,
+    "control": -0.12,
+    "friends": 0.15
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Rampaging Baloths": {
    "side": "in",
@@ -8399,24 +8399,6 @@
     "mid": 1.14,
     "control": 1.65,
     "friends": 2.45
-   },
-   "games": 10000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
-  },
-  "Liquimetal Coating": {
-   "side": "in",
-   "evidence": "measured",
-   "slot": "Solemn Simulacrum",
-   "delta_W": -0.49,
-   "ci99": [
-    -0.81,
-    -0.17
-   ],
-   "pods": {
-    "wide": -0.79,
-    "mid": -0.73,
-    "control": -0.05,
-    "friends": -0.44
    },
    "games": 10000,
    "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
@@ -8497,19 +8479,19 @@
    "side": "in",
    "evidence": "measured",
    "slot": "Titania, Protector of Argoth",
-   "delta_W": -0.88,
+   "delta_W": -0.94,
    "ci99": [
-    -1.1,
-    -0.66
+    -1.16,
+    -0.71
    ],
    "pods": {
-    "wide": -1.51,
-    "mid": -0.61,
-    "control": -0.49,
-    "friends": -0.89
+    "wide": -1.52,
+    "mid": -0.72,
+    "control": -0.46,
+    "friends": -0.99
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Zuran Orb": {
    "side": "in",
@@ -8622,20 +8604,20 @@
   "Fateful Absence": {
    "side": "in",
    "evidence": "measured",
-   "slot": "Viewpoint Synchronization",
-   "delta_W": -0.27,
+   "slot": "Escarpment Fortress",
+   "delta_W": -0.61,
    "ci99": [
-    -0.45,
-    -0.09
+    -0.8,
+    -0.42
    ],
    "pods": {
-    "wide": -0.51,
-    "mid": -0.33,
-    "control": -0.21,
-    "friends": -0.15
+    "wide": -1.19,
+    "mid": -0.47,
+    "control": -0.0,
+    "friends": -0.7
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Beast Within": {
    "side": "in",
@@ -8659,19 +8641,19 @@
    "side": "in",
    "evidence": "measured",
    "slot": "Solemn Simulacrum",
-   "delta_W": -0.61,
+   "delta_W": -0.64,
    "ci99": [
-    -0.82,
-    -0.39
+    -0.86,
+    -0.42
    ],
    "pods": {
-    "wide": -0.67,
-    "mid": -0.16,
-    "control": -0.38,
-    "friends": -0.91
+    "wide": -0.76,
+    "mid": -0.25,
+    "control": -0.45,
+    "friends": -0.87
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Origin of Metalbending": {
    "side": "in",
@@ -8766,20 +8748,20 @@
   "Make a Stand": {
    "side": "out",
    "evidence": "measured",
-   "slot": "Hardened Scales",
-   "delta_W": 0.16,
+   "slot": "Haywire Mite",
+   "delta_W": -0.0,
    "ci99": [
-    -0.01,
-    0.34
+    -0.2,
+    0.2
    ],
    "pods": {
-    "wide": 0.42,
-    "mid": 0.27,
-    "control": 0.03,
-    "friends": 0.05
+    "wide": -0.12,
+    "mid": -0.18,
+    "control": -0.07,
+    "friends": 0.19
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Redirect Lightning": {
    "side": "in",
@@ -9091,19 +9073,19 @@
    "side": "in",
    "evidence": "measured",
    "slot": "Cabaretti Courtyard",
-   "delta_W": -0.48,
+   "delta_W": -0.56,
    "ci99": [
-    -0.68,
-    -0.27
+    -0.76,
+    -0.35
    ],
    "pods": {
     "wide": -0.53,
-    "mid": -0.57,
-    "control": -0.07,
-    "friends": -0.61
+    "mid": -0.61,
+    "control": -0.17,
+    "friends": -0.74
    },
    "games": 30000,
-   "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+   "note": "Measured on 2026-12-28 in the final list."
   },
   "Gruul Turf": {
    "side": "in",
@@ -9122,6 +9104,78 @@
    },
    "games": 10000,
    "note": "Measured on 2026-12-27 after the copies were shared, before the last swaps of that night."
+  },
+  "Dal R'El, Augment Orphan": {
+   "side": "in",
+   "evidence": "measured",
+   "slot": "Liquimetal Coating",
+   "delta_W": 1.17,
+   "ci99": [
+    1.08,
+    1.26
+   ],
+   "pods": {
+    "wide": 1.73,
+    "mid": 1.24,
+    "control": 0.49,
+    "friends": 1.19
+   },
+   "games": 200000,
+   "note": "Whole test of 2026-12-28: 12 of 12 pilots; +1.08 with 1.5 times the threats, +0.92 one turn faster, +0.80 with both."
+  },
+  "Liquimetal Coating": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Dal R'El, Augment Orphan",
+   "delta_W": -1.17,
+   "ci99": [
+    -1.26,
+    -1.08
+   ],
+   "pods": {
+    "wide": -1.73,
+    "mid": -1.24,
+    "control": -0.49,
+    "friends": -1.19
+   },
+   "games": 200000,
+   "note": "Whole test of 2026-12-28, 12 of 12 pilots. Alone, with Bumi replaced, it is -0.51 and -0.65 against normal cards."
+  },
+  "Lwaxana Troi, Charming Guest": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": -0.04,
+   "ci99": [
+    -0.24,
+    0.17
+   ],
+   "pods": {
+    "wide": 0.42,
+    "mid": 0.09,
+    "control": -0.08,
+    "friends": -0.31
+   },
+   "games": 30000,
+   "note": "Modelled and measured on 2026-12-28 in five seats; the other four lose 0.95 to 2.0."
+  },
+  "The Aesir Escape Valhalla": {
+   "side": "out",
+   "evidence": "measured",
+   "slot": "Hardened Scales",
+   "delta_W": -0.1,
+   "ci99": [
+    -0.3,
+    0.11
+   ],
+   "pods": {
+    "wide": 0.07,
+    "mid": -0.11,
+    "control": -0.19,
+    "friends": -0.12
+   },
+   "games": 20000,
+   "note": "Measured on 2026-12-28 in six seats; the other five lose 0.6 to 1.25."
   }
  }
 }

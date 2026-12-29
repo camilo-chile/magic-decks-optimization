@@ -1,4 +1,4 @@
-# Hoja de cambios (2026-12-27)
+# Hoja de cambios (2026-12-28)
 
 Cada fila es una carta física. "Grupo" es la sub-colección y "Color" la sección dentro de ella.
 
@@ -12,8 +12,8 @@ Cada fila es una carta física. "Grupo" es la sub-colección y "Color" la secci�
 | Elsewhere Flask | Frasco de otro lugar | colección | Otros en español | Incoloro (artefacto) |
 | Reckless Fireweaver | Tejellamas temerario | mazo Kilo | Otros en español | Rojo |
 | Glorious Sunrise | Amanecer glorioso | colección | Otros en español | Verde |
-| Liquimetal Coating | - | colección | Otros en inglés | Incoloro (artefacto) |
 | Moraug, Fury of Akoum | - | colección | Otros en inglés | Rojo |
+| Dal R'El, Augment Orphan | - | colección | Otros en inglés | Rojo-verde |
 | Omnath, Locus of Rage | - | colección | Otros en inglés | Rojo-verde |
 | Blossoming Tortoise | - | colección | Otros en inglés | Verde |
 | Garruk's Uprising | - | colección | Otros en inglés | Verde |
@@ -65,7 +65,7 @@ Cada fila es una carta física. "Grupo" es la sub-colección y "Color" la secci�
 | Day of Black Sun | - | mazo Ezio | Avatar en inglés | Negro |
 | Heartless Act | - | guardar en la colección | Avatar en inglés | Negro |
 | Deflecting Swat | - | mazo Ezio | Avatar en inglés | Rojo |
-| Helm of the Host | Yelmo multiplicador | mazo Ezio | Otros en español | Incoloro (artefacto) |
+| Helm of the Host | Yelmo multiplicador | guardar en la colección | Otros en español | Incoloro (artefacto) |
 | Theater of Horrors | Teatro de los horrores | guardar en la colección | Otros en español | Negro-rojo |
 | Sulfurous Springs | Manantiales sulfurosos | mazo Ezio | Otros en español | Tierra (negro-rojo) |
 | Imprisoned in the Moon | - | guardar en la colección | Otros en inglés | Azul |
@@ -73,7 +73,7 @@ Cada fila es una carta física. "Grupo" es la sub-colección y "Color" la secci�
 | Frostcliff Siege | - | mazo Ezio | Otros en inglés | Azul-rojo |
 | Goblin Electromancer | - | guardar en la colección | Otros en inglés | Azul-rojo |
 | Stormcatch Mentor | - | guardar en la colección | Otros en inglés | Azul-rojo |
-| Godo, Bandit Warlord | - | mazo Ezio | Otros en inglés | Rojo |
+| Godo, Bandit Warlord | - | guardar en la colección | Otros en inglés | Rojo |
 | Thermo-Alchemist | - | guardar en la colección | Otros en inglés | Rojo |
 | Underground River | - | mazo Ezio | Otros en inglés | Tierra (azul-negro) |
 | Mountain | - | guardar en la colección | Otros en inglés | Tierra (rojo) |
@@ -90,18 +90,18 @@ Cada fila es una carta física. "Grupo" es la sub-colección y "Color" la secci�
 | Adéwalé, Breaker of Chains | - | colección | Assassin's Creed en inglés | Azul-negro |
 | Adrestia | - | colección | Assassin's Creed en inglés | Incoloro (artefacto) |
 | Go for the Throat | - | colección | Assassin's Creed en inglés | Negro |
+| Origin of the Hidden Ones | - | colección | Assassin's Creed en inglés | Rojo |
 | Viewpoint Synchronization | - | colección | Assassin's Creed en inglés | Verde |
 | Day of Black Sun | - | mazo Azula | Avatar en inglés | Negro |
+| Lion Vulture | - | colección | Avatar en inglés | Negro |
 | Raven Eagle | - | colección | Avatar en inglés | Negro |
 | Deflecting Swat | - | mazo Azula | Avatar en inglés | Rojo |
 | 3 Swamp | - | colección | Avatar en inglés | Tierra (negro) |
 | Path to Exile | Camino al exilio | mazo Toph | Otros en español | Blanco |
-| Helm of the Host | Yelmo multiplicador | mazo Azula | Otros en español | Incoloro (artefacto) |
 | Relic of Legends | Reliquia de las leyendas | mazo Kilo | Otros en español | Incoloro (artefacto) |
 | Sulfurous Springs | Manantiales sulfurosos | mazo Azula | Otros en español | Tierra (negro-rojo) |
 | Frostcliff Siege | - | mazo Azula | Otros en inglés | Azul-rojo |
 | Thorn of the Black Rose | - | colección | Otros en inglés | Negro |
-| Godo, Bandit Warlord | - | mazo Azula | Otros en inglés | Rojo |
 | Underground River | - | mazo Azula | Otros en inglés | Tierra (azul-negro) |
 
 **Salen (21)**

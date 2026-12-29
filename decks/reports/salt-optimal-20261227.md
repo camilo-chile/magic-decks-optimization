@@ -75,3 +75,12 @@ These replace the first table. Same Moxfield and Salt links; each list was check
 | Kilo | None | 4.0 | 2 | 52.4 | 233 | 144 | 107 | 106 |
 
 Trials: Toph without the pair and with no other change, 7.2 (SALT 96.9, 316 / 282 / 171 / 1704): the pair was the cause of the 5.4. Ezio with the pair for Thorn of the Black Rose and Waterbender Ascension, 6.1 (SALT 58.6).
+
+## Update of 2026-12-28 (three cards changed)
+
+Both decks were edited on Moxfield with Bulk Edit (100 cards each, checked on the page) and read again on Commander Salt.
+
+| Deck | Change | Power | Bracket | SALT | Consistency / Efficiency / Interaction / Win conditions |
+|---|---|---|---|---|---|
+| Iter 3.5 - Ezio | Origin of the Hidden Ones and Lion Vulture for Godo and Helm of the Host | 6.5 (before 6.1) | 4 | 50.5 | 211 / 163 / 190 / 428 |
+| Iter 3.5 - Toph | Dal R'El, Augment Orphan for Liquimetal Coating | 7.2 (the same) | 4 | 93.6 | 340 / 285 / 165 / 1456 |

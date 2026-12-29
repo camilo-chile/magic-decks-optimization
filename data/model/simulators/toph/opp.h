@@ -45,7 +45,7 @@ static void infinite(State&s,bool lf,bool tokArt,bool art,bool bomb,int crit){ s
  bool prov=HAS(TIRELESS_PROVISIONER),tr=HAS(TIRELESS_TRACKER);
  if(loopKills(s,lf,tokArt,art,bomb)){win(s,3);return;}
  if(lf){ if(prov){s.tre=60;} if(prov&&tr){win(s,3);return;} // unlimited mana and Clues: the library is drawn and a drain is found
-  if(prov||HAS(LOTUS_COBRA)){ if(tr){draw(s,20);} }
+  if(prov||HAS(LOTUS_COBRA)||HAS(DAL_REL)){ if(tr||HAS(DAL_REL)){draw(s,20);} }
   for(int k=0;k<14&&s.np<110;k++){int i=addP(s,FOREST,TOK,0);if(i>=0)s.p[i].fl|=TAP;}
   if(HAS(RAMPAGING_BALOTHS)||HAS(OMNATH_LOCUS_OF_RAGE)||HAS(TITANIA_PROTECTOR_OF_ARGOTH)||HAS(SPRINGHEART_NANTUKO))s.unlim=1; if(HAS(EARTHBENDER_ASCENSION)){int b=bestAttacker(s);if(b>=0){s.p[b].ctr+=200;s.p[b].fl|=TTR;}} } }
 // ---- their development

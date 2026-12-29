@@ -4,18 +4,18 @@ Sorted by the size of the pool a Spanish-only deck would have. Only candidates w
 
 | Commander | Identity | Spanish copies | Pool, Spanish only | Pool, any language | Held by now |
 |---|---|---|---|---|---|
-| Inspirit, Flagship Vessel | RUW | 1 | 202 | 513 | spanish-deck 1 |
-| Kilo, Apogee Mind | RUW | 1 | 202 | 513 | spanish-deck 1 |
+| Inspirit, Flagship Vessel | RUW | 1 | 202 | 514 | spanish-deck 1 |
+| Kilo, Apogee Mind | RUW | 1 | 202 | 514 | spanish-deck 1 |
 | Ratonhnhaké꞉ton | BUW | 1 | 200 | 513 | ezio-auditore-da-firenze 1, free 1 |
-| Eivor, Wolf-Kissed | GRW | 1 | 159 | 486 | free 1 |
+| Eivor, Wolf-Kissed | GRW | 1 | 159 | 488 | ezio-auditore-da-firenze 1 |
 | Sokrates, Athenian Teacher | UW | 1 | 149 | 347 | free 2 |
 | Adéwalé, Breaker of Chains | BU | 2 | 147 | 374 | ezio-auditore-da-firenze 1, free 3 |
 | Ezio, Blade of Vengeance | BU | 1 | 147 | 374 | ezio-auditore-da-firenze 1 |
-| Jhoira, Weatherlight Captain | RU | 1 | 141 | 353 | spanish-deck 1 |
+| Jhoira, Weatherlight Captain | RU | 1 | 141 | 354 | spanish-deck 1 |
 | Arixmethes, Slumbering Isle | GU | 2 | 131 | 334 | free 2 |
-| Alibou, Ancient Witness | RW | 1 | 130 | 351 | spanish-deck 1 |
-| Arbaaz Mir | RW | 2 | 130 | 351 | ezio-auditore-da-firenze 1, toph-the-first-metalbender 1 |
-| Ezio, Brash Novice | RW | 1 | 130 | 351 | free 5 |
+| Alibou, Ancient Witness | RW | 1 | 130 | 352 | spanish-deck 1 |
+| Arbaaz Mir | RW | 2 | 130 | 352 | ezio-auditore-da-firenze 1, spanish-deck 1 |
+| Ezio, Brash Novice | RW | 1 | 130 | 352 | free 5 |
 | Shay Cormac | BW | 1 | 126 | 336 | free 5 |
 | Emry, Lurker of the Loch | U | 1 | 105 | 226 | spanish-deck 1 |
 | Evie Frye | U | 1 | 105 | 226 | ezio-auditore-da-firenze 1 |
@@ -27,17 +27,17 @@ Sorted by the size of the pool a Spanish-only deck would have. Only candidates w
 | Momo, Playful Pet | W | 1 | 89 | 209 | free 1 |
 | Koh, the Face Stealer | B | 1 | 83 | 216 | free 1 |
 | Lo and Li, Twin Tutors | B | 1 | 83 | 216 | free 2 |
-| Zuko, Exiled Prince | R | 1 | 81 | 211 | free 1, spanish-deck 1 |
+| Zuko, Exiled Prince | R | 1 | 81 | 212 | free 2 |
 | Titania, Nature's Force | G | 1 | 77 | 208 | free 1 |
-| Adrestia | C | 1 | 54 | 105 | free 4 |
-| Fire Lord Azula | BRU | 0 | 189 | 521 | fire-lord-azula 1, free 1 |
-| Altaïr Ibn-La'Ahad | BRW | 0 | 173 | 500 | ezio-auditore-da-firenze 1 |
-| Fire Lord Zuko | BRW | 0 | 173 | 500 | free 1 |
-| Queen Marchesa | BRW | 0 | 173 | 500 | ezio-auditore-da-firenze 1 |
-| Iroh, Grand Lotus | GRU | 0 | 169 | 477 | free 1 |
-| Havi, the All-Father | GRW | 0 | 160 | 486 | free 1 |
-| Sigurd, Jarl of Ravensthorpe | GRW | 0 | 160 | 486 | free 1 |
-| Toph, the First Metalbender | GRW | 0 | 160 | 486 | toph-the-first-metalbender 1 |
+| Adrestia | C | 1 | 54 | 105 | ezio-auditore-da-firenze 1, free 3 |
+| Fire Lord Azula | BRU | 0 | 189 | 522 | fire-lord-azula 1, free 1 |
+| Altaïr Ibn-La'Ahad | BRW | 0 | 173 | 501 | ezio-auditore-da-firenze 1 |
+| Fire Lord Zuko | BRW | 0 | 173 | 501 | free 1 |
+| Queen Marchesa | BRW | 0 | 173 | 501 | ezio-auditore-da-firenze 1 |
+| Iroh, Grand Lotus | GRU | 0 | 169 | 479 | free 1 |
+| Havi, the All-Father | GRW | 0 | 160 | 488 | free 1 |
+| Sigurd, Jarl of Ravensthorpe | GRW | 0 | 160 | 488 | free 1 |
+| Toph, the First Metalbender | GRW | 0 | 160 | 488 | toph-the-first-metalbender 1 |
 | Haytham Kenway | UW | 0 | 150 | 347 | free 1 |
 | Sokka, Lateral Strategist | UW | 0 | 150 | 347 | free 2 |
 | Vega, the Watcher | UW | 0 | 150 | 347 | free 2 |
@@ -47,42 +47,42 @@ Sorted by the size of the pool a Spanish-only deck would have. Only candidates w
 | Hama, the Bloodbender | BU | 0 | 148 | 374 | free 1 |
 | Lydia Frye | BU | 0 | 148 | 374 | free 2 |
 | Ramses, Assassin Lord | BU | 0 | 148 | 374 | ezio-auditore-da-firenze 1 |
-| Lilah, Undefeated Slickshot | RU | 0 | 142 | 353 | free 1 |
-| Malcolm, the Eyes | RU | 0 | 142 | 353 | free 1 |
-| Professor Zei, Anthropologist | RU | 0 | 142 | 353 | free 1 |
-| Shao Jun | RU | 0 | 142 | 353 | ezio-auditore-da-firenze 1, free 2 |
-| Sokka, Bold Boomeranger | RU | 0 | 142 | 353 | free 1 |
+| Lilah, Undefeated Slickshot | RU | 0 | 142 | 354 | free 1 |
+| Malcolm, the Eyes | RU | 0 | 142 | 354 | free 1 |
+| Professor Zei, Anthropologist | RU | 0 | 142 | 354 | free 1 |
+| Shao Jun | RU | 0 | 142 | 354 | ezio-auditore-da-firenze 1, free 2 |
+| Sokka, Bold Boomeranger | RU | 0 | 142 | 354 | free 1 |
 | Ezuri, Claw of Progress | GU | 0 | 132 | 334 | free 1 |
-| Aya of Alexandria | RW | 0 | 131 | 351 | ezio-auditore-da-firenze 1 |
-| Bayek of Siwa | RW | 0 | 131 | 351 | ezio-auditore-da-firenze 1 |
-| Iroh, Tea Master | RW | 0 | 131 | 351 | free 1 |
-| Jet, Freedom Fighter | RW | 0 | 131 | 351 | free 1 |
-| Ragost, Deft Gastronaut | RW | 0 | 131 | 351 | toph-the-first-metalbender 1 |
-| Sami, Ship's Engineer | RW | 0 | 131 | 351 | free 1 |
+| Aya of Alexandria | RW | 0 | 131 | 352 | ezio-auditore-da-firenze 1 |
+| Bayek of Siwa | RW | 0 | 131 | 352 | ezio-auditore-da-firenze 1 |
+| Iroh, Tea Master | RW | 0 | 131 | 352 | free 1 |
+| Jet, Freedom Fighter | RW | 0 | 131 | 352 | free 1 |
+| Ragost, Deft Gastronaut | RW | 0 | 131 | 352 | free 1 |
+| Sami, Ship's Engineer | RW | 0 | 131 | 352 | free 1 |
 | Hei Bai, Spirit of Balance | BW | 0 | 127 | 336 | free 1 |
 | Winter Soldier, Icy Assassin | BW | 0 | 127 | 336 | free 1 |
 | Ghalta and Mavren | GW | 0 | 117 | 323 | free 1 |
 | Suki, Kyoshi Warrior | GW | 0 | 117 | 323 | free 2 |
-| Arno Dorian | BR | 0 | 116 | 341 | ezio-auditore-da-firenze 1, free 2 |
-| Ozai, the Phoenix King | BR | 0 | 116 | 341 | fire-lord-azula 1 |
-| Rakdos, the Muscle | BR | 0 | 116 | 341 | free 1 |
-| Zhao, Ruthless Admiral | BR | 0 | 116 | 341 | free 1 |
-| Zuko, Conflicted | BR | 0 | 116 | 341 | free 1 |
+| Arno Dorian | BR | 0 | 116 | 342 | ezio-auditore-da-firenze 1, free 2 |
+| Ozai, the Phoenix King | BR | 0 | 116 | 342 | fire-lord-azula 1 |
+| Rakdos, the Muscle | BR | 0 | 116 | 342 | free 1 |
+| Zhao, Ruthless Admiral | BR | 0 | 116 | 342 | free 1 |
+| Zuko, Conflicted | BR | 0 | 116 | 342 | free 1 |
 | Aveline de Grandpré | BG | 0 | 113 | 336 | free 2 |
 | Cleopatra, Exiled Pharaoh | BG | 0 | 113 | 336 | free 1 |
 | Long Feng, Grand Secretariat | BG | 0 | 113 | 336 | free 3 |
-| Bumi, Unleashed | GR | 0 | 106 | 329 | free 1, toph-the-first-metalbender 1 |
+| Bumi, Unleashed | GR | 0 | 106 | 331 | free 1, toph-the-first-metalbender 1 |
+| Dal R'El, Augment Orphan | GR | 0 | 106 | 331 | toph-the-first-metalbender 1 |
 | Gran-Gran | U | 0 | 106 | 226 | free 2 |
 | Inga Rune-Eyes | U | 0 | 106 | 226 | free 1 |
 | Leonardo da Vinci | U | 0 | 106 | 226 | free 1 |
 | Master Pakku | U | 0 | 106 | 226 | free 2 |
-| Omnath, Locus of Rage | GR | 0 | 106 | 329 | free 1 |
+| Omnath, Locus of Rage | GR | 0 | 106 | 331 | toph-the-first-metalbender 1 |
 | Orvar, the All-Form | U | 0 | 106 | 226 | free 1 |
-| Tannuk, Memorial Ensign | GR | 0 | 106 | 329 | toph-the-first-metalbender 1 |
+| Tannuk, Memorial Ensign | GR | 0 | 106 | 331 | toph-the-first-metalbender 1 |
 | The Terror of Serpent's Pass | U | 0 | 106 | 226 | free 1 |
-| Toph, Hardheaded Teacher | GR | 0 | 106 | 329 | toph-the-first-metalbender 1 |
+| Toph, Hardheaded Teacher | GR | 0 | 106 | 331 | toph-the-first-metalbender 1 |
 | Ty Lee, Chi Blocker | U | 0 | 106 | 226 | free 1 |
-| Uncle Iroh | GR | 0 | 106 | 329 | free 2 |
-| Venser, Shaper Savant | U | 0 | 106 | 226 | free 1 |
+| Uncle Iroh | GR | 0 | 106 | 331 | free 2 |
 
-39 more candidates are in legends.json.
+41 more candidates are in legends.json.
