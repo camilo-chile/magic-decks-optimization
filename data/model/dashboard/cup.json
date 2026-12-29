@@ -1,0 +1,72 @@
+{
+ "rows": [
+  {
+   "id": "azula",
+   "deck": "Azula",
+   "place": 1,
+   "games": 240000,
+   "win": 42.1,
+   "ci": 0.26,
+   "turn": 8.0,
+   "fast": 43.4,
+   "kills": 1.12,
+   "damage": 12.0,
+   "last": 22.4,
+   "over_azula": null,
+   "over_ezio": 50.6,
+   "over_toph": 59.3,
+   "over_kilo": 66.3
+  },
+  {
+   "id": "ezio",
+   "deck": "Ezio",
+   "place": 2,
+   "games": 240000,
+   "win": 28.5,
+   "ci": 0.24,
+   "turn": 9.2,
+   "fast": 15.0,
+   "kills": 0.97,
+   "damage": 43.4,
+   "last": 14.0,
+   "over_azula": 49.4,
+   "over_ezio": null,
+   "over_toph": 58.1,
+   "over_kilo": 68.2
+  },
+  {
+   "id": "toph",
+   "deck": "Toph",
+   "place": 3,
+   "games": 240000,
+   "win": 20.8,
+   "ci": 0.21,
+   "turn": 9.3,
+   "fast": 7.4,
+   "kills": 0.59,
+   "damage": 32.8,
+   "last": 27.9,
+   "over_azula": 40.7,
+   "over_ezio": 41.9,
+   "over_toph": null,
+   "over_kilo": 57.9
+  },
+  {
+   "id": "kilo",
+   "deck": "Kilo",
+   "place": 4,
+   "games": 240000,
+   "win": 8.6,
+   "ci": 0.15,
+   "turn": 10.1,
+   "fast": 0.8,
+   "kills": 0.31,
+   "damage": 21.0,
+   "last": 35.6,
+   "over_azula": 33.7,
+   "over_ezio": 31.8,
+   "over_toph": 42.1,
+   "over_kilo": null
+  }
+ ]
+}

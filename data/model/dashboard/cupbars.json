@@ -1,0 +1,772 @@
+{
+ "rows": [
+  {
+   "id": "seat-1-azula",
+   "chart": "seat",
+   "order": 1,
+   "key": "1",
+   "deck": "Azula",
+   "value": 48.4
+  },
+  {
+   "id": "seat-2-azula",
+   "chart": "seat",
+   "order": 2,
+   "key": "2",
+   "deck": "Azula",
+   "value": 42.3
+  },
+  {
+   "id": "seat-3-azula",
+   "chart": "seat",
+   "order": 3,
+   "key": "3",
+   "deck": "Azula",
+   "value": 40.4
+  },
+  {
+   "id": "seat-4-azula",
+   "chart": "seat",
+   "order": 4,
+   "key": "4",
+   "deck": "Azula",
+   "value": 37.2
+  },
+  {
+   "id": "place-1-azula",
+   "chart": "place",
+   "order": 1,
+   "key": "1",
+   "deck": "Azula",
+   "value": 42.1
+  },
+  {
+   "id": "place-2-azula",
+   "chart": "place",
+   "order": 2,
+   "key": "2",
+   "deck": "Azula",
+   "value": 14.6
+  },
+  {
+   "id": "place-3-azula",
+   "chart": "place",
+   "order": 3,
+   "key": "3",
+   "deck": "Azula",
+   "value": 20.9
+  },
+  {
+   "id": "place-4-azula",
+   "chart": "place",
+   "order": 4,
+   "key": "4",
+   "deck": "Azula",
+   "value": 22.4
+  },
+  {
+   "id": "cause-combat-azula",
+   "chart": "cause",
+   "order": 1,
+   "key": "combat",
+   "deck": "Azula",
+   "value": 14.9
+  },
+  {
+   "id": "cause-drain-azula",
+   "chart": "cause",
+   "order": 2,
+   "key": "drain",
+   "deck": "Azula",
+   "value": 0.5
+  },
+  {
+   "id": "cause-combo-azula",
+   "chart": "cause",
+   "order": 3,
+   "key": "combo",
+   "deck": "Azula",
+   "value": 84.6
+  },
+  {
+   "id": "turn-5-azula",
+   "chart": "turn",
+   "order": 5,
+   "key": "5",
+   "deck": "Azula",
+   "value": 1.2
+  },
+  {
+   "id": "turn-6-azula",
+   "chart": "turn",
+   "order": 6,
+   "key": "6",
+   "deck": "Azula",
+   "value": 6.5
+  },
+  {
+   "id": "turn-7-azula",
+   "chart": "turn",
+   "order": 7,
+   "key": "7",
+   "deck": "Azula",
+   "value": 10.5
+  },
+  {
+   "id": "turn-8-azula",
+   "chart": "turn",
+   "order": 8,
+   "key": "8",
+   "deck": "Azula",
+   "value": 9.9
+  },
+  {
+   "id": "turn-9-azula",
+   "chart": "turn",
+   "order": 9,
+   "key": "9",
+   "deck": "Azula",
+   "value": 6.9
+  },
+  {
+   "id": "turn-10-azula",
+   "chart": "turn",
+   "order": 10,
+   "key": "10",
+   "deck": "Azula",
+   "value": 3.8
+  },
+  {
+   "id": "turn-11-azula",
+   "chart": "turn",
+   "order": 11,
+   "key": "11",
+   "deck": "Azula",
+   "value": 1.8
+  },
+  {
+   "id": "turn-12-azula",
+   "chart": "turn",
+   "order": 12,
+   "key": "12",
+   "deck": "Azula",
+   "value": 0.8
+  },
+  {
+   "id": "turn-13-azula",
+   "chart": "turn",
+   "order": 13,
+   "key": "13",
+   "deck": "Azula",
+   "value": 0.3
+  },
+  {
+   "id": "control-main-azula",
+   "chart": "control",
+   "order": 1,
+   "key": "main",
+   "deck": "Azula",
+   "value": 42.1
+  },
+  {
+   "id": "control-answers_off-azula",
+   "chart": "control",
+   "order": 2,
+   "key": "answers_off",
+   "deck": "Azula",
+   "value": 43.7
+  },
+  {
+   "id": "control-answers_double-azula",
+   "chart": "control",
+   "order": 3,
+   "key": "answers_double",
+   "deck": "Azula",
+   "value": 45.6
+  },
+  {
+   "id": "control-no_tax-azula",
+   "chart": "control",
+   "order": 4,
+   "key": "no_tax",
+   "deck": "Azula",
+   "value": 40.9
+  },
+  {
+   "id": "seat-1-ezio",
+   "chart": "seat",
+   "order": 1,
+   "key": "1",
+   "deck": "Ezio",
+   "value": 34.2
+  },
+  {
+   "id": "seat-2-ezio",
+   "chart": "seat",
+   "order": 2,
+   "key": "2",
+   "deck": "Ezio",
+   "value": 29.0
+  },
+  {
+   "id": "seat-3-ezio",
+   "chart": "seat",
+   "order": 3,
+   "key": "3",
+   "deck": "Ezio",
+   "value": 26.9
+  },
+  {
+   "id": "seat-4-ezio",
+   "chart": "seat",
+   "order": 4,
+   "key": "4",
+   "deck": "Ezio",
+   "value": 24.0
+  },
+  {
+   "id": "place-1-ezio",
+   "chart": "place",
+   "order": 1,
+   "key": "1",
+   "deck": "Ezio",
+   "value": 28.5
+  },
+  {
+   "id": "place-2-ezio",
+   "chart": "place",
+   "order": 2,
+   "key": "2",
+   "deck": "Ezio",
+   "value": 32.5
+  },
+  {
+   "id": "place-3-ezio",
+   "chart": "place",
+   "order": 3,
+   "key": "3",
+   "deck": "Ezio",
+   "value": 25.0
+  },
+  {
+   "id": "place-4-ezio",
+   "chart": "place",
+   "order": 4,
+   "key": "4",
+   "deck": "Ezio",
+   "value": 14.0
+  },
+  {
+   "id": "cause-combat-ezio",
+   "chart": "cause",
+   "order": 1,
+   "key": "combat",
+   "deck": "Ezio",
+   "value": 80.1
+  },
+  {
+   "id": "cause-drain-ezio",
+   "chart": "cause",
+   "order": 2,
+   "key": "drain",
+   "deck": "Ezio",
+   "value": 3.0
+  },
+  {
+   "id": "cause-combo-ezio",
+   "chart": "cause",
+   "order": 3,
+   "key": "combo",
+   "deck": "Ezio",
+   "value": 16.9
+  },
+  {
+   "id": "turn-5-ezio",
+   "chart": "turn",
+   "order": 5,
+   "key": "5",
+   "deck": "Ezio",
+   "value": 0.0
+  },
+  {
+   "id": "turn-6-ezio",
+   "chart": "turn",
+   "order": 6,
+   "key": "6",
+   "deck": "Ezio",
+   "value": 0.7
+  },
+  {
+   "id": "turn-7-ezio",
+   "chart": "turn",
+   "order": 7,
+   "key": "7",
+   "deck": "Ezio",
+   "value": 3.6
+  },
+  {
+   "id": "turn-8-ezio",
+   "chart": "turn",
+   "order": 8,
+   "key": "8",
+   "deck": "Ezio",
+   "value": 5.3
+  },
+  {
+   "id": "turn-9-ezio",
+   "chart": "turn",
+   "order": 9,
+   "key": "9",
+   "deck": "Ezio",
+   "value": 7.4
+  },
+  {
+   "id": "turn-10-ezio",
+   "chart": "turn",
+   "order": 10,
+   "key": "10",
+   "deck": "Ezio",
+   "value": 6.0
+  },
+  {
+   "id": "turn-11-ezio",
+   "chart": "turn",
+   "order": 11,
+   "key": "11",
+   "deck": "Ezio",
+   "value": 3.2
+  },
+  {
+   "id": "turn-12-ezio",
+   "chart": "turn",
+   "order": 12,
+   "key": "12",
+   "deck": "Ezio",
+   "value": 1.5
+  },
+  {
+   "id": "turn-13-ezio",
+   "chart": "turn",
+   "order": 13,
+   "key": "13",
+   "deck": "Ezio",
+   "value": 0.6
+  },
+  {
+   "id": "control-main-ezio",
+   "chart": "control",
+   "order": 1,
+   "key": "main",
+   "deck": "Ezio",
+   "value": 28.5
+  },
+  {
+   "id": "control-answers_off-ezio",
+   "chart": "control",
+   "order": 2,
+   "key": "answers_off",
+   "deck": "Ezio",
+   "value": 29.5
+  },
+  {
+   "id": "control-answers_double-ezio",
+   "chart": "control",
+   "order": 3,
+   "key": "answers_double",
+   "deck": "Ezio",
+   "value": 24.9
+  },
+  {
+   "id": "control-no_tax-ezio",
+   "chart": "control",
+   "order": 4,
+   "key": "no_tax",
+   "deck": "Ezio",
+   "value": 27.9
+  },
+  {
+   "id": "seat-1-toph",
+   "chart": "seat",
+   "order": 1,
+   "key": "1",
+   "deck": "Toph",
+   "value": 24.3
+  },
+  {
+   "id": "seat-2-toph",
+   "chart": "seat",
+   "order": 2,
+   "key": "2",
+   "deck": "Toph",
+   "value": 20.5
+  },
+  {
+   "id": "seat-3-toph",
+   "chart": "seat",
+   "order": 3,
+   "key": "3",
+   "deck": "Toph",
+   "value": 20.0
+  },
+  {
+   "id": "seat-4-toph",
+   "chart": "seat",
+   "order": 4,
+   "key": "4",
+   "deck": "Toph",
+   "value": 18.6
+  },
+  {
+   "id": "place-1-toph",
+   "chart": "place",
+   "order": 1,
+   "key": "1",
+   "deck": "Toph",
+   "value": 20.8
+  },
+  {
+   "id": "place-2-toph",
+   "chart": "place",
+   "order": 2,
+   "key": "2",
+   "deck": "Toph",
+   "value": 26.8
+  },
+  {
+   "id": "place-3-toph",
+   "chart": "place",
+   "order": 3,
+   "key": "3",
+   "deck": "Toph",
+   "value": 24.5
+  },
+  {
+   "id": "place-4-toph",
+   "chart": "place",
+   "order": 4,
+   "key": "4",
+   "deck": "Toph",
+   "value": 27.9
+  },
+  {
+   "id": "cause-combat-toph",
+   "chart": "cause",
+   "order": 1,
+   "key": "combat",
+   "deck": "Toph",
+   "value": 76.2
+  },
+  {
+   "id": "cause-drain-toph",
+   "chart": "cause",
+   "order": 2,
+   "key": "drain",
+   "deck": "Toph",
+   "value": 17.2
+  },
+  {
+   "id": "cause-combo-toph",
+   "chart": "cause",
+   "order": 3,
+   "key": "combo",
+   "deck": "Toph",
+   "value": 6.6
+  },
+  {
+   "id": "turn-5-toph",
+   "chart": "turn",
+   "order": 5,
+   "key": "5",
+   "deck": "Toph",
+   "value": 0.0
+  },
+  {
+   "id": "turn-6-toph",
+   "chart": "turn",
+   "order": 6,
+   "key": "6",
+   "deck": "Toph",
+   "value": 0.3
+  },
+  {
+   "id": "turn-7-toph",
+   "chart": "turn",
+   "order": 7,
+   "key": "7",
+   "deck": "Toph",
+   "value": 1.2
+  },
+  {
+   "id": "turn-8-toph",
+   "chart": "turn",
+   "order": 8,
+   "key": "8",
+   "deck": "Toph",
+   "value": 4.2
+  },
+  {
+   "id": "turn-9-toph",
+   "chart": "turn",
+   "order": 9,
+   "key": "9",
+   "deck": "Toph",
+   "value": 6.7
+  },
+  {
+   "id": "turn-10-toph",
+   "chart": "turn",
+   "order": 10,
+   "key": "10",
+   "deck": "Toph",
+   "value": 4.7
+  },
+  {
+   "id": "turn-11-toph",
+   "chart": "turn",
+   "order": 11,
+   "key": "11",
+   "deck": "Toph",
+   "value": 2.2
+  },
+  {
+   "id": "turn-12-toph",
+   "chart": "turn",
+   "order": 12,
+   "key": "12",
+   "deck": "Toph",
+   "value": 0.9
+  },
+  {
+   "id": "turn-13-toph",
+   "chart": "turn",
+   "order": 13,
+   "key": "13",
+   "deck": "Toph",
+   "value": 0.4
+  },
+  {
+   "id": "control-main-toph",
+   "chart": "control",
+   "order": 1,
+   "key": "main",
+   "deck": "Toph",
+   "value": 20.8
+  },
+  {
+   "id": "control-answers_off-toph",
+   "chart": "control",
+   "order": 2,
+   "key": "answers_off",
+   "deck": "Toph",
+   "value": 20.5
+  },
+  {
+   "id": "control-answers_double-toph",
+   "chart": "control",
+   "order": 3,
+   "key": "answers_double",
+   "deck": "Toph",
+   "value": 19.2
+  },
+  {
+   "id": "control-no_tax-toph",
+   "chart": "control",
+   "order": 4,
+   "key": "no_tax",
+   "deck": "Toph",
+   "value": 21.8
+  },
+  {
+   "id": "seat-1-kilo",
+   "chart": "seat",
+   "order": 1,
+   "key": "1",
+   "deck": "Kilo",
+   "value": 10.9
+  },
+  {
+   "id": "seat-2-kilo",
+   "chart": "seat",
+   "order": 2,
+   "key": "2",
+   "deck": "Kilo",
+   "value": 9.0
+  },
+  {
+   "id": "seat-3-kilo",
+   "chart": "seat",
+   "order": 3,
+   "key": "3",
+   "deck": "Kilo",
+   "value": 7.6
+  },
+  {
+   "id": "seat-4-kilo",
+   "chart": "seat",
+   "order": 4,
+   "key": "4",
+   "deck": "Kilo",
+   "value": 6.8
+  },
+  {
+   "id": "place-1-kilo",
+   "chart": "place",
+   "order": 1,
+   "key": "1",
+   "deck": "Kilo",
+   "value": 8.6
+  },
+  {
+   "id": "place-2-kilo",
+   "chart": "place",
+   "order": 2,
+   "key": "2",
+   "deck": "Kilo",
+   "value": 26.1
+  },
+  {
+   "id": "place-3-kilo",
+   "chart": "place",
+   "order": 3,
+   "key": "3",
+   "deck": "Kilo",
+   "value": 29.7
+  },
+  {
+   "id": "place-4-kilo",
+   "chart": "place",
+   "order": 4,
+   "key": "4",
+   "deck": "Kilo",
+   "value": 35.6
+  },
+  {
+   "id": "cause-combat-kilo",
+   "chart": "cause",
+   "order": 1,
+   "key": "combat",
+   "deck": "Kilo",
+   "value": 90.7
+  },
+  {
+   "id": "cause-drain-kilo",
+   "chart": "cause",
+   "order": 2,
+   "key": "drain",
+   "deck": "Kilo",
+   "value": 3.3
+  },
+  {
+   "id": "cause-combo-kilo",
+   "chart": "cause",
+   "order": 3,
+   "key": "combo",
+   "deck": "Kilo",
+   "value": 6.0
+  },
+  {
+   "id": "turn-5-kilo",
+   "chart": "turn",
+   "order": 5,
+   "key": "5",
+   "deck": "Kilo",
+   "value": 0.0
+  },
+  {
+   "id": "turn-6-kilo",
+   "chart": "turn",
+   "order": 6,
+   "key": "6",
+   "deck": "Kilo",
+   "value": 0.0
+  },
+  {
+   "id": "turn-7-kilo",
+   "chart": "turn",
+   "order": 7,
+   "key": "7",
+   "deck": "Kilo",
+   "value": 0.1
+  },
+  {
+   "id": "turn-8-kilo",
+   "chart": "turn",
+   "order": 8,
+   "key": "8",
+   "deck": "Kilo",
+   "value": 0.8
+  },
+  {
+   "id": "turn-9-kilo",
+   "chart": "turn",
+   "order": 9,
+   "key": "9",
+   "deck": "Kilo",
+   "value": 2.3
+  },
+  {
+   "id": "turn-10-kilo",
+   "chart": "turn",
+   "order": 10,
+   "key": "10",
+   "deck": "Kilo",
+   "value": 2.6
+  },
+  {
+   "id": "turn-11-kilo",
+   "chart": "turn",
+   "order": 11,
+   "key": "11",
+   "deck": "Kilo",
+   "value": 1.6
+  },
+  {
+   "id": "turn-12-kilo",
+   "chart": "turn",
+   "order": 12,
+   "key": "12",
+   "deck": "Kilo",
+   "value": 0.8
+  },
+  {
+   "id": "turn-13-kilo",
+   "chart": "turn",
+   "order": 13,
+   "key": "13",
+   "deck": "Kilo",
+   "value": 0.3
+  },
+  {
+   "id": "control-main-kilo",
+   "chart": "control",
+   "order": 1,
+   "key": "main",
+   "deck": "Kilo",
+   "value": 8.6
+  },
+  {
+   "id": "control-answers_off-kilo",
+   "chart": "control",
+   "order": 2,
+   "key": "answers_off",
+   "deck": "Kilo",
+   "value": 6.2
+  },
+  {
+   "id": "control-answers_double-kilo",
+   "chart": "control",
+   "order": 3,
+   "key": "answers_double",
+   "deck": "Kilo",
+   "value": 10.3
+  },
+  {
+   "id": "control-no_tax-kilo",
+   "chart": "control",
+   "order": 4,
+   "key": "no_tax",
+   "deck": "Kilo",
+   "value": 9.4
+  }
+ ]
+}

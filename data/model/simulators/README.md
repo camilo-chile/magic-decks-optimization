@@ -22,3 +22,17 @@ version control (`.gitignore`). Checked on 2026-12-28: a fresh build gives the s
 Added on 2026-12-28: Dal R'El, Augment Orphan (Toph) and Lwaxana Troi, Charming Guest (Toph and Azula), with their tests. Every other card plays as before.
 The combo pieces of a list are also measured alone, with their partners replaced by normal cards: `close/alone.py`, results in
 `decks/phase2/optimal/<slug>.combo-alone.json`, checked by `scripts/check_verdicts.py combos <slug>`.
+
+## The table: the four decks against each other
+`table/` puts the four engines in one program, for the tournament of the final decks (2026-12-28).
+
+- Each engine plays its own turn as always, against "shadow" opponents that copy the state of the three real players; what changes in a
+  shadow (life, creatures, permanents) is then applied to the real player, who may answer with the protection of its own deck.
+- `python data/model/simulators/table/build.py`, then `python data/model/simulators/table/run.py`: 240,000 games over the 24 seat orders
+  and three control runs of 48,000 (no answers, twice the answers, no attack taxes), about one minute at 10 threads. It writes
+  `data/model/dashboard/tournament.json`; `python scripts/dashboard_tournament.py` turns it into the rows of the dashboard.
+- One game turn by turn: `table.exe .. trace SEED GAME` from `table/`.
+- Unlike W, these percentages do compare the four decks, but as an estimate only: each pilot is its own model, nobody plays the full rules, there is
+  no politics (nobody gangs up on the leader), and the static effects of Drannith Magistrate and Narset on the other decks are not played.
+
+Result: Azula 42.1 %, Ezio 28.5 %, Toph 20.8 %, Kilo 8.6 %; the order is the same in the three control runs.

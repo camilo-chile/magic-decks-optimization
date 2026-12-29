@@ -11,8 +11,8 @@ The simulator gains with the rival, but a card leaves only when the simulator, t
 | Hardened Scales | True Ancestry | +0.84 | 24% of the real decks play it |
 | Hardened Scales | Everflowing Chalice | +0.71 | 24% of the real decks play it |
 | Hardened Scales | Ulvenwald Mysteries | +0.70 | 24% of the real decks play it; the blind expert says close for it and out for the rival |
-| Hardened Scales | Roiling Regrowth | +0.62 | 24% of the real decks play it |
 | Hardened Scales | Bitter Work | +0.62 | 24% of the real decks play it |
+| Hardened Scales | Roiling Regrowth | +0.62 | 24% of the real decks play it |
 | Hardened Scales | Mindslaver | +0.51 | 24% of the real decks play it |
 | Haywire Mite | Solemn Simulacrum | +0.64 | 41% of the real decks play it; the blind expert says in for it and close for the rival; the plan would fall under its minimum of removal (11) |
 | Haywire Mite | Nutrient Block | +0.62 | 41% of the real decks play it; the blind expert says in for it and close for the rival; the plan would fall under its minimum of removal (11) |

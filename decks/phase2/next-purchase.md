@@ -106,3 +106,13 @@ loses against its best replacement, measured on the whole deck. It replaces the 
 | Black Market Connections | Ezio, Azula | Ezio | Azula 0.72 (the lowest of the list, buy last) | 1 EN |
 
 W = wins by turns 8 to 15 per 100 simulated games. Any purchase is a new optimization question: measure the whole deck again before buying.
+
+## 7. Functions to strengthen first (2026-12-28)
+
+From the comparison of each final list with the expert's numbers (`data/model/dashboard/needs.json`); the reason of every other gap is in `needs-notes.json`.
+
+| Deck | Function | Has | Expert asks | Note |
+|---|---|---|---|---|
+| Ezio | Protection | 3 | 6 to 8 | The thinnest part of the deck; the simulator pays protection less than a real table does |
+| Toph | Lands from the graveyard | 1 | 3 to 5 | Two more pieces measured +0.48, at the mark |
+| Toph | Recovery after a wipe | 0 | 2 to 3 | The animated lands come back; the creatures that deal the damage do not |

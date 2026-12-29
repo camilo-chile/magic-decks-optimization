@@ -597,7 +597,7 @@ def write_disagreements(slug, rows):
     """The seats where the simulator prefers another card and somebody defends the one in the list: the owner reads this table."""
     lines = [f"# Disagreements, {slug}", "", "The simulator gains with the rival, but a card leaves only when the simulator, the real decks and the blind expert agree.",
              "", "| Card in the list | Rival outside | Gain in W | Why the card stays |", "|---|---|---|---|"]
-    lines += [f"| {seat} | {rival} | +{delta:.2f} | {why} |" for delta, seat, rival, why in sorted(set(rows), key=lambda x: (x[1], -x[0]))]
+    lines += [f"| {seat} | {rival} | +{delta:.2f} | {why} |" for delta, seat, rival, why in sorted(set(rows), key=lambda x: (x[1], -x[0], x[2]))]
     (DECKS / "optimal" / f"{slug}.disagreements.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 

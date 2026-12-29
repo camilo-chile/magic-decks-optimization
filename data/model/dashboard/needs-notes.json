@@ -1,0 +1,31 @@
+{
+ "about": "Hand-written side of needs.json (scripts/dashboard_functions.py): the cards that answer an opponent's graveyard, and why a deck stays under an expert number. The numbers quoted are wins per 100 simulated games from decks/phase2/optimal/<slug>.report.md. The script refuses a missing note and a note for a function that is no longer short.",
+ "graveyard_hate": {
+  "Azula": ["Shred Memory"],
+  "Ezio": ["Raven Eagle", "Abstergo Entertainment"],
+  "Toph": ["Soul-Guide Lantern"],
+  "Kilo": ["Soul-Guide Lantern"]
+ },
+ "notes": {
+  "Azula": {
+   "creatures": {"es": "El plan son los hechizos: Azula ataca sola y copia lo que lanzas. Los mazos reales de Azula llevan 18 criaturas; este cambia varias por hechizos.", "en": "The plan is spells: Azula attacks alone and copies what you cast. Real Azula decks run 18 creatures; this one turns several into spells."},
+   "ramp": {"es": "El experto pide 2 más porque Azula cuesta 4. Medido con el mazo completo: una pieza más daba +0.3, dos más nada y tres más −1.0.", "en": "The expert asks for 2 more because Azula costs 4. Measured with the whole deck: one more piece gave +0.3, two more nothing and three more −1.0."},
+   "attackers": {"es": "Ese número es para mazos que ganan con muchos atacantes. Aquí ataca una sola: la comandante.", "en": "That number is for decks that win with many attackers. Here only one attacks: the commander."},
+   "haste": {"es": "Con prisa gratis en todas las partidas el mazo ganaría solo +0.7. Falta una pieza, pero pesa poco.", "en": "With free haste in every game the deck would gain only +0.7. It is one piece short, but it weighs little."},
+   "team_evasion": {"es": "Azula copia hechizos aunque la bloqueen: le basta con atacar. Una pieza más de evasión medía −0.8.", "en": "Azula copies spells even when she is blocked: attacking is enough. One more evasion piece measured −0.8."}
+  },
+  "Ezio": {
+   "ramp": {"es": "Una pieza más daba +0.3, y dos o tres más daban lo mismo: 9 alcanza.", "en": "One more piece gave +0.3, and two or three more gave the same: 9 is enough."},
+   "protection": {"es": "Es la parte más delgada del mazo. Cada pieza extra medía +0.1 a +0.4, bajo la marca de +0.5, y Ezio, que cuesta 2, es barato de lanzar de nuevo. El simulador valora la protección menos que una mesa real: si Ezio te dura poco, refuerza aquí primero.", "en": "This is the thinnest part of the deck. Each extra piece measured +0.1 to +0.4, under the +0.5 mark, and Ezio, at 2 mana, is cheap to cast again. The simulator values protection less than a real table does: if Ezio keeps dying, strengthen this first."},
+   "team_evasion": {"es": "Una pieza más daba +0.25. Además varios Asesinos ya son difíciles de bloquear por sí solos.", "en": "One more piece gave +0.25. Several Assassins are also hard to block on their own."}
+  },
+  "Toph": {
+   "creatures": {"es": "Falta una para el rango, pero Toph convierte tierras en criaturas y esas no cuentan aquí.", "en": "One short of the range, but Toph turns lands into creatures and those are not counted here."},
+   "land_recursion": {"es": "Una pieza más daba +0.2 y dos más +0.5, justo en la marca. Es candidata para la iteración 4.", "en": "One more piece gave +0.2 and two more +0.5, right at the mark. A candidate for iteration 4."},
+   "wipe_insurance": {"es": "Ninguna carta está dedicada a esto. Las tierras que Toph vuelve criaturas regresan al campo si mueren, pero las criaturas que hacen el daño no.", "en": "No card is dedicated to this. The lands Toph turns into creatures come back when they die, but the creatures that deal the damage do not."}
+  },
+  "Kilo": {
+   "creatures": {"es": "El rango es el de un mazo de contadores. El de artefactos pide 15 a 28, y los mazos reales de Kilo llevan 21.", "en": "The range is that of a counters deck. The artifact one asks for 15 to 28, and real Kilo decks run 21."}
+  }
+ }
+}
