@@ -14,7 +14,7 @@ for st in("one","two"):
     best.update(seen)
 sys.argv=["x",D,TH]; import recheck_final as F
 low={cv.key(c):c for c in F.N}; full=lambda c: low.get(cv.key(c),c)
-facts={cv.key(c["name"]):c for c in cv.read_json(p["pool"])["cards"]}; land=lambda c:"Land" in (facts.get(cv.key(c),{}).get("type_line") or "").split(" // ")[0]
+facts={cv.key(c["name"]):c for c in cv.read_json(p["pool"])["cards"]}; land=lambda c:"Land" in facts[cv.key(c)]["type"].split(" // ")[0]
 def multi(V,n,seed):  # V: [[(out, in), ...], ...]
     if D=="ezio":
         N=[F.fold(c) for c in F.N]; B,r=F.compare(N,{str(k):[(F.N.index(o),F.fold(i)) for o,i in v] for k,v in enumerate(V)},n,seed,log=lambda *a:None)

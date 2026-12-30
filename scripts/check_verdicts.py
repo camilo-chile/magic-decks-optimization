@@ -475,6 +475,34 @@ def wording_problems(verdicts, reasons, commander=""):
     return problems
 
 
+DECK_WORDS = {"azula": "fire-lord-azula", "fire": "fire-lord-azula", "toph": "toph-the-first-metalbender", "ezio": "ezio-auditore-da-firenze",
+              "kilo": "spanish-deck", "spanish": "spanish-deck", **{s: s for s in ("fire-lord-azula", "toph-the-first-metalbender",
+              "ezio-auditore-da-firenze", "spanish-deck")}}
+_DECK = "(" + "|".join(sorted(DECK_WORDS, key=len, reverse=True)) + ")"
+HOLDS = [re.compile(p + _DECK + r"(?![\w-])", re.I) for p in (r"\bheld by ", r"\b(?:copy is |copies are |copy plays in |copies play in |copies are in |copy is in )(?:in )?")]
+NO_SPANISH = re.compile(r"\bno free Spanish copy\b", re.I)
+
+
+def location_problems(reasons, holders, copies):
+    """A reason that says where a card is must be true of the final lists (owner, 2026-12-29: texts written before the copies were shared
+    still said "both copies are in Azula", and two free Spanish cards read as taken). holders: {slug: card keys of its list};
+    copies: {card key: (owned copies, Spanish copies)}."""
+    problems = []
+    for name, row in (reasons or {}).get("cards", {}).items():
+        where = {s for s, cards in holders.items() if key(name) in cards}
+        owned, spanish = copies.get(key(name), (0, 0))
+        for text in (x for x in row.values() if isinstance(x, str)):
+            if "joint sharing step" in text:
+                problems.append(f"{name}: the copies are shared already; say where they are, not that a sharing step will decide")
+            for pattern in HOLDS:
+                for word in pattern.findall(text):
+                    if DECK_WORDS[word.lower()] not in where:
+                        problems.append(f"{name}: the text puts a copy in {word}, and that list does not have the card")
+            if NO_SPANISH.search(text) and spanish and owned > len(where):
+                problems.append(f"{name}: the text says no Spanish copy is free, and {owned - len(where)} of {owned} is in no list")
+    return problems
+
+
 def no_seat_pays(reason, row, defended=False):
     """The deck would use more pieces of this job and still has no seat for one: true only with proof, `seat_test` (the text and number of
     the block of such cards measured in the whole deck) and a row of this card under the mark. `needed` stays as the sweep says."""
@@ -610,6 +638,16 @@ def show(slug, what, problems, limit=60):
     return 1 if problems else 0
 
 
+def final_holders():
+    """{slug: card keys of its final list}, the commander included."""
+    return {s: set().union(*read_list(paths(s)["list"])) for s in SLUGS if paths(s)["list"].exists()}
+
+
+def pool_copies(pool):
+    """{card key: (owned copies, Spanish copies)} of a pool."""
+    return {key(c["name"]): (int(c.get("copies") or 0), int((c.get("by_language") or {}).get("es") or 0)) for c in pool.get("cards", [])}
+
+
 def run(command, slug, mandatory):
     p = paths(slug)
     pool = read_json(p["pool"])
@@ -640,6 +678,7 @@ def run(command, slug, mandatory):
         return show(slug, "reasons", reasons)
     problems = check_verdicts(pool, verdicts, deck, read_list(p["current"]), mandatory, others) + proof + reasons + check_combos(p) + wording_problems(
         verdicts, read_json(p["reasons"]) if p["reasons"].exists() else None, pool["commander"])
+    problems += location_problems(read_json(p["reasons"]) if p["reasons"].exists() else None, final_holders(), pool_copies(pool))
     if not problems:
         p["table"].write_text(markdown(slug, verdicts), encoding="utf-8")
     return show(slug, "verdicts", problems)

@@ -273,6 +273,15 @@ def test_a_combo_piece_must_help_alone():
     has(cv.combo_problems(pieces, good), "Orb: measured alone with Teacher still in the deck")
 
 
+def test_a_reason_cannot_put_a_card_where_it_is_not():
+    holders = {"fire-lord-azula": {cv.key("Sol Ring")}, "spanish-deck": set()}
+    copies = {cv.key("Godo"): (1, 0), cv.key("Sol Ring"): (1, 1), cv.key("Make a Stand"): (1, 1)}
+    rows = {"cards": {"Godo": {"fit": "Both copies are in Azula."}, "Make a Stand": {"swap": "No free Spanish copy: held by toph-the-first-metalbender."},
+                      "Sol Ring": {"swap": "No free Spanish copy: held by fire-lord-azula.", "fit": "decided in the joint sharing step"}}}
+    found = cv.location_problems(rows, holders, copies)
+    assert [p.split(":")[0] for p in found] == ["Godo", "Make a Stand", "Make a Stand", "Sol Ring"]
+
+
 if __name__ == "__main__":
     for test_name, fn in list(globals().items()):
         if test_name.startswith("test_") and callable(fn):

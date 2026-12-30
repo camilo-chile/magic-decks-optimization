@@ -91,6 +91,11 @@ Sol Ring, Arcane Signet, Command Tower, Exotic Orchard and Swords to Plowshares 
 Answered in iteration 3.5: Unleash Fury stays out of Azula (`decks/phase2/iter35/fire-lord-azula.verdicts.md`: 16 is short of 21, one player
 only, blank when Azula is blocked; Fists of Flame and Comet Storm do its job better). No card is waiting for an evaluation.
 
+Pending for iteration 4 (owner, 2026-12-29; he had already rebuilt the decks): **Godo, Bandit Warlord (EN) + Helm of the Host (ES) in
+Toph**, in the seats of Blossoming Tortoise and Stocking the Pantry. No purchase, both copies are free. The owner lifted the rule that
+each combo piece must help alone for this pair. Measured on the final list: the pair +3.22 [3.08, 3.37] W (Ezio +2.45, Azula -0.39);
+alone -1.00 and -0.75. Measure again with the lists of iteration 4 before moving them.
+
 ## 6. Second copies of cards that two or more decks want (owner, 2026-12-27)
 
 Owner's rule: when two or more decks want the same card and a second copy would be worth it **very significantly**, note it here so
