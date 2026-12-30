@@ -49,6 +49,17 @@ def test_tournament_rows():
                 assert abs(a[f"over_{b['id']}"] + b[f"over_{a['id']}"] - 100) < 0.2
 
 
+def test_duels_and_the_narrated_game():
+    duels = rows("duels")
+    assert len(duels) == 6 and len({r["id"] for r in duels}) == 6
+    for r in duels:
+        assert abs(r["win_a"] + r["win_b"] - 100) < 0.2, r["id"]
+    game = rows("cupgame")
+    assert [r["order"] for r in game] == list(range(1, len(game) + 1))
+    assert all(r["es"] and r["en"] for r in game)
+    assert [r["turn"] for r in game] == sorted(r["turn"] for r in game)
+
+
 if __name__ == "__main__":
     tests = [f for n, f in sorted(globals().items()) if n.startswith("test_")]
     for f in tests:

@@ -1,0 +1,83 @@
+{
+ "date": "2026-12-29",
+ "rows": [
+  {
+   "id": "ezio-toph",
+   "a": "ezio",
+   "b": "toph",
+   "games": 40000,
+   "unfinished": 0,
+   "win_a": 66.9,
+   "win_b": 33.1,
+   "ci": 0.61,
+   "first_a": 81.6,
+   "first_b": 47.8,
+   "turn": 8.3
+  },
+  {
+   "id": "ezio-azula",
+   "a": "ezio",
+   "b": "azula",
+   "games": 40000,
+   "unfinished": 0,
+   "win_a": 50.4,
+   "win_b": 49.6,
+   "ci": 0.64,
+   "first_a": 63.9,
+   "first_b": 63.2,
+   "turn": 7.9
+  },
+  {
+   "id": "ezio-kilo",
+   "a": "ezio",
+   "b": "kilo",
+   "games": 40000,
+   "unfinished": 2,
+   "win_a": 77.9,
+   "win_b": 22.1,
+   "ci": 0.54,
+   "first_a": 89.1,
+   "first_b": 33.4,
+   "turn": 8.0
+  },
+  {
+   "id": "toph-azula",
+   "a": "toph",
+   "b": "azula",
+   "games": 40000,
+   "unfinished": 0,
+   "win_a": 32.0,
+   "win_b": 68.0,
+   "ci": 0.6,
+   "first_a": 42.5,
+   "first_b": 78.5,
+   "turn": 8.0
+  },
+  {
+   "id": "toph-kilo",
+   "a": "toph",
+   "b": "kilo",
+   "games": 40000,
+   "unfinished": 4,
+   "win_a": 61.5,
+   "win_b": 38.5,
+   "ci": 0.63,
+   "first_a": 75.1,
+   "first_b": 52.1,
+   "turn": 8.6
+  },
+  {
+   "id": "azula-kilo",
+   "a": "azula",
+   "b": "kilo",
+   "games": 40000,
+   "unfinished": 0,
+   "win_a": 79.5,
+   "win_b": 20.5,
+   "ci": 0.52,
+   "first_a": 87.3,
+   "first_b": 28.2,
+   "turn": 8.1
+  }
+ ]
+}

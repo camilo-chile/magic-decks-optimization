@@ -3,7 +3,7 @@
 #include <cstdint>
 #include <string>
 #include <vector>
-struct Body{int p=0,t=0;bool fly=false,tok=false,cmd=false,eng=false,tap=false,sick=false;int uid=0;double val=0;};
+struct Body{int p=0,t=0;bool fly=false,tok=false,cmd=false,eng=false,tap=false,sick=false;int uid=0;double val=0;int mv=0;}; // mv: real mana value (0 for tokens and animated lands)
 struct View{int life=40;bool dead=false;std::vector<Body> b;int bodies=0;int arts=0,encs=0,ctr=0,rem=0,tax=0;};
 // dead: the attacker's engine says that the player is out (commander damage, poison); life: what the attacker saw at the end
 struct Hit{int dmg=0,cdmg=0,gain=0,life=0;bool dead=false,wipe=false;std::vector<int> kill;int arts=0,encs=0,ctr=0,rem=0;

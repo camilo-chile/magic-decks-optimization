@@ -31,7 +31,10 @@ The combo pieces of a list are also measured alone, with their partners replaced
 - `python data/model/simulators/table/build.py`, then `python data/model/simulators/table/run.py`: 240,000 games over the 24 seat orders
   and three control runs of 48,000 (no answers, twice the answers, no attack taxes), about one minute at 10 threads. It writes
   `data/model/dashboard/tournament.json`; `python scripts/dashboard_tournament.py` turns it into the rows of the dashboard.
-- One game turn by turn: `table.exe .. trace SEED GAME` from `table/`.
+- Duels: `python data/model/simulators/table/duels.py` plays the six pairs alone (40,000 games each, about 15 seconds) and writes
+  `data/model/dashboard/duels.json`. The pilots are built for pods, and in a duel the first player also draws on turn one.
+- One game turn by turn: `table.exe .. trace SEED GAME [DECK_A DECK_B]` from `table/`.
+- Rivals' creatures carry their real mana value (2026-12-29: it was guessed from power and toughness, so an X wipe killed the wrong ones).
 - Unlike W, these percentages do compare the four decks, but as an estimate only: each pilot is its own model, nobody plays the full rules, there is
   no politics (nobody gangs up on the leader), and the static effects of Drannith Magistrate and Narset on the other decks are not played.
 

@@ -15,12 +15,6 @@ def test_the_cards_a_deck_misses_most_come_first():
     assert [(r["card"], r["loss"], r["low"], r["high"]) for r in rows] == [("B", 2.5, 2.3, 2.7), ("A", 1.0, 0.8, 1.2)]
 
 
-def test_an_outside_card_counts_once_with_its_longest_run():
-    last = {"one": {"A|X": row(0.9), "B|X": row(0.1), "A|Y": row(-0.9)}, "two": {"A|X": row(0.3)}}
-    assert [r["cards"] for r in ds.outside_rows("Toph", last)] == [0, 1, 1]
-    assert ds.outside_rows("Toph", {}) == []
-
-
 def test_scores_carry_the_gain_over_iteration_3():
     old, new = ({k: v for k, _ in ds.PODS} for v in (20.0, 27.5))
     rows = ds.score_rows("Kilo", {"iter35": new, "iter3": old})

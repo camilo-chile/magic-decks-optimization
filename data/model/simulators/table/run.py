@@ -60,6 +60,6 @@ if __name__ == "__main__":
     t = time.time(); main = play("main", GAMES, 2026122801); rep = report(main)
     a, b = wins(main[: GAMES // 2]), wins(main[GAMES // 2:]); say("halves", {d: (a[d]["pct"], b[d]["pct"]) for d in N})
     rep["control"] = {"answers_off": wins(play("answers_off", CONTROL, 2026122802, 0, 1)), "answers_double": wins(play("answers_double", CONTROL, 2026122803, 2, 1)), "no_tax": wins(play("no_tax", CONTROL, 2026122804, 1, 0))}
-    rep["date"] = "2026-12-28"
+    rep["date"] = "2026-12-29"
     (R / "data/model/dashboard/tournament.json").write_text(json.dumps(rep, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
     say("done in", round(time.time() - t), "s"); print(json.dumps(rep, ensure_ascii=False))
