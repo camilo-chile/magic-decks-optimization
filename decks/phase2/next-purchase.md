@@ -121,3 +121,7 @@ From the comparison of each final list with the expert's numbers (`data/model/da
 | Ezio | Protection | 3 | 6 to 8 | The thinnest part of the deck; the simulator pays protection less than a real table does |
 | Toph | Lands from the graveyard | 1 | 3 to 5 | Two more pieces measured +0.48, at the mark |
 | Toph | Recovery after a wipe | 0 | 2 to 3 | The animated lands come back; the creatures that deal the damage do not |
+
+## 8. Dashboard records to reload
+
+The artifact database collection `reasons` (card reasons for "Ask Claude", loaded 2026-12-29 from `decks/phase2/optimal/*.reasons.json`, `.expert.json` and `.measure.json`, index at `reasons/index`) is a snapshot: reload it when a list or a reason changes.
